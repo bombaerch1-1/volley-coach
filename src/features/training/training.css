@@ -262,3 +262,7 @@
     font-size: clamp(3.4rem, 14vw, 6rem);
   }
 }
+.tm-tabs svg {
+  width: 26px;
+  height: 26px;
+}

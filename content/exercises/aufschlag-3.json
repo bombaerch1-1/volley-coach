@@ -1,0 +1,521 @@
+{
+  "exercises": [
+    {
+      "id": "auf-ballwurf-treffpunkt",
+      "title": "Aufschlag von oben: Ballwurf und Treffpunkt stabilisieren",
+      "summary": "Die meisten Fehler beim Aufschlag von oben beginnen beim Ballwurf. Ein Reifen macht Wurfort und -höhe sichtbar, bewusste Variationen helfen, den eigenen stabilen Ablauf zu finden – vom Partnerspiel bis zur Grundlinie.",
+      "goal": "Der Ballwurf landet konstant vor der Schlagschulter, der Ball wird vor dem Körper an der höchsten erreichbaren Stelle getroffen und der Aufschlag von oben kommt sicher über das Netz.",
+      "rationale": "Ein Ballwurf, der zu weit hinten, zu seitlich oder zu hoch ist, erzwingt Ausgleichsbewegungen, die sich als Netz- und Ausfehler zeigen. Der Reifen als Zielort gibt eine externe Rückmeldung ohne Technikvortrag. Bewusste Variationen von Wurfhöhe und Stand sollen helfen, einen robusten eigenen Ablauf zu finden; die Studienlage zum differenziellen Lernen ist uneinheitlich, deshalb wird es hier dosiert als Variabilitätstraining eingesetzt.",
+      "category": "technik",
+      "focus": [{ "focus": "aufschlag", "weight": 3 }],
+      "levels": ["einsteiger", "freizeit"],
+      "durationMin": 12,
+      "players": { "min": 4, "max": 16 },
+      "courts": 1,
+      "material": ["baelle", "netz", "reifen", "huetchen"],
+      "intensity": 3,
+      "character": "statisch",
+      "contactsPerMin": 3,
+      "waitPct": 30,
+      "errors": [
+        {
+          "error": "Der Ballwurf geht zu weit hinter den Kopf, der Aufschlag steigt steil und landet im Aus.",
+          "correction": "Den Ball so hochwerfen, dass er ungeschlagen in den Reifen vor dem vorderen Fuß fallen würde."
+        },
+        {
+          "error": "Der Ballwurf ist sehr hoch, der Treffpunkt wird verpasst oder der Ball zu tief getroffen.",
+          "correction": "Nur etwa eine Armlänge über den Treffpunkt werfen – kurzer, ruhiger Wurf."
+        },
+        {
+          "error": "Der Ball wird zu tief getroffen und geht ins Netz.",
+          "correction": "Den Ball an der höchsten erreichbaren Stelle vor dir treffen, mit fester, flacher Hand."
+        }
+      ],
+      "questions": [
+        "Wo wäre dein Ball heute gelandet, wenn du ihn nicht geschlagen hättest?",
+        "Welche Wurfhöhe hat sich für dich am sichersten angefühlt?",
+        "Was ist mit der Flugkurve passiert, wenn der Wurf weiter hinten war?"
+      ],
+      "mixedHints": [
+        "Distanz nach Leistung wählen: Wer von oben noch nicht sicher über 9 m kommt, startet bei 4,5 bzw. 6 m und geht erst nach Treffern zurück.",
+        "Wer mit wenig Schlagkraft aufschlägt, profitiert besonders von einem Wurf vor dem Körper – so kann das Körpergewicht in den Schlag nach vorn gehen."
+      ],
+      "safety": [
+        "Paare versetzt aufstellen, damit kein Aufschlag in Richtung eines Nachbarpaares geht.",
+        "Schulter vorher aktivieren (Armkreisen, Theraband); bei Schulterschmerz von unten aufschlagen.",
+        "Reifen außerhalb der Laufwege legen und nach der Übung wegräumen – Stolpergefahr."
+      ],
+      "tags": ["Aufschlag", "Ballwurf", "Aufschlag von oben", "Einsteiger"],
+      "variants": [
+        {
+          "level": "leicht",
+          "name": "Wurf in den Reifen, Schlag aus 4,5 m",
+          "description": "Paare über das Netz, je 4,5 m vom Netz entfernt. Vor dem vorderen Fuß jeder aufschlagenden Person liegt ein Reifen (auf der Seite der Schlaghand, etwa eine halbe Armlänge vor dem Körper). Erst nur werfen: Der Ball soll ungeschlagen in den Reifen fallen. Nach drei Würfen in Folge im Reifen folgt ein Aufschlag von oben zur Partnerin, die fängt und ebenso zurückschlägt.",
+          "progression": "Distanz auf 6 m; nur noch vor jedem dritten Aufschlag ein Kontrollwurf.",
+          "regression": "Ball mit beiden Händen hochwerfen und fangen; Aufschlag aus 3 m.",
+          "constraints": ["Drei Würfe in den Reifen vor dem Schlag", "Aufschlag von oben aus 4,5 m", "Partnerin fängt"],
+          "coachingPoints": [
+            "Der Ball würde ungeschlagen in den Reifen fallen.",
+            "Triff den Ball an der höchsten Stelle vor dir.",
+            "Der Ball fliegt im Bogen deutlich über die Netzkante."
+          ],
+          "animation": {
+            "view": "full",
+            "actors": [
+              { "id": "S", "team": "A", "g": "f", "label": "S", "pos": [-1.5, 4.5] },
+              { "id": "P", "team": "B", "g": "m", "label": "P", "pos": [-1.5, -4.5] }
+            ],
+            "objects": [
+              { "kind": "hoop", "pos": [-1.2, 4.1] },
+              { "kind": "cone", "pos": [-4.5, 4.5] },
+              { "kind": "cone", "pos": [4.5, 4.5] }
+            ],
+            "moves": [],
+            "touches": [
+              { "t": 0.6, "a": "S", "act": "toss", "to": [-1.2, 4.1], "d": 1 },
+              { "t": 3, "a": "S", "act": "serve", "b": "b2" },
+              { "t": 4.2, "a": "P", "act": "catch", "b": "b2" }
+            ],
+            "cues": [{ "t": 0.5, "d": 1.4, "cp": 0, "a": "S" }, { "t": 2.5, "d": 1, "cp": 1, "a": "S" }, { "t": 3.4, "d": 1.2, "cp": 2 }],
+            "marks": [{ "t": 0.6, "label": "Kontrollwurf: Reifen getroffen?" }, { "t": 3, "label": "Wurf mit Schlag" }],
+            "wrong": {
+              "label": "Wurf hinter den Kopf: der Ball steigt steil und landet im Aus",
+              "touches": [
+                { "t": 0.6, "a": "S", "act": "toss", "to": [-1.4, 5], "d": 1 },
+                { "t": 3, "a": "S", "act": "serve", "b": "b2", "to": [-1, -10], "d": 1.7 }
+              ],
+              "cues": [
+                {
+                  "t": 1,
+                  "d": 1.6,
+                  "text": "Der Wurf landet hinter der Person – so wird auch der Aufschlag hinter dem Kopf getroffen.",
+                  "a": "S"
+                },
+                { "t": 3.3, "d": 1.6, "text": "Treffpunkt hinter dem Kopf: Der Ball steigt und fliegt ins Aus." }
+              ]
+            }
+          }
+        },
+        {
+          "level": "mittel",
+          "name": "Wurfhöhe und Stand variieren aus 6 m",
+          "description": "Paare über das Netz, Aufschlag von oben aus 6 m. Jede Person schlägt Serien zu vier Bällen mit bewusst unterschiedlichem Wurf: sehr niedrig, mittel, sehr hoch, dann die eigene Wahl. Die Partnerin fängt und meldet, wie der Ball kam („flach“, „Bogen“, „knapp“). Danach eine Serie mit wechselndem Stand (Füße parallel, Schrittstellung, linker bzw. rechter Fuß vorn). Ziel ist nicht der perfekte Einzelball, sondern die eigene stabile Lösung.",
+          "progression": "Distanz auf 7,5 m und Grundlinie; die Partnerin nimmt an, statt zu fangen.",
+          "regression": "Nur zwei Wurfhöhen; Distanz 4,5 m.",
+          "constraints": ["Aufschlag von oben aus 6 m", "Serien mit bewusst variiertem Wurf", "Partnerin meldet die Flugkurve"],
+          "coachingPoints": [
+            "Finde die Wurfhöhe, bei der der Ball am ruhigsten fliegt.",
+            "Egal welcher Wurf: Der Ball ist vor dir, wenn du triffst.",
+            "Beobachte, wie die Flugkurve auf deinen Wurf reagiert."
+          ],
+          "animation": {
+            "view": "full",
+            "actors": [
+              { "id": "S1", "team": "A", "g": "m", "label": "S", "pos": [-2, 6] },
+              { "id": "P1", "team": "B", "g": "f", "label": "P", "pos": [-2, -5.5] },
+              { "id": "S2", "team": "A", "g": "f", "label": "S", "pos": [2, 6] },
+              { "id": "P2", "team": "B", "g": "m", "label": "P", "pos": [2, -5.5] }
+            ],
+            "objects": [
+              { "kind": "hoop", "pos": [-1.7, 5.6] },
+              { "kind": "hoop", "pos": [2.3, 5.6] },
+              { "kind": "cone", "pos": [-4.5, 6] },
+              { "kind": "cone", "pos": [4.5, 6] }
+            ],
+            "moves": [],
+            "touches": [
+              { "t": 1, "a": "S1", "act": "serve" },
+              { "t": 2.3, "a": "P1", "act": "catch" },
+              { "t": 4.5, "a": "P1", "act": "serve" },
+              { "t": 5.8, "a": "S1", "act": "catch" },
+              { "t": 2.5, "a": "S2", "act": "serve", "b": "b2" },
+              { "t": 3.8, "a": "P2", "act": "catch", "b": "b2" }
+            ],
+            "cues": [
+              { "t": 0.3, "d": 1.2, "cp": 0, "a": "S1" },
+              { "t": 2, "d": 1.2, "cp": 1, "a": "S2" },
+              { "t": 3.8, "d": 1.2, "cp": 2, "a": "S2" }
+            ],
+            "marks": [{ "t": 1, "label": "Wurf niedrig" }, { "t": 2.5, "label": "Wurf hoch" }]
+          }
+        },
+        {
+          "level": "schwer",
+          "name": "Grundlinie: Fehler am Wurf erkennen",
+          "description": "Aufschlag von oben von der Grundlinie, eine Beobachterin steht seitlich hinter der aufschlagenden Person. Im Training ist Abbrechen erlaubt: Ist der Wurf schlecht, wird der Ball fallen gelassen und neu begonnen. Nach jedem Aufschlag sagt die Beobachterin, wo der Wurf war („vorn“, „hinten“, „seitlich“); die aufschlagende Person vergleicht das mit ihrem Gefühl. 10 Aufschläge, Ziel: 8 im Feld, davon 4 in der hinteren Feldhälfte.",
+          "progression": "Zielzone hinteres Drittel; Aufschlag gegen eine Annehmende.",
+          "regression": "Aufschlag aus 7,5 m; Abbrechen beliebig oft erlaubt.",
+          "constraints": ["Aufschlag von der Grundlinie", "Abbrechen bei schlechtem Wurf erlaubt (Training)", "Beobachterin meldet den Wurfort"],
+          "coachingPoints": [
+            "Schlechter Wurf? Fallen lassen und neu – du entscheidest vor dem Schlag.",
+            "Triff den Ball vor dir, dann fliegt er flach und lang ins Feld.",
+            "Vergleiche: Was hast du gespürt, was hat die Beobachterin gesehen?"
+          ],
+          "animation": {
+            "view": "full",
+            "actors": [
+              { "id": "S", "team": "A", "g": "m", "label": "S", "pos": [-1.5, 9.8] },
+              { "id": "O", "team": "A", "g": "f", "label": "Be", "pos": [0.4, 10.8] }
+            ],
+            "objects": [{ "kind": "zone", "rect": [-4.5, -9, 4.5, -4.5], "label": "Hintere Feldhälfte", "color": "yellow" }],
+            "moves": [],
+            "touches": [
+              { "t": 0.5, "a": "S", "act": "toss", "to": [-0.6, 9.7], "d": 1 },
+              { "t": 3.2, "a": "S", "act": "serve", "b": "b2", "to": [-1, -6.8], "d": 1.6 }
+            ],
+            "poses": [{ "t": 1.6, "a": "O", "pose": "point", "d": 1 }, { "t": 5, "a": "O", "pose": "point", "d": 1 }],
+            "cues": [
+              { "t": 0.6, "d": 1.4, "cp": 0, "a": "S" },
+              { "t": 2.8, "d": 1.2, "cp": 1, "a": "S" },
+              { "t": 4.9, "d": 1.4, "cp": 2, "a": "O" }
+            ],
+            "marks": [{ "t": 0.5, "label": "Wurf zu seitlich: abbrechen" }, { "t": 3.2, "label": "Neuer Wurf, Schlag" }]
+          }
+        }
+      ]
+    },
+    {
+      "id": "auf-sprungaufschlag-aufbau",
+      "title": "Sprungflatter und Sprungaufschlag aufbauen",
+      "summary": "Schrittweiser Aufbau vom Aufschlag mit Anlaufschritten über den Sprungflatter aus drei Schritten bis zum Sprungaufschlag mit Topspin gegen echte Annahme – mit klaren Belastungsgrenzen für die Schulter.",
+      "goal": "Einen kontrollierten Sprungflatter- oder Sprungaufschlag entwickeln, bei dem Ballwurf, Anlauf und Absprung zusammenpassen und die Fehlerquote vertretbar bleibt.",
+      "rationale": "Sprungaufschläge erhöhen Tempo bzw. Flatterwirkung, scheitern im Amateurbereich aber meist am Timing zwischen Ballwurf und Anlauf. Deshalb wird erst der Wurf aus dem Anlauf ohne Sprung stabilisiert, dann gesprungen und schließlich gegen echte Annahme geschlagen, wo Wirkung und Fehlerquote sichtbar werden. Sprungaufschläge belasten Schulter und Landung deutlich stärker als Standaufschläge; die angegebenen Wiederholungszahlen sind Erfahrungswerte, keine gesicherten Grenzwerte.",
+      "category": "technik",
+      "focus": [{ "focus": "aufschlag", "weight": 3 }, { "focus": "athletik", "weight": 1 }],
+      "levels": ["freizeit", "mixedliga", "ambitioniert"],
+      "durationMin": 15,
+      "players": { "min": 4, "max": 12 },
+      "courts": 1,
+      "material": ["baelle", "netz", "huetchen", "ballwagen"],
+      "intensity": 5,
+      "character": "statisch",
+      "contactsPerMin": 2,
+      "waitPct": 45,
+      "errors": [
+        {
+          "error": "Ballwurf und Anlauf passen nicht zusammen: Der Ball ist schon unten, bevor der Absprung kommt.",
+          "correction": "Gleicher Rhythmus bei jedem Versuch: Wurf bei einem festen Schritt, dann auf den Ball zu anlaufen."
+        },
+        {
+          "error": "Der Ballwurf geht zu weit nach hinten oder neben den Körper, der Schlag kommt aus der Rücklage.",
+          "correction": "Den Ball vor die Schlagschulter ins Feld hinein werfen – der Absprung führt nach vorn unter den Ball."
+        },
+        {
+          "error": "Absprung auf oder über der Grundlinie bzw. Landung auf einem Bein.",
+          "correction": "Absprung hinter der Grundlinie, Landung beidbeinig im Feld ist erlaubt; ein Hütchen markiert den Absprungpunkt."
+        }
+      ],
+      "questions": [
+        "Bei welchem Schritt wirfst du den Ball – und ist das jedes Mal gleich?",
+        "Was bringt gegen eure Gegner mehr: Tempo oder Flattern?",
+        "Wie viele Fehler darf dein Sprungaufschlag haben, damit er sich im Spiel lohnt?"
+      ],
+      "mixedHints": [
+        "Der Sprungflatter braucht weniger Schlagkraft als der Topspin-Sprungaufschlag und ist für viele mit mittlerer Schlagkraft die wirksamere Wahl – Auswahl nach Leistungsprofil, nicht nach Geschlecht.",
+        "Unterschiedliche Stufen gleichzeitig: Wer noch keinen Sprung beherrscht, bleibt bei der leichten Variante, Fortgeschrittene springen auf derselben Linie – versetzt aufstellen."
+      ],
+      "safety": [
+        "Höchstens etwa 15–20 Sprungaufschläge pro Person und Einheit (Erfahrungswert), danach Standaufschlag.",
+        "Schulter vorher gezielt aufwärmen (Theraband, Wurfaufbau); bei Schulterschmerz sofort abbrechen.",
+        "Landung beidbeinig und weich mit Knien über den Füßen; Bälle im Landebereich sofort entfernen."
+      ],
+      "tags": ["Aufschlag", "Sprungflatter", "Sprungaufschlag", "Topspin"],
+      "variants": [
+        {
+          "level": "leicht",
+          "name": "Ballwurf aus dem Anlauf, Schlag ohne Sprung",
+          "description": "Start etwa 1,5 m hinter der 7,5-m-Marke. Mit zwei Schritten Anlauf wird der Ball vor die Schlagschulter geworfen und im Schrittstand (ohne Sprung) als Flatter geschlagen. Die Partnerin auf der Gegenseite fängt und schlägt ebenso zurück. Ziel: 5 Aufschläge in Folge mit gleichem Rhythmus und gleichem Wurfort.",
+          "progression": "Vom Schrittaufschlag zum kleinen Absprung (Sprungflatter aus zwei Schritten); Start hinter der Grundlinie.",
+          "regression": "Ein Schritt Anlauf; Distanz 6 m.",
+          "constraints": ["Zwei Schritte Anlauf", "Kein Sprung", "Partnerin fängt"],
+          "coachingPoints": [
+            "Wirf den Ball ins Feld hinein, dann geh ihm nach.",
+            "Jeder Versuch im gleichen Rhythmus: Schritt – Wurf – Schritt – Schlag.",
+            "Der Ball fliegt flach knapp über die Netzkante."
+          ],
+          "animation": {
+            "view": "full",
+            "actors": [
+              { "id": "S", "team": "A", "g": "m", "label": "S", "pos": [1.5, 9.6] },
+              { "id": "P", "team": "B", "g": "f", "label": "P", "pos": [1, -6] }
+            ],
+            "objects": [{ "kind": "cone", "pos": [-4.5, 7.5] }, { "kind": "cone", "pos": [4.5, 7.5] }],
+            "moves": [{ "a": "S", "t": 0.2, "to": [1.5, 8], "style": "walk", "d": 1 }],
+            "touches": [{ "t": 1.4, "a": "S", "act": "serve" }, { "t": 2.6, "a": "P", "act": "catch" }],
+            "cues": [{ "t": 0.2, "d": 1, "cp": 0, "a": "S" }, { "t": 0.9, "d": 0.9, "cp": 1, "a": "S" }, { "t": 1.8, "d": 1.2, "cp": 2 }],
+            "marks": [{ "t": 0.5, "label": "Schritt – Wurf" }, { "t": 1.4, "label": "Schritt – Schlag" }],
+            "wrong": {
+              "label": "Wurf aus dem Stand, danach Anlauf: der Ball ist zu früh unten",
+              "moves": [{ "a": "S", "t": 0.9, "to": [1.5, 8], "style": "walk", "d": 1 }],
+              "touches": [{ "t": 1.4, "a": "S", "act": "serve", "to": [1.3, 2.4], "d": 0.8 }],
+              "cues": [
+                {
+                  "t": 1,
+                  "d": 1.8,
+                  "text": "Wurf und Anlauf passen nicht zusammen: Schlag aus der Rücklage, der Ball fällt vor dem Netz herunter.",
+                  "a": "S"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "level": "mittel",
+          "name": "Sprungflatter aus drei Schritten",
+          "description": "Anlauf aus drei Schritten hinter der Grundlinie, Ballwurf flach nach vorn (einhändig mit der Schlaghand oder beidhändig), Absprung hinter der Linie, Schlag als Flatter ohne Nachschwung. Eine Annehmende nimmt zur Zuspielerin an. Pro Person 8 Aufschläge; Ziel: mindestens 6 im Feld, davon mindestens 3, die die Zuspielerin nicht in der Zone fangen kann.",
+          "progression": "Ziel vorgeben (Position 1 oder 5); Sprungflatter auch kurz hinter das Netz.",
+          "regression": "Zwei Schritte Anlauf, kleiner Absprung; Start hinter der 7,5-m-Marke.",
+          "constraints": ["Drei Schritte Anlauf", "Absprung hinter der Grundlinie", "Höchstens 2 Fehler pro 8 Aufschläge"],
+          "coachingPoints": [
+            "Wirf den Ball flach nach vorn und spring ihm hinterher.",
+            "Triff den Ball mit fester Hand mittig – ohne Nachschwingen.",
+            "Der Ball fliegt flach über die Netzkante auf die Annehmende."
+          ],
+          "animation": {
+            "view": "full",
+            "actors": [
+              { "id": "S", "team": "A", "g": "f", "label": "S", "pos": [1.5, 12] },
+              { "id": "R", "team": "B", "g": "m", "label": "A", "pos": [-0.8, -6.8] },
+              { "id": "Z", "team": "B", "g": "f", "label": "Z", "pos": [-1.5, -0.8] }
+            ],
+            "objects": [
+              { "kind": "cone", "pos": [1.5, 12] },
+              { "kind": "zone", "rect": [-2.5, -2.2, -0.5, -0.2], "label": "Zielzone", "color": "green" }
+            ],
+            "moves": [
+              { "a": "S", "t": 0.2, "to": [1.5, 10], "style": "approach", "d": 1.1 },
+              { "a": "S", "t": 2.4, "to": [1.5, 8], "style": "jog", "d": 0.8 }
+            ],
+            "touches": [
+              { "t": 1.6, "a": "S", "act": "jumpserve" },
+              { "t": 2.75, "a": "R", "act": "pass" },
+              { "t": 4.35, "a": "Z", "act": "catch" }
+            ],
+            "cues": [{ "t": 0.3, "d": 1, "cp": 0, "a": "S" }, { "t": 1.2, "d": 0.9, "cp": 1, "a": "S" }, { "t": 2, "d": 1.2, "cp": 2 }],
+            "marks": [{ "t": 0.2, "label": "Anlauf: drei Schritte" }, { "t": 1.6, "label": "Absprung hinter der Linie" }],
+            "wrong": {
+              "label": "Ballwurf zu weit hinten: Schlag aus der Rücklage, der Ball fliegt ins Aus",
+              "touches": [{ "t": 1.6, "a": "S", "act": "jumpserve", "to": [-0.5, -10.5], "d": 1.3 }],
+              "cues": [
+                {
+                  "t": 1.3,
+                  "d": 1.8,
+                  "text": "Ball hinter dem Kopf getroffen: Er steigt und landet hinter der Grundlinie.",
+                  "a": "S"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "level": "schwer",
+          "name": "Sprungaufschlag mit Topspin gegen Zweier-Annahme",
+          "description": "Für alle, die den Sprungflatter sicher beherrschen: Anlauf aus vier Schritten, hoher Ballwurf ins Feld, Absprung hinter der Grundlinie, Schlag mit Topspin. Zwei Annehmende plus Zuspielerin auf der Gegenseite. Wertung pro Aufschlag: Ass oder Annahme ohne Zuspielmöglichkeit +2, Annahme außerhalb der Zone +1, Annahme in der Zone 0, Fehler −2. Nach 6 Sprungaufschlägen am Stück Wechsel zum Sprungflatter (Belastungsgrenze).",
+          "progression": "Im Wechsel Sprungaufschlag und kurzer Sprungflatter mit identischem Anlauf (Täuschung).",
+          "regression": "Sprungaufschlag mit reduziertem Tempo, Ziel nur „ins Feld“.",
+          "constraints": ["Vier Schritte Anlauf", "Höchstens 6 Sprungaufschläge am Stück", "Wertung von −2 bis +2"],
+          "coachingPoints": [
+            "Wirf so hoch und weit ins Feld, dass du den Ball im Sprung vor dir triffst.",
+            "Zieh über den Ball – er soll hinter der Netzkante abtauchen.",
+            "Lande im Feld und geh direkt in deine Abwehrposition."
+          ],
+          "animation": {
+            "view": "full",
+            "actors": [
+              { "id": "S", "team": "A", "g": "m", "label": "S", "pos": [-1.5, 13] },
+              { "id": "R1", "team": "B", "g": "f", "label": "A", "pos": [1.5, -6.8] },
+              { "id": "R2", "team": "B", "g": "m", "label": "A", "pos": [-2.2, -6.8] },
+              { "id": "Z", "team": "B", "g": "m", "label": "Z", "pos": [-1.5, -0.8] }
+            ],
+            "objects": [
+              { "kind": "cone", "pos": [-1.5, 13] },
+              { "kind": "zone", "rect": [-2.5, -2.2, -0.5, -0.2], "label": "Zielzone", "color": "green" }
+            ],
+            "moves": [
+              { "a": "S", "t": 0.1, "to": [-1.5, 10.2], "style": "approach", "d": 1.3 },
+              { "a": "R1", "t": 1.9, "to": [1.2, -6.6], "style": "shuffle", "d": 0.4 },
+              { "a": "S", "t": 2.6, "to": [2.5, 7], "style": "run", "d": 1.4 }
+            ],
+            "touches": [
+              { "t": 1.7, "a": "S", "act": "jumpserve" },
+              { "t": 2.65, "a": "R1", "act": "pass" },
+              { "t": 4.25, "a": "Z", "act": "catch" }
+            ],
+            "cues": [
+              { "t": 0.4, "d": 1.1, "cp": 0, "a": "S" },
+              { "t": 1.5, "d": 0.9, "cp": 1, "a": "S" },
+              { "t": 2.8, "d": 1.3, "cp": 2, "a": "S" }
+            ],
+            "marks": [{ "t": 1.7, "label": "Topspin: Ball taucht ab" }]
+          }
+        }
+      ]
+    },
+    {
+      "id": "auf-duell-annahmewertung",
+      "title": "Aufschlag-Annahme-Duell mit Wertung 0–3",
+      "summary": "Aufschlag und Annahme treten direkt gegeneinander an: Jede Annahme wird mit 0–3 bewertet, daraus ergeben sich Punkte für beide Seiten. Vom 1:1 über das Netz bis zum Risiko-Duell mit Ansage.",
+      "goal": "Aufschlagende wägen Wirkung und Fehlerrisiko bewusst ab; Annehmende bekommen eine eindeutige Rückmeldung über ihre Annahmequalität.",
+      "rationale": "Eine einheitliche Annahmewertung (0–3) macht Qualität vergleichbar und verbindet beide Elemente in einer Wettkampfsituation – Aufschlag und Annahme profitieren gleichzeitig. Weil ein Aufschlagfehler der Annahme die volle Punktzahl bringt, wird die im Spiel entscheidende Abwägung zwischen Risiko und Sicherheit erlebbar. Kleine Gruppen auf beiden Feldhälften halten die Kontaktzahl hoch.",
+      "category": "komplex",
+      "focus": [{ "focus": "aufschlag", "weight": 3 }, { "focus": "annahme", "weight": 2 }, { "focus": "spielverstaendnis", "weight": 1 }],
+      "levels": ["einsteiger", "freizeit", "mixedliga", "ambitioniert"],
+      "durationMin": 15,
+      "players": { "min": 4, "max": 16 },
+      "courts": 1,
+      "material": ["baelle", "netz", "huetchen", "reifen"],
+      "intensity": 4,
+      "character": "statisch",
+      "contactsPerMin": 2.5,
+      "waitPct": 35,
+      "scoring": {
+        "mode": "action",
+        "target": 25,
+        "note": "Annahmewert 0–3: Die Annahme erhält den Wert, der Aufschlag 3 minus Wert; ein Aufschlagfehler bringt der Annahme 3 Punkte."
+      },
+      "errors": [
+        {
+          "error": "Aufschläger spielen nur auf Sicherheit, weil Fehler teuer sind – die Annahme wird nie gefordert.",
+          "correction": "Nach jeder Runde den Schnitt ausrechnen: Ein riskanter Aufschlag lohnt sich, wenn er oft eine 0 oder 1 erzwingt."
+        },
+        {
+          "error": "Die Wertung wird diskutiert statt gespielt.",
+          "correction": "Die bewertende Person entscheidet sofort und laut; im Zweifel gilt eine 2."
+        },
+        {
+          "error": "Annehmende spielen nur sicher in die Feldmitte und erreichen nie eine 3.",
+          "correction": "Ab der mittleren Variante zählt nur die 3 als voller Erfolg – Ziel ist die Zone, nicht nur das Feld."
+        }
+      ],
+      "questions": [
+        "Ab welcher Fehlerquote lohnt sich dein härterer Aufschlag nicht mehr?",
+        "Wer hat heute die meisten 3er angenommen – was hat sie oder er anders gemacht?",
+        "Wann würdest du im Spiel bewusst sicher aufschlagen?"
+      ],
+      "mixedHints": [
+        "Faire Duelle über Distanz und Aufschlagart herstellen: Wer weniger Tempo erzeugt, darf aus 7,5 m schlagen; wer sehr hart schlägt, schlägt auf die sichersten Annehmenden.",
+        "Paarungen nach jeder Runde wechseln, damit alle gegen unterschiedliche Aufschlag- und Annahmeprofile spielen."
+      ],
+      "safety": [
+        "Paare auf beiden Feldhälften versetzt aufstellen, damit sich Aufschlaglinien nicht kreuzen.",
+        "Erst aufschlagen, wenn die Annehmende bereit ist und keine Bälle im Feld liegen."
+      ],
+      "tags": ["Aufschlag", "Annahme", "Wertung", "Wettkampf"],
+      "variants": [
+        {
+          "level": "leicht",
+          "name": "1 gegen 1 über das Netz",
+          "description": "Paare auf beiden Seiten des Netzes. A schlägt auf (von unten oder oben, Distanz frei zwischen 6 m und Grundlinie), B nimmt an und spielt den Ball hoch in einen Zielkreis vor dem Netz (Reifen bzw. Hütchenkreis zwischen Position 2 und 3), ohne ihn weiterzuspielen. Wertung: 3 = Ball landet im Zielkreis, 2 = bis 2 m daneben, 1 = im Feld, aber weit weg, 0 = Fehler oder Ass. B bekommt den Wert als Punkte, A 3 minus Wert; ein Aufschlagfehler bringt B 3 Punkte. Danach schlägt B auf. Wer zuerst 15 Punkte hat, gewinnt.",
+          "progression": "Aufschlag nur von oben; Zielkreis verkleinern.",
+          "regression": "Aufschlag von unten aus 6 m; Zielkreis 3 m Durchmesser.",
+          "constraints": ["1 gegen 1", "Annahme in den Zielkreis", "Punkte: Wert bzw. 3 minus Wert"],
+          "coachingPoints": [
+            "Aufschlag: Wähle die Distanz, aus der du mehr Punkte holst – nicht die längste.",
+            "Annahme: Spiel den Ball hoch, damit er im Kreis landet.",
+            "Zählt nach jedem Ball laut."
+          ],
+          "animation": {
+            "view": "full",
+            "actors": [
+              { "id": "S", "team": "A", "g": "f", "label": "S", "pos": [-2, 7.5] },
+              { "id": "R", "team": "B", "g": "m", "label": "A", "pos": [-2, -6.5] }
+            ],
+            "objects": [
+              { "kind": "zone", "rect": [-2.5, -2.2, -0.5, -0.2], "label": "Zielkreis B", "color": "green" },
+              { "kind": "zone", "rect": [0.5, 0.2, 2.5, 2.2], "label": "Zielkreis A", "color": "green" },
+              { "kind": "cone", "pos": [-4.5, 7.5] },
+              { "kind": "cone", "pos": [4.5, -7.5] }
+            ],
+            "moves": [
+              { "a": "R", "t": 1.2, "to": [-1.7, -6.6], "style": "shuffle", "d": 0.3 },
+              { "a": "R", "t": 2.6, "to": [-2, -7.5], "style": "walk", "d": 0.9 }
+            ],
+            "touches": [
+              { "t": 1, "a": "S", "act": "serve" },
+              { "t": 2.35, "a": "R", "act": "pass", "to": [-1.5, -1.2], "d": 1.5 },
+              { "t": 4.5, "a": "R", "act": "serve", "b": "b2" },
+              { "t": 5.85, "a": "S", "act": "pass", "b": "b2", "to": [1.5, 1.2], "d": 1.5 }
+            ],
+            "cues": [{ "t": 0.3, "d": 1.2, "cp": 0, "a": "S" }, { "t": 2, "d": 1.2, "cp": 1, "a": "R" }, { "t": 3.9, "d": 1.2, "cp": 2 }],
+            "marks": [{ "t": 3.85, "label": "Ball im Kreis: 3 Punkte" }, { "t": 4.5, "label": "Rollentausch" }]
+          }
+        },
+        {
+          "level": "mittel",
+          "name": "Dreiergruppen mit bewertender Zuspielerin",
+          "description": "Je Feldhälfte eine Dreiergruppe: Aufschläger, Annehmende, Zuspielerin. Eine Gruppe schlägt auf, die andere nimmt an; die Zuspielerin bewertet jede Annahme laut mit 0–3 (3 = Zuspiel aus der Zone mit allen Optionen, 2 = Zuspiel möglich, aber eingeschränkt, 1 = nur hoher Notball, 0 = Fehler oder Ass). Nach 5 Aufschlägen wechselt das Aufschlagrecht, innerhalb der Gruppe wird rotiert. Gespielt wird auf 25 Punkte.",
+          "progression": "Zwei Annehmende je Gruppe (die Naht wird zum Ziel); für die Annahme zählt nur die 3 voll, eine 2 bringt 1 Punkt.",
+          "regression": "Aufschlag aus 7,5 m; die Zuspielerin fängt und bewertet.",
+          "constraints": ["Aufschläger, Annehmende, Zuspielerin je Seite", "Zuspielerin bewertet laut", "Wechsel nach 5 Aufschlägen"],
+          "coachingPoints": [
+            "Aufschlag: Bring die Annehmende in Bewegung – jede erzwungene 1 bringt dir 2 Punkte.",
+            "Annahme: hoch in die Zone, die Zuspielerin soll stehen bleiben können.",
+            "Zuspielerin: Wertung sofort und laut."
+          ],
+          "animation": {
+            "view": "full",
+            "actors": [
+              { "id": "S", "team": "A", "g": "m", "label": "S", "pos": [2.5, 9.8] },
+              { "id": "Ra", "team": "A", "g": "f", "label": "A", "pos": [-1, 6.5] },
+              { "id": "Za", "team": "A", "g": "f", "label": "Z", "pos": [1.5, 0.8] },
+              { "id": "Sb", "team": "B", "g": "f", "label": "S", "pos": [-2.5, -10.2] },
+              { "id": "R", "team": "B", "g": "f", "label": "A", "pos": [0.5, -6.8] },
+              { "id": "Z", "team": "B", "g": "m", "label": "Z", "pos": [-1.5, -0.8] }
+            ],
+            "objects": [{ "kind": "zone", "rect": [-2.5, -2.2, -0.5, -0.2], "label": "Zielzone", "color": "green" }],
+            "moves": [{ "a": "R", "t": 1.2, "to": [0, -7], "style": "shuffle", "d": 0.35 }],
+            "touches": [{ "t": 1, "a": "S", "act": "serve" }, { "t": 2.45, "a": "R", "act": "pass" }, { "t": 4, "a": "Z", "act": "catch" }],
+            "poses": [{ "t": 4.3, "a": "Z", "pose": "point", "d": 1 }],
+            "cues": [
+              { "t": 0.3, "d": 1.2, "cp": 0, "a": "S" },
+              { "t": 2, "d": 1.2, "cp": 1, "a": "R" },
+              { "t": 4.2, "d": 1.4, "cp": 2, "a": "Z" }
+            ],
+            "marks": [{ "t": 4.1, "label": "Zuspielerin: „Zwei!“" }]
+          }
+        },
+        {
+          "level": "schwer",
+          "name": "Risiko-Duell mit Ansage",
+          "description": "Zwei Teams zu 3–4 Personen. Vor jedem Aufschlag sagt die aufschlagende Person „sicher“ oder „Risiko“. Bei „sicher“ gilt die normale Wertung (Aufschlag 3 minus Annahmewert, Fehler = 3 Punkte für die Annahme). Bei „Risiko“ zählen die Aufschlagpunkte doppelt, ein Fehler bringt der Annahme aber 4 Punkte. Das Annahmeteam spielt mit zwei Annehmenden zur Zuspielerin; bei einer 3 stellt sie sofort auf Position 4, ein verwandelter Angriff bringt +1. Nach jeder Runde (6 Aufschläge pro Team) wird ausgewertet: Welche Strategie hat sich gelohnt?",
+          "progression": "Ansage zusätzlich mit Zielzone; das Annahmeteam darf seine Formation gegen bekannte Risiko-Aufschläger anpassen.",
+          "regression": "Nur Ansage ohne doppelte Wertung; der Angriff entfällt.",
+          "constraints": ["Ansage „sicher“ oder „Risiko“", "Risiko: doppelte Wertung, Fehler 4 Punkte", "Annahme 3 = Angriff mit Bonus"],
+          "coachingPoints": [
+            "Entscheide vor dem Wurf – danach gibt es kein Zögern mehr.",
+            "Risiko heißt Ziel und Tempo, nicht blind draufhauen.",
+            "Annahme: Gegen den Risiko-Aufschlag einen Schritt tiefer starten."
+          ],
+          "animation": {
+            "view": "full",
+            "actors": [
+              { "id": "S", "team": "A", "g": "m", "label": "S", "pos": [0.5, 12] },
+              { "id": "R1", "team": "B", "g": "f", "label": "A", "pos": [1.8, -6.6] },
+              { "id": "R2", "team": "B", "g": "m", "label": "A", "pos": [-2.2, -6.8] },
+              { "id": "Z", "team": "B", "g": "m", "label": "Z", "pos": [-1.5, -0.8] },
+              { "id": "H", "team": "B", "g": "f", "label": "H", "pos": [4, -3.5] }
+            ],
+            "objects": [{ "kind": "zone", "rect": [-2.5, -2.2, -0.5, -0.2], "label": "Zielzone", "color": "green" }],
+            "moves": [
+              { "a": "S", "t": 0.3, "to": [0.5, 10.2], "style": "approach", "d": 1 },
+              { "a": "R1", "t": 2, "to": [2.2, -6.9], "style": "shuffle", "d": 0.35 },
+              { "a": "H", "t": 4.9, "to": [3.3, -0.9], "style": "approach", "d": 0.9 }
+            ],
+            "touches": [
+              { "t": 1.7, "a": "S", "act": "jumpserve" },
+              { "t": 2.8, "a": "R1", "act": "pass" },
+              { "t": 4.4, "a": "Z", "act": "set" },
+              { "t": 5.85, "a": "H", "act": "attack", "to": [-1, 6.5] }
+            ],
+            "cues": [
+              { "t": 0.2, "d": 1, "cp": 0, "a": "S" },
+              { "t": 1.3, "d": 1, "cp": 1, "a": "S" },
+              { "t": 1.9, "d": 1, "cp": 2, "a": "R1" }
+            ],
+            "marks": [{ "t": 0.2, "label": "Ansage: „Risiko!“" }, { "t": 4.4, "label": "Annahme 3: Angriff" }]
+          }
+        }
+      ]
+    }
+  ]
+}

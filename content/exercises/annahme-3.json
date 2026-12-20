@@ -1,0 +1,500 @@
+{
+  "exercises": [
+    {
+      "id": "ann-bagger-grundlagen",
+      "title": "Baggern lernen: Armfläche bilden, Ball abprallen lassen",
+      "summary": "Einsteigerübung für den Bagger: vom Wurf über das Netz bis zum Aufschlag von unten und zum Bagger-Wechselspiel. Die Armfläche wird zum Ziel ausgerichtet, die Beine geben die Höhe – mit Zielreifen als Rückmeldung.",
+      "goal": "Einsteiger spielen einen über das Netz kommenden Ball mit stabiler Armfläche hoch und kontrolliert zu einem Ziel, auch wenn sie dafür einen Schritt machen müssen.",
+      "rationale": "Für Einsteiger ist der Bagger die wichtigste Annahmetechnik; typische Probleme sind schwingende Arme, Kontakt an Händen statt Unterarmen und fehlende Beinarbeit. Statt eines Technikvortrags liefert ein Ziel die Rückmeldung (externer Fokus). Der Ball kommt von Anfang an über das Netz, damit Flugkurve lesen und Spielen gekoppelt geübt werden; die Schwierigkeit steigt über Distanz, Tempo und Laufweg.",
+      "category": "technik",
+      "focus": [{ "focus": "annahme", "weight": 3 }, { "focus": "zuspiel", "weight": 1 }],
+      "levels": ["einsteiger", "freizeit"],
+      "durationMin": 12,
+      "players": { "min": 3, "max": 16 },
+      "courts": 1,
+      "material": ["baelle", "netz", "reifen", "huetchen"],
+      "intensity": 3,
+      "character": "statisch",
+      "contactsPerMin": 4,
+      "waitPct": 25,
+      "errors": [
+        {
+          "error": "Die Arme schwingen dem Ball entgegen, er fliegt unkontrolliert weit.",
+          "correction": "Armfläche früh bilden und ruhig halten; die Höhe kommt aus einem kleinen Strecken der Beine."
+        },
+        {
+          "error": "Der Ball wird an Händen oder Handgelenken getroffen und springt seitlich weg.",
+          "correction": "Hände ineinanderlegen, Arme gestreckt zusammen – der Ball trifft die breite Fläche oberhalb der Handgelenke."
+        },
+        {
+          "error": "Die Ellbogen sind gebeugt, die Armfläche zeigt nach oben statt zum Ziel.",
+          "correction": "Arme gestreckt lassen; die Armfläche zeigt zur Fängerin bzw. zum Reifen."
+        }
+      ],
+      "questions": [
+        "Wann ist der Ball am höchsten geflogen – mit Armschwung oder mit den Beinen?",
+        "Wohin zeigt deine Armfläche, wenn der Ball genau bei der Fängerin landet?",
+        "Was machst du, wenn der Ball nicht direkt auf dich zukommt?"
+      ],
+      "mixedHints": [
+        "Erfahrung in den Gruppen mischen: Wer sicher baggert, wirft präzise und gibt höchstens eine Rückmeldung pro Durchgang; Gruppen regelmäßig neu zusammensetzen.",
+        "Distanz nach Können wählen: Wer sicher trifft, geht einen Meter zurück, wer unsicher ist, bleibt näher am Netz – unabhängig von Kraft oder Größe."
+      ],
+      "safety": [
+        "Ringe und Uhren ablegen – Verletzungsgefahr an den Unterarmen.",
+        "Gruppen mit mindestens 3 m Abstand nebeneinander; rollende Bälle erst holen, wenn in der Nachbargruppe niemand spielt.",
+        "Reifen flach und außerhalb der Laufwege hinlegen – nicht hineintreten."
+      ],
+      "tags": ["Annahme", "Bagger", "Einsteiger", "Technik"],
+      "variants": [
+        {
+          "level": "leicht",
+          "name": "Wurf über das Netz, Bagger zur Fängerin",
+          "description": "Dreiergruppen: Die Werferin steht auf der Gegenseite 2 m hinter dem Netz und wirft den Ball beidhändig von unten hoch über das Netz genau auf die Annehmende (4–5 m vom Netz). Diese baggert hoch zur Fängerin, die in einem Reifen zwischen Position 2 und 3 am Netz steht. Treffer: Die Fängerin kann den Ball fangen, ohne den Reifen zu verlassen. 8 Würfe, dann Rotation Werfen → Annehmen → Fangen.",
+          "progression": "Wurf einen Schritt neben die Annehmende; Abstand zum Netz 6 m.",
+          "regression": "Die Annehmende wirft sich den Ball selbst hoch und baggert ihn zur Fängerin.",
+          "constraints": ["Ball kommt als Wurf über das Netz", "Annahme zur Fängerin im Reifen", "Rotation nach 8 Würfen"],
+          "coachingPoints": [
+            "Die Armfläche steht, bevor der Ball kommt.",
+            "Lass den Ball abprallen – die Beine geben die Höhe.",
+            "Der Ball fliegt höher als das Netz zur Fängerin."
+          ],
+          "animation": {
+            "view": "full",
+            "actors": [
+              { "id": "W", "team": "B", "g": "f", "label": "W", "pos": [0, -2] },
+              { "id": "R", "team": "A", "g": "m", "label": "A", "pos": [0, 4.5] },
+              { "id": "F", "team": "A", "g": "f", "label": "F", "pos": [1.5, 1] }
+            ],
+            "objects": [{ "kind": "hoop", "pos": [1.5, 1] }],
+            "moves": [],
+            "touches": [{ "t": 0.6, "a": "W", "act": "toss" }, { "t": 1.9, "a": "R", "act": "pass" }, { "t": 3.3, "a": "F", "act": "catch" }],
+            "cues": [{ "t": 0.6, "d": 1, "cp": 0, "a": "R" }, { "t": 1.7, "d": 1, "cp": 1, "a": "R" }, { "t": 2.4, "d": 1.2, "cp": 2 }],
+            "marks": [{ "t": 1.9, "label": "Ball prallt ab" }],
+            "wrong": {
+              "label": "Armschwung: der Ball fliegt flach und seitlich am Ziel vorbei",
+              "touches": [{ "t": 0.6, "a": "W", "act": "toss" }, { "t": 1.9, "a": "R", "act": "pass", "to": [4.8, 2.6], "d": 0.9 }],
+              "cues": [
+                {
+                  "t": 1.8,
+                  "d": 1.8,
+                  "text": "Die Arme schlagen zum Ball: Er fliegt flach und landet neben dem Feld statt bei der Fängerin.",
+                  "a": "R"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "level": "mittel",
+          "name": "Aufschlag von unten, ein Schritt zum Ball",
+          "description": "Dreiergruppen: Aufschläger auf der Gegenseite 6 m vom Netz, Annehmende 5–6 m vom Netz, Fängerin im Reifen zwischen Position 2 und 3. Aufschlag von unten, abwechselnd direkt auf die Annehmende und einen Schritt links oder rechts daneben. Annahme zur Fängerin, die Treffer zählt. Rotation nach 6 Aufschlägen.",
+          "progression": "Aufschlag von unten von der Grundlinie; zwei Schritte seitlich.",
+          "regression": "Statt Aufschlag ein hoher Wurf aus 6 m.",
+          "constraints": ["Aufschlag von unten aus 6 m", "Jeder zweite Ball einen Schritt seitlich", "Fängerin zählt Treffer"],
+          "coachingPoints": [
+            "Erst der Schritt, dann die Armfläche.",
+            "Die Armfläche zeigt zur Fängerin, nicht zum Aufschläger.",
+            "Triff den Ball vor dem Körper."
+          ],
+          "animation": {
+            "view": "full",
+            "actors": [
+              { "id": "S", "team": "B", "g": "m", "label": "S", "pos": [-0.5, -6] },
+              { "id": "R", "team": "A", "g": "f", "label": "A", "pos": [0, 5.5] },
+              { "id": "F", "team": "A", "g": "m", "label": "F", "pos": [1.5, 0.9] }
+            ],
+            "objects": [{ "kind": "hoop", "pos": [1.5, 0.9] }, { "kind": "cone", "pos": [-4.5, -6] }, { "kind": "cone", "pos": [4.5, -6] }],
+            "moves": [{ "a": "R", "t": 1.3, "to": [-0.9, 5.5], "style": "shuffle", "d": 0.45 }],
+            "touches": [
+              { "t": 1, "a": "S", "act": "underserve" },
+              { "t": 2.65, "a": "R", "act": "pass" },
+              { "t": 4.1, "a": "F", "act": "catch" }
+            ],
+            "cues": [
+              { "t": 1.2, "d": 0.9, "cp": 0, "a": "R" },
+              { "t": 2.1, "d": 1, "cp": 1, "a": "R" },
+              { "t": 2.7, "d": 1.2, "cp": 2, "a": "R" }
+            ],
+            "marks": [{ "t": 1.3, "label": "Ein Schritt zur Seite" }]
+          }
+        },
+        {
+          "level": "schwer",
+          "name": "Bagger-Wechselspiel über das Netz",
+          "description": "Paare über das Netz, je 4–5 m vom Netz. Der Ball wird nur gebaggert: erster Kontakt hoch zu sich selbst (mindestens einen Meter über Kopfhöhe), zweiter Kontakt im Bogen über das Netz zur Partnerin. Ziel: 10 Netzüberquerungen ohne Fehler. Danach nur noch ein Kontakt pro Seite.",
+          "progression": "Nur ein Kontakt pro Seite; die Partnerin spielt bewusst einen Meter seitlich.",
+          "regression": "Zwischen den beiden Baggern darf der Ball einmal gefangen werden.",
+          "constraints": ["Nur Bagger", "Erster Kontakt hoch zu sich selbst", "Ziel: 10 Netzüberquerungen"],
+          "coachingPoints": [
+            "Erster Ball senkrecht hoch über dich – die Armfläche zeigt zur Hallendecke.",
+            "Zweiter Ball: Armfläche zur Partnerin, Ball im Bogen über das Netz.",
+            "Beweg dich unter den Ball, nicht die Arme zum Ball."
+          ],
+          "animation": {
+            "view": "full",
+            "actors": [
+              { "id": "P1", "team": "A", "g": "f", "label": "1", "pos": [-1, 4.5] },
+              { "id": "P2", "team": "B", "g": "m", "label": "2", "pos": [-1, -4.5] }
+            ],
+            "objects": [],
+            "moves": [
+              { "a": "P1", "t": 0.7, "to": [-0.8, 4.7], "style": "shuffle", "d": 0.4 },
+              { "a": "P2", "t": 3.4, "to": [-1.2, -4.3], "style": "shuffle", "d": 0.4 }
+            ],
+            "touches": [
+              { "t": 0.5, "a": "P1", "act": "pass" },
+              { "t": 1.7, "a": "P1", "act": "pass" },
+              { "t": 3.2, "a": "P2", "act": "pass" },
+              { "t": 4.4, "a": "P2", "act": "pass" },
+              { "t": 5.9, "a": "P1", "act": "catch" }
+            ],
+            "cues": [
+              { "t": 0.3, "d": 1.2, "cp": 0, "a": "P1" },
+              { "t": 1.6, "d": 1.2, "cp": 1, "a": "P1" },
+              { "t": 3.4, "d": 1.2, "cp": 2, "a": "P2" }
+            ],
+            "marks": [{ "t": 0.5, "label": "1. Kontakt: hoch zu dir" }, { "t": 1.7, "label": "2. Kontakt: über das Netz" }]
+          }
+        }
+      ]
+    },
+    {
+      "id": "ann-aufschlaeger-lesen",
+      "title": "Aufschläger lesen: Richtung früh erkennen",
+      "summary": "Annehmende lernen, Richtung und Länge des Aufschlags an Stand, Ballwurf und Schlagbewegung zu erkennen: Ansage im Treffmoment, früher erster Schritt und eine an den jeweiligen Aufschläger angepasste Grundposition.",
+      "goal": "Die Annehmenden sagen Richtung bzw. Länge des Aufschlags spätestens im Treffmoment an, starten früher und passen ihre Grundposition vor dem Aufschlag an den jeweiligen Aufschläger an.",
+      "rationale": "Gute Annehmende unterscheiden sich oft weniger durch Technik als durch frühes Erkennen: Fußstellung, Schulterausrichtung und Ballwurf verraten häufig die Richtung. Die Ansage im Treffmoment macht diesen Wahrnehmungsprozess sichtbar und überprüfbar, ohne ihn zu erklären. Wie stark sich Antizipation im Amateurbereich durch solches Training verbessern lässt, ist nicht abschließend belegt – die Ansage dient hier vor allem der Lenkung der Aufmerksamkeit.",
+      "category": "komplex",
+      "focus": [
+        { "focus": "annahme", "weight": 3 },
+        { "focus": "spielverstaendnis", "weight": 2 },
+        { "focus": "kommunikation", "weight": 1 }
+      ],
+      "levels": ["freizeit", "mixedliga", "ambitioniert"],
+      "durationMin": 12,
+      "players": { "min": 5, "max": 12 },
+      "courts": 1,
+      "material": ["baelle", "netz", "huetchen"],
+      "intensity": 4,
+      "character": "statisch",
+      "contactsPerMin": 2,
+      "waitPct": 45,
+      "errors": [
+        {
+          "error": "Die Annehmende schaut nur auf den Ball, nicht auf Stand und Schulter des Aufschlägers.",
+          "correction": "Vor dem Ballwurf den ganzen Aufschläger anschauen: Wohin zeigen Füße und Schulter?"
+        },
+        {
+          "error": "Die Ansage kommt erst, wenn der Ball über dem Netz ist.",
+          "correction": "Ansage spätestens im Treffmoment – lieber früh und manchmal falsch als immer zu spät."
+        },
+        {
+          "error": "Nach der Ansage bleibt die Annehmende stehen.",
+          "correction": "Die Ansage ist zugleich der Start: erster Schritt in die angesagte Richtung."
+        }
+      ],
+      "questions": [
+        "Welches Merkmal hat dir bei diesem Aufschläger die Richtung verraten?",
+        "Bei wem lagst du oft falsch – und was hat sie oder er anders gemacht?",
+        "Wo stellst du dich gegen jemanden, der fast immer lang aufschlägt?"
+      ],
+      "mixedHints": [
+        "Aufschläger bewusst mischen: Unterschiedliche Techniken, Körpergrößen und Schlaghärten erzeugen unterschiedliche Merkmale – genau die sollen die Annehmenden lesen lernen.",
+        "Aufschläger mit wenig Erfahrung schlagen ohne Täuschung, Erfahrene dürfen in der schweren Variante täuschen – so sind beide Seiten gefordert."
+      ],
+      "safety": ["Aufgeschlagen wird erst, wenn die Annehmenden bereit sind.", "Bälle im Annahmebereich sofort wegrollen."],
+      "tags": ["Annahme", "Antizipation", "Wahrnehmung", "Aufschlag lesen"],
+      "variants": [
+        {
+          "level": "leicht",
+          "name": "Ansage „links“ oder „rechts“ im Treffmoment",
+          "description": "Aufschlag von unten oder oben aus 7,5 m auf eine Annehmende auf Position 6. Der Aufschläger schlägt frei nach links oder rechts (je etwa 2 m neben die Annehmende). Spätestens im Treffmoment ruft die Annehmende „links“ oder „rechts“ und startet; dann Annahme zur Zuspielerin, die fängt. Ein Helfer zählt richtige Ansagen. 8 Aufschläge, dann Rotation.",
+          "progression": "Aufschlag von der Grundlinie; zusätzlich „kurz“ oder „lang“.",
+          "regression": "Der Aufschläger dreht die Schulter deutlich in Zielrichtung; die Ansage darf bis zur Netzebene erfolgen.",
+          "constraints": ["Ansage im Treffmoment", "Nur zwei Richtungen", "Helfer zählt richtige Ansagen"],
+          "coachingPoints": [
+            "Schau auf Füße und Schulter des Aufschlägers, nicht nur auf den Ball.",
+            "Ruf im Treffmoment – und lauf gleichzeitig los.",
+            "Armfläche zur Zuspielerin."
+          ],
+          "animation": {
+            "view": "full",
+            "actors": [
+              { "id": "S", "team": "B", "g": "m", "label": "S", "pos": [0, -7.5] },
+              { "id": "R", "team": "A", "g": "f", "label": "A", "pos": [0, 6.5] },
+              { "id": "Z", "team": "A", "g": "f", "label": "Z", "pos": [1.5, 0.8] }
+            ],
+            "objects": [
+              { "kind": "zone", "rect": [0.5, 0.2, 2.5, 2.2], "label": "Zielzone", "color": "green" },
+              { "kind": "cone", "pos": [-2, 6.5] },
+              { "kind": "cone", "pos": [2, 6.5] }
+            ],
+            "moves": [{ "a": "R", "t": 1.05, "to": [-1.9, 6.6], "style": "shuffle", "d": 0.8 }],
+            "touches": [{ "t": 1, "a": "S", "act": "serve" }, { "t": 2.4, "a": "R", "act": "pass" }, { "t": 4, "a": "Z", "act": "catch" }],
+            "cues": [{ "t": 0.1, "d": 0.9, "cp": 0, "a": "R" }, { "t": 1, "d": 1, "cp": 1, "a": "R" }, { "t": 2.3, "d": 1.2, "cp": 2 }],
+            "marks": [{ "t": 1, "label": "Treffmoment: „Links!“" }],
+            "wrong": {
+              "label": "Reaktion erst über dem Netz: Start zu spät",
+              "moves": [{ "a": "R", "t": 1.7, "to": [-1.9, 6.6], "style": "shuffle", "d": 0.8 }],
+              "cues": [
+                {
+                  "t": 1.6,
+                  "d": 1.8,
+                  "text": "Erst reagieren, wenn der Ball über dem Netz ist: Die Annehmende kommt nicht mehr hinter den Ball.",
+                  "a": "R"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "level": "mittel",
+          "name": "Vier Ansagen von der Grundlinie",
+          "description": "Aufschlag von der Grundlinie auf zwei Annehmende (Positionen 5 und 1). Mögliche Ansagen: „kurz“, „lang“, „links“, „rechts“. Die Person, in deren Bereich der Ball geht, ruft im Treffmoment die Richtung und übernimmt; die andere sichert. Punkte für das Annahmepaar: richtige Ansage und Annahme in die Zone 2, nur eines von beiden 1.",
+          "progression": "Aufschläger dürfen mit Schulter oder Blick täuschen.",
+          "regression": "Nur „kurz“ und „lang“.",
+          "constraints": ["Vier mögliche Ansagen", "Ansage im Treffmoment", "Wertung 0–2 Punkte"],
+          "coachingPoints": [
+            "Wo steht der Aufschläger an der Grundlinie – welcher Weg ist von dort am leichtesten?",
+            "Achte auf Tempo und Bogen direkt nach dem Treffpunkt: langsam und hoch heißt eher kurz.",
+            "Wer nicht annimmt, ruft „Du“ und dreht sich zum Ball."
+          ],
+          "animation": {
+            "view": "full",
+            "actors": [
+              { "id": "S", "team": "B", "g": "f", "label": "S", "pos": [-3, -9.8] },
+              { "id": "R5", "team": "A", "g": "f", "label": "A", "pos": [-2.4, 6.6] },
+              { "id": "R1", "team": "A", "g": "m", "label": "A", "pos": [2.4, 6.6] },
+              { "id": "Z", "team": "A", "g": "f", "label": "Z", "pos": [1.5, 0.8] }
+            ],
+            "objects": [{ "kind": "zone", "rect": [0.5, 0.2, 2.5, 2.2], "label": "Zielzone", "color": "green" }],
+            "moves": [
+              { "a": "R1", "t": 1.05, "to": [3, 8], "style": "back", "d": 0.8 },
+              { "a": "R5", "t": 1.4, "to": [-0.8, 6.8], "style": "shuffle", "d": 0.7 }
+            ],
+            "touches": [{ "t": 1, "a": "S", "act": "serve" }, { "t": 2.6, "a": "R1", "act": "pass" }, { "t": 4.2, "a": "Z", "act": "catch" }],
+            "cues": [
+              { "t": 0.2, "d": 1, "cp": 0, "a": "R1" },
+              { "t": 1.1, "d": 1.1, "cp": 1, "a": "R1" },
+              { "t": 1.6, "d": 1.2, "cp": 2, "a": "R5" }
+            ],
+            "marks": [{ "t": 1, "label": "Treffmoment: „Lang!“" }]
+          }
+        },
+        {
+          "level": "schwer",
+          "name": "Grundposition an den Aufschläger anpassen",
+          "description": "Drei bis vier Aufschläger mit unterschiedlichem Profil (z. B. kurzer Aufschlag, harter Flatter, Sprungflatter) schlagen in zufälliger Reihenfolge, Täuschen ist erlaubt. Das Annahmeteam (drei Annehmende plus Zuspielerin) sieht, wer an die Linie geht, und hat 5 s, die Grundposition anzupassen (vorschieben, tiefer, seitlich verschieben); die mittlere Annehmende sagt die Anpassung an. Danach gilt die Ansage im Treffmoment. Punkt für das Annahmeteam bei Annahme in die Zone; nach jeder Runde wird besprochen, welche Anpassung sich gelohnt hat.",
+          "progression": "Die Zuspielerin stellt zum Angriff; Aufschläger schlagen bewusst gegen die angepasste Position.",
+          "regression": "Nur zwei Aufschläger mit deutlich verschiedenen Aufschlägen; der Trainer gibt die Anpassung vor.",
+          "constraints": ["Aufschläger mit unterschiedlichem Profil", "5 s zur Anpassung der Grundposition", "Mittlere Annehmende sagt an"],
+          "coachingPoints": [
+            "Sieh, wer an die Linie geht – und stell dich auf seinen Lieblingsaufschlag ein.",
+            "Gegen kurze Aufschläge einen Schritt vor, gegen harte einen Schritt zurück.",
+            "Mitte sagt an: „Vor!“ oder „Zurück!“ – alle verschieben gemeinsam."
+          ],
+          "animation": {
+            "view": "full",
+            "actors": [
+              { "id": "S", "team": "B", "g": "m", "label": "S", "pos": [1, -10] },
+              { "id": "R5", "team": "A", "g": "f", "label": "A", "pos": [-2.8, 6.8] },
+              { "id": "R6", "team": "A", "g": "m", "label": "A", "pos": [0, 7.2] },
+              { "id": "R1", "team": "A", "g": "f", "label": "A", "pos": [2.8, 6.8] },
+              { "id": "Z", "team": "A", "g": "f", "label": "Z", "pos": [1.5, 0.8] }
+            ],
+            "objects": [{ "kind": "zone", "rect": [0.5, 0.2, 2.5, 2.2], "label": "Zielzone", "color": "green" }],
+            "moves": [
+              { "a": "R5", "t": 0.7, "to": [-2.8, 5.6], "style": "walk", "d": 0.9 },
+              { "a": "R6", "t": 0.7, "to": [0, 6], "style": "walk", "d": 0.9 },
+              { "a": "R1", "t": 0.7, "to": [2.8, 5.6], "style": "walk", "d": 0.9 },
+              { "a": "R6", "t": 2.2, "to": [0.5, 4.3], "style": "run", "d": 0.6 }
+            ],
+            "touches": [{ "t": 2, "a": "S", "act": "serve" }, { "t": 3.4, "a": "R6", "act": "pass" }, { "t": 4.8, "a": "Z", "act": "catch" }],
+            "poses": [{ "t": 0.1, "a": "R6", "pose": "point", "d": 0.5 }],
+            "cues": [
+              { "t": 0.1, "d": 1, "cp": 0, "a": "R6" },
+              { "t": 0.8, "d": 1, "cp": 1, "a": "R5" },
+              { "t": 1.2, "d": 1, "cp": 2, "a": "R6" }
+            ],
+            "marks": [{ "t": 0.1, "label": "Kurz-Aufschläger: „Vor!“" }, { "t": 2, "label": "Kurzer Aufschlag" }]
+          }
+        }
+      ]
+    },
+    {
+      "id": "ann-harte-aufschlaege",
+      "title": "Harte Aufschläge annehmen: Tempo aus dem Ball nehmen",
+      "summary": "Gegen schnelle Flatter- und Sprungaufschläge zählt eine ruhige Armfläche statt Schwung. Die Übung erhöht die Ankunftsgeschwindigkeit stufenweise – über verkürzte Aufschlagdistanz bis zum echten Sprungaufschlag.",
+      "goal": "Harte Aufschläge werden mit früh ausgerichteter, ruhiger Armfläche hoch in die Zone oder Feldmitte gespielt, ohne zusätzlichen Armschwung.",
+      "rationale": "Je schneller der Aufschlag, desto weniger Zeit bleibt für Beinarbeit und desto mehr Energie bringt der Ball selbst mit – zusätzlicher Armschwung macht die Annahme zu lang. Die Aufschlagdistanz wird als Constraint genutzt: Aus 7,5 m kommt auch ein mittelharter Aufschlag mit wenig Reaktionszeit an. In der höchsten Stufe gilt eine realistische Zielvorgabe: hoch in die Feldmitte ist besser als riskant in die Zone.",
+      "category": "technik",
+      "focus": [{ "focus": "annahme", "weight": 3 }, { "focus": "spielverstaendnis", "weight": 1 }],
+      "levels": ["freizeit", "mixedliga", "ambitioniert"],
+      "durationMin": 12,
+      "players": { "min": 4, "max": 10 },
+      "courts": 1,
+      "material": ["baelle", "netz", "huetchen"],
+      "intensity": 5,
+      "character": "statisch",
+      "contactsPerMin": 2.5,
+      "waitPct": 45,
+      "errors": [
+        {
+          "error": "Die Annehmende schwingt die Arme dem Ball entgegen, die Annahme fliegt über die Zuspielerin hinweg oder direkt zurück.",
+          "correction": "Armfläche früh bilden und ruhig halten; den Ball abprallen lassen, eher etwas nachgeben."
+        },
+        {
+          "error": "Die Annehmende steht aufrecht und zu weit vorn, der Ball kommt auf Brusthöhe.",
+          "correction": "Gegen harte Aufschläger einen Meter tiefer stehen, tief und breit in der Bereitschaftsstellung."
+        },
+        {
+          "error": "Bälle auf den Körper werden im Ausweichen nach hinten gespielt.",
+          "correction": "Bei Bällen auf den Körper seitlich wegdrehen und die Armfläche neben dem Körper zum Ziel kippen."
+        }
+      ],
+      "questions": [
+        "Was hast du gemacht, damit der harte Ball nicht zu lang wurde?",
+        "Wo stehst du gegen den härtesten Aufschläger – und warum?",
+        "Wann ist eine Annahme in die Feldmitte besser als der Versuch direkt in die Zone?"
+      ],
+      "mixedHints": [
+        "Aufschlaghärte über die Distanz angleichen: Wer weniger Tempo erzeugt, schlägt aus 7,5 m, wer sehr hart schlägt, von der Grundlinie – so entsteht für alle Annehmenden ein ähnlicher Zeitdruck.",
+        "Annehmende mit wenig Erfahrung beginnen gegen mittelharte Bälle; Ziel ist das Erfolgserlebnis mit ruhiger Armfläche, nicht Abhärtung."
+      ],
+      "safety": [
+        "Aus 7,5 m nur kontrollierte Flatteraufschläge, keine Sprungaufschläge – Gefahr von Treffern ins Gesicht.",
+        "Niemand steht zwischen Aufschläger und Annehmender; Bälle werden nur hinter der Annahme gesammelt.",
+        "Sprungaufschläge nur von hinter der Grundlinie und nach gezieltem Schulteraufwärmen."
+      ],
+      "tags": ["Annahme", "Harter Aufschlag", "Sprungaufschlag", "Armfläche"],
+      "variants": [
+        {
+          "level": "leicht",
+          "name": "Flatter aus 7,5 m, ruhige Armfläche",
+          "description": "Die Aufschläger stehen auf der Gegenseite an der 7,5-m-Marke und schlagen flache, mittelharte Flatteraufschläge auf eine Annehmende, die 7 m vom Netz steht. Ziel ist eine große Zone (3 × 3 m) vor der Zuspielposition; die Zuspielerin fängt. 8 Bälle, dann Wechsel.",
+          "progression": "Härtere Aufschläge; Zone auf 2 × 2 m verkleinern.",
+          "regression": "Aufschlag von der Grundlinie; die Annehmende steht 8 m tief.",
+          "constraints": ["Aufschlag aus 7,5 m, flach", "Große Zielzone 3 × 3 m", "Kein Armschwung"],
+          "coachingPoints": [
+            "Die Armfläche steht, bevor der Ball über das Netz ist.",
+            "Lass den Ball abprallen – das Tempo kommt vom Aufschlag.",
+            "Ziel: hoch in die große Zone, nicht flach zur Zuspielerin."
+          ],
+          "animation": {
+            "view": "full",
+            "actors": [
+              { "id": "S", "team": "B", "g": "m", "label": "S", "pos": [0.5, -7.5] },
+              { "id": "R", "team": "A", "g": "f", "label": "A", "pos": [0.3, 7] },
+              { "id": "Z", "team": "A", "g": "m", "label": "Z", "pos": [1.5, 1.2] }
+            ],
+            "objects": [
+              { "kind": "zone", "rect": [0, 0.2, 3, 3.2], "label": "Zielzone 3 × 3 m", "color": "green" },
+              { "kind": "cone", "pos": [-4.5, -7.5] },
+              { "kind": "cone", "pos": [4.5, -7.5] }
+            ],
+            "moves": [{ "a": "R", "t": 1.1, "to": [0.6, 7.1], "style": "shuffle", "d": 0.3 }],
+            "touches": [{ "t": 1, "a": "S", "act": "serve" }, { "t": 2, "a": "R", "act": "pass" }, { "t": 3.6, "a": "Z", "act": "catch" }],
+            "cues": [{ "t": 1, "d": 0.9, "cp": 0, "a": "R" }, { "t": 1.9, "d": 1, "cp": 1, "a": "R" }, { "t": 2.5, "d": 1.2, "cp": 2 }],
+            "marks": [{ "t": 1, "label": "Aus 7,5 m: wenig Zeit" }],
+            "wrong": {
+              "label": "Armschwung: die Annahme fliegt zu lang zurück über das Netz",
+              "touches": [{ "t": 1, "a": "S", "act": "serve" }, { "t": 2, "a": "R", "act": "pass", "to": [0.5, -4], "d": 1.6 }],
+              "cues": [
+                {
+                  "t": 1.9,
+                  "d": 1.8,
+                  "text": "Armschwung gegen einen harten Ball: Die Annahme wird zu lang und fliegt direkt zum Gegner.",
+                  "a": "R"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "level": "mittel",
+          "name": "Harte Flatter und Sprungflatter von der Grundlinie",
+          "description": "Zwei Annehmende auf Position 5 und 1 (je etwa 7 m tief), Zuspielerin am Netz. Aufschläger mit hartem Flatter- oder Sprungflatteraufschlag schlagen von der Grundlinie. Zone wie in der leichten Variante; wer 3 Bälle in Folge in die Zone bringt, rückt einen Meter nach vorn (weniger Zeit). Die Zuspielerin fängt.",
+          "progression": "Zone 2 × 2 m an der Zuspielposition; Aufschläger zielen auf die Hüfte der Annehmenden.",
+          "regression": "Aufschlag aus 7,5 m wie in der leichten Variante; nur eine Annehmende.",
+          "constraints": ["Harter Flatter- oder Sprungflatteraufschlag", "Drei Treffer in Folge: 1 m nach vorn", "Zuspielerin fängt"],
+          "coachingPoints": [
+            "Gegen den harten Aufschläger: einen Meter tiefer starten.",
+            "Ball auf den Körper: zur Seite drehen, Armfläche zum Ziel kippen.",
+            "Ruhige Arme – das Tempo kommt vom Aufschlag."
+          ],
+          "animation": {
+            "view": "full",
+            "actors": [
+              { "id": "S", "team": "B", "g": "f", "label": "S", "pos": [-1.5, -10.6] },
+              { "id": "R5", "team": "A", "g": "m", "label": "A", "pos": [-2.4, 7] },
+              { "id": "R1", "team": "A", "g": "f", "label": "A", "pos": [2.4, 7] },
+              { "id": "Z", "team": "A", "g": "f", "label": "Z", "pos": [1.5, 1.2] }
+            ],
+            "objects": [{ "kind": "zone", "rect": [0, 0.2, 3, 3.2], "label": "Zielzone 3 × 3 m", "color": "green" }],
+            "moves": [
+              { "a": "S", "t": 0.5, "to": [-1.5, -9.8], "style": "approach", "d": 0.8 },
+              { "a": "R5", "t": 1.9, "to": [-2.7, 7], "style": "shuffle", "d": 0.3 }
+            ],
+            "touches": [
+              { "t": 1.6, "a": "S", "act": "jumpserve" },
+              { "t": 2.7, "a": "R5", "act": "pass" },
+              { "t": 4.3, "a": "Z", "act": "catch" }
+            ],
+            "cues": [
+              { "t": 0.3, "d": 1.2, "cp": 0, "a": "R5" },
+              { "t": 2, "d": 1, "cp": 1, "a": "R5" },
+              { "t": 2.8, "d": 1.2, "cp": 2, "a": "R5" }
+            ],
+            "marks": [{ "t": 1.6, "label": "Sprungflatter" }]
+          }
+        },
+        {
+          "level": "schwer",
+          "name": "Sprungaufschlag: hoch in die Mitte reicht",
+          "description": "Zweier-Riegel gegen Sprungaufschläge mit Topspin von der Grundlinie – nur durch Aufschläger, die ihn sicher beherrschen. Annahmeziel: hoch in die Feldmitte etwa 3 m vor dem Netz; die Zuspielerin läuft nach und stellt hoch auf Position 4, Abschluss mit Angriff. Wertung: Annahme in die Zone 2 Punkte, in die Feldmitte 1 Punkt, Fehler 0. Ziel 12 Punkte aus 8 Aufschlägen.",
+          "progression": "Aufschläger mischen Sprungaufschlag und kurze Sprungflatter.",
+          "regression": "Sprungflatter statt Sprungaufschlag; Angriff entfällt.",
+          "constraints": ["Sprungaufschlag mit Topspin", "Ziel: hoch in die Feldmitte", "Abschluss mit Angriff über Position 4"],
+          "coachingPoints": [
+            "Tief und früh bereit – der Ball ist in einer Sekunde da.",
+            "Armfläche zur Feldmitte, den Ball hoch abprallen lassen.",
+            "Zuspielerin: Lauf der Annahme nach, nicht umgekehrt."
+          ],
+          "animation": {
+            "view": "full",
+            "actors": [
+              { "id": "S", "team": "B", "g": "m", "label": "S", "pos": [1.5, -12] },
+              { "id": "R1", "team": "A", "g": "m", "label": "A", "pos": [2.2, 7] },
+              { "id": "R2", "team": "A", "g": "f", "label": "A", "pos": [-2.2, 7] },
+              { "id": "Z", "team": "A", "g": "f", "label": "Z", "pos": [1.5, 0.8] },
+              { "id": "H", "team": "A", "g": "m", "label": "H", "pos": [-4, 3.5] }
+            ],
+            "objects": [
+              { "kind": "zone", "rect": [0.5, 0.2, 2.5, 2.2], "label": "Zielzone", "color": "green" },
+              { "kind": "zone", "rect": [-1.5, 1.5, 1.5, 4], "label": "Feldmitte", "color": "yellow" }
+            ],
+            "moves": [
+              { "a": "S", "t": 0.3, "to": [1.5, -10.2], "style": "approach", "d": 1.1 },
+              { "a": "R2", "t": 1.8, "to": [-2, 7.2], "style": "shuffle", "d": 0.3 },
+              { "a": "Z", "t": 2.7, "to": [0.2, 2.6], "style": "run", "d": 0.7 },
+              { "a": "H", "t": 4.75, "to": [-3.3, 0.9], "style": "approach", "d": 0.9 }
+            ],
+            "touches": [
+              { "t": 1.6, "a": "S", "act": "jumpserve" },
+              { "t": 2.55, "a": "R2", "act": "pass" },
+              { "t": 4.2, "a": "Z", "act": "set" },
+              { "t": 5.7, "a": "H", "act": "attack", "to": [1, -6.5] }
+            ],
+            "cues": [
+              { "t": 0.4, "d": 1.2, "cp": 0, "a": "R2" },
+              { "t": 2, "d": 1.2, "cp": 1, "a": "R2" },
+              { "t": 2.9, "d": 1.2, "cp": 2, "a": "Z" }
+            ],
+            "marks": [{ "t": 1.6, "label": "Sprungaufschlag: etwa 1 s Flugzeit" }]
+          }
+        }
+      ]
+    }
+  ]
+}

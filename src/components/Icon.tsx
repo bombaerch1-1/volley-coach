@@ -62,7 +62,7 @@ export type IconName = keyof typeof P;
 
 export function Icon({ name, size, title }: { name: IconName; size?: number; title?: string }) {
   return (
-    <svg viewBox="0 0 24 24" width={size} height={size} fill="none" stroke="currentColor" strokeWidth={2} strokeLinecap="round" strokeLinejoin="round" aria-hidden={title ? undefined : true} role={title ? 'img' : undefined}>
+    <svg viewBox="0 0 24 24" width={size ?? 22} height={size ?? 22} fill="none" stroke="currentColor" strokeWidth={2} strokeLinecap="round" strokeLinejoin="round" aria-hidden={title ? undefined : true} role={title ? 'img' : undefined}>
       {title && <title>{title}</title>}
       <path d={P[name]} />
     </svg>

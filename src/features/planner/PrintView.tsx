@@ -44,7 +44,7 @@ export default function PrintView() {
         <div style={{ flex: 1 }}>
           <h1>{plan.title}</h1>
           <p>
-            {isNaN(date.getTime()) ? plan.input.date : date.toLocaleDateString('de-DE', { weekday: 'long', day: '2-digit', month: 'long', year: 'numeric' })} · {formatMin(totalMinutes(plan.items))} min · {plan.input.women} Frauen / {plan.input.men} Männer · {t.level[plan.input.level]} · {plan.input.courts} Feld{plan.input.courts > 1 ? 'er' : ''}
+            {isNaN(date.getTime()) ? plan.input.date : date.toLocaleDateString('de-DE', { weekday: 'long', day: '2-digit', month: 'long', year: 'numeric' })} · {formatMin(totalMinutes(plan.items))} · {plan.input.women} Frauen / {plan.input.men} Männer · {t.level[plan.input.level]} · {plan.input.courts} Feld{plan.input.courts > 1 ? 'er' : ''}
             {plan.input.seasonPhase ? ` · ${t.season[plan.input.seasonPhase]}` : ''}
           </p>
           {plan.input.goal && (
@@ -82,7 +82,7 @@ export default function PrintView() {
                 <td>
                   <strong>{Math.round(start)}′</strong>
                   <br />
-                  {formatMin(it.durationMin)} min
+                  {formatMin(it.durationMin)}
                 </td>
                 <td>
                   <span className="print-block">{t.block[it.block ?? 'technik']}</span>

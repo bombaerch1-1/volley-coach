@@ -1,0 +1,1713 @@
+{
+  "exercises": [
+    {
+      "id": "cd-wade-sprunggelenk",
+      "title": "Wade, Achillessehne und Sprunggelenk nach dem Springen",
+      "summary": "Wadendehnung mit gestrecktem und gebeugtem Knie, Knie-zur-Wand-Mobilisation und langsame Fersenarbeit – zum Lösen der stark beanspruchten Unterschenkel nach Sprung- und Landetraining.",
+      "goal": "Die Spieler dehnen Zwillingswadenmuskel und Schollenmuskel getrennt, mobilisieren die Beugung im oberen Sprunggelenk und vergleichen dabei ihre beiden Seiten.",
+      "rationale": "Bei jedem Absprung und jeder Landung arbeiten Wade und Achillessehne wie eine Feder; nach sprungreichen Einheiten fühlen sich die Unterschenkel oft fest an. Mit gestrecktem Knie wird vor allem der Zwillingswadenmuskel gedehnt, mit gebeugtem Knie der Schollenmuskel. Eine eingeschränkte Beugung im Sprunggelenk (Knie-zur-Wand-Test) wird in Studien mit ungünstigeren Landemustern in Verbindung gebracht; dass Dehnen nach dem Training Verletzungen verhindert, ist nicht belegt – die Übung dient Entspannung, Körperwahrnehmung und dem Erhalt der Beweglichkeit.",
+      "category": "cooldown",
+      "focus": [
+        {
+          "focus": "mobilitaet",
+          "weight": 3
+        },
+        {
+          "focus": "athletik",
+          "weight": 1
+        }
+      ],
+      "levels": [
+        "einsteiger",
+        "freizeit",
+        "mixedliga",
+        "ambitioniert"
+      ],
+      "durationMin": 5,
+      "players": {
+        "min": 1,
+        "max": 16
+      },
+      "courts": 0,
+      "material": [
+        "bank"
+      ],
+      "intensity": 2,
+      "character": "statisch",
+      "contactsPerMin": 0,
+      "waitPct": 5,
+      "errors": [
+        {
+          "error": "Bei der Wadendehnung zeigt der hintere Fuß nach außen, die Ferse hebt ab.",
+          "correction": "Fußspitze zeigt gerade nach vorn, die Ferse bleibt am Boden – wie ein Abdruck im Sand."
+        },
+        {
+          "error": "Beim Knie-zur-Wand-Schieben fällt das Knie nach innen.",
+          "correction": "Das Knie zielt über die zweite Zehe Richtung Wand."
+        },
+        {
+          "error": "Die langsame Fersenarbeit wird zu schnellem Wippen.",
+          "correction": "3 s hoch, 3 s hinunter, ohne Schwung und mit Festhalten an der Wand."
+        }
+      ],
+      "questions": [
+        "Wie weit kommt dein Knie zur Wand, ohne dass die Ferse abhebt – links und rechts gleich weit?",
+        "Wo spürst du das Ziehen mit gestrecktem Knie, wo mit gebeugtem?"
+      ],
+      "mixedHints": [
+        "Spieler mit vielen Sprüngen im Training (Angreifer, Blocker, Sprungaufschläger) halten die Positionen länger; wer wenig gesprungen ist, macht eine kürzere Runde.",
+        "Die Beweglichkeit im Sprunggelenk ist individuell sehr verschieden – verglichen wird mit der eigenen anderen Seite, nicht mit dem Nachbarn."
+      ],
+      "safety": [
+        "Bei Beschwerden an der Achillessehne (Morgensteifigkeit, Druckschmerz) nicht kräftig dehnen, sondern abklären lassen – Sehnenprobleme brauchen dosierte Belastung, keine Dehnung in den Schmerz.",
+        "Fersenarbeit auf Bank oder Stufe nur mit Festhalten an Wand oder Partner; Bank vorher auf Standfestigkeit prüfen."
+      ],
+      "tags": [
+        "Cool-down",
+        "Wade",
+        "Achillessehne",
+        "Sprunggelenk",
+        "Dorsalflexion"
+      ],
+      "variants": [
+        {
+          "level": "leicht",
+          "name": "Wadendehnung an der Wand",
+          "description": "An der Hallenwand: Hände an die Wand, ein Bein lang nach hinten, Ferse am Boden, Fußspitze gerade. 30 s mit gestrecktem Knie, dann das hintere Knie leicht beugen und weitere 30 s halten (tiefere Wade). Seitenwechsel. Abschluss: 10 langsame Fersenheben und -senken beidbeinig.",
+          "progression": "Knie-zur-Wand-Mobilisation mit Seitenvergleich – Variante mittel.",
+          "regression": "Kürzere Haltezeit (20 s); Hände auf Schulterhöhe an der Wand abstützen.",
+          "constraints": [
+            "30 s gestreckt, 30 s gebeugt",
+            "Ferse bleibt am Boden",
+            "10 langsame Fersenheben"
+          ],
+          "coachingPoints": [
+            "Drück die hintere Ferse in den Boden, als wolltest du einen Abdruck im Sand machen.",
+            "Beug das hintere Knie, bis das Ziehen tiefer zur Ferse wandert.",
+            "Heb die Fersen in 3 s an und lass sie in 3 s wieder sinken."
+          ],
+          "animation": {
+            "view": "hall",
+            "noNet": true,
+            "actors": [
+              {
+                "id": "P1",
+                "team": "A",
+                "g": "f",
+                "pos": [
+                  -3.0,
+                  9.4
+                ],
+                "face": 180
+              },
+              {
+                "id": "P2",
+                "team": "A",
+                "g": "m",
+                "pos": [
+                  -1.0,
+                  9.4
+                ],
+                "face": 180
+              },
+              {
+                "id": "P3",
+                "team": "A",
+                "g": "f",
+                "pos": [
+                  1.0,
+                  9.4
+                ],
+                "face": 180
+              },
+              {
+                "id": "P4",
+                "team": "A",
+                "g": "m",
+                "pos": [
+                  3.0,
+                  9.4
+                ],
+                "face": 180
+              }
+            ],
+            "objects": [
+              {
+                "kind": "line",
+                "from": [
+                  -5.0,
+                  10.4
+                ],
+                "to": [
+                  5.0,
+                  10.4
+                ],
+                "label": "Wand"
+              }
+            ],
+            "poses": [
+              {
+                "t": 0.3,
+                "a": "P1",
+                "pose": "lunge",
+                "d": 3.2,
+                "reps": 1
+              },
+              {
+                "t": 0.3,
+                "a": "P2",
+                "pose": "lunge",
+                "d": 3.2,
+                "reps": 1
+              },
+              {
+                "t": 0.3,
+                "a": "P3",
+                "pose": "lunge",
+                "d": 3.2,
+                "reps": 1
+              },
+              {
+                "t": 0.3,
+                "a": "P4",
+                "pose": "lunge",
+                "d": 3.2,
+                "reps": 1
+              },
+              {
+                "t": 3.7,
+                "a": "P1",
+                "pose": "lunge",
+                "d": 3.2,
+                "reps": 1
+              },
+              {
+                "t": 3.7,
+                "a": "P2",
+                "pose": "lunge",
+                "d": 3.2,
+                "reps": 1
+              },
+              {
+                "t": 3.7,
+                "a": "P3",
+                "pose": "lunge",
+                "d": 3.2,
+                "reps": 1
+              },
+              {
+                "t": 3.7,
+                "a": "P4",
+                "pose": "lunge",
+                "d": 3.2,
+                "reps": 1
+              },
+              {
+                "t": 7.2,
+                "a": "P1",
+                "pose": "calfraise",
+                "d": 4.8,
+                "reps": 4
+              },
+              {
+                "t": 7.2,
+                "a": "P2",
+                "pose": "calfraise",
+                "d": 4.8,
+                "reps": 4
+              },
+              {
+                "t": 7.2,
+                "a": "P3",
+                "pose": "calfraise",
+                "d": 4.8,
+                "reps": 4
+              },
+              {
+                "t": 7.2,
+                "a": "P4",
+                "pose": "calfraise",
+                "d": 4.8,
+                "reps": 4
+              }
+            ],
+            "cues": [
+              {
+                "t": 0.5,
+                "d": 2.6,
+                "cp": 0,
+                "a": "P2"
+              },
+              {
+                "t": 3.9,
+                "d": 2.6,
+                "cp": 1,
+                "a": "P3"
+              },
+              {
+                "t": 7.4,
+                "d": 2.6,
+                "cp": 2,
+                "a": "P1"
+              }
+            ],
+            "marks": [
+              {
+                "t": 0.3,
+                "label": "Wade: Knie gestreckt"
+              },
+              {
+                "t": 3.7,
+                "label": "Wade: Knie gebeugt"
+              },
+              {
+                "t": 7.2,
+                "label": "Langsame Fersenheben"
+              }
+            ]
+          }
+        },
+        {
+          "level": "mittel",
+          "name": "Knie zur Wand und Seitenvergleich",
+          "description": "Ausfallschritt vor der Wand, vorderer Fuß 5–10 cm vor der Wand. Das Knie langsam zur Wand führen, ohne dass die Ferse abhebt, 10 × pro Seite. Dann den Fuß Stück für Stück weiter zurücksetzen und den größten Abstand merken, bei dem das Knie die Wand noch berührt – Seiten vergleichen. Abschluss: Dehnung des Schollenmuskels im Kniestand (Fuß neben dem knienden Knie, Gewicht langsam nach vorn), 30 s pro Seite.",
+          "progression": "Abstände notieren und nach einigen Wochen erneut messen; zusätzlich langsame Fersenarbeit an der Bank – Variante schwer.",
+          "regression": "Abstand zur Wand nicht steigern, nur 10 ruhige Wiederholungen pro Seite.",
+          "constraints": [
+            "10 × pro Seite",
+            "Ferse bleibt am Boden",
+            "Seitenvergleich in Zentimetern"
+          ],
+          "coachingPoints": [
+            "Schieb das Knie über die zweite Zehe Richtung Wand.",
+            "Ferse bleibt am Boden – sobald sie abhebt, ist dein Abstand gefunden.",
+            "Lass im Kniestand das Gewicht langsam über den vorderen Fuß wandern."
+          ],
+          "animation": {
+            "view": "hall",
+            "noNet": true,
+            "actors": [
+              {
+                "id": "P1",
+                "team": "A",
+                "g": "m",
+                "pos": [
+                  -2.0,
+                  9.6
+                ],
+                "face": 180
+              },
+              {
+                "id": "P2",
+                "team": "A",
+                "g": "f",
+                "pos": [
+                  0.0,
+                  9.6
+                ],
+                "face": 180
+              },
+              {
+                "id": "P3",
+                "team": "A",
+                "g": "m",
+                "pos": [
+                  2.0,
+                  9.6
+                ],
+                "face": 180
+              }
+            ],
+            "objects": [
+              {
+                "kind": "line",
+                "from": [
+                  -5.0,
+                  10.4
+                ],
+                "to": [
+                  5.0,
+                  10.4
+                ],
+                "label": "Wand"
+              }
+            ],
+            "poses": [
+              {
+                "t": 0.3,
+                "a": "P1",
+                "pose": "lunge",
+                "d": 5.0,
+                "reps": 5
+              },
+              {
+                "t": 0.3,
+                "a": "P2",
+                "pose": "lunge",
+                "d": 5.0,
+                "reps": 5
+              },
+              {
+                "t": 0.3,
+                "a": "P3",
+                "pose": "lunge",
+                "d": 5.0,
+                "reps": 5
+              },
+              {
+                "t": 5.6,
+                "a": "P1",
+                "pose": "kneel",
+                "d": 3.4
+              },
+              {
+                "t": 5.6,
+                "a": "P2",
+                "pose": "kneel",
+                "d": 3.4
+              },
+              {
+                "t": 5.6,
+                "a": "P3",
+                "pose": "kneel",
+                "d": 3.4
+              },
+              {
+                "t": 9.3,
+                "a": "P1",
+                "pose": "lunge",
+                "d": 3.0,
+                "reps": 3
+              },
+              {
+                "t": 9.3,
+                "a": "P2",
+                "pose": "lunge",
+                "d": 3.0,
+                "reps": 3
+              },
+              {
+                "t": 9.3,
+                "a": "P3",
+                "pose": "lunge",
+                "d": 3.0,
+                "reps": 3
+              }
+            ],
+            "cues": [
+              {
+                "t": 0.5,
+                "d": 2.4,
+                "cp": 0,
+                "a": "P2"
+              },
+              {
+                "t": 3.0,
+                "d": 2.2,
+                "cp": 1,
+                "a": "P1"
+              },
+              {
+                "t": 5.8,
+                "d": 3.0,
+                "cp": 2,
+                "a": "P3"
+              }
+            ],
+            "marks": [
+              {
+                "t": 0.3,
+                "label": "Knie zur Wand, 10 ×"
+              },
+              {
+                "t": 5.6,
+                "label": "Schollenmuskel im Kniestand"
+              },
+              {
+                "t": 9.3,
+                "label": "Andere Seite"
+              }
+            ]
+          }
+        },
+        {
+          "level": "schwer",
+          "name": "Langsame Fersenarbeit an der Bank",
+          "description": "Mit den Fußballen auf der Bankkante oder einer Stufe stehen, eine Hand an der Wand. Beidbeinig hochdrücken, auf einem Bein in 3–4 s langsam unter die Kante absenken, 1 × 8 pro Seite. Danach beidbeinig je 30 s die Fersen unter die Kante hängen lassen, einmal mit gestreckten, einmal mit leicht gebeugten Knien. Die langsame Absenkphase ist eigentlich eine Kräftigungsform; hier wird sie bewusst nur in kleinem Umfang als ruhiger Ausklang genutzt.",
+          "progression": "Absenken mit geschlossenen Augen (Gleichgewichtsanforderung); 2 × 8 nur an Tagen ohne viele Sprünge.",
+          "regression": "Auf dem Boden statt auf der Bank; beidbeinig absenken.",
+          "constraints": [
+            "Ballen auf der Kante",
+            "Absenken einbeinig in 3–4 s",
+            "Festhalten an der Wand"
+          ],
+          "coachingPoints": [
+            "Drück dich beidbeinig hoch, als wolltest du über eine Mauer schauen.",
+            "Sink auf einem Bein so langsam ab, dass du bis vier zählen kannst.",
+            "Lass die Fersen am Ende schwer unter die Kante hängen."
+          ],
+          "intensity": 3,
+          "animation": {
+            "view": "hall",
+            "noNet": true,
+            "actors": [
+              {
+                "id": "P1",
+                "team": "A",
+                "g": "f",
+                "pos": [
+                  -2.5,
+                  9.6
+                ],
+                "face": 180
+              },
+              {
+                "id": "P2",
+                "team": "A",
+                "g": "m",
+                "pos": [
+                  -0.5,
+                  9.6
+                ],
+                "face": 180
+              },
+              {
+                "id": "P3",
+                "team": "A",
+                "g": "f",
+                "pos": [
+                  1.5,
+                  9.6
+                ],
+                "face": 180
+              }
+            ],
+            "objects": [
+              {
+                "kind": "line",
+                "from": [
+                  -5.0,
+                  10.4
+                ],
+                "to": [
+                  5.0,
+                  10.4
+                ],
+                "label": "Wand"
+              },
+              {
+                "kind": "bench",
+                "rect": [
+                  -3.5,
+                  9.3,
+                  2.5,
+                  9.9
+                ]
+              }
+            ],
+            "poses": [
+              {
+                "t": 0.3,
+                "a": "P1",
+                "pose": "calfraise",
+                "d": 8.0,
+                "reps": 2
+              },
+              {
+                "t": 0.3,
+                "a": "P2",
+                "pose": "calfraise",
+                "d": 8.0,
+                "reps": 2
+              },
+              {
+                "t": 0.3,
+                "a": "P3",
+                "pose": "calfraise",
+                "d": 8.0,
+                "reps": 2
+              },
+              {
+                "t": 8.6,
+                "a": "P1",
+                "pose": "stand",
+                "d": 3.0
+              },
+              {
+                "t": 8.6,
+                "a": "P2",
+                "pose": "stand",
+                "d": 3.0
+              },
+              {
+                "t": 8.6,
+                "a": "P3",
+                "pose": "stand",
+                "d": 3.0
+              }
+            ],
+            "cues": [
+              {
+                "t": 0.4,
+                "d": 1.8,
+                "cp": 0,
+                "a": "P2"
+              },
+              {
+                "t": 2.4,
+                "d": 2.4,
+                "cp": 1,
+                "a": "P1"
+              },
+              {
+                "t": 8.7,
+                "d": 2.6,
+                "cp": 2,
+                "a": "P3"
+              }
+            ],
+            "marks": [
+              {
+                "t": 0.3,
+                "label": "Hoch beidbeinig, runter einbeinig"
+              },
+              {
+                "t": 8.6,
+                "label": "Fersen hängen lassen"
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "cd-atem-reflexion",
+      "title": "Atmen, ankommen, reflektieren: Abschlussrunde im Team",
+      "summary": "Ruhige Atemform im Liegen oder Sitzen, danach eine kurze, strukturierte Teamreflexion zum Trainingsziel – das Training endet bewusst und mit einem gemeinsamen Ergebnis.",
+      "goal": "Die Spieler fahren mit verlängerter Ausatmung herunter und benennen in einer kurzen Runde, was heute gelungen ist und was sie ins nächste Training oder Spiel mitnehmen.",
+      "rationale": "Langsames Atmen mit verlängerter Ausatmung wird mit einer Verschiebung in Richtung parasympathischer Aktivität in Verbindung gebracht und von vielen Sportlern als beruhigend erlebt; Effekte auf die Regeneration bis zum Folgetag sind nicht gesichert. Die Reflexion nutzt den Moment, in dem das Erlebte noch präsent ist: Wer selbst formuliert, was gelungen ist, verknüpft das Trainingsziel mit eigener Erfahrung – das ist der Kern von Leitfragen statt Trainervortrag. Kurze, feste Formate (ein Wort, eine Aktion, ein Ziel) halten die Runde unter fünf Minuten.",
+      "category": "cooldown",
+      "focus": [
+        {
+          "focus": "mobilitaet",
+          "weight": 3
+        },
+        {
+          "focus": "kommunikation",
+          "weight": 2
+        },
+        {
+          "focus": "spielverstaendnis",
+          "weight": 1
+        }
+      ],
+      "levels": [
+        "einsteiger",
+        "freizeit",
+        "mixedliga",
+        "ambitioniert"
+      ],
+      "durationMin": 5,
+      "players": {
+        "min": 2,
+        "max": 16
+      },
+      "courts": 0,
+      "material": [
+        "matten"
+      ],
+      "intensity": 1,
+      "character": "statisch",
+      "contactsPerMin": 0,
+      "waitPct": 30,
+      "errors": [
+        {
+          "error": "Die Atemübung wird mit Gerede und Gekicher zur Pflichtübung.",
+          "correction": "Kurz sagen, wozu sie dient (herunterfahren), ruhiger Ort in der Halle, höchstens 2–3 Minuten."
+        },
+        {
+          "error": "Die Reflexion wird zur Fehleranalyse einzelner Spieler.",
+          "correction": "Über das Team und die eigene Leistung sprechen; Fehler als „Was nehmen wir mit?“ formulieren."
+        },
+        {
+          "error": "Der Trainer redet die meiste Zeit.",
+          "correction": "Eine Frage stellen, Antworten sammeln, höchstens einen Satz ergänzen."
+        }
+      ],
+      "questions": [
+        "Was hat heute im Team besser geklappt als letzte Woche?",
+        "Welcher eine Punkt aus dem heutigen Training soll im nächsten Spiel sichtbar sein?",
+        "Von wem hast du heute etwas gelernt?"
+      ],
+      "mixedHints": [
+        "Reihum-Formate (jeder ein Wort) geben auch neuen und ruhigeren Spielern Raum, damit nicht nur die erfahrensten oder lautesten zu Wort kommen.",
+        "Rückmeldungen an Mitspieler beziehen sich auf Aktionen und Rollen (Annahme, Block, Zuspiel), nicht auf Personenmerkmale."
+      ],
+      "safety": [
+        "Auf Matte oder Jacke liegen und vorher etwas Trockenes überziehen, damit niemand auskühlt.",
+        "Wer bei der Atemübung Schwindel oder Kribbeln bemerkt, atmet wieder normal – nicht forciert tief atmen."
+      ],
+      "tags": [
+        "Cool-down",
+        "Atmung",
+        "Entspannung",
+        "Reflexion",
+        "Teamrunde"
+      ],
+      "variants": [
+        {
+          "level": "leicht",
+          "name": "Atemrunde im Liegen und Blitzlicht",
+          "description": "Alle liegen in Rückenlage auf Matten, Hände auf dem Bauch. 2 Minuten ruhig atmen: etwa 4 s durch die Nase ein, 6 s aus. Danach im Sitzkreis ein Blitzlicht: Jede und jeder sagt ein Wort zum heutigen Training, ohne Kommentar der anderen.",
+          "progression": "Reflexion mit Bezug zum Trainingsziel und Partnerrückmeldung – Variante mittel.",
+          "regression": "Atemrunde im Sitzen; Blitzlicht mit Daumen hoch, waagerecht oder runter statt Wort.",
+          "constraints": [
+            "4 s ein, 6 s aus",
+            "Ein Wort pro Person",
+            "Höchstens 5 Minuten"
+          ],
+          "coachingPoints": [
+            "Lass die Hände auf dem Bauch beim Einatmen steigen wie eine Welle.",
+            "Atme so lange aus, bis die Welle ganz zurückgegangen ist.",
+            "Sag ein Wort, das dein Training heute beschreibt."
+          ],
+          "animation": {
+            "view": "hall",
+            "noNet": true,
+            "actors": [
+              {
+                "id": "P1",
+                "team": "A",
+                "g": "f",
+                "pos": [
+                  -2.4,
+                  3.6
+                ]
+              },
+              {
+                "id": "P2",
+                "team": "A",
+                "g": "m",
+                "pos": [
+                  -1.2,
+                  2.6
+                ]
+              },
+              {
+                "id": "P3",
+                "team": "A",
+                "g": "f",
+                "pos": [
+                  1.2,
+                  2.6
+                ]
+              },
+              {
+                "id": "P4",
+                "team": "A",
+                "g": "m",
+                "pos": [
+                  2.4,
+                  3.6
+                ]
+              },
+              {
+                "id": "P5",
+                "team": "A",
+                "g": "f",
+                "pos": [
+                  1.2,
+                  4.8
+                ]
+              },
+              {
+                "id": "P6",
+                "team": "A",
+                "g": "m",
+                "pos": [
+                  -1.2,
+                  4.8
+                ]
+              }
+            ],
+            "poses": [
+              {
+                "t": 0.3,
+                "a": "P1",
+                "pose": "lie",
+                "d": 7.5
+              },
+              {
+                "t": 0.3,
+                "a": "P2",
+                "pose": "lie",
+                "d": 7.5
+              },
+              {
+                "t": 0.3,
+                "a": "P3",
+                "pose": "lie",
+                "d": 7.5
+              },
+              {
+                "t": 0.3,
+                "a": "P4",
+                "pose": "lie",
+                "d": 7.5
+              },
+              {
+                "t": 0.3,
+                "a": "P5",
+                "pose": "lie",
+                "d": 7.5
+              },
+              {
+                "t": 0.3,
+                "a": "P6",
+                "pose": "lie",
+                "d": 7.5
+              },
+              {
+                "t": 8.0,
+                "a": "P1",
+                "pose": "sit",
+                "d": 5.5
+              },
+              {
+                "t": 8.0,
+                "a": "P2",
+                "pose": "sit",
+                "d": 5.5
+              },
+              {
+                "t": 8.0,
+                "a": "P3",
+                "pose": "sit",
+                "d": 5.5
+              },
+              {
+                "t": 8.0,
+                "a": "P4",
+                "pose": "sit",
+                "d": 5.5
+              },
+              {
+                "t": 8.0,
+                "a": "P5",
+                "pose": "sit",
+                "d": 5.5
+              },
+              {
+                "t": 8.0,
+                "a": "P6",
+                "pose": "sit",
+                "d": 5.5
+              }
+            ],
+            "cues": [
+              {
+                "t": 0.8,
+                "d": 3.0,
+                "cp": 0,
+                "a": "P2"
+              },
+              {
+                "t": 4.0,
+                "d": 3.0,
+                "cp": 1,
+                "a": "P5"
+              },
+              {
+                "t": 8.6,
+                "d": 3.0,
+                "cp": 2,
+                "a": "P1"
+              }
+            ],
+            "marks": [
+              {
+                "t": 0.3,
+                "label": "Atemrunde: 4 s ein, 6 s aus"
+              },
+              {
+                "t": 8.0,
+                "label": "Blitzlicht im Sitzkreis"
+              }
+            ]
+          }
+        },
+        {
+          "level": "mittel",
+          "name": "Kurze Muskelentspannung und Partnerrückmeldung",
+          "description": "Im Liegen 2 Minuten Kurzform der progressiven Muskelentspannung: Füße, Beine, Gesäß, Bauch, Hände und Schultern nacheinander etwa 5 s anspannen, dann lösen und lang ausatmen. Danach setzen sich Paare gegenüber: Jeder nennt dem Partner eine Aktion, die heute gut gelungen ist, und eine, die er im nächsten Training wieder sehen möchte.",
+          "progression": "Kapitän oder Kapitänin moderiert eine Teamrunde mit Zielsetzung – Variante schwer.",
+          "regression": "Nur Anspannen-Lösen von Händen und Schultern; Partnerrückmeldung auf eine gelungene Aktion beschränken.",
+          "constraints": [
+            "5 s anspannen, dann lösen",
+            "Eine gelungene Aktion nennen",
+            "Ein Wunsch fürs nächste Training"
+          ],
+          "coachingPoints": [
+            "Mach die Hände 5 s zur Faust, als würdest du einen Ball zusammendrücken – dann ganz loslassen.",
+            "Spür nach, wie schwer deine Schultern auf der Matte liegen.",
+            "Nenne deinem Partner eine konkrete Aktion: wann, wo, was."
+          ],
+          "animation": {
+            "view": "hall",
+            "noNet": true,
+            "actors": [
+              {
+                "id": "P1",
+                "team": "A",
+                "g": "f",
+                "pos": [
+                  -2.0,
+                  3.0
+                ],
+                "face": 180
+              },
+              {
+                "id": "P2",
+                "team": "A",
+                "g": "m",
+                "pos": [
+                  -2.0,
+                  4.2
+                ],
+                "face": 0
+              },
+              {
+                "id": "P3",
+                "team": "A",
+                "g": "m",
+                "pos": [
+                  1.5,
+                  3.0
+                ],
+                "face": 180
+              },
+              {
+                "id": "P4",
+                "team": "A",
+                "g": "f",
+                "pos": [
+                  1.5,
+                  4.2
+                ],
+                "face": 0
+              }
+            ],
+            "poses": [
+              {
+                "t": 0.3,
+                "a": "P1",
+                "pose": "lie",
+                "d": 7.0
+              },
+              {
+                "t": 0.3,
+                "a": "P2",
+                "pose": "lie",
+                "d": 7.0
+              },
+              {
+                "t": 0.3,
+                "a": "P3",
+                "pose": "lie",
+                "d": 7.0
+              },
+              {
+                "t": 0.3,
+                "a": "P4",
+                "pose": "lie",
+                "d": 7.0
+              },
+              {
+                "t": 7.8,
+                "a": "P1",
+                "pose": "sit",
+                "d": 6.0
+              },
+              {
+                "t": 7.8,
+                "a": "P2",
+                "pose": "sit",
+                "d": 6.0
+              },
+              {
+                "t": 7.8,
+                "a": "P3",
+                "pose": "sit",
+                "d": 6.0
+              },
+              {
+                "t": 7.8,
+                "a": "P4",
+                "pose": "sit",
+                "d": 6.0
+              }
+            ],
+            "cues": [
+              {
+                "t": 0.6,
+                "d": 3.0,
+                "cp": 0,
+                "a": "P1"
+              },
+              {
+                "t": 3.8,
+                "d": 3.0,
+                "cp": 1,
+                "a": "P3"
+              },
+              {
+                "t": 8.2,
+                "d": 3.2,
+                "cp": 2,
+                "a": "P2"
+              }
+            ],
+            "marks": [
+              {
+                "t": 0.3,
+                "label": "Anspannen – lösen"
+              },
+              {
+                "t": 7.8,
+                "label": "Paare: Rückmeldung"
+              }
+            ]
+          }
+        },
+        {
+          "level": "schwer",
+          "name": "Teamreflexion mit Zielsetzung",
+          "description": "Nach 2 Minuten Atemruhe im Sitzen moderiert die Kapitänin oder der Kapitän die Runde mit drei festen Fragen: (1) Was war heute unser Trainingsziel? (2) Woran haben wir gemerkt, dass es geklappt hat oder nicht? (3) Ein überprüfbares Ziel fürs nächste Spiel, z. B. „In jeder Naht wird gerufen“. Der Trainer hört zu und ergänzt höchstens einen Punkt; das Ziel wird notiert und im nächsten Training zuerst aufgegriffen.",
+          "progression": "Ziel mit Zahl formulieren (z. B. Annahmequote, Zahl der Positionsfehler) und im nächsten Spiel von einem Wechselspieler mitzählen lassen.",
+          "regression": "Nur Frage 3; der Trainer moderiert.",
+          "constraints": [
+            "Drei feste Fragen",
+            "Ein überprüfbares Ziel",
+            "Trainer ergänzt höchstens einen Punkt"
+          ],
+          "coachingPoints": [
+            "Formuliere das Ziel so, dass ein Zuschauer es im Spiel zählen könnte.",
+            "Moderation: Erst alle sammeln, dann gemeinsam ein Ziel auswählen.",
+            "Sprich über eure Aktionen im Spiel, nicht über einzelne Personen."
+          ],
+          "animation": {
+            "view": "hall",
+            "noNet": true,
+            "actors": [
+              {
+                "id": "P1",
+                "team": "A",
+                "g": "f",
+                "pos": [
+                  -2.4,
+                  3.6
+                ]
+              },
+              {
+                "id": "P2",
+                "team": "A",
+                "g": "m",
+                "pos": [
+                  -1.2,
+                  2.6
+                ]
+              },
+              {
+                "id": "P3",
+                "team": "A",
+                "g": "f",
+                "pos": [
+                  1.2,
+                  2.6
+                ]
+              },
+              {
+                "id": "P4",
+                "team": "A",
+                "g": "m",
+                "pos": [
+                  2.4,
+                  3.6
+                ]
+              },
+              {
+                "id": "P5",
+                "team": "A",
+                "g": "f",
+                "pos": [
+                  1.2,
+                  4.8
+                ]
+              },
+              {
+                "id": "P6",
+                "team": "A",
+                "g": "m",
+                "pos": [
+                  -1.2,
+                  4.8
+                ]
+              },
+              {
+                "id": "K",
+                "team": "A",
+                "g": "m",
+                "label": "K",
+                "pos": [
+                  0.0,
+                  1.4
+                ]
+              },
+              {
+                "id": "T",
+                "team": "C",
+                "g": "x",
+                "label": "T",
+                "pos": [
+                  3.6,
+                  1.4
+                ]
+              }
+            ],
+            "poses": [
+              {
+                "t": 0.3,
+                "a": "P1",
+                "pose": "sit",
+                "d": 12.0
+              },
+              {
+                "t": 0.3,
+                "a": "P2",
+                "pose": "sit",
+                "d": 12.0
+              },
+              {
+                "t": 0.3,
+                "a": "P3",
+                "pose": "sit",
+                "d": 12.0
+              },
+              {
+                "t": 0.3,
+                "a": "P4",
+                "pose": "sit",
+                "d": 12.0
+              },
+              {
+                "t": 0.3,
+                "a": "P5",
+                "pose": "sit",
+                "d": 12.0
+              },
+              {
+                "t": 0.3,
+                "a": "P6",
+                "pose": "sit",
+                "d": 12.0
+              },
+              {
+                "t": 0.3,
+                "a": "K",
+                "pose": "sit",
+                "d": 4.0
+              },
+              {
+                "t": 4.5,
+                "a": "K",
+                "pose": "stand",
+                "d": 2.0
+              },
+              {
+                "t": 6.5,
+                "a": "K",
+                "pose": "point",
+                "d": 1.2
+              },
+              {
+                "t": 7.8,
+                "a": "K",
+                "pose": "stand",
+                "d": 4.5
+              },
+              {
+                "t": 0.3,
+                "a": "T",
+                "pose": "stand",
+                "d": 12.0
+              }
+            ],
+            "cues": [
+              {
+                "t": 1.0,
+                "d": 3.0,
+                "cp": 0,
+                "a": "K"
+              },
+              {
+                "t": 4.6,
+                "d": 2.0,
+                "cp": 1,
+                "a": "K"
+              },
+              {
+                "t": 8.0,
+                "d": 3.0,
+                "cp": 2,
+                "a": "P3"
+              }
+            ],
+            "marks": [
+              {
+                "t": 0.3,
+                "label": "Atemruhe im Sitzen"
+              },
+              {
+                "t": 4.5,
+                "label": "Kapitän moderiert: drei Fragen"
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "cd-partner-mobilisation",
+      "title": "Partner-Mobilisation: Rücken an Rücken und assistiertes Dehnen",
+      "summary": "Paarübungen im Stehen und Liegen: Rotation mit Ballübergabe Rücken an Rücken, assistierte Dehnung der Oberschenkelrückseite und Anspannen-Entspannen – gemeinsam herunterfahren mit klaren Kommandos.",
+      "goal": "Die Paare mobilisieren Brustwirbelsäule und hintere Oberschenkelmuskulatur, steuern die Dehnintensität eindeutig über Kommandos („mehr“, „halten“, „stopp“) und kennen die Anspannen-Entspannen-Technik.",
+      "rationale": "Partnerformen machen den Ausklang kommunikativ und ermöglichen Positionen, die allein schwer einzunehmen sind. Anspannen-Entspannen (eine PNF-Technik) vergrößert den Bewegungsumfang kurzfristig mindestens so stark wie rein statisches Dehnen; ein Verletzungsschutz ist auch hier nicht belegt. Weil ein Partner die Dehnung führt, ist die klare Absprache über Intensität und Abbruch zentrale Sicherheitsregel und zugleich Kommunikationstraining.",
+      "category": "cooldown",
+      "focus": [
+        {
+          "focus": "mobilitaet",
+          "weight": 3
+        },
+        {
+          "focus": "kommunikation",
+          "weight": 1
+        }
+      ],
+      "levels": [
+        "einsteiger",
+        "freizeit",
+        "mixedliga",
+        "ambitioniert"
+      ],
+      "durationMin": 6,
+      "players": {
+        "min": 2,
+        "max": 16
+      },
+      "courts": 0,
+      "material": [
+        "baelle",
+        "matten"
+      ],
+      "intensity": 2,
+      "character": "statisch",
+      "contactsPerMin": 0,
+      "waitPct": 15,
+      "errors": [
+        {
+          "error": "Der führende Partner drückt ruckartig oder zu weit.",
+          "correction": "Langsam führen und auf die Kommandos hören; „Stopp“ gilt sofort."
+        },
+        {
+          "error": "Bei der Rotation Rücken an Rücken drehen die Hüften mit.",
+          "correction": "Füße bleiben stehen, die Drehung kommt aus dem Brustkorb; die Rücken bleiben nah beieinander."
+        },
+        {
+          "error": "Beim Anspannen wird mit voller Kraft gedrückt.",
+          "correction": "Nur etwa ein Drittel der Kraft für 5 s, dann ganz lösen und ausatmen."
+        }
+      ],
+      "questions": [
+        "Welches Kommando hilft dir als führender Partner am meisten?",
+        "Wie viel weiter kommst du nach dem Anspannen-Entspannen – und wie fühlt es sich an?"
+      ],
+      "mixedHints": [
+        "Paare frei wählen lassen und Berührung nur nach Absprache; wer keine Partnerdehnung möchte, führt die Positionen allein mit Theraband oder Handtuch aus.",
+        "Unterschiede in Körpergröße und Kraft sind kein Hindernis: Die Person, die gedehnt wird, gibt die Intensität vor – nicht der Partner."
+      ],
+      "safety": [
+        "Kommandos vor dem Start festlegen: „mehr“, „halten“, „stopp“. Geführt wird nur bis zum angenehmen Ziehen, nie in den Schmerz.",
+        "Keine assistierte Dehnung bei frischen Muskelverletzungen oder Rückenschmerzen mit Ausstrahlung ins Bein."
+      ],
+      "tags": [
+        "Cool-down",
+        "Partnerübung",
+        "PNF",
+        "Anspannen-Entspannen",
+        "Brustwirbelsäule",
+        "Hintere Kette"
+      ],
+      "variants": [
+        {
+          "level": "leicht",
+          "name": "Rücken an Rücken: Rotation mit Ballübergabe",
+          "description": "Paare stehen Rücken an Rücken mit etwa einer Fußlänge Abstand. Beide drehen gleichzeitig zur selben Seite und übergeben den Ball, dann drehen beide zur anderen Seite und übergeben erneut – 8 Übergaben je Richtung, langsam und mit Ausatmen in der Drehung. Danach gemeinsam 3 × Seitneigen nach links und rechts.",
+          "progression": "Ball zusätzlich über Kopf nach hinten übergeben (Strecken) – danach assistierte Dehnung, Variante mittel.",
+          "regression": "Ohne Ball: Handflächen seitlich aneinander klatschen; kleinere Drehung.",
+          "constraints": [
+            "8 Übergaben je Richtung",
+            "Füße bleiben stehen",
+            "Ausatmen in der Drehung"
+          ],
+          "coachingPoints": [
+            "Dreh dich so weit, dass du deinem Partner über die Schulter schauen kannst.",
+            "Füße bleiben fest am Boden wie angeklebt – die Drehung kommt aus der Brust.",
+            "Atme in der Drehung aus und gib den Ball ruhig weiter."
+          ],
+          "animation": {
+            "view": "hall",
+            "noNet": true,
+            "actors": [
+              {
+                "id": "P1",
+                "team": "A",
+                "g": "f",
+                "pos": [
+                  -2.0,
+                  4.0
+                ],
+                "face": 0
+              },
+              {
+                "id": "P2",
+                "team": "A",
+                "g": "m",
+                "pos": [
+                  -2.0,
+                  4.6
+                ],
+                "face": 180
+              },
+              {
+                "id": "P3",
+                "team": "A",
+                "g": "m",
+                "pos": [
+                  2.0,
+                  4.0
+                ],
+                "face": 0
+              },
+              {
+                "id": "P4",
+                "team": "A",
+                "g": "f",
+                "pos": [
+                  2.0,
+                  4.6
+                ],
+                "face": 180
+              }
+            ],
+            "touches": [
+              {
+                "t": 0.8,
+                "a": "P1",
+                "act": "toss"
+              },
+              {
+                "t": 1.3,
+                "a": "P2",
+                "act": "catch"
+              },
+              {
+                "t": 2.6,
+                "a": "P2",
+                "act": "toss"
+              },
+              {
+                "t": 3.1,
+                "a": "P1",
+                "act": "catch"
+              },
+              {
+                "t": 1.0,
+                "a": "P3",
+                "act": "toss",
+                "b": "b2"
+              },
+              {
+                "t": 1.5,
+                "a": "P4",
+                "act": "catch",
+                "b": "b2"
+              },
+              {
+                "t": 2.8,
+                "a": "P4",
+                "act": "toss",
+                "b": "b2"
+              },
+              {
+                "t": 3.3,
+                "a": "P3",
+                "act": "catch",
+                "b": "b2"
+              }
+            ],
+            "poses": [
+              {
+                "t": 4.6,
+                "a": "P1",
+                "pose": "sidestretch",
+                "d": 2.5
+              },
+              {
+                "t": 4.6,
+                "a": "P2",
+                "pose": "sidestretch",
+                "d": 2.5
+              },
+              {
+                "t": 4.6,
+                "a": "P3",
+                "pose": "sidestretch",
+                "d": 2.5
+              },
+              {
+                "t": 4.6,
+                "a": "P4",
+                "pose": "sidestretch",
+                "d": 2.5
+              },
+              {
+                "t": 7.3,
+                "a": "P1",
+                "pose": "sidestretch",
+                "d": 2.5
+              },
+              {
+                "t": 7.3,
+                "a": "P2",
+                "pose": "sidestretch",
+                "d": 2.5
+              },
+              {
+                "t": 7.3,
+                "a": "P3",
+                "pose": "sidestretch",
+                "d": 2.5
+              },
+              {
+                "t": 7.3,
+                "a": "P4",
+                "pose": "sidestretch",
+                "d": 2.5
+              }
+            ],
+            "cues": [
+              {
+                "t": 0.4,
+                "d": 1.6,
+                "cp": 0,
+                "a": "P1"
+              },
+              {
+                "t": 2.2,
+                "d": 1.6,
+                "cp": 1,
+                "a": "P4"
+              },
+              {
+                "t": 4.7,
+                "d": 2.2,
+                "cp": 2,
+                "a": "P2"
+              }
+            ],
+            "marks": [
+              {
+                "t": 0.8,
+                "label": "Drehen und übergeben"
+              },
+              {
+                "t": 4.6,
+                "label": "Gemeinsam Seitneigen"
+              }
+            ]
+          }
+        },
+        {
+          "level": "mittel",
+          "name": "Assistierte Dehnung der Oberschenkelrückseite",
+          "description": "Auf Matten. Eine Person liegt in Rückenlage, ein Bein gestreckt auf der Matte. Der kniende Partner hebt das andere, gestreckte Bein an der Ferse langsam an, bis ein angenehmes Ziehen entsteht. 30 s halten, gesteuert über die Kommandos „mehr“, „halten“, „stopp“. Zwei Durchgänge pro Seite, dann Rollenwechsel.",
+          "progression": "Mit Anspannen-Entspannen in der Endposition – Variante schwer.",
+          "regression": "Ohne Partner: Bein mit Theraband oder Handtuch selbst anheben.",
+          "constraints": [
+            "30 s pro Seite",
+            "Kommandos „mehr“, „halten“, „stopp“",
+            "Unteres Bein bleibt auf der Matte"
+          ],
+          "coachingPoints": [
+            "Sag deinem Partner genau, wann es zieht: „halten“.",
+            "Führ das Bein so langsam, als würdest du ein volles Glas tragen.",
+            "Das untere Bein bleibt lang auf der Matte liegen."
+          ],
+          "animation": {
+            "view": "hall",
+            "noNet": true,
+            "actors": [
+              {
+                "id": "L1",
+                "team": "A",
+                "g": "m",
+                "pos": [
+                  -2.5,
+                  4.0
+                ],
+                "face": 90
+              },
+              {
+                "id": "H1",
+                "team": "A",
+                "g": "f",
+                "pos": [
+                  -1.4,
+                  4.4
+                ],
+                "face": 270
+              },
+              {
+                "id": "L2",
+                "team": "A",
+                "g": "f",
+                "pos": [
+                  1.5,
+                  4.0
+                ],
+                "face": 90
+              },
+              {
+                "id": "H2",
+                "team": "A",
+                "g": "m",
+                "pos": [
+                  2.6,
+                  4.4
+                ],
+                "face": 270
+              }
+            ],
+            "objects": [
+              {
+                "kind": "mat",
+                "rect": [
+                  -4.0,
+                  3.5,
+                  4.0,
+                  4.5
+                ]
+              }
+            ],
+            "poses": [
+              {
+                "t": 0.3,
+                "a": "L1",
+                "pose": "lie",
+                "d": 11.0
+              },
+              {
+                "t": 0.3,
+                "a": "L2",
+                "pose": "lie",
+                "d": 11.0
+              },
+              {
+                "t": 0.3,
+                "a": "H1",
+                "pose": "kneel",
+                "d": 11.0
+              },
+              {
+                "t": 0.3,
+                "a": "H2",
+                "pose": "kneel",
+                "d": 11.0
+              }
+            ],
+            "cues": [
+              {
+                "t": 0.8,
+                "d": 2.8,
+                "cp": 0,
+                "a": "L1"
+              },
+              {
+                "t": 4.0,
+                "d": 2.8,
+                "cp": 1,
+                "a": "H2"
+              },
+              {
+                "t": 7.4,
+                "d": 2.8,
+                "cp": 2,
+                "a": "L2"
+              }
+            ],
+            "marks": [
+              {
+                "t": 0.3,
+                "label": "Bein langsam anheben"
+              },
+              {
+                "t": 4.0,
+                "label": "„Halten“ – 30 s"
+              }
+            ]
+          }
+        },
+        {
+          "level": "schwer",
+          "name": "Anspannen-Entspannen mit Partner",
+          "description": "Wie mittel, aber in der Endposition drückt die liegende Person das Bein 5 s mit etwa einem Drittel der Kraft gegen die Hand des Partners, der nur dagegenhält. Dann vollständig lösen und ausatmen; der Partner führt das Bein langsam ein kleines Stück weiter, bis wieder „halten“ kommt. 3 Zyklen pro Seite, danach Rollenwechsel. Abschluss Rücken an Rücken mit zwei ruhigen Drehungen.",
+          "progression": "Gleiche Technik für die Oberschenkelvorderseite in Bauchlage (Ferse Richtung Gesäß).",
+          "regression": "Nur ein Zyklus pro Seite; Anspannen mit noch weniger Kraft.",
+          "constraints": [
+            "5 s anspannen mit einem Drittel der Kraft",
+            "Lösen und ausatmen",
+            "3 Zyklen pro Seite"
+          ],
+          "coachingPoints": [
+            "Drück die Ferse 5 s sanft in die Hand deines Partners – wie gegen eine geschlossene Tür.",
+            "Lass danach ganz los und atme lang aus.",
+            "Partner: Geh erst weiter, wenn die liegende Person ausgeatmet hat."
+          ],
+          "animation": {
+            "view": "hall",
+            "noNet": true,
+            "actors": [
+              {
+                "id": "L1",
+                "team": "A",
+                "g": "f",
+                "pos": [
+                  -1.0,
+                  4.0
+                ],
+                "face": 90
+              },
+              {
+                "id": "H1",
+                "team": "A",
+                "g": "m",
+                "pos": [
+                  0.1,
+                  4.4
+                ],
+                "face": 270
+              }
+            ],
+            "objects": [
+              {
+                "kind": "mat",
+                "rect": [
+                  -2.5,
+                  3.5,
+                  1.5,
+                  4.5
+                ]
+              }
+            ],
+            "moves": [
+              {
+                "a": "L1",
+                "t": 9.6,
+                "to": [
+                  -1.0,
+                  3.7
+                ],
+                "style": "walk",
+                "d": 0.6
+              },
+              {
+                "a": "H1",
+                "t": 9.6,
+                "to": [
+                  -1.0,
+                  4.3
+                ],
+                "style": "walk",
+                "d": 0.8
+              }
+            ],
+            "poses": [
+              {
+                "t": 0.3,
+                "a": "L1",
+                "pose": "lie",
+                "d": 9.0
+              },
+              {
+                "t": 0.3,
+                "a": "H1",
+                "pose": "kneel",
+                "d": 9.0
+              },
+              {
+                "t": 10.6,
+                "a": "L1",
+                "pose": "sidestretch",
+                "d": 2.4
+              },
+              {
+                "t": 10.6,
+                "a": "H1",
+                "pose": "sidestretch",
+                "d": 2.4
+              }
+            ],
+            "cues": [
+              {
+                "t": 0.6,
+                "d": 2.8,
+                "cp": 0,
+                "a": "L1"
+              },
+              {
+                "t": 3.6,
+                "d": 2.4,
+                "cp": 1,
+                "a": "L1"
+              },
+              {
+                "t": 6.2,
+                "d": 2.8,
+                "cp": 2,
+                "a": "H1"
+              }
+            ],
+            "marks": [
+              {
+                "t": 0.6,
+                "label": "5 s anspannen"
+              },
+              {
+                "t": 3.6,
+                "label": "Lösen, ausatmen"
+              },
+              {
+                "t": 6.2,
+                "label": "Ein Stück weiter führen"
+              },
+              {
+                "t": 10.6,
+                "label": "Abschluss Rücken an Rücken"
+              }
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}

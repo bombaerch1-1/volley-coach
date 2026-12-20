@@ -116,6 +116,11 @@ export function complexity(ex: Exercise): number {
   return ex.players.min + ex.players.max / 2 + ex.intensity / 2;
 }
 
+/** Ruhige Phase am Stück, ab der eine Zwischenübung eingefügt wird (min) */
+export const CIRC_LOW_MIN = 15;
+/** Mindestabstand zwischen zwei Zwischenübungen (min) */
+export const CIRC_GAP_MIN = 20;
+
 const isLowActivity = (ex: Exercise) => ex.character === 'statisch' || ex.waitPct >= 40 || ex.intensity <= 4;
 
 export function generatePlan(input: PlanInput, exercises: Exercise[], opts: GenerateOptions = {}): PlanItem[] {
@@ -130,7 +135,9 @@ export function generatePlan(input: PlanInput, exercises: Exercise[], opts: Gene
     let bestScore = -Infinity;
     for (const e of pool) {
       if (used.has(e.id) || !cats.includes(e.category)) continue;
-      let s = focusScore(e, focus) / 100 + rnd() * 1.5;
+      // Aufwärmen/Cool-down: Schwerpunkt zählt weniger, Abwechslung mehr
+      const varied = cats.includes('aufwaermen') || cats.includes('cooldown');
+      let s = focusScore(e, focus) / (varied ? 300 : 100) + rnd() * (varied ? 4 : 1.5);
       if (wantFocus) s += mainFoci(e).includes(wantFocus) ? 6 : e.focus.some((f) => f.focus === wantFocus) ? 2 : -4;
       for (const f of mainFoci(e)) if (neglected.has(f)) s += 1.5;
       if (extra) s += extra(e);
@@ -157,7 +164,7 @@ export function generatePlan(input: PlanInput, exercises: Exercise[], opts: Gene
     if (slot.minutes <= 0) continue;
     if (slot.block === 'aufwaermen') {
       // RAMP: eine ballorientierte Raise-Form und eine Activate/Prävention-Form
-      const n = slot.minutes >= 14 ? 2 : 1;
+      const n = slot.minutes >= 12 ? 2 : 1;
       const first = pick(['aufwaermen'], undefined, (e) => (e.tags.some((t) => /raise/i.test(t)) ? 2 : 0) + (e.contactsPerMin > 0 ? 1 : 0));
       const second = n === 2 ? pick(['aufwaermen'], undefined, (e) => (e.tags.some((t) => /activate|potentiate|prävention/i.test(t)) ? 2.5 : 0)) : undefined;
       const chosen = [first, second].filter(Boolean) as Exercise[];
@@ -217,7 +224,7 @@ export function generatePlan(input: PlanInput, exercises: Exercise[], opts: Gene
 }
 
 /**
- * Fügt nach statischen/wartezeitintensiven Abschnitten (≥ 12 min am Stück) eine Kreislauf-Zwischenübung ein.
+ * Fügt nach statischen/wartezeitintensiven Abschnitten (≥ CIRC_LOW_MIN am Stück, frühestens CIRC_GAP_MIN nach der letzten Pause, nie direkt nach dem Aufwärmen) eine Kreislauf-Zwischenübung ein.
  * Die Zeit wird vom vorherigen Abschnitt abgezogen.
  */
 export function insertCirculation(
@@ -231,19 +238,25 @@ export function insertCirculation(
   const pool = exercises.filter((e) => e.category === 'zwischenuebung' && fits(e, input));
   const out: PlanItem[] = [];
   let low = 0;
+  // Minuten seit der letzten Zwischenübung (oder seit Trainingsbeginn ohne Aufwärmen)
+  let sinceBreak = 0;
   for (let i = 0; i < items.length; i++) {
     const it = items[i];
     const ex = byId.get(it.exerciseId);
     out.push(it);
-    if (!ex || it.block === 'zwischen') {
+    if (!ex || it.block === 'zwischen' || it.block === 'aufwaermen') {
+      // Aufwärmen bringt den Kreislauf ohnehin hoch – zählt nicht als ruhige Phase
       low = 0;
+      sinceBreak = it.block === 'zwischen' || it.block === 'aufwaermen' ? 0 : sinceBreak + it.durationMin;
       continue;
     }
+    sinceBreak += it.durationMin;
     if (isLowActivity(ex)) low += it.durationMin;
     else low = 0;
     const next = items[i + 1];
     const nextEx = next && byId.get(next.exerciseId);
-    if (low >= 12 && next && nextEx && isLowActivity(nextEx) === true && next.block !== 'cooldown' && next.block !== 'zwischen') {
+    const due = low >= CIRC_LOW_MIN && sinceBreak >= CIRC_GAP_MIN;
+    if (due && next && nextEx && isLowActivity(nextEx) && next.block !== 'cooldown' && next.block !== 'zwischen') {
       const candidates = pool.filter((e) => !used.has(e.id));
       const z = candidates.length ? candidates[Math.floor(rnd() * candidates.length)] : pool[0];
       if (z) {
@@ -260,7 +273,8 @@ export function insertCirculation(
         });
       }
       low = 0;
-    } else if (low >= 12 && next && nextEx && !isLowActivity(nextEx)) {
+      sinceBreak = 0;
+    } else if (low > 0 && next && nextEx && !isLowActivity(nextEx)) {
       low = 0;
     }
   }
@@ -366,7 +380,8 @@ export function blankInput(level: Level = 'freizeit'): PlanInput {
     men: 5,
     level,
     courts: 1,
-    material: [],
+    // in Turnhallen praktisch immer vorhanden; im Planer abwählbar
+    material: ['matten', 'bank'],
     focus: { aufschlag: 10, annahme: 20, zuspiel: 10, angriff: 20, block: 5, feldabwehr: 15, stellungsspiel: 10, spielverstaendnis: 10, athletik: 0 },
     playPracticePlay: false,
   };

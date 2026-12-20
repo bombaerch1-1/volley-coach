@@ -1,0 +1,4748 @@
+{
+  "exercises": [
+    {
+      "id": "spf-wash-abwehr-6-6",
+      "title": "Wash 6:6 – Annahme- und Abwehrball gewinnen",
+      "summary": "6:6 mit Wash-Zählung: Jede Spieleinheit besteht aus zwei Bällen – einem Aufschlag und einem direkt folgenden Abwehrball. Nur wer beide Ballwechsel gewinnt, erhält einen großen Punkt; bei 1:1 ist es ein „Wash“ ohne Punkt.",
+      "goal": "Das Annahmeteam gewinnt nicht nur den Sideout, sondern verteidigt unmittelbar danach einen zweiten, schwereren Ball und bringt auch ihn über Abwehr und Gegenangriff zum Punkt.",
+      "rationale": "Die Wash-Zählung belohnt Konstanz: Ein guter Sideout allein reicht nicht, die Mannschaft muss sofort auf Abwehr umschalten – wie im Wettkampf, in dem nach dem Sideout der nächste Ball oft ein Abwehrball ist. Der zweite Ball kommt schnell hintereinander, sodass Konzentration und Abwehrbereitschaft unter Belastung gefordert sind. Über die Art des zweiten Balls (Freeball, Trainerangriff, organisierter Gegnerangriff) lässt sich die Abwehranforderung präzise steuern.",
+      "category": "spielform",
+      "focus": [
+        {
+          "focus": "feldabwehr",
+          "weight": 3
+        },
+        {
+          "focus": "annahme",
+          "weight": 2
+        },
+        {
+          "focus": "angriff",
+          "weight": 1
+        },
+        {
+          "focus": "spielverstaendnis",
+          "weight": 1
+        }
+      ],
+      "levels": [
+        "freizeit",
+        "mixedliga",
+        "ambitioniert"
+      ],
+      "durationMin": 18,
+      "players": {
+        "min": 12,
+        "max": 16
+      },
+      "courts": 1,
+      "material": [
+        "baelle",
+        "netz",
+        "kasten",
+        "ballwagen"
+      ],
+      "intensity": 7,
+      "character": "dynamisch",
+      "contactsPerMin": 2,
+      "waitPct": 30,
+      "errors": [
+        {
+          "error": "Nach dem gewonnenen ersten Ballwechsel jubelt das Team und ist beim zweiten Ball nicht abwehrbereit.",
+          "correction": "Der erste Punkt ist nur die halbe Einheit: Sofort zurück auf die Abwehrpositionen, tief, Blick zum Trainer bzw. zum Ball."
+        },
+        {
+          "error": "Der Abwehrball wird direkt über das Netz gespielt.",
+          "correction": "Abwehr hoch in die Feldmitte, ca. 3 m vom Netz und Richtung Position 2/3 – dort kann die Zuspielperson stellen."
+        },
+        {
+          "error": "Die Angreifenden stehen nach dem ersten Ballwechsel noch am Netz und fehlen für den Gegenangriff.",
+          "correction": "Nach der Landung sofort zurück hinter die 3-m-Linie öffnen, damit ein Anlauf möglich ist."
+        }
+      ],
+      "questions": [
+        "Was hat euch beim zweiten Ball geholfen, sofort bereit zu sein?",
+        "Wo kam der Abwehrball am häufigsten an – und konnte eure Zuspielperson ihn stellen?",
+        "Welcher der beiden Bälle kostet euch häufiger den großen Punkt?"
+      ],
+      "mixedHints": [
+        "Der Trainerball wird nicht gezielt auf eine Person „mit Schwäche“ gespielt, sondern im Wechsel in alle Abwehrzonen; die Härte richtet sich nach dem Leistungsprofil der Abwehr.",
+        "Mind. 3 Frauen pro Team auf dem Feld; Wartende wechseln nach jedem großen Punkt bzw. Wash auf Position 1 ein."
+      ],
+      "safety": [
+        "Der Kasten des Trainers steht stabil auf rutschfester Unterlage, mind. 1 m vom Netz; niemand läuft dahinter durch.",
+        "Ball 2 erst ins Spiel bringen, wenn Ball 1 aus dem Feld ist – herumliegende Bälle sofort zum Ballwagen.",
+        "Abwehraktionen mit Knieschonern; keine Hechtsprünge ohne geübte Technik."
+      ],
+      "tags": [
+        "Wash",
+        "Feldabwehr",
+        "6:6",
+        "Trainerangriff",
+        "Konstanz",
+        "4-2"
+      ],
+      "scoring": {
+        "mode": "wash",
+        "target": 7,
+        "note": "Eine Einheit = zwei Ballwechsel: 1) Aufschlag von B auf A, 2) sofort danach ein Abwehrball auf A (je Variante: Trainerball, Trainerangriff vom Kasten bzw. Freeball an B mit organisiertem Angriff). Gewinnt ein Team beide Ballwechsel, erhält es den großen Punkt; bei 1:1 „Wash“ – kein Punkt. Nach 5 Einheiten Rollentausch; Satz bis 7 große Punkte."
+      },
+      "variants": [
+        {
+          "level": "leicht",
+          "name": "Zweiter Ball als halbhoher Trainerball",
+          "description": "6:6. Ball 1: Aufschlag von B auf A, normaler Ballwechsel. Ball 2: Sobald Ball 1 entschieden ist, spielt die Trainerin bzw. der Trainer von der 3-m-Linie der B-Seite einen halbhohen Abwehrball in das Hinterfeld von A. A verteidigt und greift an, B spielt den Ballwechsel aus. Großer Punkt nur bei 2:0.",
+          "progression": "Ball 2 als Angriff der Trainerin bzw. des Trainers vom Kasten (Variante mittel).",
+          "regression": "Ball 2 als Freeball an A; Aufschlag von unten erlaubt.",
+          "constraints": [
+            "Ball 1: Aufschlag B auf A",
+            "Ball 2: halbhoher Trainerball auf A",
+            "großer Punkt nur bei 2:0, sonst Wash"
+          ],
+          "coachingPoints": [
+            "Nach Ball 1 sofort zurück auf die Abwehrposition – Ball 2 kommt gleich.",
+            "Spiel den Abwehrball hoch in die Mitte vor die Zuspielerin.",
+            "Angreifende: Nach der Landung zurück hinter die 3-m-Linie, um neu anzulaufen."
+          ],
+          "animation": {
+            "view": "full",
+            "actors": [
+              {
+                "id": "AZ",
+                "team": "A",
+                "g": "f",
+                "pos": [
+                  3.0,
+                  1.5
+                ],
+                "label": "Z"
+              },
+              {
+                "id": "AM",
+                "team": "A",
+                "g": "m",
+                "pos": [
+                  0,
+                  1.5
+                ],
+                "label": "M"
+              },
+              {
+                "id": "AH",
+                "team": "A",
+                "g": "f",
+                "pos": [
+                  -3.0,
+                  1.5
+                ],
+                "label": "H"
+              },
+              {
+                "id": "A5",
+                "team": "A",
+                "g": "m",
+                "pos": [
+                  -3.0,
+                  6.5
+                ]
+              },
+              {
+                "id": "A6",
+                "team": "A",
+                "g": "f",
+                "pos": [
+                  0,
+                  7.0
+                ]
+              },
+              {
+                "id": "A1",
+                "team": "A",
+                "g": "m",
+                "pos": [
+                  3.0,
+                  6.5
+                ]
+              },
+              {
+                "id": "BZ",
+                "team": "B",
+                "g": "f",
+                "pos": [
+                  -3.0,
+                  -1.5
+                ],
+                "label": "Z"
+              },
+              {
+                "id": "BM",
+                "team": "B",
+                "g": "m",
+                "pos": [
+                  0,
+                  -1.5
+                ],
+                "label": "M"
+              },
+              {
+                "id": "BH",
+                "team": "B",
+                "g": "m",
+                "pos": [
+                  3.0,
+                  -1.5
+                ],
+                "label": "H"
+              },
+              {
+                "id": "B1",
+                "team": "B",
+                "g": "f",
+                "pos": [
+                  -3.0,
+                  -9.8
+                ],
+                "label": "S"
+              },
+              {
+                "id": "B6",
+                "team": "B",
+                "g": "f",
+                "pos": [
+                  0,
+                  -7.0
+                ]
+              },
+              {
+                "id": "B5",
+                "team": "B",
+                "g": "m",
+                "pos": [
+                  3.0,
+                  -7.0
+                ]
+              },
+              {
+                "id": "T",
+                "team": "C",
+                "g": "m",
+                "pos": [
+                  0,
+                  -3.5
+                ],
+                "label": "T"
+              }
+            ],
+            "moves": [
+              {
+                "a": "AZ",
+                "t": 1.0,
+                "to": [
+                  2.5,
+                  0.8
+                ],
+                "style": "jog"
+              },
+              {
+                "a": "A6",
+                "t": 1.2,
+                "to": [
+                  -0.5,
+                  6.6
+                ],
+                "style": "shuffle"
+              },
+              {
+                "a": "B1",
+                "t": 1.4,
+                "to": [
+                  -3.0,
+                  -6.5
+                ],
+                "style": "run"
+              },
+              {
+                "a": "AH",
+                "t": 1.6,
+                "to": [
+                  -4.0,
+                  3.5
+                ],
+                "style": "jog"
+              },
+              {
+                "a": "AH",
+                "t": 4.5,
+                "to": [
+                  -3.3,
+                  0.9
+                ],
+                "style": "approach",
+                "d": 0.8
+              },
+              {
+                "a": "BZ",
+                "t": 4.4,
+                "to": [
+                  -3.0,
+                  -0.5
+                ],
+                "style": "shuffle"
+              },
+              {
+                "a": "AH",
+                "t": 6.0,
+                "to": [
+                  -3.6,
+                  3.0
+                ],
+                "style": "back"
+              },
+              {
+                "a": "A5",
+                "t": 6.4,
+                "to": [
+                  -2.6,
+                  5.8
+                ],
+                "style": "shuffle"
+              },
+              {
+                "a": "AH",
+                "t": 10.4,
+                "to": [
+                  -3.3,
+                  0.9
+                ],
+                "style": "approach",
+                "d": 0.8
+              },
+              {
+                "a": "BZ",
+                "t": 6.2,
+                "to": [
+                  -2.0,
+                  -1.2
+                ],
+                "style": "jog"
+              },
+              {
+                "a": "B6",
+                "t": 10.6,
+                "to": [
+                  0.6,
+                  -5.6
+                ],
+                "style": "run"
+              }
+            ],
+            "touches": [
+              {
+                "t": 1.0,
+                "a": "B1",
+                "act": "serve"
+              },
+              {
+                "t": 2.5,
+                "a": "A6",
+                "act": "pass"
+              },
+              {
+                "t": 4.0,
+                "a": "AZ",
+                "act": "set"
+              },
+              {
+                "t": 5.4,
+                "a": "AH",
+                "act": "attack",
+                "to": [
+                  0.8,
+                  -4.8
+                ]
+              },
+              {
+                "t": 7.2,
+                "a": "T",
+                "act": "hit",
+                "b": "b2"
+              },
+              {
+                "t": 8.4,
+                "a": "A5",
+                "act": "dig",
+                "b": "b2"
+              },
+              {
+                "t": 9.9,
+                "a": "AZ",
+                "act": "set",
+                "b": "b2"
+              },
+              {
+                "t": 11.3,
+                "a": "AH",
+                "act": "attack",
+                "b": "b2",
+                "to": [
+                  1.0,
+                  -5.2
+                ]
+              }
+            ],
+            "poses": [
+              {
+                "t": 5.2,
+                "a": "BZ",
+                "pose": "jump",
+                "d": 0.6
+              }
+            ],
+            "cues": [
+              {
+                "t": 6.2,
+                "d": 1.4,
+                "cp": 0,
+                "a": "A5"
+              },
+              {
+                "t": 8.5,
+                "d": 1.4,
+                "cp": 1,
+                "a": "A5"
+              },
+              {
+                "t": 6.1,
+                "d": 1.2,
+                "cp": 2,
+                "a": "AH"
+              }
+            ],
+            "marks": [
+              {
+                "t": 6.0,
+                "label": "Ball 1: A"
+              },
+              {
+                "t": 7.2,
+                "label": "Ball 2: Trainerball"
+              },
+              {
+                "t": 11.9,
+                "label": "2:0 – großer Punkt für A"
+              }
+            ]
+          }
+        },
+        {
+          "level": "mittel",
+          "name": "Zweiter Ball als Trainerangriff vom Kasten",
+          "description": "6:6. Ball 1: Aufschlag von oben von B auf A. Ball 2: Die Trainerin bzw. der Trainer steht auf einem Kasten an der Netzmitte der B-Seite und schlägt sofort nach Ball 1 einen Angriff auf die Abwehr von A. A verteidigt und greift an. Großer Punkt nur bei 2:0; die Animation zeigt einen Wash (B gewinnt Ball 1 per Block, A gewinnt Ball 2).",
+          "progression": "Ball 2 als Freeball an B, das einen organisierten Angriff gegen A spielt (Variante schwer).",
+          "regression": "Trainerangriff nur halbhart und angesagt (Linie oder Diagonale).",
+          "constraints": [
+            "Ball 1: Aufschlag von oben",
+            "Ball 2: Trainerangriff vom Kasten auf A",
+            "großer Punkt nur bei 2:0"
+          ],
+          "coachingPoints": [
+            "Steh tief und still, bevor der Trainer schlägt – erst dann bewegen.",
+            "Die Abwehr soll hoch bleiben: Ball über Kopfhöhe in die Mitte des eigenen Feldes.",
+            "Nach dem verlorenen Ball 1 nicht hadern: Ball 2 entscheidet über Wash oder Gegenpunkt."
+          ],
+          "animation": {
+            "view": "full",
+            "actors": [
+              {
+                "id": "AZ",
+                "team": "A",
+                "g": "f",
+                "pos": [
+                  3.0,
+                  1.5
+                ],
+                "label": "Z"
+              },
+              {
+                "id": "AM",
+                "team": "A",
+                "g": "m",
+                "pos": [
+                  0,
+                  1.5
+                ],
+                "label": "M"
+              },
+              {
+                "id": "AH",
+                "team": "A",
+                "g": "f",
+                "pos": [
+                  -3.0,
+                  1.5
+                ],
+                "label": "H"
+              },
+              {
+                "id": "A5",
+                "team": "A",
+                "g": "m",
+                "pos": [
+                  -3.0,
+                  6.5
+                ]
+              },
+              {
+                "id": "A6",
+                "team": "A",
+                "g": "f",
+                "pos": [
+                  0,
+                  7.0
+                ]
+              },
+              {
+                "id": "A1",
+                "team": "A",
+                "g": "m",
+                "pos": [
+                  3.0,
+                  6.5
+                ]
+              },
+              {
+                "id": "BZ",
+                "team": "B",
+                "g": "f",
+                "pos": [
+                  -3.0,
+                  -1.5
+                ],
+                "label": "Z"
+              },
+              {
+                "id": "BM",
+                "team": "B",
+                "g": "m",
+                "pos": [
+                  0,
+                  -1.5
+                ],
+                "label": "M"
+              },
+              {
+                "id": "BH",
+                "team": "B",
+                "g": "m",
+                "pos": [
+                  3.0,
+                  -1.5
+                ],
+                "label": "H"
+              },
+              {
+                "id": "B1",
+                "team": "B",
+                "g": "f",
+                "pos": [
+                  -1.0,
+                  -9.8
+                ],
+                "label": "S"
+              },
+              {
+                "id": "B6",
+                "team": "B",
+                "g": "f",
+                "pos": [
+                  0,
+                  -7.0
+                ]
+              },
+              {
+                "id": "B5",
+                "team": "B",
+                "g": "m",
+                "pos": [
+                  3.0,
+                  -7.0
+                ]
+              },
+              {
+                "id": "T",
+                "team": "C",
+                "g": "m",
+                "pos": [
+                  0,
+                  -1.6
+                ],
+                "label": "T"
+              }
+            ],
+            "objects": [
+              {
+                "kind": "box",
+                "pos": [
+                  0,
+                  -1.6
+                ]
+              }
+            ],
+            "moves": [
+              {
+                "a": "AZ",
+                "t": 1.0,
+                "to": [
+                  2.5,
+                  0.8
+                ],
+                "style": "jog"
+              },
+              {
+                "a": "A1",
+                "t": 1.2,
+                "to": [
+                  2.6,
+                  6.0
+                ],
+                "style": "shuffle"
+              },
+              {
+                "a": "B1",
+                "t": 1.4,
+                "to": [
+                  -1.0,
+                  -6.5
+                ],
+                "style": "run"
+              },
+              {
+                "a": "AH",
+                "t": 1.6,
+                "to": [
+                  -4.0,
+                  3.5
+                ],
+                "style": "jog"
+              },
+              {
+                "a": "AH",
+                "t": 4.5,
+                "to": [
+                  -3.3,
+                  0.9
+                ],
+                "style": "approach",
+                "d": 0.8
+              },
+              {
+                "a": "BZ",
+                "t": 4.4,
+                "to": [
+                  -3.0,
+                  -0.5
+                ],
+                "style": "shuffle"
+              },
+              {
+                "a": "AH",
+                "t": 6.6,
+                "to": [
+                  -3.8,
+                  3.2
+                ],
+                "style": "back"
+              },
+              {
+                "a": "A1",
+                "t": 6.8,
+                "to": [
+                  2.4,
+                  5.6
+                ],
+                "style": "shuffle"
+              },
+              {
+                "a": "AH",
+                "t": 10.6,
+                "to": [
+                  -3.3,
+                  0.9
+                ],
+                "style": "approach",
+                "d": 0.8
+              },
+              {
+                "a": "BZ",
+                "t": 6.3,
+                "to": [
+                  -2.2,
+                  -1.4
+                ],
+                "style": "jog"
+              },
+              {
+                "a": "B5",
+                "t": 11.6,
+                "to": [
+                  2.4,
+                  -6.2
+                ],
+                "style": "sprint"
+              }
+            ],
+            "touches": [
+              {
+                "t": 1.0,
+                "a": "B1",
+                "act": "serve"
+              },
+              {
+                "t": 2.5,
+                "a": "A1",
+                "act": "pass"
+              },
+              {
+                "t": 4.0,
+                "a": "AZ",
+                "act": "set"
+              },
+              {
+                "t": 5.4,
+                "a": "AH",
+                "act": "attack"
+              },
+              {
+                "t": 5.7,
+                "a": "BZ",
+                "act": "block",
+                "to": [
+                  -2.6,
+                  2.5
+                ],
+                "d": 0.6
+              },
+              {
+                "t": 7.6,
+                "a": "T",
+                "act": "standattack",
+                "b": "b2"
+              },
+              {
+                "t": 8.6,
+                "a": "A1",
+                "act": "dig",
+                "b": "b2"
+              },
+              {
+                "t": 10.1,
+                "a": "AZ",
+                "act": "set",
+                "b": "b2"
+              },
+              {
+                "t": 11.5,
+                "a": "AH",
+                "act": "attack",
+                "b": "b2",
+                "to": [
+                  2.0,
+                  -6.0
+                ]
+              }
+            ],
+            "poses": [
+              {
+                "t": 5.45,
+                "a": "BZ",
+                "pose": "jump",
+                "d": 0.6
+              }
+            ],
+            "cues": [
+              {
+                "t": 7.0,
+                "d": 1.4,
+                "cp": 0,
+                "a": "A1"
+              },
+              {
+                "t": 8.7,
+                "d": 1.4,
+                "cp": 1,
+                "a": "A1"
+              },
+              {
+                "t": 6.4,
+                "d": 1.4,
+                "cp": 2,
+                "a": "AH"
+              }
+            ],
+            "marks": [
+              {
+                "t": 6.3,
+                "label": "Ball 1: Blockpunkt B"
+              },
+              {
+                "t": 12.1,
+                "label": "1:1 – Wash, kein Punkt"
+              }
+            ]
+          }
+        },
+        {
+          "level": "schwer",
+          "name": "Zweiter Ball: Freeball an B, organisierter Angriff",
+          "description": "6:6 mit freiem Aufschlag. Ball 1: Aufschlag von B auf A. Ball 2: Die Trainerin bzw. der Trainer wirft sofort einen Freeball zu B; B baut einen vollständigen Angriff auf, A muss mit Block und Feldabwehr verteidigen und den Gegenangriff verwandeln. Großer Punkt nur bei 2:0.",
+          "progression": "B darf beim zweiten Ball zwischen drei Angriffsoptionen wählen (Mitte schnell, Position 4, Rückpass); Breakpoint-Bonus: großer Punkt zählt doppelt, wenn A Ball 2 mit Block gewinnt.",
+          "regression": "Ball 2 als Freeball an B, aber B greift nur von Position 4 an.",
+          "constraints": [
+            "freier Aufschlag",
+            "Ball 2: Freeball an B, B greift organisiert an",
+            "A verteidigt mit Block und Abwehr",
+            "großer Punkt nur bei 2:0"
+          ],
+          "coachingPoints": [
+            "Block: Lies das Zuspiel von B und schließ den Block vor dem Angreifer.",
+            "Abwehr: Steh neben dem Blockschatten auf der offenen Seite, tief und still beim Schlag.",
+            "Abwehrball hoch Richtung Position 2/3 – dann hat die Zuspielerin alle Optionen."
+          ],
+          "animation": {
+            "view": "full",
+            "actors": [
+              {
+                "id": "AZ",
+                "team": "A",
+                "g": "f",
+                "pos": [
+                  3.0,
+                  1.5
+                ],
+                "label": "Z"
+              },
+              {
+                "id": "AM",
+                "team": "A",
+                "g": "m",
+                "pos": [
+                  0,
+                  1.5
+                ],
+                "label": "M"
+              },
+              {
+                "id": "AH",
+                "team": "A",
+                "g": "f",
+                "pos": [
+                  -3.0,
+                  1.5
+                ],
+                "label": "H"
+              },
+              {
+                "id": "A5",
+                "team": "A",
+                "g": "m",
+                "pos": [
+                  -3.0,
+                  6.5
+                ]
+              },
+              {
+                "id": "A6",
+                "team": "A",
+                "g": "f",
+                "pos": [
+                  0,
+                  7.0
+                ]
+              },
+              {
+                "id": "A1",
+                "team": "A",
+                "g": "m",
+                "pos": [
+                  3.0,
+                  6.5
+                ]
+              },
+              {
+                "id": "BZ",
+                "team": "B",
+                "g": "f",
+                "pos": [
+                  -3.0,
+                  -1.5
+                ],
+                "label": "Z"
+              },
+              {
+                "id": "BM",
+                "team": "B",
+                "g": "m",
+                "pos": [
+                  0,
+                  -1.5
+                ],
+                "label": "M"
+              },
+              {
+                "id": "BH",
+                "team": "B",
+                "g": "m",
+                "pos": [
+                  3.0,
+                  -1.5
+                ],
+                "label": "H"
+              },
+              {
+                "id": "B1",
+                "team": "B",
+                "g": "f",
+                "pos": [
+                  -3.0,
+                  -9.8
+                ],
+                "label": "S"
+              },
+              {
+                "id": "B6",
+                "team": "B",
+                "g": "f",
+                "pos": [
+                  0,
+                  -7.0
+                ]
+              },
+              {
+                "id": "B5",
+                "team": "B",
+                "g": "m",
+                "pos": [
+                  3.0,
+                  -7.0
+                ]
+              },
+              {
+                "id": "T",
+                "team": "C",
+                "g": "m",
+                "pos": [
+                  -5.8,
+                  -3.0
+                ],
+                "label": "T"
+              }
+            ],
+            "moves": [
+              {
+                "a": "AZ",
+                "t": 1.0,
+                "to": [
+                  2.5,
+                  0.8
+                ],
+                "style": "jog"
+              },
+              {
+                "a": "A1",
+                "t": 1.1,
+                "to": [
+                  2.8,
+                  6.2
+                ],
+                "style": "shuffle"
+              },
+              {
+                "a": "AM",
+                "t": 1.2,
+                "to": [
+                  0.6,
+                  3.0
+                ],
+                "style": "jog"
+              },
+              {
+                "a": "AM",
+                "t": 3.3,
+                "to": [
+                  0.3,
+                  0.8
+                ],
+                "style": "approach",
+                "d": 0.7
+              },
+              {
+                "a": "B1",
+                "t": 1.4,
+                "to": [
+                  -3.0,
+                  -6.5
+                ],
+                "style": "run"
+              },
+              {
+                "a": "BZ",
+                "t": 5.5,
+                "to": [
+                  -1.5,
+                  -0.8
+                ],
+                "style": "jog"
+              },
+              {
+                "a": "B6",
+                "t": 6.0,
+                "to": [
+                  0,
+                  -6.4
+                ],
+                "style": "walk"
+              },
+              {
+                "a": "BH",
+                "t": 6.0,
+                "to": [
+                  4.0,
+                  -3.5
+                ],
+                "style": "jog"
+              },
+              {
+                "a": "BH",
+                "t": 9.35,
+                "to": [
+                  3.3,
+                  -0.9
+                ],
+                "style": "approach",
+                "d": 0.8
+              },
+              {
+                "a": "AZ",
+                "t": 9.0,
+                "to": [
+                  3.0,
+                  0.5
+                ],
+                "style": "shuffle"
+              },
+              {
+                "a": "AM",
+                "t": 8.8,
+                "to": [
+                  2.2,
+                  0.5
+                ],
+                "style": "crossover"
+              },
+              {
+                "a": "A5",
+                "t": 8.8,
+                "to": [
+                  -2.8,
+                  5.6
+                ],
+                "style": "shuffle"
+              },
+              {
+                "a": "AH",
+                "t": 9.0,
+                "to": [
+                  -3.5,
+                  3.2
+                ],
+                "style": "back"
+              },
+              {
+                "a": "AZ",
+                "t": 10.7,
+                "to": [
+                  2.5,
+                  0.8
+                ],
+                "style": "jog"
+              },
+              {
+                "a": "AH",
+                "t": 12.9,
+                "to": [
+                  -3.3,
+                  0.9
+                ],
+                "style": "approach",
+                "d": 0.8
+              }
+            ],
+            "touches": [
+              {
+                "t": 1.0,
+                "a": "B1",
+                "act": "jumpserve"
+              },
+              {
+                "t": 2.0,
+                "a": "A1",
+                "act": "pass"
+              },
+              {
+                "t": 3.5,
+                "a": "AZ",
+                "act": "set"
+              },
+              {
+                "t": 4.1,
+                "a": "AM",
+                "act": "attack",
+                "to": [
+                  -1.0,
+                  -6.0
+                ]
+              },
+              {
+                "t": 6.0,
+                "a": "T",
+                "act": "toss",
+                "b": "b2"
+              },
+              {
+                "t": 7.3,
+                "a": "B6",
+                "act": "pass",
+                "b": "b2"
+              },
+              {
+                "t": 8.8,
+                "a": "BZ",
+                "act": "set",
+                "b": "b2"
+              },
+              {
+                "t": 10.25,
+                "a": "BH",
+                "act": "attack",
+                "b": "b2"
+              },
+              {
+                "t": 10.9,
+                "a": "A5",
+                "act": "dig",
+                "b": "b2"
+              },
+              {
+                "t": 12.4,
+                "a": "AZ",
+                "act": "set",
+                "b": "b2"
+              },
+              {
+                "t": 13.8,
+                "a": "AH",
+                "act": "attack",
+                "b": "b2",
+                "to": [
+                  1.5,
+                  -5.5
+                ]
+              }
+            ],
+            "poses": [
+              {
+                "t": 3.9,
+                "a": "BM",
+                "pose": "jump",
+                "d": 0.6
+              },
+              {
+                "t": 10.0,
+                "a": "AZ",
+                "pose": "jump",
+                "d": 0.6
+              },
+              {
+                "t": 10.0,
+                "a": "AM",
+                "pose": "jump",
+                "d": 0.6
+              }
+            ],
+            "cues": [
+              {
+                "t": 8.9,
+                "d": 1.3,
+                "cp": 0,
+                "a": "AM"
+              },
+              {
+                "t": 9.9,
+                "d": 1.2,
+                "cp": 1,
+                "a": "A5"
+              },
+              {
+                "t": 11.0,
+                "d": 1.3,
+                "cp": 2,
+                "a": "A5"
+              }
+            ],
+            "marks": [
+              {
+                "t": 4.7,
+                "label": "Ball 1: A"
+              },
+              {
+                "t": 6.0,
+                "label": "Ball 2: Freeball an B"
+              },
+              {
+                "t": 14.4,
+                "label": "2:0 – großer Punkt für A"
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "spf-freeball-duell-6-6",
+      "title": "Freeball-Duell 6:6 – erkennen, rufen, umschalten, punkten",
+      "summary": "6:6, in dem Freebälle bewusst herbeigeführt und genutzt werden: Wer einen Freeball erkennt, ruft „Free!“, stellt von Abwehr- auf Angriffsformation um und bekommt für einen daraus erzielten Punkt einen Bonus.",
+      "goal": "Die Spielenden erkennen früh, ob der Gegner angreifen kann oder nur einen Freeball bzw. Down-Ball spielt, rufen die Situation laut aus und stellen sich als Team rechtzeitig auf die passende Formation um.",
+      "rationale": "Freebälle sind im Amateurbereich häufig und eigentlich die beste Angriffschance – sie werden aber oft verschenkt, weil die Netzspielenden am Netz kleben bleiben. Die Bonusregel macht das Erkennen und Umschalten zum spielentscheidenden Verhalten; die Rufe koppeln Wahrnehmung, Kommunikation und Laufweg. Der Spielstart über Trainerfreebälle sorgt für viele dieser Situationen, ohne das echte Spiel aus den Augen zu verlieren.",
+      "category": "spielform",
+      "focus": [
+        {
+          "focus": "stellungsspiel",
+          "weight": 3
+        },
+        {
+          "focus": "kommunikation",
+          "weight": 2
+        },
+        {
+          "focus": "angriff",
+          "weight": 1
+        },
+        {
+          "focus": "spielverstaendnis",
+          "weight": 2
+        }
+      ],
+      "levels": [
+        "einsteiger",
+        "freizeit",
+        "mixedliga"
+      ],
+      "durationMin": 15,
+      "players": {
+        "min": 12,
+        "max": 16
+      },
+      "courts": 1,
+      "material": [
+        "baelle",
+        "netz",
+        "ballwagen"
+      ],
+      "intensity": 6,
+      "character": "dynamisch",
+      "contactsPerMin": 2,
+      "waitPct": 30,
+      "errors": [
+        {
+          "error": "Die Netzspielenden bleiben beim Freeball am Netz stehen und können nicht anlaufen.",
+          "correction": "Beim Ruf „Free!“ sofort mit Blick zum Ball rückwärts hinter die 3-m-Linie öffnen; die Zuspielperson bleibt bzw. geht an das Netz."
+        },
+        {
+          "error": "Niemand ruft, das Team stellt sich zu spät oder gar nicht um.",
+          "correction": "Die Person, die den Gegner zuerst ohne Angriffsmöglichkeit sieht (meist Block oder Zuspiel), ruft laut „Free!“ – alle reagieren auf den Ruf."
+        },
+        {
+          "error": "Freebälle werden nur zurückgespielt statt angegriffen.",
+          "correction": "Freeball = einfacher Ball: Annahme hoch zur Zuspielperson, Angriff mit Anlauf – der Gegner kann sich nicht wehren."
+        }
+      ],
+      "questions": [
+        "Woran habt ihr erkannt, dass der Gegner nicht angreifen kann?",
+        "Wer ruft bei euch „Free!“ – und reagieren alle darauf?",
+        "Wie viele Freebälle habt ihr in einen Punkt verwandelt?"
+      ],
+      "mixedHints": [
+        "Ruf- und Umstellaufgaben gelten für alle Netzspielenden unabhängig vom Geschlecht; die Angriffsoptionen nach dem Freeball werden über Leistungsprofile verteilt (wer sicher anläuft, bekommt den hohen Ball außen).",
+        "Mind. 3 Frauen pro Team auf dem Feld; Wartende rotieren nach jedem Punkt über Position 1 ein."
+      ],
+      "safety": [
+        "Beim Rückwärtslaufen hinter die 3-m-Linie Blick zum Ball und kleine Schritte; auf herumliegende Bälle achten.",
+        "Freebälle des Trainers nur ins Feld werfen, wenn alle Bälle des vorherigen Ballwechsels aus dem Spielfeld sind."
+      ],
+      "tags": [
+        "Freeball",
+        "Formation",
+        "Kommunikation",
+        "Bonuspunkte",
+        "6:6",
+        "Einsteiger"
+      ],
+      "scoring": {
+        "mode": "bonus",
+        "target": 21,
+        "note": "Rallyzählung bis 21. Jeder Ballwechsel beginnt mit einem Freeball der Trainerin bzw. des Trainers (abwechselnd) bzw. mit Aufschlag in „mittel“/„schwer“. Punkt nach einem Angriff, der aus einem eigenen Freeball-Ruf entsteht: +1. In „schwer“ gibt es +1 auch für einen Punkt nach richtigem „Down!“-Ruf."
+      },
+      "variants": [
+        {
+          "level": "leicht",
+          "name": "Freeball-Start, Zuspiel darf fangen",
+          "description": "6:6. Die Trainerin bzw. der Trainer wirft jeden Ballwechsel als Freeball zu einem Team. Das Team startet in Abwehrformation (Netzspielende am Netz), ruft „Free!“ und stellt um: Netzspielende öffnen hinter die 3-m-Linie, die Zuspielerin geht an das Netz. Die Zuspielperson darf den Ball fangen und dem Angreifer hochwerfen; angegriffen wird aus dem Stand. Kann ein Team nicht angreifen, spielt es den Ball als Freeball zurück – das andere Team ruft dann selbst „Free!“.",
+          "progression": "Kein Fangen; Start mit Aufschlag; jedes Team entscheidet beim dritten Kontakt zwischen Angriff und Freeball (Variante mittel).",
+          "regression": "Umstellen ohne Zeitdruck: Trainer wirft erst, wenn das Team in Angriffsformation steht.",
+          "constraints": [
+            "Start mit Trainerfreeball",
+            "Ruf „Free!“ Pflicht vor dem Umstellen",
+            "Zuspiel darf fangen und hochwerfen",
+            "Angriff aus dem Stand"
+          ],
+          "coachingPoints": [
+            "Ruf laut „Free!“, sobald klar ist, dass der Ball ohne Angriff kommt.",
+            "Netzspielende: Mit Blick zum Ball rückwärts hinter die 3-m-Linie – von dort läufst du an.",
+            "Annahme hoch zur Zuspielerin am Netz."
+          ],
+          "animation": {
+            "view": "full",
+            "actors": [
+              {
+                "id": "AZ",
+                "team": "A",
+                "g": "f",
+                "pos": [
+                  2.8,
+                  0.8
+                ],
+                "label": "Z"
+              },
+              {
+                "id": "AM",
+                "team": "A",
+                "g": "m",
+                "pos": [
+                  0,
+                  0.8
+                ],
+                "label": "M"
+              },
+              {
+                "id": "AH",
+                "team": "A",
+                "g": "f",
+                "pos": [
+                  -3.0,
+                  0.8
+                ],
+                "label": "H"
+              },
+              {
+                "id": "A5",
+                "team": "A",
+                "g": "m",
+                "pos": [
+                  -3.0,
+                  6.0
+                ]
+              },
+              {
+                "id": "A6",
+                "team": "A",
+                "g": "f",
+                "pos": [
+                  0,
+                  6.5
+                ]
+              },
+              {
+                "id": "A1",
+                "team": "A",
+                "g": "m",
+                "pos": [
+                  3.0,
+                  6.0
+                ]
+              },
+              {
+                "id": "BZ",
+                "team": "B",
+                "g": "f",
+                "pos": [
+                  -2.5,
+                  -0.8
+                ],
+                "label": "Z"
+              },
+              {
+                "id": "BM",
+                "team": "B",
+                "g": "m",
+                "pos": [
+                  0,
+                  -0.8
+                ],
+                "label": "M"
+              },
+              {
+                "id": "BH",
+                "team": "B",
+                "g": "m",
+                "pos": [
+                  3.0,
+                  -0.8
+                ],
+                "label": "H"
+              },
+              {
+                "id": "B1",
+                "team": "B",
+                "g": "f",
+                "pos": [
+                  -3.0,
+                  -6.0
+                ]
+              },
+              {
+                "id": "B6",
+                "team": "B",
+                "g": "f",
+                "pos": [
+                  0,
+                  -6.5
+                ]
+              },
+              {
+                "id": "B5",
+                "team": "B",
+                "g": "m",
+                "pos": [
+                  3.0,
+                  -6.0
+                ]
+              },
+              {
+                "id": "T",
+                "team": "C",
+                "g": "m",
+                "pos": [
+                  -5.6,
+                  -2.0
+                ],
+                "label": "T"
+              }
+            ],
+            "moves": [
+              {
+                "a": "AM",
+                "t": 0.6,
+                "to": [
+                  0.5,
+                  3.3
+                ],
+                "style": "back"
+              },
+              {
+                "a": "AH",
+                "t": 0.6,
+                "to": [
+                  -3.5,
+                  3.3
+                ],
+                "style": "back"
+              },
+              {
+                "a": "AZ",
+                "t": 0.8,
+                "to": [
+                  2.5,
+                  0.8
+                ],
+                "style": "walk"
+              },
+              {
+                "a": "A6",
+                "t": 1.2,
+                "to": [
+                  0,
+                  6.2
+                ],
+                "style": "walk"
+              },
+              {
+                "a": "AH",
+                "t": 3.4,
+                "to": [
+                  -3.0,
+                  2.0
+                ],
+                "style": "jog"
+              },
+              {
+                "a": "B6",
+                "t": 5.6,
+                "to": [
+                  0,
+                  -6.6
+                ],
+                "style": "walk"
+              },
+              {
+                "a": "B5",
+                "t": 7.2,
+                "to": [
+                  2.5,
+                  -5.5
+                ],
+                "style": "shuffle"
+              },
+              {
+                "a": "AM",
+                "t": 6.2,
+                "to": [
+                  0,
+                  0.8
+                ],
+                "style": "jog"
+              },
+              {
+                "a": "AH",
+                "t": 6.3,
+                "to": [
+                  -3.0,
+                  0.9
+                ],
+                "style": "jog"
+              },
+              {
+                "a": "AM",
+                "t": 8.7,
+                "to": [
+                  0.5,
+                  3.3
+                ],
+                "style": "back"
+              },
+              {
+                "a": "AH",
+                "t": 8.7,
+                "to": [
+                  -3.5,
+                  3.3
+                ],
+                "style": "back"
+              },
+              {
+                "a": "AM",
+                "t": 11.8,
+                "to": [
+                  0.5,
+                  2.0
+                ],
+                "style": "jog"
+              }
+            ],
+            "touches": [
+              {
+                "t": 1.0,
+                "a": "T",
+                "act": "throw"
+              },
+              {
+                "t": 2.6,
+                "a": "A6",
+                "act": "pass"
+              },
+              {
+                "t": 4.1,
+                "a": "AZ",
+                "act": "catch"
+              },
+              {
+                "t": 4.8,
+                "a": "AZ",
+                "act": "toss"
+              },
+              {
+                "t": 6.0,
+                "a": "AH",
+                "act": "standattack"
+              },
+              {
+                "t": 7.0,
+                "a": "B6",
+                "act": "dig"
+              },
+              {
+                "t": 8.5,
+                "a": "B5",
+                "act": "pass"
+              },
+              {
+                "t": 10.1,
+                "a": "A1",
+                "act": "pass"
+              },
+              {
+                "t": 11.6,
+                "a": "AZ",
+                "act": "catch"
+              },
+              {
+                "t": 12.3,
+                "a": "AZ",
+                "act": "toss"
+              },
+              {
+                "t": 13.4,
+                "a": "AM",
+                "act": "standattack",
+                "to": [
+                  -2.0,
+                  -5.5
+                ],
+                "d": 1.0
+              }
+            ],
+            "cues": [
+              {
+                "t": 0.2,
+                "d": 1.2,
+                "text": "„Free!“",
+                "a": "AZ"
+              },
+              {
+                "t": 0.7,
+                "d": 1.4,
+                "cp": 1,
+                "a": "AM"
+              },
+              {
+                "t": 2.7,
+                "d": 1.3,
+                "cp": 2,
+                "a": "A6"
+              },
+              {
+                "t": 8.6,
+                "d": 1.4,
+                "cp": 0,
+                "a": "AZ"
+              }
+            ],
+            "marks": [
+              {
+                "t": 0.3,
+                "label": "Ruf „Free!“ – umstellen"
+              },
+              {
+                "t": 8.6,
+                "label": "B spielt Freeball: wieder „Free!“"
+              },
+              {
+                "t": 14.4,
+                "label": "Punkt aus Freeball: +1"
+              }
+            ]
+          }
+        },
+        {
+          "level": "mittel",
+          "name": "Angriff oder Freeball – der Gegner entscheidet",
+          "description": "6:6 mit Aufschlag, kein Fangen. Jedes Team entscheidet beim dritten Kontakt selbst: Angriff oder Freeball. Das verteidigende Team startet in Abwehrformation am Netz und muss den Freeball erkennen, rufen und umstellen. Punkt nach einem Angriff aus einem Freeball +1.",
+          "progression": "Drei Rufe unterscheiden: „Free!“, „Down!“ (Schlag aus dem Stand – Block bleibt unten, Abwehr tief) und Angriff (Block springt) – Variante schwer.",
+          "regression": "Freebälle nur von unten (Bagger) über das Netz, damit sie leicht zu erkennen sind.",
+          "constraints": [
+            "Start mit Aufschlag",
+            "kein Fangen",
+            "3. Kontakt: Angriff oder Freeball",
+            "Ruf „Free!“ vor dem Umstellen"
+          ],
+          "coachingPoints": [
+            "Schau beim zweiten Kontakt des Gegners hin: Steht jemand zum Angriff bereit? Wenn nicht – „Free!“.",
+            "Netzspielende öffnen mit drei, vier Schritten rückwärts und laufen von dort wieder an.",
+            "Zuspielerin: Nutz den Freeball für den schnellen Ball über die Mitte."
+          ],
+          "animation": {
+            "view": "full",
+            "actors": [
+              {
+                "id": "AZ",
+                "team": "A",
+                "g": "f",
+                "pos": [
+                  3.0,
+                  1.5
+                ],
+                "label": "Z"
+              },
+              {
+                "id": "AM",
+                "team": "A",
+                "g": "m",
+                "pos": [
+                  0,
+                  1.5
+                ],
+                "label": "M"
+              },
+              {
+                "id": "AH",
+                "team": "A",
+                "g": "f",
+                "pos": [
+                  -3.0,
+                  2.0
+                ],
+                "label": "H"
+              },
+              {
+                "id": "A5",
+                "team": "A",
+                "g": "m",
+                "pos": [
+                  -3.0,
+                  6.5
+                ]
+              },
+              {
+                "id": "A6",
+                "team": "A",
+                "g": "f",
+                "pos": [
+                  0,
+                  7.0
+                ]
+              },
+              {
+                "id": "A1",
+                "team": "A",
+                "g": "m",
+                "pos": [
+                  3.0,
+                  6.5
+                ]
+              },
+              {
+                "id": "BZ",
+                "team": "B",
+                "g": "f",
+                "pos": [
+                  -2.5,
+                  -0.8
+                ],
+                "label": "Z"
+              },
+              {
+                "id": "BM",
+                "team": "B",
+                "g": "m",
+                "pos": [
+                  0,
+                  -0.8
+                ],
+                "label": "M"
+              },
+              {
+                "id": "BH",
+                "team": "B",
+                "g": "m",
+                "pos": [
+                  3.0,
+                  -0.8
+                ],
+                "label": "H"
+              },
+              {
+                "id": "B1",
+                "team": "B",
+                "g": "f",
+                "pos": [
+                  -3.0,
+                  -9.8
+                ],
+                "label": "S"
+              },
+              {
+                "id": "B6",
+                "team": "B",
+                "g": "f",
+                "pos": [
+                  0,
+                  -6.5
+                ]
+              },
+              {
+                "id": "B5",
+                "team": "B",
+                "g": "m",
+                "pos": [
+                  3.0,
+                  -6.5
+                ]
+              }
+            ],
+            "moves": [
+              {
+                "a": "A5",
+                "t": 1.2,
+                "to": [
+                  -2.6,
+                  6.2
+                ],
+                "style": "shuffle"
+              },
+              {
+                "a": "B1",
+                "t": 1.4,
+                "to": [
+                  -3.0,
+                  -6.0
+                ],
+                "style": "run"
+              },
+              {
+                "a": "A6",
+                "t": 2.6,
+                "to": [
+                  -1.2,
+                  4.4
+                ],
+                "style": "run"
+              },
+              {
+                "a": "AH",
+                "t": 3.0,
+                "to": [
+                  -2.6,
+                  3.0
+                ],
+                "style": "jog"
+              },
+              {
+                "a": "BM",
+                "t": 5.6,
+                "to": [
+                  -0.5,
+                  -3.3
+                ],
+                "style": "back"
+              },
+              {
+                "a": "BH",
+                "t": 5.6,
+                "to": [
+                  3.5,
+                  -3.3
+                ],
+                "style": "back"
+              },
+              {
+                "a": "BZ",
+                "t": 5.6,
+                "to": [
+                  -1.5,
+                  -0.8
+                ],
+                "style": "walk"
+              },
+              {
+                "a": "B6",
+                "t": 5.6,
+                "to": [
+                  0,
+                  -6.0
+                ],
+                "style": "walk"
+              },
+              {
+                "a": "BM",
+                "t": 8.3,
+                "to": [
+                  -0.3,
+                  -0.8
+                ],
+                "style": "approach",
+                "d": 0.7
+              },
+              {
+                "a": "AM",
+                "t": 8.0,
+                "to": [
+                  -0.3,
+                  0.6
+                ],
+                "style": "shuffle"
+              },
+              {
+                "a": "A6",
+                "t": 8.4,
+                "to": [
+                  0.2,
+                  5.6
+                ],
+                "style": "back"
+              }
+            ],
+            "touches": [
+              {
+                "t": 1.0,
+                "a": "B1",
+                "act": "serve"
+              },
+              {
+                "t": 2.5,
+                "a": "A5",
+                "act": "pass"
+              },
+              {
+                "t": 4.0,
+                "a": "A6",
+                "act": "pass"
+              },
+              {
+                "t": 5.4,
+                "a": "AH",
+                "act": "set"
+              },
+              {
+                "t": 7.0,
+                "a": "B6",
+                "act": "pass"
+              },
+              {
+                "t": 8.5,
+                "a": "BZ",
+                "act": "set"
+              },
+              {
+                "t": 9.1,
+                "a": "BM",
+                "act": "attack",
+                "to": [
+                  0.6,
+                  4.6
+                ]
+              }
+            ],
+            "poses": [
+              {
+                "t": 8.85,
+                "a": "AM",
+                "pose": "jump",
+                "d": 0.6
+              }
+            ],
+            "cues": [
+              {
+                "t": 5.5,
+                "d": 1.2,
+                "text": "„Free!“",
+                "a": "BZ"
+              },
+              {
+                "t": 5.0,
+                "d": 1.3,
+                "cp": 0,
+                "a": "BZ"
+              },
+              {
+                "t": 5.7,
+                "d": 1.4,
+                "cp": 1,
+                "a": "BM"
+              },
+              {
+                "t": 7.4,
+                "d": 1.3,
+                "cp": 2,
+                "a": "BZ"
+              }
+            ],
+            "marks": [
+              {
+                "t": 5.5,
+                "label": "A kann nicht angreifen: Freeball"
+              },
+              {
+                "t": 9.7,
+                "label": "Schnelle Mitte nach Freeball: +1"
+              }
+            ]
+          }
+        },
+        {
+          "level": "schwer",
+          "name": "Free, Down oder Angriff – drei Rufe",
+          "description": "6:6 mit freiem Aufschlag. Das verteidigende Team unterscheidet laut drei Situationen: „Free!“ (Ball kommt ohne Schlag – umstellen auf Angriffsformation), „Down!“ (Schlag aus dem Stand ohne Sprung – Block bleibt am Netz ohne zu springen, Abwehr tief) und Angriff (Block springt). Ein Punkt nach richtigem Ruf und anschließendem Gegenangriff bringt +1.",
+          "progression": "Ruf muss bis zum zweiten Kontakt des Gegners erfolgen; falscher Ruf kostet den Bonus des nächsten Ballwechsels.",
+          "regression": "Nur „Free!“ und Angriff unterscheiden; Down-Bälle werden wie Freebälle behandelt.",
+          "constraints": [
+            "freier Aufschlag",
+            "drei Rufe: Free, Down, Angriff",
+            "Bonus nur nach richtigem Ruf"
+          ],
+          "coachingPoints": [
+            "Schau auf den Angreifer, nicht auf den Ball: Springt er nicht, ruf „Down!“.",
+            "Bei „Down!“ bleibt der Block mit erhobenen Händen am Netz, die Abwehr geht einen Schritt tiefer.",
+            "Nach der Down-Abwehr schnell über die Mitte angreifen – der Gegner ist noch nicht formiert."
+          ],
+          "animation": {
+            "view": "full",
+            "actors": [
+              {
+                "id": "AZ",
+                "team": "A",
+                "g": "f",
+                "pos": [
+                  3.0,
+                  1.5
+                ],
+                "label": "Z"
+              },
+              {
+                "id": "AM",
+                "team": "A",
+                "g": "m",
+                "pos": [
+                  0,
+                  1.5
+                ],
+                "label": "M"
+              },
+              {
+                "id": "AH",
+                "team": "A",
+                "g": "f",
+                "pos": [
+                  -3.0,
+                  1.5
+                ],
+                "label": "H"
+              },
+              {
+                "id": "A5",
+                "team": "A",
+                "g": "m",
+                "pos": [
+                  -3.0,
+                  6.5
+                ]
+              },
+              {
+                "id": "A6",
+                "team": "A",
+                "g": "f",
+                "pos": [
+                  0,
+                  7.0
+                ]
+              },
+              {
+                "id": "A1",
+                "team": "A",
+                "g": "m",
+                "pos": [
+                  3.0,
+                  6.5
+                ]
+              },
+              {
+                "id": "BZ",
+                "team": "B",
+                "g": "f",
+                "pos": [
+                  -3.0,
+                  -1.5
+                ],
+                "label": "Z"
+              },
+              {
+                "id": "BM",
+                "team": "B",
+                "g": "m",
+                "pos": [
+                  0,
+                  -1.5
+                ],
+                "label": "M"
+              },
+              {
+                "id": "BH",
+                "team": "B",
+                "g": "m",
+                "pos": [
+                  3.0,
+                  -1.5
+                ],
+                "label": "H"
+              },
+              {
+                "id": "B1",
+                "team": "B",
+                "g": "f",
+                "pos": [
+                  -3.0,
+                  -9.8
+                ],
+                "label": "S"
+              },
+              {
+                "id": "B6",
+                "team": "B",
+                "g": "f",
+                "pos": [
+                  0,
+                  -7.0
+                ]
+              },
+              {
+                "id": "B5",
+                "team": "B",
+                "g": "m",
+                "pos": [
+                  3.0,
+                  -7.0
+                ]
+              }
+            ],
+            "moves": [
+              {
+                "a": "AZ",
+                "t": 1.0,
+                "to": [
+                  2.5,
+                  0.8
+                ],
+                "style": "jog"
+              },
+              {
+                "a": "A6",
+                "t": 1.2,
+                "to": [
+                  -0.5,
+                  6.6
+                ],
+                "style": "shuffle"
+              },
+              {
+                "a": "B1",
+                "t": 1.4,
+                "to": [
+                  -3.0,
+                  -6.5
+                ],
+                "style": "run"
+              },
+              {
+                "a": "AH",
+                "t": 1.6,
+                "to": [
+                  -4.0,
+                  3.5
+                ],
+                "style": "jog"
+              },
+              {
+                "a": "AH",
+                "t": 4.5,
+                "to": [
+                  -3.3,
+                  0.9
+                ],
+                "style": "approach",
+                "d": 0.8
+              },
+              {
+                "a": "B6",
+                "t": 5.0,
+                "to": [
+                  -0.6,
+                  -6.4
+                ],
+                "style": "shuffle"
+              },
+              {
+                "a": "BZ",
+                "t": 4.6,
+                "to": [
+                  -1.5,
+                  -0.8
+                ],
+                "style": "jog"
+              },
+              {
+                "a": "BH",
+                "t": 6.4,
+                "to": [
+                  2.6,
+                  -3.6
+                ],
+                "style": "back"
+              },
+              {
+                "a": "AM",
+                "t": 6.2,
+                "to": [
+                  0.0,
+                  0.8
+                ],
+                "style": "jog"
+              },
+              {
+                "a": "AH",
+                "t": 6.4,
+                "to": [
+                  -3.0,
+                  0.8
+                ],
+                "style": "walk"
+              },
+              {
+                "a": "A1",
+                "t": 7.8,
+                "to": [
+                  3.0,
+                  6.0
+                ],
+                "style": "back"
+              },
+              {
+                "a": "A5",
+                "t": 7.8,
+                "to": [
+                  -3.0,
+                  6.6
+                ],
+                "style": "back"
+              },
+              {
+                "a": "AM",
+                "t": 10.0,
+                "to": [
+                  0.6,
+                  2.8
+                ],
+                "style": "back"
+              },
+              {
+                "a": "AM",
+                "t": 11.25,
+                "to": [
+                  0.3,
+                  0.8
+                ],
+                "style": "approach",
+                "d": 0.7
+              },
+              {
+                "a": "B6",
+                "t": 11.0,
+                "to": [
+                  -1.8,
+                  -4.6
+                ],
+                "style": "run"
+              }
+            ],
+            "touches": [
+              {
+                "t": 1.0,
+                "a": "B1",
+                "act": "serve"
+              },
+              {
+                "t": 2.5,
+                "a": "A6",
+                "act": "pass"
+              },
+              {
+                "t": 4.0,
+                "a": "AZ",
+                "act": "set"
+              },
+              {
+                "t": 5.4,
+                "a": "AH",
+                "act": "attack"
+              },
+              {
+                "t": 6.05,
+                "a": "B6",
+                "act": "dig"
+              },
+              {
+                "t": 7.5,
+                "a": "BZ",
+                "act": "set"
+              },
+              {
+                "t": 8.95,
+                "a": "BH",
+                "act": "standattack"
+              },
+              {
+                "t": 9.95,
+                "a": "A1",
+                "act": "dig"
+              },
+              {
+                "t": 11.45,
+                "a": "AZ",
+                "act": "set"
+              },
+              {
+                "t": 12.05,
+                "a": "AM",
+                "act": "attack",
+                "to": [
+                  -2.6,
+                  -5.5
+                ]
+              }
+            ],
+            "poses": [
+              {
+                "t": 5.15,
+                "a": "BZ",
+                "pose": "jump",
+                "d": 0.6
+              },
+              {
+                "t": 8.4,
+                "a": "AM",
+                "pose": "ready",
+                "d": 1.2
+              },
+              {
+                "t": 8.4,
+                "a": "AH",
+                "pose": "ready",
+                "d": 1.2
+              }
+            ],
+            "cues": [
+              {
+                "t": 7.7,
+                "d": 1.3,
+                "text": "„Down!“",
+                "a": "AM"
+              },
+              {
+                "t": 7.6,
+                "d": 1.4,
+                "cp": 0,
+                "a": "AZ"
+              },
+              {
+                "t": 8.5,
+                "d": 1.4,
+                "cp": 1,
+                "a": "AM"
+              },
+              {
+                "t": 10.2,
+                "d": 1.4,
+                "cp": 2,
+                "a": "AM"
+              }
+            ],
+            "marks": [
+              {
+                "t": 7.7,
+                "label": "Kein Sprung drüben: „Down!“"
+              },
+              {
+                "t": 12.6,
+                "label": "Punkt nach richtigem Ruf: +1"
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "spf-rotationsspiel-4-2",
+      "title": "Rotationsspiel 6:6 im 4-2 – jede Aufstellung ein Mini-Satz",
+      "summary": "6:6, in dem jede der sechs Aufstellungen als Mini-Satz bis 3 Punkte gespielt wird. Positionswechsel nach Aufschlag und Annahme müssen in jeder Rotation sitzen; die schwächste Rotation wird sichtbar.",
+      "goal": "Die Mannschaft findet in allen sechs Rotationen des 4-2 die richtigen Ausgangs- und Spielpositionen: Zuspielende laufen aus jeder Position zur Zuspielposition (zwischen 2 und 3), Außen- und Mittelspielende wechseln nach dem Aufschlag auf ihre Spielpositionen.",
+      "rationale": "Im normalen Spiel bleiben Teams oft lange in derselben Rotation, schwache Aufstellungen werden kaum trainiert. Mini-Sätze erzwingen gleich viele Ballwechsel in jeder Rotation und machen Probleme (Laufwege, Überlappung, Rollenwechsel) direkt im Spiel erfahrbar. Die Zählung über alle Rotationen hält den Wettkampfcharakter, die Notiz der schwächsten Rotation gibt dem nächsten Training einen konkreten Schwerpunkt.",
+      "category": "spielform",
+      "focus": [
+        {
+          "focus": "stellungsspiel",
+          "weight": 3
+        },
+        {
+          "focus": "spielverstaendnis",
+          "weight": 2
+        },
+        {
+          "focus": "zuspiel",
+          "weight": 1
+        },
+        {
+          "focus": "kommunikation",
+          "weight": 1
+        }
+      ],
+      "levels": [
+        "einsteiger",
+        "freizeit",
+        "mixedliga"
+      ],
+      "durationMin": 20,
+      "players": {
+        "min": 12,
+        "max": 16
+      },
+      "courts": 1,
+      "material": [
+        "baelle",
+        "netz",
+        "leibchen"
+      ],
+      "intensity": 6,
+      "character": "dynamisch",
+      "contactsPerMin": 2,
+      "waitPct": 30,
+      "errors": [
+        {
+          "error": "Die Zuspielerin startet erst nach der Annahme zur Zuspielposition und kommt zu spät.",
+          "correction": "Start mit dem Aufschlagkontakt des Gegners: Dann ist der Lauf zur Position zwischen 2 und 3 erlaubt und die Annahme kommt erst danach."
+        },
+        {
+          "error": "Beim Wechsel nach dem eigenen Aufschlag laufen zwei Spielende ineinander.",
+          "correction": "Feste Regel: Wer am Netz entlang läuft (meist die Zuspielerin), läuft vorn; wer kreuzt, läuft hinter der 3-m-Linie."
+        },
+        {
+          "error": "In der Annahme stehen Spielende überlappend (Positionsfehler).",
+          "correction": "Vor jedem Aufschlag kurzer Check: Vorne/hinten und links/rechts zu den direkten Nachbarn – erst nach dem Aufschlag wechseln."
+        }
+      ],
+      "questions": [
+        "In welcher Rotation habt ihr am meisten Punkte verloren – und was war dort anders?",
+        "Wer muss in eurer schwierigsten Rotation den weitesten Weg laufen?",
+        "Wie könnt ihr in dieser Rotation die Annahmeformation so anpassen, dass der Weg kürzer wird?"
+      ],
+      "mixedHints": [
+        "Die Mixed-Aufstellung so planen, dass in jeder Rotation mindestens drei Frauen auf dem Feld stehen und die Rollen (Zuspiel, Mitte, Außen) nach Leistungsprofil statt nach Geschlecht verteilt sind.",
+        "In Rotationen, in denen die Person mit der größten Reichhöhe hinten steht, bewusst Hinterfeld- oder Rückpassoptionen ausprobieren."
+      ],
+      "safety": [
+        "Wechselwege so absprechen, dass niemand rückwärts in eine mitlaufende Person läuft (vorne am Netz entlang vs. hinten herum).",
+        "Wartende stehen außerhalb der Seitenlinie in Höhe der Angriffslinie, nicht im Laufweg hinter der Grundlinie."
+      ],
+      "tags": [
+        "4-2",
+        "Positionswechsel",
+        "Rotation",
+        "Mini-Satz",
+        "6:6",
+        "Stellungsspiel"
+      ],
+      "scoring": {
+        "mode": "rally",
+        "target": 3,
+        "note": "Jede Aufstellung spielt einen Mini-Satz bis 3 Punkte (Rallyzählung); danach rotieren beide Teams eine Position weiter. Nach sechs Rotationen werden alle Punkte addiert. Die Rotation mit der schlechtesten Bilanz wird notiert. In „schwer“ zählt ein Positions- oder Rotationsfehler 2 Punkte für den Gegner."
+      },
+      "variants": [
+        {
+          "level": "leicht",
+          "name": "Aufstellungscheck vor jedem Aufschlag",
+          "description": "6:6 mit Mini-Sätzen bis 3. Vor jedem Aufschlag sagen beide Teams kurz an, wer wohin wechselt („Zuspiel nach 2, Außen nach 4“); die Trainerin bzw. der Trainer gibt den Aufschlag erst frei, wenn alle korrekt stehen. Aufschlag von unten erlaubt. Die Animation zeigt den Wechsel des aufschlagenden Teams B nach dem eigenen Aufschlag.",
+          "progression": "Kein Check mehr; Rotation mit der Zuspielerin auf Position 4 in der Annahme (langer Weg) wird zuerst gespielt (Variante mittel).",
+          "regression": "Wechsel erst nach dem ersten Ballwechsel im Mini-Satz; Trainer zeigt die Laufwege mit Hütchen.",
+          "constraints": [
+            "Mini-Satz bis 3 je Rotation",
+            "Ansage der Wechsel vor dem Aufschlag",
+            "Aufschlag von unten erlaubt"
+          ],
+          "coachingPoints": [
+            "Sag vor dem Aufschlag laut, wohin du wechselst.",
+            "Lauf erst los, wenn der Ball beim Aufschlag getroffen ist.",
+            "Zuspielerin vorn am Netz entlang, Außen hinten herum."
+          ],
+          "animation": {
+            "view": "full",
+            "actors": [
+              {
+                "id": "AZ",
+                "team": "A",
+                "g": "m",
+                "pos": [
+                  0,
+                  1.5
+                ],
+                "label": "Z"
+              },
+              {
+                "id": "AH",
+                "team": "A",
+                "g": "f",
+                "pos": [
+                  -3.0,
+                  1.5
+                ],
+                "label": "H"
+              },
+              {
+                "id": "A2",
+                "team": "A",
+                "g": "f",
+                "pos": [
+                  3.0,
+                  1.5
+                ],
+                "label": "D"
+              },
+              {
+                "id": "A5",
+                "team": "A",
+                "g": "m",
+                "pos": [
+                  -3.0,
+                  6.5
+                ]
+              },
+              {
+                "id": "A6",
+                "team": "A",
+                "g": "f",
+                "pos": [
+                  0,
+                  7.0
+                ]
+              },
+              {
+                "id": "A1",
+                "team": "A",
+                "g": "m",
+                "pos": [
+                  3.0,
+                  6.5
+                ]
+              },
+              {
+                "id": "BZ",
+                "team": "B",
+                "g": "f",
+                "pos": [
+                  3.0,
+                  -1.5
+                ],
+                "label": "Z"
+              },
+              {
+                "id": "BM",
+                "team": "B",
+                "g": "m",
+                "pos": [
+                  0,
+                  -1.5
+                ],
+                "label": "M"
+              },
+              {
+                "id": "BH",
+                "team": "B",
+                "g": "m",
+                "pos": [
+                  -3.0,
+                  -1.5
+                ],
+                "label": "H"
+              },
+              {
+                "id": "B1",
+                "team": "B",
+                "g": "f",
+                "pos": [
+                  -3.0,
+                  -9.8
+                ],
+                "label": "S"
+              },
+              {
+                "id": "B6",
+                "team": "B",
+                "g": "f",
+                "pos": [
+                  0,
+                  -7.0
+                ]
+              },
+              {
+                "id": "B5",
+                "team": "B",
+                "g": "m",
+                "pos": [
+                  3.0,
+                  -7.0
+                ]
+              }
+            ],
+            "moves": [
+              {
+                "a": "BZ",
+                "t": 1.1,
+                "to": [
+                  -1.5,
+                  -0.8
+                ],
+                "style": "run"
+              },
+              {
+                "a": "BH",
+                "t": 1.1,
+                "to": [
+                  3.5,
+                  -3.0
+                ],
+                "style": "run"
+              },
+              {
+                "a": "B1",
+                "t": 1.4,
+                "to": [
+                  -3.0,
+                  -6.5
+                ],
+                "style": "run"
+              },
+              {
+                "a": "AZ",
+                "t": 1.1,
+                "to": [
+                  1.5,
+                  0.8
+                ],
+                "style": "run"
+              },
+              {
+                "a": "A6",
+                "t": 1.3,
+                "to": [
+                  0.5,
+                  6.6
+                ],
+                "style": "shuffle"
+              },
+              {
+                "a": "AH",
+                "t": 1.6,
+                "to": [
+                  -4.0,
+                  3.5
+                ],
+                "style": "jog"
+              },
+              {
+                "a": "AH",
+                "t": 4.7,
+                "to": [
+                  -3.3,
+                  0.9
+                ],
+                "style": "approach",
+                "d": 0.8
+              },
+              {
+                "a": "BZ",
+                "t": 4.3,
+                "to": [
+                  -3.0,
+                  -0.5
+                ],
+                "style": "shuffle"
+              },
+              {
+                "a": "B5",
+                "t": 5.0,
+                "to": [
+                  2.6,
+                  -6.0
+                ],
+                "style": "shuffle"
+              },
+              {
+                "a": "BZ",
+                "t": 6.0,
+                "to": [
+                  -1.5,
+                  -0.8
+                ],
+                "style": "jog"
+              },
+              {
+                "a": "BH",
+                "t": 7.4,
+                "to": [
+                  4.0,
+                  -3.5
+                ],
+                "style": "jog"
+              },
+              {
+                "a": "BH",
+                "t": 8.3,
+                "to": [
+                  3.3,
+                  -0.9
+                ],
+                "style": "approach",
+                "d": 0.8
+              },
+              {
+                "a": "A2",
+                "t": 7.8,
+                "to": [
+                  3.0,
+                  0.5
+                ],
+                "style": "shuffle"
+              },
+              {
+                "a": "A5",
+                "t": 8.6,
+                "to": [
+                  -2.8,
+                  5.6
+                ],
+                "style": "shuffle"
+              },
+              {
+                "a": "AH",
+                "t": 6.2,
+                "to": [
+                  -3.6,
+                  3.0
+                ],
+                "style": "back"
+              },
+              {
+                "a": "AH",
+                "t": 11.9,
+                "to": [
+                  -3.3,
+                  0.9
+                ],
+                "style": "approach",
+                "d": 0.8
+              }
+            ],
+            "touches": [
+              {
+                "t": 1.0,
+                "a": "B1",
+                "act": "underserve"
+              },
+              {
+                "t": 2.7,
+                "a": "A6",
+                "act": "pass"
+              },
+              {
+                "t": 4.2,
+                "a": "AZ",
+                "act": "set"
+              },
+              {
+                "t": 5.6,
+                "a": "AH",
+                "act": "attack"
+              },
+              {
+                "t": 6.25,
+                "a": "B5",
+                "act": "dig"
+              },
+              {
+                "t": 7.75,
+                "a": "BZ",
+                "act": "set"
+              },
+              {
+                "t": 9.2,
+                "a": "BH",
+                "act": "attack"
+              },
+              {
+                "t": 9.85,
+                "a": "A5",
+                "act": "dig"
+              },
+              {
+                "t": 11.35,
+                "a": "AZ",
+                "act": "set"
+              },
+              {
+                "t": 12.75,
+                "a": "AH",
+                "act": "attack",
+                "to": [
+                  1.0,
+                  -5.0
+                ]
+              }
+            ],
+            "poses": [
+              {
+                "t": 5.35,
+                "a": "BZ",
+                "pose": "jump",
+                "d": 0.6
+              },
+              {
+                "t": 8.95,
+                "a": "A2",
+                "pose": "jump",
+                "d": 0.6
+              },
+              {
+                "t": 0.1,
+                "a": "BZ",
+                "pose": "point",
+                "d": 0.8
+              }
+            ],
+            "cues": [
+              {
+                "t": 0.1,
+                "d": 1.0,
+                "cp": 0,
+                "a": "BZ"
+              },
+              {
+                "t": 1.1,
+                "d": 1.2,
+                "cp": 1,
+                "a": "BZ"
+              },
+              {
+                "t": 1.5,
+                "d": 1.4,
+                "cp": 2,
+                "a": "BH"
+              }
+            ],
+            "marks": [
+              {
+                "t": 1.2,
+                "label": "B wechselt: Z nach 2, H nach 4"
+              },
+              {
+                "t": 13.3,
+                "label": "Punkt A – Mini-Satz 1:0"
+              }
+            ]
+          }
+        },
+        {
+          "level": "mittel",
+          "name": "Zuspielerin aus Position 4, Rückpass auf 2",
+          "description": "6:6 mit Mini-Sätzen bis 3, Aufschlag von oben oder unten. Begonnen wird mit der Rotation, in der die Zuspielerin in der Annahme auf Position 4 steht: Sie wartet nah am Netz und läuft mit dem gegnerischen Aufschlag zur Zuspielposition. Die Mitte greift über die Mitte an, die Person auf Position 2 per Rückpass.",
+          "progression": "Rotations- und Positionsfehler zählen doppelt; beide Teams müssen nach eigenem Aufschlag auf Spezialpositionen wechseln (Variante schwer).",
+          "regression": "Zuspielerin darf in dieser Rotation schon vor dem Aufschlag weiter rechts stehen (Überlappung zur Mitte beachten).",
+          "constraints": [
+            "Mini-Satz bis 3",
+            "Start in der Rotation „Zuspiel auf 4“",
+            "Angriff über Mitte und Rückpass"
+          ],
+          "coachingPoints": [
+            "Zuspielerin: Start mit dem Aufschlagkontakt, am Netz entlang bis zwischen 2 und 3.",
+            "Annahme etwas höher spielen, wenn die Zuspielerin einen langen Weg hat.",
+            "Position 2: Mach dich für den Rückpass bereit – Anlauf erst, wenn der Ball die Zuspielerin verlässt."
+          ],
+          "animation": {
+            "view": "full",
+            "actors": [
+              {
+                "id": "AZ",
+                "team": "A",
+                "g": "f",
+                "pos": [
+                  -2.4,
+                  0.8
+                ],
+                "label": "Z"
+              },
+              {
+                "id": "AM",
+                "team": "A",
+                "g": "m",
+                "pos": [
+                  0.4,
+                  1.8
+                ],
+                "label": "M"
+              },
+              {
+                "id": "A2",
+                "team": "A",
+                "g": "f",
+                "pos": [
+                  3.0,
+                  2.6
+                ],
+                "label": "H"
+              },
+              {
+                "id": "A5",
+                "team": "A",
+                "g": "m",
+                "pos": [
+                  -3.0,
+                  6.0
+                ]
+              },
+              {
+                "id": "A6",
+                "team": "A",
+                "g": "f",
+                "pos": [
+                  0,
+                  6.8
+                ]
+              },
+              {
+                "id": "A1",
+                "team": "A",
+                "g": "m",
+                "pos": [
+                  3.0,
+                  6.0
+                ]
+              },
+              {
+                "id": "BZ",
+                "team": "B",
+                "g": "f",
+                "pos": [
+                  -3.0,
+                  -1.5
+                ],
+                "label": "Z"
+              },
+              {
+                "id": "BM",
+                "team": "B",
+                "g": "m",
+                "pos": [
+                  0,
+                  -1.5
+                ],
+                "label": "M"
+              },
+              {
+                "id": "BH",
+                "team": "B",
+                "g": "m",
+                "pos": [
+                  3.0,
+                  -1.5
+                ],
+                "label": "H"
+              },
+              {
+                "id": "B1",
+                "team": "B",
+                "g": "f",
+                "pos": [
+                  -3.0,
+                  -9.8
+                ],
+                "label": "S"
+              },
+              {
+                "id": "B6",
+                "team": "B",
+                "g": "f",
+                "pos": [
+                  0,
+                  -7.0
+                ]
+              },
+              {
+                "id": "B5",
+                "team": "B",
+                "g": "m",
+                "pos": [
+                  3.0,
+                  -7.0
+                ]
+              }
+            ],
+            "moves": [
+              {
+                "a": "AZ",
+                "t": 1.05,
+                "to": [
+                  1.5,
+                  0.8
+                ],
+                "style": "run"
+              },
+              {
+                "a": "AM",
+                "t": 1.4,
+                "to": [
+                  0.4,
+                  3.0
+                ],
+                "style": "jog"
+              },
+              {
+                "a": "A1",
+                "t": 1.2,
+                "to": [
+                  2.6,
+                  6.2
+                ],
+                "style": "shuffle"
+              },
+              {
+                "a": "B1",
+                "t": 1.4,
+                "to": [
+                  -3.0,
+                  -6.5
+                ],
+                "style": "run"
+              },
+              {
+                "a": "BZ",
+                "t": 1.1,
+                "to": [
+                  -1.5,
+                  -0.8
+                ],
+                "style": "jog"
+              },
+              {
+                "a": "AM",
+                "t": 4.35,
+                "to": [
+                  0.3,
+                  0.9
+                ],
+                "style": "approach",
+                "d": 0.75
+              },
+              {
+                "a": "BM",
+                "t": 4.2,
+                "to": [
+                  0.2,
+                  -0.5
+                ],
+                "style": "shuffle"
+              },
+              {
+                "a": "B6",
+                "t": 4.4,
+                "to": [
+                  0.4,
+                  -6.2
+                ],
+                "style": "shuffle"
+              },
+              {
+                "a": "BH",
+                "t": 5.8,
+                "to": [
+                  4.0,
+                  -3.5
+                ],
+                "style": "jog"
+              },
+              {
+                "a": "BH",
+                "t": 7.9,
+                "to": [
+                  3.3,
+                  -0.9
+                ],
+                "style": "approach",
+                "d": 0.8
+              },
+              {
+                "a": "A2",
+                "t": 7.6,
+                "to": [
+                  3.0,
+                  0.5
+                ],
+                "style": "shuffle"
+              },
+              {
+                "a": "AM",
+                "t": 7.4,
+                "to": [
+                  2.2,
+                  0.5
+                ],
+                "style": "crossover"
+              },
+              {
+                "a": "A5",
+                "t": 8.4,
+                "to": [
+                  -2.8,
+                  5.8
+                ],
+                "style": "shuffle"
+              },
+              {
+                "a": "A2",
+                "t": 9.2,
+                "to": [
+                  4.0,
+                  3.2
+                ],
+                "style": "back"
+              },
+              {
+                "a": "A2",
+                "t": 11.4,
+                "to": [
+                  3.3,
+                  0.9
+                ],
+                "style": "approach",
+                "d": 0.8
+              }
+            ],
+            "touches": [
+              {
+                "t": 1.0,
+                "a": "B1",
+                "act": "serve"
+              },
+              {
+                "t": 2.5,
+                "a": "A1",
+                "act": "pass"
+              },
+              {
+                "t": 4.0,
+                "a": "AZ",
+                "act": "set"
+              },
+              {
+                "t": 5.2,
+                "a": "AM",
+                "act": "attack"
+              },
+              {
+                "t": 5.85,
+                "a": "B6",
+                "act": "dig"
+              },
+              {
+                "t": 7.35,
+                "a": "BZ",
+                "act": "set"
+              },
+              {
+                "t": 8.8,
+                "a": "BH",
+                "act": "attack"
+              },
+              {
+                "t": 9.45,
+                "a": "A5",
+                "act": "dig"
+              },
+              {
+                "t": 10.95,
+                "a": "AZ",
+                "act": "set"
+              },
+              {
+                "t": 12.3,
+                "a": "A2",
+                "act": "attack",
+                "to": [
+                  -2.5,
+                  -6.0
+                ]
+              }
+            ],
+            "poses": [
+              {
+                "t": 4.95,
+                "a": "BM",
+                "pose": "jump",
+                "d": 0.6
+              },
+              {
+                "t": 8.55,
+                "a": "A2",
+                "pose": "jump",
+                "d": 0.6
+              },
+              {
+                "t": 8.55,
+                "a": "AM",
+                "pose": "jump",
+                "d": 0.6
+              }
+            ],
+            "cues": [
+              {
+                "t": 1.0,
+                "d": 1.4,
+                "cp": 0,
+                "a": "AZ"
+              },
+              {
+                "t": 2.6,
+                "d": 1.2,
+                "cp": 1,
+                "a": "A1"
+              },
+              {
+                "t": 10.4,
+                "d": 1.4,
+                "cp": 2,
+                "a": "A2"
+              }
+            ],
+            "marks": [
+              {
+                "t": 1.1,
+                "label": "Z läuft von 4 zur Zuspielposition"
+              },
+              {
+                "t": 12.9,
+                "label": "Rückpass auf 2: Punkt"
+              }
+            ]
+          }
+        },
+        {
+          "level": "schwer",
+          "name": "Wechsel nach eigenem Aufschlag, Fehler zählen doppelt",
+          "description": "6:6 mit Mini-Sätzen bis 3 und freiem Aufschlag. Beide Teams wechseln nach dem eigenen Aufschlag sofort auf ihre Spezialpositionen (Zuspiel auf 2, Mitte auf 3, Außen auf 4). Positions- und Rotationsfehler sowie Zusammenstöße beim Wechsel zählen 2 Punkte für den Gegner. Die Animation zeigt Team A, das nach dem Aufschlag Zuspielerin (von 4 nach 2) und Außen (von 2 nach 4) tauscht und danach verteidigt.",
+          "progression": "Mini-Sätze nur bis 2; jede Rotation beginnt mit dem Aufschlag des Teams, das die vorige Rotation verloren hat.",
+          "regression": "Wechsel erst, wenn der Ball über das Netz ist; Fehler zählen einfach.",
+          "constraints": [
+            "Mini-Satz bis 3",
+            "Wechsel nach eigenem Aufschlag Pflicht",
+            "Positions-/Rotationsfehler = 2 Punkte Gegner"
+          ],
+          "coachingPoints": [
+            "Wechsel mit dem eigenen Aufschlagkontakt starten – nicht erst, wenn der Gegner annimmt.",
+            "Zuspielerin vorn am Netz, Außen hinten herum: So kreuzt ihr euch ohne Zusammenstoß.",
+            "Steh nach dem Wechsel blockbereit, bevor der Gegner zuspielt."
+          ],
+          "animation": {
+            "view": "full",
+            "actors": [
+              {
+                "id": "AZ",
+                "team": "A",
+                "g": "f",
+                "pos": [
+                  -3.0,
+                  1.5
+                ],
+                "label": "Z"
+              },
+              {
+                "id": "AM",
+                "team": "A",
+                "g": "m",
+                "pos": [
+                  0,
+                  1.5
+                ],
+                "label": "M"
+              },
+              {
+                "id": "AH",
+                "team": "A",
+                "g": "f",
+                "pos": [
+                  3.0,
+                  1.5
+                ],
+                "label": "H"
+              },
+              {
+                "id": "A1",
+                "team": "A",
+                "g": "m",
+                "pos": [
+                  3.0,
+                  9.8
+                ],
+                "label": "S"
+              },
+              {
+                "id": "A6",
+                "team": "A",
+                "g": "f",
+                "pos": [
+                  0,
+                  7.0
+                ]
+              },
+              {
+                "id": "A5",
+                "team": "A",
+                "g": "m",
+                "pos": [
+                  -3.0,
+                  6.5
+                ]
+              },
+              {
+                "id": "BZ",
+                "team": "B",
+                "g": "m",
+                "pos": [
+                  0,
+                  -1.5
+                ],
+                "label": "Z"
+              },
+              {
+                "id": "BH",
+                "team": "B",
+                "g": "f",
+                "pos": [
+                  3.0,
+                  -2.2
+                ],
+                "label": "H"
+              },
+              {
+                "id": "BD",
+                "team": "B",
+                "g": "m",
+                "pos": [
+                  -3.0,
+                  -1.5
+                ],
+                "label": "D"
+              },
+              {
+                "id": "B1",
+                "team": "B",
+                "g": "f",
+                "pos": [
+                  -3.0,
+                  -6.5
+                ]
+              },
+              {
+                "id": "B6",
+                "team": "B",
+                "g": "m",
+                "pos": [
+                  0,
+                  -7.0
+                ]
+              },
+              {
+                "id": "B5",
+                "team": "B",
+                "g": "f",
+                "pos": [
+                  3.0,
+                  -6.5
+                ]
+              }
+            ],
+            "moves": [
+              {
+                "a": "AZ",
+                "t": 1.1,
+                "to": [
+                  2.8,
+                  0.6
+                ],
+                "style": "run"
+              },
+              {
+                "a": "AH",
+                "t": 1.1,
+                "to": [
+                  -0.2,
+                  2.8
+                ],
+                "style": "run"
+              },
+              {
+                "a": "AH",
+                "t": 2.1,
+                "to": [
+                  -3.0,
+                  1.0
+                ],
+                "style": "run"
+              },
+              {
+                "a": "A1",
+                "t": 1.4,
+                "to": [
+                  3.0,
+                  6.5
+                ],
+                "style": "run"
+              },
+              {
+                "a": "BZ",
+                "t": 1.1,
+                "to": [
+                  -1.5,
+                  -0.8
+                ],
+                "style": "jog"
+              },
+              {
+                "a": "B6",
+                "t": 1.3,
+                "to": [
+                  0.4,
+                  -6.6
+                ],
+                "style": "shuffle"
+              },
+              {
+                "a": "BH",
+                "t": 1.6,
+                "to": [
+                  4.0,
+                  -3.5
+                ],
+                "style": "jog"
+              },
+              {
+                "a": "BH",
+                "t": 4.5,
+                "to": [
+                  3.3,
+                  -0.9
+                ],
+                "style": "approach",
+                "d": 0.8
+              },
+              {
+                "a": "A6",
+                "t": 4.6,
+                "to": [
+                  -0.6,
+                  6.4
+                ],
+                "style": "shuffle"
+              },
+              {
+                "a": "AZ",
+                "t": 6.0,
+                "to": [
+                  2.5,
+                  0.8
+                ],
+                "style": "walk"
+              },
+              {
+                "a": "AH",
+                "t": 6.2,
+                "to": [
+                  -4.0,
+                  3.5
+                ],
+                "style": "back"
+              },
+              {
+                "a": "AH",
+                "t": 8.05,
+                "to": [
+                  -3.3,
+                  0.9
+                ],
+                "style": "approach",
+                "d": 0.8
+              },
+              {
+                "a": "BD",
+                "t": 7.8,
+                "to": [
+                  -3.0,
+                  -0.5
+                ],
+                "style": "shuffle"
+              },
+              {
+                "a": "B5",
+                "t": 9.0,
+                "to": [
+                  2.0,
+                  -5.4
+                ],
+                "style": "sprint"
+              }
+            ],
+            "touches": [
+              {
+                "t": 1.0,
+                "a": "A1",
+                "act": "serve"
+              },
+              {
+                "t": 2.5,
+                "a": "B6",
+                "act": "pass"
+              },
+              {
+                "t": 4.0,
+                "a": "BZ",
+                "act": "set"
+              },
+              {
+                "t": 5.4,
+                "a": "BH",
+                "act": "attack"
+              },
+              {
+                "t": 6.05,
+                "a": "A6",
+                "act": "dig"
+              },
+              {
+                "t": 7.55,
+                "a": "AZ",
+                "act": "set"
+              },
+              {
+                "t": 8.95,
+                "a": "AH",
+                "act": "attack",
+                "to": [
+                  1.5,
+                  -5.0
+                ]
+              }
+            ],
+            "poses": [
+              {
+                "t": 5.15,
+                "a": "AZ",
+                "pose": "jump",
+                "d": 0.6
+              },
+              {
+                "t": 8.75,
+                "a": "BD",
+                "pose": "jump",
+                "d": 0.6
+              }
+            ],
+            "cues": [
+              {
+                "t": 1.0,
+                "d": 1.3,
+                "cp": 0,
+                "a": "AZ"
+              },
+              {
+                "t": 1.6,
+                "d": 1.5,
+                "cp": 1,
+                "a": "AH"
+              },
+              {
+                "t": 3.6,
+                "d": 1.4,
+                "cp": 2,
+                "a": "AZ"
+              }
+            ],
+            "marks": [
+              {
+                "t": 1.2,
+                "label": "A wechselt: Z vorn, H hinten herum"
+              },
+              {
+                "t": 9.6,
+                "label": "Rotation korrekt – Punkt A"
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "spf-ausgleichsspiel-6-6",
+      "title": "Ausgleichsspiel 6:6 – Handicaps und Zusatzaufgaben nach Profil",
+      "summary": "6:6 für heterogene Gruppen: Aufschlagdistanz, Angriffsziele und Bonuspunkte richten sich nach Leistungsprofilen (Leibchen), eine Aufholregel hält den Spielstand eng. Stärkere werden gefordert, Einsteigende bleiben im Spiel.",
+      "goal": "Alle Spielenden erleben ausgeglichene, lange Ballwechsel auf ihrem Niveau: Stärkere lösen Zusatzaufgaben (Zielzonen, eingeschränkte Angriffsmittel), Einsteigende bekommen erreichbare Bedingungen und werden für eigene Angriffe belohnt.",
+      "rationale": "In heterogenen Mixed-Gruppen entscheiden wenige Starke viele Ballwechsel, die übrigen Spielenden bekommen kaum Kontakte. Handicaps über Leistungsprofile (nicht über Geschlecht) verteilen die Aufgaben so, dass jede Person optimal gefordert ist (Differenzierung innerhalb der Spielform). Die Aufholregel verhindert einseitige Sätze und hält die Motivation hoch; Zusatzaufgaben für Starke schulen gleichzeitig Präzision und taktische Variabilität.",
+      "category": "spielform",
+      "focus": [
+        {
+          "focus": "spielverstaendnis",
+          "weight": 3
+        },
+        {
+          "focus": "angriff",
+          "weight": 2
+        },
+        {
+          "focus": "aufschlag",
+          "weight": 1
+        }
+      ],
+      "levels": [
+        "einsteiger",
+        "freizeit",
+        "mixedliga",
+        "ambitioniert"
+      ],
+      "durationMin": 20,
+      "players": {
+        "min": 12,
+        "max": 16
+      },
+      "courts": 1,
+      "material": [
+        "baelle",
+        "netz",
+        "leibchen",
+        "huetchen"
+      ],
+      "intensity": 6,
+      "character": "dynamisch",
+      "contactsPerMin": 2,
+      "waitPct": 30,
+      "errors": [
+        {
+          "error": "Die Leibchen werden nach Geschlecht verteilt.",
+          "correction": "Profile nach Spielstärke im jeweiligen Element vergeben (z. B. Angriffshärte, Aufschlagsicherheit) – das Leibchen gilt für eine Aufgabe, nicht für eine Person insgesamt."
+        },
+        {
+          "error": "Spielende mit Leibchen spielen die Zusatzaufgabe halbherzig und verlieren den Ehrgeiz.",
+          "correction": "Zusatzaufgaben so wählen, dass sie fordern, aber lösbar sind (z. B. Zielzone 3 × 3 m), und erfüllte Aufgaben sichtbar mitzählen."
+        },
+        {
+          "error": "Einsteigende bekommen kaum Bälle, weil Stärkere alles übernehmen.",
+          "correction": "Bonus für Angriffspunkte ohne Leibchen und klare Zuständigkeiten in Annahme und Abwehr; Stärkere stellen bewusst für die anderen zu."
+        }
+      ],
+      "questions": [
+        "Welche Zusatzaufgabe hat dich am meisten gefordert – und wie hast du sie gelöst?",
+        "Wer hat heute einen Punkt gemacht, der sonst selten angreift? Wie kam es dazu?",
+        "War der Satz durch die Aufholregel spannender – und war er noch fair?"
+      ],
+      "mixedHints": [
+        "Leistungsprofile über konkrete Merkmale vergeben: Sprungkraft, Schlaghärte, Aufschlagsicherheit, Erfahrung, Reichhöhe – und nach jedem Satz überprüfen.",
+        "Mind. 3 Frauen pro Team auf dem Feld; die Leibchen verteilen sich unabhängig davon auf beide Teams gleichmäßig."
+      ],
+      "safety": [
+        "Wer hart schlägt und ein Leibchen trägt, greift nicht auf Spielende in kurzer Distanz am Netz an (Zielzonen liegen im Hinterfeld).",
+        "Die 6-m-Aufschlaglinie mit Hütchen an den Seitenlinien markieren, nicht mit Klebeband im Laufweg."
+      ],
+      "tags": [
+        "Heterogene Gruppen",
+        "Ausgleichsregeln",
+        "Leistungsprofile",
+        "Zusatzaufgaben",
+        "Bonuspunkte",
+        "6:6",
+        "Mixed"
+      ],
+      "scoring": {
+        "mode": "bonus",
+        "target": 25,
+        "note": "Rallyzählung bis 25 mit Ausgleichsregeln je Variante: Aufschlag aus 6 m für das Profil „Einstieg“ (leicht); Angriffspunkte von Spielenden ohne Leibchen +1, Leibchen-Angriffe zählen nur in der Zielzone (mittel); liegt ein Team 4 Punkte zurück, zählen seine Punkte doppelt, und das führende Team stellt nur auf Position 4 (schwer)."
+      },
+      "variants": [
+        {
+          "level": "leicht",
+          "name": "Aufschlag-Handicap nach Profil",
+          "description": "6:6. Vor dem Satz bekommen Spielende ein Aufschlagprofil: „Einstieg“ schlägt von unten von der 6-m-Linie (Hütchen) auf, „sicher“ von der Grundlinie wahlweise von unten oder oben, Leibchen („stark“) nur Flatteraufschlag von oben ohne Sprungaufschlag. Sonst normales Spiel mit Rallyzählung. Wartende kommen über die Aufschlagposition ins Spiel.",
+          "progression": "Zusätzlich Angriffs-Handicap: Leibchen-Angriffe zählen nur in der Zielzone, Angriffspunkte ohne Leibchen +1 (Variante mittel).",
+          "regression": "„Einstieg“ darf den Ball über das Netz werfen, wenn der Aufschlag zweimal nacheinander nicht ankommt.",
+          "constraints": [
+            "Aufschlagdistanz nach Profil",
+            "Leibchen: kein Sprungaufschlag",
+            "Rallyzählung"
+          ],
+          "coachingPoints": [
+            "Aus 6 m: Ball ruhig in die Mitte des gegnerischen Feldes – Hauptsache, er kommt an.",
+            "Leibchen: Ziel statt Härte – such die Lücke zwischen zwei Annehmenden.",
+            "Nach dem Aufschlag sofort auf die Abwehrposition im Feld."
+          ],
+          "animation": {
+            "view": "full",
+            "actors": [
+              {
+                "id": "AZ",
+                "team": "A",
+                "g": "f",
+                "pos": [
+                  3.0,
+                  1.5
+                ],
+                "label": "Z"
+              },
+              {
+                "id": "AM",
+                "team": "A",
+                "g": "m",
+                "pos": [
+                  0,
+                  1.5
+                ],
+                "label": "M"
+              },
+              {
+                "id": "AL",
+                "team": "A",
+                "g": "m",
+                "pos": [
+                  -3.0,
+                  1.5
+                ],
+                "label": "L"
+              },
+              {
+                "id": "A5",
+                "team": "A",
+                "g": "f",
+                "pos": [
+                  -3.0,
+                  6.5
+                ]
+              },
+              {
+                "id": "A6",
+                "team": "A",
+                "g": "f",
+                "pos": [
+                  0,
+                  7.0
+                ]
+              },
+              {
+                "id": "A1",
+                "team": "A",
+                "g": "m",
+                "pos": [
+                  3.0,
+                  6.5
+                ]
+              },
+              {
+                "id": "BZ",
+                "team": "B",
+                "g": "f",
+                "pos": [
+                  -3.0,
+                  -1.5
+                ],
+                "label": "Z"
+              },
+              {
+                "id": "BM",
+                "team": "B",
+                "g": "m",
+                "pos": [
+                  0,
+                  -1.5
+                ],
+                "label": "M"
+              },
+              {
+                "id": "BH",
+                "team": "B",
+                "g": "f",
+                "pos": [
+                  3.0,
+                  -1.5
+                ],
+                "label": "H"
+              },
+              {
+                "id": "B1",
+                "team": "B",
+                "g": "f",
+                "pos": [
+                  -2.0,
+                  -6.4
+                ],
+                "label": "E"
+              },
+              {
+                "id": "B6",
+                "team": "B",
+                "g": "m",
+                "pos": [
+                  0,
+                  -7.0
+                ]
+              },
+              {
+                "id": "B5",
+                "team": "B",
+                "g": "m",
+                "pos": [
+                  3.0,
+                  -7.0
+                ],
+                "label": "L"
+              }
+            ],
+            "objects": [
+              {
+                "kind": "line",
+                "from": [
+                  -4.5,
+                  -6
+                ],
+                "to": [
+                  4.5,
+                  -6
+                ],
+                "label": "Aufschlag „Einstieg“ 6 m"
+              },
+              {
+                "kind": "cone",
+                "pos": [
+                  -4.5,
+                  -6
+                ]
+              },
+              {
+                "kind": "cone",
+                "pos": [
+                  4.5,
+                  -6
+                ]
+              }
+            ],
+            "moves": [
+              {
+                "a": "AZ",
+                "t": 1.0,
+                "to": [
+                  2.5,
+                  0.8
+                ],
+                "style": "jog"
+              },
+              {
+                "a": "A6",
+                "t": 1.2,
+                "to": [
+                  -0.4,
+                  6.4
+                ],
+                "style": "shuffle"
+              },
+              {
+                "a": "B1",
+                "t": 1.3,
+                "to": [
+                  -3.0,
+                  -6.6
+                ],
+                "style": "walk"
+              },
+              {
+                "a": "AL",
+                "t": 1.6,
+                "to": [
+                  -4.0,
+                  3.5
+                ],
+                "style": "jog"
+              },
+              {
+                "a": "AL",
+                "t": 4.6,
+                "to": [
+                  -3.3,
+                  0.9
+                ],
+                "style": "approach",
+                "d": 0.8
+              },
+              {
+                "a": "BZ",
+                "t": 4.4,
+                "to": [
+                  -3.0,
+                  -0.5
+                ],
+                "style": "shuffle"
+              },
+              {
+                "a": "B5",
+                "t": 5.0,
+                "to": [
+                  2.4,
+                  -6.0
+                ],
+                "style": "shuffle"
+              },
+              {
+                "a": "BZ",
+                "t": 6.0,
+                "to": [
+                  -1.5,
+                  -0.8
+                ],
+                "style": "jog"
+              },
+              {
+                "a": "BH",
+                "t": 6.0,
+                "to": [
+                  4.0,
+                  -3.5
+                ],
+                "style": "jog"
+              },
+              {
+                "a": "BH",
+                "t": 8.2,
+                "to": [
+                  3.3,
+                  -0.9
+                ],
+                "style": "approach",
+                "d": 0.8
+              },
+              {
+                "a": "AZ",
+                "t": 7.6,
+                "to": [
+                  3.0,
+                  0.5
+                ],
+                "style": "shuffle"
+              },
+              {
+                "a": "A1",
+                "t": 8.6,
+                "to": [
+                  2.0,
+                  5.6
+                ],
+                "style": "shuffle"
+              },
+              {
+                "a": "AZ",
+                "t": 9.4,
+                "to": [
+                  2.5,
+                  0.8
+                ],
+                "style": "walk"
+              },
+              {
+                "a": "AL",
+                "t": 6.2,
+                "to": [
+                  -3.6,
+                  3.2
+                ],
+                "style": "back"
+              },
+              {
+                "a": "AL",
+                "t": 11.75,
+                "to": [
+                  -3.3,
+                  0.9
+                ],
+                "style": "approach",
+                "d": 0.8
+              }
+            ],
+            "touches": [
+              {
+                "t": 1.0,
+                "a": "B1",
+                "act": "underserve"
+              },
+              {
+                "t": 2.6,
+                "a": "A6",
+                "act": "pass"
+              },
+              {
+                "t": 4.1,
+                "a": "AZ",
+                "act": "set"
+              },
+              {
+                "t": 5.5,
+                "a": "AL",
+                "act": "attack"
+              },
+              {
+                "t": 6.15,
+                "a": "B5",
+                "act": "dig"
+              },
+              {
+                "t": 7.65,
+                "a": "BZ",
+                "act": "set"
+              },
+              {
+                "t": 9.1,
+                "a": "BH",
+                "act": "attack"
+              },
+              {
+                "t": 9.75,
+                "a": "A1",
+                "act": "dig"
+              },
+              {
+                "t": 11.25,
+                "a": "AZ",
+                "act": "set"
+              },
+              {
+                "t": 12.65,
+                "a": "AL",
+                "act": "attack",
+                "to": [
+                  -2.6,
+                  -5.8
+                ]
+              }
+            ],
+            "poses": [
+              {
+                "t": 5.3,
+                "a": "BZ",
+                "pose": "jump",
+                "d": 0.6
+              },
+              {
+                "t": 8.85,
+                "a": "AZ",
+                "pose": "jump",
+                "d": 0.6
+              }
+            ],
+            "cues": [
+              {
+                "t": 0.1,
+                "d": 1.2,
+                "cp": 0,
+                "a": "B1"
+              },
+              {
+                "t": 1.4,
+                "d": 1.3,
+                "cp": 2,
+                "a": "B1"
+              },
+              {
+                "t": 4.6,
+                "d": 1.3,
+                "cp": 1,
+                "a": "AL"
+              }
+            ],
+            "marks": [
+              {
+                "t": 1.0,
+                "label": "Aufschlag aus 6 m – Ball im Spiel"
+              },
+              {
+                "t": 13.2,
+                "label": "Langer Ballwechsel, Punkt A"
+              }
+            ]
+          }
+        },
+        {
+          "level": "mittel",
+          "name": "Angriffs-Handicap: Zielzone für Leibchen",
+          "description": "6:6 mit Aufschlag. Spielende mit Leibchen (Profil „starker Angriff“) punkten mit einem Angriffsschlag nur, wenn der Ball in der diagonalen Zielzone (ca. 3 × 3 m im Hinterfeld) landet oder als Lob gespielt wird; harte Schläge außerhalb der Zone gehen an den Gegner. Angriffspunkte von Spielenden ohne Leibchen bringen +1.",
+          "progression": "Aufholregel: Wer 4 Punkte zurückliegt, punktet doppelt, das führende Team stellt nur auf Position 4 (Variante schwer).",
+          "regression": "Zielzone vergrößern (halbes Hinterfeld); Leibchen-Angriffe außerhalb der Zone zählen als Wiederholung statt als Gegenpunkt.",
+          "constraints": [
+            "Leibchen: Punkt nur in Zielzone oder per Lob",
+            "Angriffspunkt ohne Leibchen +1",
+            "Aufschlag beliebig"
+          ],
+          "coachingPoints": [
+            "Leibchen: Schau vor dem Absprung zur Zielzone und triff sie über den Block hinweg.",
+            "Zuspiel: Bring auch die Angreifenden ohne Leibchen ins Spiel – ihr Punkt zählt doppelt.",
+            "Abwehr: Die Zielzone ist bekannt – stell dort jemanden hin, ohne den Rest zu öffnen."
+          ],
+          "animation": {
+            "view": "full",
+            "actors": [
+              {
+                "id": "AZ",
+                "team": "A",
+                "g": "f",
+                "pos": [
+                  3.0,
+                  1.5
+                ],
+                "label": "Z"
+              },
+              {
+                "id": "AM",
+                "team": "A",
+                "g": "m",
+                "pos": [
+                  0,
+                  1.5
+                ],
+                "label": "M"
+              },
+              {
+                "id": "AL",
+                "team": "A",
+                "g": "m",
+                "pos": [
+                  -3.0,
+                  1.5
+                ],
+                "label": "L"
+              },
+              {
+                "id": "A5",
+                "team": "A",
+                "g": "f",
+                "pos": [
+                  -3.0,
+                  6.5
+                ]
+              },
+              {
+                "id": "A6",
+                "team": "A",
+                "g": "f",
+                "pos": [
+                  0,
+                  7.0
+                ]
+              },
+              {
+                "id": "A1",
+                "team": "A",
+                "g": "m",
+                "pos": [
+                  3.0,
+                  6.5
+                ]
+              },
+              {
+                "id": "BZ",
+                "team": "B",
+                "g": "m",
+                "pos": [
+                  -3.0,
+                  -1.5
+                ],
+                "label": "Z"
+              },
+              {
+                "id": "BM",
+                "team": "B",
+                "g": "m",
+                "pos": [
+                  0,
+                  -1.5
+                ],
+                "label": "L"
+              },
+              {
+                "id": "BH",
+                "team": "B",
+                "g": "f",
+                "pos": [
+                  3.0,
+                  -1.5
+                ],
+                "label": "H"
+              },
+              {
+                "id": "B1",
+                "team": "B",
+                "g": "f",
+                "pos": [
+                  -3.0,
+                  -9.8
+                ],
+                "label": "S"
+              },
+              {
+                "id": "B6",
+                "team": "B",
+                "g": "f",
+                "pos": [
+                  0,
+                  -7.0
+                ]
+              },
+              {
+                "id": "B5",
+                "team": "B",
+                "g": "m",
+                "pos": [
+                  3.0,
+                  -7.0
+                ]
+              }
+            ],
+            "objects": [
+              {
+                "kind": "zone",
+                "rect": [
+                  1.5,
+                  -9,
+                  4.5,
+                  -6
+                ],
+                "label": "Zielzone Leibchen",
+                "color": "red"
+              }
+            ],
+            "moves": [
+              {
+                "a": "AZ",
+                "t": 1.0,
+                "to": [
+                  2.5,
+                  0.8
+                ],
+                "style": "jog"
+              },
+              {
+                "a": "A5",
+                "t": 1.2,
+                "to": [
+                  -2.6,
+                  6.2
+                ],
+                "style": "shuffle"
+              },
+              {
+                "a": "B1",
+                "t": 1.4,
+                "to": [
+                  -3.0,
+                  -6.5
+                ],
+                "style": "run"
+              },
+              {
+                "a": "AL",
+                "t": 1.6,
+                "to": [
+                  -4.0,
+                  3.5
+                ],
+                "style": "jog"
+              },
+              {
+                "a": "AL",
+                "t": 4.5,
+                "to": [
+                  -3.3,
+                  0.9
+                ],
+                "style": "approach",
+                "d": 0.8
+              },
+              {
+                "a": "BZ",
+                "t": 4.4,
+                "to": [
+                  -3.0,
+                  -0.5
+                ],
+                "style": "shuffle"
+              },
+              {
+                "a": "B5",
+                "t": 4.9,
+                "to": [
+                  2.6,
+                  -6.0
+                ],
+                "style": "shuffle"
+              },
+              {
+                "a": "BZ",
+                "t": 6.0,
+                "to": [
+                  -1.5,
+                  -0.8
+                ],
+                "style": "jog"
+              },
+              {
+                "a": "BH",
+                "t": 5.8,
+                "to": [
+                  4.0,
+                  -3.5
+                ],
+                "style": "jog"
+              },
+              {
+                "a": "BH",
+                "t": 8.1,
+                "to": [
+                  3.3,
+                  -0.9
+                ],
+                "style": "approach",
+                "d": 0.8
+              },
+              {
+                "a": "AZ",
+                "t": 7.6,
+                "to": [
+                  3.0,
+                  0.5
+                ],
+                "style": "shuffle"
+              },
+              {
+                "a": "A6",
+                "t": 9.1,
+                "to": [
+                  -0.8,
+                  5.4
+                ],
+                "style": "sprint"
+              }
+            ],
+            "touches": [
+              {
+                "t": 1.0,
+                "a": "B1",
+                "act": "serve"
+              },
+              {
+                "t": 2.5,
+                "a": "A5",
+                "act": "pass"
+              },
+              {
+                "t": 4.0,
+                "a": "AZ",
+                "act": "set"
+              },
+              {
+                "t": 5.4,
+                "a": "AL",
+                "act": "attack"
+              },
+              {
+                "t": 6.05,
+                "a": "B5",
+                "act": "dig"
+              },
+              {
+                "t": 7.55,
+                "a": "BZ",
+                "act": "set"
+              },
+              {
+                "t": 9.0,
+                "a": "BH",
+                "act": "attack",
+                "to": [
+                  -1.5,
+                  4.2
+                ]
+              }
+            ],
+            "poses": [
+              {
+                "t": 5.15,
+                "a": "BZ",
+                "pose": "jump",
+                "d": 0.6
+              },
+              {
+                "t": 8.75,
+                "a": "AZ",
+                "pose": "jump",
+                "d": 0.6
+              }
+            ],
+            "cues": [
+              {
+                "t": 4.6,
+                "d": 1.3,
+                "cp": 0,
+                "a": "AL"
+              },
+              {
+                "t": 7.0,
+                "d": 1.3,
+                "cp": 1,
+                "a": "BZ"
+              },
+              {
+                "t": 5.3,
+                "d": 1.3,
+                "cp": 2,
+                "a": "B5"
+              }
+            ],
+            "marks": [
+              {
+                "t": 6.05,
+                "label": "Zielzone getroffen – B wehrt ab"
+              },
+              {
+                "t": 9.6,
+                "label": "Angriffspunkt ohne Leibchen: +1"
+              }
+            ]
+          }
+        },
+        {
+          "level": "schwer",
+          "name": "Aufholregel und Zuspiel-Handicap für Führende",
+          "description": "6:6 mit freiem Aufschlag. Liegt ein Team 4 oder mehr Punkte zurück, zählen seine Punkte doppelt, und das führende Team darf nur noch auf Position 4 zuspielen (kein Mittel- oder Rückpassangriff), bis der Abstand unter 4 Punkte fällt. Zusätzlich gelten die Leibchen-Zielzonen aus „mittel“.",
+          "progression": "Führendes Team zusätzlich ohne Sprungaufschlag; Bonus nur für Blockpunkte des aufholenden Teams.",
+          "regression": "Nur die Aufholregel ohne Zuspiel-Handicap.",
+          "constraints": [
+            "Rückstand ≥ 4: Punkte doppelt",
+            "Führende: Zuspiel nur auf Position 4",
+            "Leibchen-Zielzonen"
+          ],
+          "coachingPoints": [
+            "Führend: Der Ball geht nur nach außen – Angreiferin auf 4, such den Weg am Doppelblock vorbei.",
+            "Aufholend: Ihr wisst, wohin der Ball geht – schließt den Doppelblock auf Position 4.",
+            "Abwehr hinter dem Block: Steh dort, wo der Block nicht hinkommt."
+          ],
+          "animation": {
+            "view": "full",
+            "actors": [
+              {
+                "id": "AZ",
+                "team": "A",
+                "g": "f",
+                "pos": [
+                  2.5,
+                  0.8
+                ],
+                "label": "Z"
+              },
+              {
+                "id": "AM",
+                "team": "A",
+                "g": "m",
+                "pos": [
+                  0,
+                  1.5
+                ],
+                "label": "M"
+              },
+              {
+                "id": "AH",
+                "team": "A",
+                "g": "f",
+                "pos": [
+                  -3.0,
+                  1.5
+                ],
+                "label": "H"
+              },
+              {
+                "id": "A1",
+                "team": "A",
+                "g": "m",
+                "pos": [
+                  3.0,
+                  9.8
+                ],
+                "label": "S"
+              },
+              {
+                "id": "A6",
+                "team": "A",
+                "g": "f",
+                "pos": [
+                  0,
+                  7.0
+                ]
+              },
+              {
+                "id": "A5",
+                "team": "A",
+                "g": "m",
+                "pos": [
+                  -3.0,
+                  6.5
+                ]
+              },
+              {
+                "id": "BZ",
+                "team": "B",
+                "g": "f",
+                "pos": [
+                  -1.5,
+                  -0.8
+                ],
+                "label": "Z"
+              },
+              {
+                "id": "BM",
+                "team": "B",
+                "g": "m",
+                "pos": [
+                  0,
+                  -1.5
+                ],
+                "label": "M"
+              },
+              {
+                "id": "BD",
+                "team": "B",
+                "g": "m",
+                "pos": [
+                  -3.0,
+                  -1.5
+                ],
+                "label": "L"
+              },
+              {
+                "id": "B1",
+                "team": "B",
+                "g": "f",
+                "pos": [
+                  -3.0,
+                  -6.5
+                ]
+              },
+              {
+                "id": "B6",
+                "team": "B",
+                "g": "m",
+                "pos": [
+                  0,
+                  -7.0
+                ]
+              },
+              {
+                "id": "B5",
+                "team": "B",
+                "g": "f",
+                "pos": [
+                  3.0,
+                  -6.5
+                ]
+              }
+            ],
+            "moves": [
+              {
+                "a": "A1",
+                "t": 1.4,
+                "to": [
+                  3.0,
+                  6.5
+                ],
+                "style": "run"
+              },
+              {
+                "a": "B6",
+                "t": 1.2,
+                "to": [
+                  0.4,
+                  -6.6
+                ],
+                "style": "shuffle"
+              },
+              {
+                "a": "BM",
+                "t": 1.2,
+                "to": [
+                  -0.6,
+                  -3.0
+                ],
+                "style": "jog"
+              },
+              {
+                "a": "BM",
+                "t": 3.8,
+                "to": [
+                  -0.3,
+                  -0.8
+                ],
+                "style": "approach",
+                "d": 0.7
+              },
+              {
+                "a": "AM",
+                "t": 3.9,
+                "to": [
+                  -0.2,
+                  0.5
+                ],
+                "style": "shuffle"
+              },
+              {
+                "a": "A6",
+                "t": 4.4,
+                "to": [
+                  0.4,
+                  5.8
+                ],
+                "style": "shuffle"
+              },
+              {
+                "a": "AH",
+                "t": 4.6,
+                "to": [
+                  -4.0,
+                  3.5
+                ],
+                "style": "back"
+              },
+              {
+                "a": "AH",
+                "t": 7.25,
+                "to": [
+                  -3.3,
+                  0.9
+                ],
+                "style": "approach",
+                "d": 0.8
+              },
+              {
+                "a": "BD",
+                "t": 6.9,
+                "to": [
+                  -3.0,
+                  -0.5
+                ],
+                "style": "shuffle"
+              },
+              {
+                "a": "BZ",
+                "t": 6.9,
+                "to": [
+                  -2.3,
+                  -0.5
+                ],
+                "style": "shuffle"
+              }
+            ],
+            "touches": [
+              {
+                "t": 1.0,
+                "a": "A1",
+                "act": "serve"
+              },
+              {
+                "t": 2.5,
+                "a": "B6",
+                "act": "pass"
+              },
+              {
+                "t": 4.0,
+                "a": "BZ",
+                "act": "set"
+              },
+              {
+                "t": 4.6,
+                "a": "BM",
+                "act": "attack"
+              },
+              {
+                "t": 5.25,
+                "a": "A6",
+                "act": "dig"
+              },
+              {
+                "t": 6.75,
+                "a": "AZ",
+                "act": "set"
+              },
+              {
+                "t": 8.15,
+                "a": "AH",
+                "act": "attack"
+              },
+              {
+                "t": 8.45,
+                "a": "BD",
+                "act": "block",
+                "to": [
+                  -2.4,
+                  2.2
+                ],
+                "d": 0.6
+              }
+            ],
+            "poses": [
+              {
+                "t": 4.35,
+                "a": "AM",
+                "pose": "jump",
+                "d": 0.6
+              },
+              {
+                "t": 8.0,
+                "a": "BZ",
+                "pose": "jump",
+                "d": 0.6
+              }
+            ],
+            "cues": [
+              {
+                "t": 6.8,
+                "d": 1.3,
+                "cp": 0,
+                "a": "AZ"
+              },
+              {
+                "t": 7.0,
+                "d": 1.4,
+                "cp": 1,
+                "a": "BD"
+              },
+              {
+                "t": 4.6,
+                "d": 1.2,
+                "cp": 2,
+                "a": "A6"
+              }
+            ],
+            "marks": [
+              {
+                "t": 0.3,
+                "label": "Stand 18:13 – A darf nur auf 4"
+              },
+              {
+                "t": 9.05,
+                "label": "Doppelblock: B punktet doppelt"
+              }
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}

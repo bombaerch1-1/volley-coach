@@ -72,13 +72,15 @@ export default function PlanEditor() {
   const [adding, setAdding] = useState(false);
   const seed = useRef(Date.now() % 100000);
   const dirty = useRef(false);
+  const loadedFor = useRef<string | null>(null);
 
   const neglected = useMemo(() => neglectedFoci(sessions.slice(0, 4).map((s) => s.plan), byId), [sessions, byId]);
 
   // Plan laden bzw. anlegen
   useEffect(() => {
     if (!loaded) return;
-    if (plan && plan.id === id) return;
+    if (loadedFor.current === id || (plan && plan.id === id)) return;
+    loadedFor.current = id;
     if (id === 'neu') {
       const p = newPlan(blankInput(level), []);
       setPlan(p);
@@ -92,10 +94,11 @@ export default function PlanEditor() {
       return;
     }
     const tpl = templates.find((p) => p.id === id);
+    if (!tpl && status !== 'ready') loadedFor.current = null; // Vorlagen noch nicht geladen
     if (tpl) {
       void savePlan(copyPlan(tpl)).then((c) => go(`/planer/${c.id}`, { replace: true }));
     }
-  }, [id, loaded, plans, templates, level, plan, savePlan, go]);
+  }, [id, loaded, plans, templates, status, level, plan, savePlan, go]);
 
   // automatisch speichern
   useEffect(() => {
@@ -202,7 +205,7 @@ export default function PlanEditor() {
             </div>
             <div className="row between">
               <strong>
-                {formatMin(total)} von {plan.input.durationMin} min
+                {formatMin(total).replace(" min", "")} von {plan.input.durationMin} min
               </strong>
               <span>{diff === 0 ? 'Zeitbudget passt' : diff > 0 ? `${formatMin(diff)} zu viel` : `${formatMin(-diff)} frei`}</span>
               {diff !== 0 && plan.items.length > 0 && (

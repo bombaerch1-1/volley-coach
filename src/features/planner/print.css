@@ -95,3 +95,8 @@ html.print-mode body {
     print-color-adjust: exact;
   }
 }
+@media print {
+  .toast {
+    display: none !important;
+  }
+}

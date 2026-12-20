@@ -1,0 +1,1974 @@
+{
+  "exercises": [
+    {
+      "id": "aw-reaktion-anwurf",
+      "title": "Potentiate: Reaktionsstarts zum angeworfenen Ball",
+      "summary": "Kurze, maximal schnelle Starts zu einem Ball, den der Partner unangekündigt anwirft – vom geraden Start über die Wahlreaktion mit zwei Bällen bis zum Start nach einer Blocklandung.",
+      "goal": "Die Spieler reagieren am Ende des Aufwärmens mit wenigen, maximal schnellen Antritten auf einen Ballreiz und sind damit auf das Spieltempo vorbereitet.",
+      "rationale": "Die Potentiate-Phase des RAMP-Modells führt die Intensität bis an das Spieltempo heran. Kurze maximale Antritte können die nachfolgende Schnelligkeits- und Sprungleistung kurzfristig verbessern (post-activation performance enhancement); die Effekte sind individuell unterschiedlich, deshalb bleiben Volumen klein und Pausen vollständig. Startreiz ist der Ball statt eines Pfiffs, weil im Spiel die Ballflugbahn den Start auslöst.",
+      "category": "aufwaermen",
+      "focus": [
+        {
+          "focus": "athletik",
+          "weight": 3
+        },
+        {
+          "focus": "feldabwehr",
+          "weight": 2
+        }
+      ],
+      "levels": [
+        "einsteiger",
+        "freizeit",
+        "mixedliga",
+        "ambitioniert"
+      ],
+      "durationMin": 5,
+      "players": {
+        "min": 2,
+        "max": 16
+      },
+      "courts": 0,
+      "material": [
+        "baelle",
+        "huetchen"
+      ],
+      "intensity": 6,
+      "character": "dynamisch",
+      "contactsPerMin": 2,
+      "waitPct": 50,
+      "errors": [
+        {
+          "error": "Der Fänger startet schon bei der Ausholbewegung des Partners (Vorahnung).",
+          "correction": "Blick auf den Ball in den Händen; gestartet wird erst, wenn er die Hände verlässt."
+        },
+        {
+          "error": "Der erste Schritt geht nach oben statt nach vorn, der Körper richtet sich auf.",
+          "correction": "Tief bleiben und den ersten Schritt flach in Richtung Ball setzen."
+        },
+        {
+          "error": "Zu viele Wiederholungen ohne Pause, die Starts werden langsamer.",
+          "correction": "Höchstens 4–6 Starts pro Person, gehend zurück; Qualität vor Menge."
+        }
+      ],
+      "questions": [
+        "Woran erkennst du am frühesten, welcher Ball fliegt?",
+        "Wohin geht dein erster Schritt, wenn der Ball schräg neben dir landet?"
+      ],
+      "mixedHints": [
+        "Der Werfer passt die Distanz an: Wer sehr antrittsschnell ist, startet einen Meter weiter weg, damit jeder Start knapp und fordernd bleibt.",
+        "Wer wenig Sprungerfahrung hat, ersetzt in Variante schwer den Blocksprung durch tiefes Absenken in die Hocke."
+      ],
+      "safety": [
+        "Mindestens 4 m Abstand zwischen den Paaren; alle starten in dieselbe Richtung, keine kreuzenden Laufwege.",
+        "Erst nach Raise-, Activate- und Mobilise-Phase durchführen; nicht in Wandnähe fangen und gehend zurückkehren."
+      ],
+      "tags": [
+        "RAMP-Potentiate",
+        "Reaktion",
+        "Antritt",
+        "Sprintstart",
+        "Aufwärmen mit Ball"
+      ],
+      "variants": [
+        {
+          "level": "leicht",
+          "name": "Ein Ball, gerader Start",
+          "description": "Paare mit 3 m Abstand. Der Werfer hält einen Ball vor der Brust und wirft ihn ohne Ankündigung 1–2 m senkrecht hoch an. Der Fänger startet aus der Bereitschaftsstellung und fängt den Ball, bevor er ein zweites Mal aufspringt. Gehend zurück, Ball zurückwerfen, 5 Starts, dann Rollenwechsel.",
+          "progression": "Fangen vor dem ersten Bodenkontakt; Abstand auf 4 m – danach Wahlreaktion, Variante mittel.",
+          "regression": "Abstand 2 m; Ball darf zweimal aufspringen.",
+          "constraints": [
+            "Start erst, wenn der Ball die Hände verlässt",
+            "5 Starts pro Person",
+            "Gehend zurück"
+          ],
+          "coachingPoints": [
+            "Schau auf den Ball in den Händen deines Partners.",
+            "Setz den ersten Schritt flach nach vorn, nicht nach oben.",
+            "Fang den Ball vor dem Bauch und bleib stabil stehen."
+          ],
+          "animation": {
+            "view": "hall",
+            "noNet": true,
+            "actors": [
+              {
+                "id": "W1",
+                "team": "A",
+                "g": "m",
+                "label": "W",
+                "pos": [
+                  -2.5,
+                  2.0
+                ],
+                "face": 180
+              },
+              {
+                "id": "F1",
+                "team": "A",
+                "g": "f",
+                "label": "F",
+                "pos": [
+                  -2.5,
+                  5.0
+                ]
+              },
+              {
+                "id": "W2",
+                "team": "A",
+                "g": "f",
+                "label": "W",
+                "pos": [
+                  2.5,
+                  2.0
+                ],
+                "face": 180
+              },
+              {
+                "id": "F2",
+                "team": "A",
+                "g": "m",
+                "label": "F",
+                "pos": [
+                  2.5,
+                  5.0
+                ]
+              }
+            ],
+            "moves": [
+              {
+                "a": "F1",
+                "t": 1.05,
+                "to": [
+                  -2.5,
+                  2.8
+                ],
+                "style": "sprint",
+                "d": 0.6
+              },
+              {
+                "a": "F1",
+                "t": 2.4,
+                "to": [
+                  -2.5,
+                  5.0
+                ],
+                "style": "walk",
+                "d": 1.6
+              },
+              {
+                "a": "F1",
+                "t": 7.05,
+                "to": [
+                  -2.5,
+                  2.8
+                ],
+                "style": "sprint",
+                "d": 0.6
+              },
+              {
+                "a": "F2",
+                "t": 2.65,
+                "to": [
+                  2.5,
+                  2.8
+                ],
+                "style": "sprint",
+                "d": 0.6
+              },
+              {
+                "a": "F2",
+                "t": 4.0,
+                "to": [
+                  2.5,
+                  5.0
+                ],
+                "style": "walk",
+                "d": 1.6
+              }
+            ],
+            "touches": [
+              {
+                "t": 1.0,
+                "a": "W1",
+                "act": "toss"
+              },
+              {
+                "t": 2.0,
+                "a": "F1",
+                "act": "catch"
+              },
+              {
+                "t": 4.3,
+                "a": "F1",
+                "act": "toss"
+              },
+              {
+                "t": 5.3,
+                "a": "W1",
+                "act": "catch"
+              },
+              {
+                "t": 7.0,
+                "a": "W1",
+                "act": "toss"
+              },
+              {
+                "t": 8.0,
+                "a": "F1",
+                "act": "catch"
+              },
+              {
+                "t": 2.6,
+                "a": "W2",
+                "act": "toss",
+                "b": "b2"
+              },
+              {
+                "t": 3.6,
+                "a": "F2",
+                "act": "catch",
+                "b": "b2"
+              }
+            ],
+            "cues": [
+              {
+                "t": 0.3,
+                "d": 1.2,
+                "cp": 0,
+                "a": "F1"
+              },
+              {
+                "t": 1.0,
+                "d": 1.0,
+                "cp": 1,
+                "a": "F1"
+              },
+              {
+                "t": 3.2,
+                "d": 1.2,
+                "cp": 2,
+                "a": "F2"
+              }
+            ],
+            "marks": [
+              {
+                "t": 1.0,
+                "label": "Ball verlässt die Hand: Start"
+              },
+              {
+                "t": 2.4,
+                "label": "Gehend zurück"
+              }
+            ]
+          }
+        },
+        {
+          "level": "mittel",
+          "name": "Zwei Bälle – Wahlreaktion",
+          "description": "Der Werfer hält in jeder Hand einen Ball seitlich ausgestreckt und wirft einen davon unangekündigt leicht schräg nach vorn an. Der Fänger startet aus 3–4 m schräg zum richtigen Ball (Sprint oder Kreuzschritt-Start) und fängt ihn nach höchstens einem Bodenkontakt. Ball zurückwerfen, gehend zurück. 5 Starts, dann Wechsel.",
+          "progression": "Werfer täuscht mit einer Ausholbewegung an; Start mit dem Rücken zum Werfer und Drehung auf Zuruf.",
+          "regression": "Nur ein Ball; der Werfer zeigt die Seite vorher an.",
+          "constraints": [
+            "Zwei Bälle, einer fliegt",
+            "Fangen nach höchstens einem Bodenkontakt",
+            "5 Starts pro Person"
+          ],
+          "coachingPoints": [
+            "Schau in die Mitte zwischen beide Bälle.",
+            "Start zur Seite mit einem Kreuzschritt.",
+            "Brems mit tiefem Schwerpunkt vor dem Ball ab."
+          ],
+          "animation": {
+            "view": "hall",
+            "noNet": true,
+            "actors": [
+              {
+                "id": "W1",
+                "team": "A",
+                "g": "f",
+                "label": "W",
+                "pos": [
+                  -2.5,
+                  2.0
+                ],
+                "face": 180
+              },
+              {
+                "id": "F1",
+                "team": "A",
+                "g": "m",
+                "label": "F",
+                "pos": [
+                  -2.5,
+                  5.5
+                ]
+              },
+              {
+                "id": "W2",
+                "team": "A",
+                "g": "m",
+                "label": "W",
+                "pos": [
+                  2.5,
+                  2.0
+                ],
+                "face": 180
+              },
+              {
+                "id": "F2",
+                "team": "A",
+                "g": "f",
+                "label": "F",
+                "pos": [
+                  2.5,
+                  5.5
+                ]
+              }
+            ],
+            "moves": [
+              {
+                "a": "F1",
+                "t": 1.05,
+                "to": [
+                  -1.3,
+                  2.8
+                ],
+                "style": "sprint",
+                "d": 0.75
+              },
+              {
+                "a": "F1",
+                "t": 2.4,
+                "to": [
+                  -2.5,
+                  5.5
+                ],
+                "style": "walk",
+                "d": 2.1
+              },
+              {
+                "a": "F1",
+                "t": 5.05,
+                "to": [
+                  -3.7,
+                  2.8
+                ],
+                "style": "sprint",
+                "d": 0.75
+              },
+              {
+                "a": "F2",
+                "t": 2.85,
+                "to": [
+                  1.3,
+                  2.8
+                ],
+                "style": "sprint",
+                "d": 0.75
+              },
+              {
+                "a": "F2",
+                "t": 4.2,
+                "to": [
+                  2.5,
+                  5.5
+                ],
+                "style": "walk",
+                "d": 2.1
+              }
+            ],
+            "touches": [
+              {
+                "t": 1.0,
+                "a": "W1",
+                "act": "toss",
+                "b": "b2"
+              },
+              {
+                "t": 2.1,
+                "a": "F1",
+                "act": "catch",
+                "b": "b2"
+              },
+              {
+                "t": 4.6,
+                "a": "F1",
+                "act": "toss",
+                "b": "b2"
+              },
+              {
+                "t": 5.6,
+                "a": "W1",
+                "act": "catch",
+                "b": "b2"
+              },
+              {
+                "t": 5.0,
+                "a": "W1",
+                "act": "toss",
+                "b": "b1"
+              },
+              {
+                "t": 6.1,
+                "a": "F1",
+                "act": "catch",
+                "b": "b1"
+              },
+              {
+                "t": 2.8,
+                "a": "W2",
+                "act": "toss",
+                "b": "b3"
+              },
+              {
+                "t": 3.9,
+                "a": "F2",
+                "act": "catch",
+                "b": "b3"
+              }
+            ],
+            "cues": [
+              {
+                "t": 0.3,
+                "d": 1.2,
+                "cp": 0,
+                "a": "F1"
+              },
+              {
+                "t": 1.1,
+                "d": 1.0,
+                "cp": 1,
+                "a": "F1"
+              },
+              {
+                "t": 3.2,
+                "d": 1.2,
+                "cp": 2,
+                "a": "F2"
+              }
+            ],
+            "marks": [
+              {
+                "t": 1.0,
+                "label": "Ein Ball fliegt: Wahlreaktion"
+              },
+              {
+                "t": 5.0,
+                "label": "Andere Seite"
+              }
+            ]
+          }
+        },
+        {
+          "level": "schwer",
+          "name": "Blocksprung, Landung, Startreaktion",
+          "description": "Der Springer steht vor einer Linie (Netz oder Klebeband) und macht einen Blocksprung. In seiner Landung wirft der Partner, der 4 m dahinter steht, einen Ball schräg links oder rechts an. Der Springer landet beidbeinig, dreht sich zum Ball, startet und fängt nach höchstens einem Bodenkontakt. 4 Wiederholungen, dann Wechsel.",
+          "progression": "Der Ball fällt auch kurz vor oder seitlich neben den Springer – Entscheidung zwischen Vorwärts- und Rückwärtsstart.",
+          "regression": "Statt Blocksprung nur tiefes Absenken in die Hocke; der Ball darf zweimal aufspringen.",
+          "constraints": [
+            "Wurf in der Landung",
+            "Beidbeinig landen, dann starten",
+            "4 Wiederholungen pro Person"
+          ],
+          "coachingPoints": [
+            "Lande leise auf beiden Füßen und schau sofort zu deinem Partner.",
+            "Dreh dich zur Seite des Balls, bevor du losläufst.",
+            "Fang den Ball mit beiden Händen vor dem Körper."
+          ],
+          "intensity": 7,
+          "animation": {
+            "view": "hall",
+            "noNet": true,
+            "actors": [
+              {
+                "id": "J1",
+                "team": "A",
+                "g": "m",
+                "label": "S",
+                "pos": [
+                  -2.5,
+                  1.0
+                ]
+              },
+              {
+                "id": "P1",
+                "team": "A",
+                "g": "f",
+                "label": "W",
+                "pos": [
+                  -2.5,
+                  5.0
+                ],
+                "face": 0
+              },
+              {
+                "id": "J2",
+                "team": "A",
+                "g": "f",
+                "label": "S",
+                "pos": [
+                  2.5,
+                  1.0
+                ]
+              },
+              {
+                "id": "P2",
+                "team": "A",
+                "g": "m",
+                "label": "W",
+                "pos": [
+                  2.5,
+                  5.0
+                ],
+                "face": 0
+              }
+            ],
+            "objects": [
+              {
+                "kind": "line",
+                "from": [
+                  -5.0,
+                  0.0
+                ],
+                "to": [
+                  5.0,
+                  0.0
+                ],
+                "label": "Netzlinie"
+              }
+            ],
+            "moves": [
+              {
+                "a": "J1",
+                "t": 1.7,
+                "to": [
+                  -1.3,
+                  3.0
+                ],
+                "style": "sprint",
+                "d": 0.7
+              },
+              {
+                "a": "J1",
+                "t": 3.0,
+                "to": [
+                  -2.5,
+                  1.0
+                ],
+                "style": "walk",
+                "d": 1.8
+              },
+              {
+                "a": "J2",
+                "t": 4.3,
+                "to": [
+                  3.7,
+                  3.0
+                ],
+                "style": "sprint",
+                "d": 0.7
+              }
+            ],
+            "touches": [
+              {
+                "t": 1.6,
+                "a": "P1",
+                "act": "toss"
+              },
+              {
+                "t": 2.7,
+                "a": "J1",
+                "act": "catch"
+              },
+              {
+                "t": 5.0,
+                "a": "J1",
+                "act": "toss"
+              },
+              {
+                "t": 6.0,
+                "a": "P1",
+                "act": "catch"
+              },
+              {
+                "t": 4.2,
+                "a": "P2",
+                "act": "toss",
+                "b": "b2"
+              },
+              {
+                "t": 5.3,
+                "a": "J2",
+                "act": "catch",
+                "b": "b2"
+              }
+            ],
+            "poses": [
+              {
+                "t": 0.8,
+                "a": "J1",
+                "pose": "jump",
+                "d": 0.8
+              },
+              {
+                "t": 3.4,
+                "a": "J2",
+                "pose": "jump",
+                "d": 0.8
+              }
+            ],
+            "cues": [
+              {
+                "t": 1.5,
+                "d": 1.2,
+                "cp": 0,
+                "a": "J1"
+              },
+              {
+                "t": 1.9,
+                "d": 1.0,
+                "cp": 1,
+                "a": "J1"
+              },
+              {
+                "t": 4.6,
+                "d": 1.2,
+                "cp": 2,
+                "a": "J2"
+              }
+            ],
+            "marks": [
+              {
+                "t": 0.8,
+                "label": "Blocksprung"
+              },
+              {
+                "t": 1.6,
+                "label": "Landung: Ball fliegt"
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "aw-einschlagen-stufen",
+      "title": "Strukturiertes Einschlagen: Schlaghärte in drei Stufen",
+      "summary": "Vom kontrollierten Partnerschlagen über den Rhythmus Schlag – Abwehr – Pritschen bis zum Angriff mit Anlauf über das Netz: Die Schlaghärte steigt in klaren Stufen von etwa 50 auf 90–100 %.",
+      "goal": "Schulter, Rumpf und Beine werden über steigende Schlagintensitäten an maximale Angriffsschläge herangeführt; zugleich gewöhnt sich die Abwehr an zunehmend harte Bälle.",
+      "rationale": "Ein stufenweiser Anstieg der Schlaghärte bereitet Schulter und Rumpf auf die höchste Belastung des Trainings vor; unstrukturiertes Einschlagen beginnt dagegen oft sofort mit voller Härte. Die drei Stufen bilden die Potentiate-Phase nach RAMP ab: erst kontrolliertes Schlagen aus dem Stand, dann der Partnerrhythmus mit Abwehr, schließlich Anlauf und Sprung über das Netz. Weil die Abwehr jeden Ball zurückspielt, sammeln beide Partner gleichzeitig spielnahe Kontakte.",
+      "category": "aufwaermen",
+      "focus": [
+        {
+          "focus": "angriff",
+          "weight": 3
+        },
+        {
+          "focus": "feldabwehr",
+          "weight": 2
+        },
+        {
+          "focus": "athletik",
+          "weight": 1
+        }
+      ],
+      "levels": [
+        "einsteiger",
+        "freizeit",
+        "mixedliga",
+        "ambitioniert"
+      ],
+      "durationMin": 10,
+      "players": {
+        "min": 4,
+        "max": 16
+      },
+      "courts": 1,
+      "material": [
+        "baelle",
+        "netz",
+        "zielfeld"
+      ],
+      "intensity": 5,
+      "character": "dynamisch",
+      "contactsPerMin": 6,
+      "waitPct": 30,
+      "errors": [
+        {
+          "error": "Schon die ersten Schläge kommen mit voller Härte.",
+          "correction": "Stufen ansagen und einhalten: etwa 50 % – 70 % – 90–100 %, jede Stufe 2–3 Minuten."
+        },
+        {
+          "error": "Der Ball wird seitlich neben dem Kopf mit tiefem Ellbogen getroffen.",
+          "correction": "Den Ball hoch vor der Schlagschulter treffen – so, dass er nach unten auf den Partner fliegt."
+        },
+        {
+          "error": "Abwehrspieler stehen aufrecht, harte Bälle prallen unkontrolliert ab.",
+          "correction": "Tief stehen, Gewicht vorn; Ziel ist, den Ball hoch zum Partner zurückzuspielen."
+        }
+      ],
+      "questions": [
+        "Ab welcher Stufe fühlt sich deine Schulter warm und bereit an?",
+        "Wie musst du schlagen, damit dein Partner den Ball noch abwehren kann?"
+      ],
+      "mixedHints": [
+        "Die Prozentangaben gelten relativ zur eigenen Maximalhärte; wer sehr hart schlägt, dosiert in Stufe 1 und 2 bewusst oder wählt einen Partner mit ähnlicher Abwehrerfahrung.",
+        "Wer eine geringere Reichhöhe hat, zielt in Stufe 3 eher lang in die Tiefe, weil der steile Winkel über das 2,35-m-Netz kleiner ist; Spieler mit großer Reichhöhe üben zusätzlich steile Schläge in Richtung Angriffslinie."
+      ],
+      "safety": [
+        "Paare parallel ausrichten, alle schlagen in dieselbe Richtung; zwischen den Paaren mindestens 3 m Abstand.",
+        "In Stufe 3 räumt die Abwehrseite liegende Bälle sofort weg; nicht auf herumliegenden Bällen landen und nach dem Angriff außen zurückgehen."
+      ],
+      "tags": [
+        "RAMP-Potentiate",
+        "Einschlagen",
+        "Angriff",
+        "Schulter",
+        "Feldabwehr"
+      ],
+      "variants": [
+        {
+          "level": "leicht",
+          "name": "Stufe 1: Schlagen aus dem Stand zum Partner",
+          "description": "Paare stehen sich 5–6 m gegenüber (ohne Netz oder parallel zum Netz). A wirft sich den Ball hoch an und schlägt ihn mit etwa 50 % aus dem Stand auf B, B wehrt hoch zu A ab, A fängt. 10 Schläge, dann Rollenwechsel.",
+          "progression": "Ohne Fangen: Schlag – Abwehr – Pritschen im Rhythmus – Variante mittel.",
+          "regression": "Schlagwurf statt Schlag; Abstand 4 m.",
+          "constraints": [
+            "Etwa 50 % Schlaghärte",
+            "Abwehr hoch zum Partner",
+            "10 Schläge, dann Wechsel"
+          ],
+          "coachingPoints": [
+            "Triff den Ball am höchsten Punkt vor deiner Schlagschulter.",
+            "Schlag so, dass der Ball vor dem Bauch deines Partners ankommt.",
+            "Abwehr: Spiel den Ball so hoch zurück, dass dein Partner ihn bequem fangen kann."
+          ],
+          "animation": {
+            "view": "half",
+            "noNet": true,
+            "actors": [
+              {
+                "id": "A1",
+                "team": "A",
+                "g": "m",
+                "label": "S",
+                "pos": [
+                  -2.0,
+                  3.0
+                ]
+              },
+              {
+                "id": "B1",
+                "team": "A",
+                "g": "f",
+                "label": "A",
+                "pos": [
+                  -2.0,
+                  8.5
+                ]
+              },
+              {
+                "id": "A2",
+                "team": "A",
+                "g": "f",
+                "label": "S",
+                "pos": [
+                  2.0,
+                  3.0
+                ]
+              },
+              {
+                "id": "B2",
+                "team": "A",
+                "g": "m",
+                "label": "A",
+                "pos": [
+                  2.0,
+                  8.5
+                ]
+              }
+            ],
+            "touches": [
+              {
+                "t": 0.5,
+                "a": "A1",
+                "act": "toss"
+              },
+              {
+                "t": 1.2,
+                "a": "A1",
+                "act": "standattack"
+              },
+              {
+                "t": 2.0,
+                "a": "B1",
+                "act": "dig"
+              },
+              {
+                "t": 3.4,
+                "a": "A1",
+                "act": "catch"
+              },
+              {
+                "t": 4.4,
+                "a": "A1",
+                "act": "toss"
+              },
+              {
+                "t": 5.1,
+                "a": "A1",
+                "act": "standattack"
+              },
+              {
+                "t": 5.9,
+                "a": "B1",
+                "act": "dig"
+              },
+              {
+                "t": 7.3,
+                "a": "A1",
+                "act": "catch"
+              },
+              {
+                "t": 1.4,
+                "a": "A2",
+                "act": "toss",
+                "b": "b2"
+              },
+              {
+                "t": 2.1,
+                "a": "A2",
+                "act": "standattack",
+                "b": "b2"
+              },
+              {
+                "t": 2.9,
+                "a": "B2",
+                "act": "dig",
+                "b": "b2"
+              },
+              {
+                "t": 4.3,
+                "a": "A2",
+                "act": "catch",
+                "b": "b2"
+              },
+              {
+                "t": 5.4,
+                "a": "A2",
+                "act": "toss",
+                "b": "b2"
+              },
+              {
+                "t": 6.1,
+                "a": "A2",
+                "act": "standattack",
+                "b": "b2"
+              },
+              {
+                "t": 6.9,
+                "a": "B2",
+                "act": "dig",
+                "b": "b2"
+              },
+              {
+                "t": 8.3,
+                "a": "A2",
+                "act": "catch",
+                "b": "b2"
+              }
+            ],
+            "cues": [
+              {
+                "t": 0.6,
+                "d": 1.2,
+                "cp": 0,
+                "a": "A1"
+              },
+              {
+                "t": 1.4,
+                "d": 1.2,
+                "cp": 1,
+                "a": "A2"
+              },
+              {
+                "t": 2.0,
+                "d": 1.4,
+                "cp": 2,
+                "a": "B1"
+              }
+            ],
+            "marks": [
+              {
+                "t": 0.5,
+                "label": "Stufe 1: etwa 50 %"
+              }
+            ]
+          }
+        },
+        {
+          "level": "mittel",
+          "name": "Stufe 2: Schlag – Abwehr – Pritschen im Rhythmus",
+          "description": "Paare mit 6 m Abstand. A schlägt mit etwa 70 % auf B, B wehrt hoch zu A ab, A pritscht hoch zu B, B schlägt auf A, A wehrt ab, B pritscht – der Ball bleibt im Fluss. Ziel: 10 Schläge pro Person ohne Unterbrechung; wer den Fluss verliert, beginnt mit Anwerfen neu.",
+          "progression": "90 % Schlaghärte; Schläge 1 m neben den Partner, die Abwehr muss einen Schritt gehen.",
+          "regression": "Nach jeder Abwehr fangen und neu anwerfen.",
+          "constraints": [
+            "Etwa 70 % Schlaghärte",
+            "Rhythmus Schlag – Abwehr – Pritschen",
+            "Ball bleibt im Fluss"
+          ],
+          "coachingPoints": [
+            "Spiel die Abwehr so hoch, dass dein Partner unter den Ball laufen und pritschen kann.",
+            "Pritsch höher als normal – dein Partner braucht Zeit zum Ausholen.",
+            "Schlag auf den Bauch deines Partners, nicht in die Lücke."
+          ],
+          "animation": {
+            "view": "half",
+            "noNet": true,
+            "actors": [
+              {
+                "id": "A",
+                "team": "A",
+                "g": "f",
+                "label": "1",
+                "pos": [
+                  -1.5,
+                  3.0
+                ]
+              },
+              {
+                "id": "B",
+                "team": "A",
+                "g": "m",
+                "label": "2",
+                "pos": [
+                  -1.5,
+                  9.0
+                ]
+              },
+              {
+                "id": "C",
+                "team": "A",
+                "g": "m",
+                "label": "1",
+                "pos": [
+                  2.0,
+                  3.0
+                ]
+              },
+              {
+                "id": "D",
+                "team": "A",
+                "g": "f",
+                "label": "2",
+                "pos": [
+                  2.0,
+                  9.0
+                ]
+              }
+            ],
+            "touches": [
+              {
+                "t": 0.5,
+                "a": "A",
+                "act": "toss"
+              },
+              {
+                "t": 1.2,
+                "a": "A",
+                "act": "standattack"
+              },
+              {
+                "t": 2.0,
+                "a": "B",
+                "act": "dig"
+              },
+              {
+                "t": 3.4,
+                "a": "A",
+                "act": "set"
+              },
+              {
+                "t": 4.9,
+                "a": "B",
+                "act": "standattack"
+              },
+              {
+                "t": 5.7,
+                "a": "A",
+                "act": "dig"
+              },
+              {
+                "t": 7.1,
+                "a": "B",
+                "act": "set"
+              },
+              {
+                "t": 8.6,
+                "a": "A",
+                "act": "standattack"
+              },
+              {
+                "t": 9.4,
+                "a": "B",
+                "act": "dig",
+                "to": [
+                  -1.5,
+                  3.4
+                ],
+                "d": 1.4
+              },
+              {
+                "t": 1.2,
+                "a": "C",
+                "act": "toss",
+                "b": "b2"
+              },
+              {
+                "t": 1.9,
+                "a": "C",
+                "act": "standattack",
+                "b": "b2"
+              },
+              {
+                "t": 2.7,
+                "a": "D",
+                "act": "dig",
+                "b": "b2"
+              },
+              {
+                "t": 4.1,
+                "a": "C",
+                "act": "set",
+                "b": "b2"
+              },
+              {
+                "t": 5.6,
+                "a": "D",
+                "act": "standattack",
+                "b": "b2"
+              },
+              {
+                "t": 6.4,
+                "a": "C",
+                "act": "dig",
+                "b": "b2"
+              },
+              {
+                "t": 7.8,
+                "a": "D",
+                "act": "set",
+                "b": "b2"
+              },
+              {
+                "t": 9.3,
+                "a": "C",
+                "act": "catch",
+                "b": "b2"
+              }
+            ],
+            "cues": [
+              {
+                "t": 2.0,
+                "d": 1.4,
+                "cp": 0,
+                "a": "B"
+              },
+              {
+                "t": 3.4,
+                "d": 1.4,
+                "cp": 1,
+                "a": "A"
+              },
+              {
+                "t": 4.6,
+                "d": 1.2,
+                "cp": 2,
+                "a": "B"
+              }
+            ],
+            "marks": [
+              {
+                "t": 1.2,
+                "label": "Stufe 2: etwa 70 %"
+              },
+              {
+                "t": 3.4,
+                "label": "Pritschen hoch zum Partner"
+              }
+            ]
+          }
+        },
+        {
+          "level": "schwer",
+          "name": "Stufe 3: Angriff über das Netz mit Anlauf",
+          "description": "Angreifer stellen sich auf Position 4 an, eine Zuspielerin stellt aus der Zuspielzone, ein Anwerfer gibt ihr die Bälle. Durchgang 1: drei Schritte Anlauf mit etwa 70 %, Durchgang 2: voller Anlauf mit 90–100 % auf ein Zielfeld. Auf der Gegenseite stehen zwei Abwehrspieler und spielen die Bälle hoch an das Netz. Nach dem Angriff außen herum zurück in die Reihe.",
+          "progression": "Zuspiel wechselnd auf Position 4 und 2; Angreifer sagen vor dem Anlauf ihr Ziel an.",
+          "regression": "Angriff aus dem Stand am Netz nach eigenem Anwurf; nur Stufe 70 %.",
+          "constraints": [
+            "Durchgang 1 etwa 70 %, Durchgang 2 90–100 %",
+            "Zielfeld auf der Gegenseite",
+            "Zurück außen herum"
+          ],
+          "coachingPoints": [
+            "Sag vor dem Anlauf deine Stufe an: „70“ oder „voll“.",
+            "Schlag in das Zielfeld auf der anderen Seite.",
+            "Lande auf beiden Füßen und geh außen herum zurück."
+          ],
+          "intensity": 6,
+          "animation": {
+            "view": "full",
+            "actors": [
+              {
+                "id": "T",
+                "team": "C",
+                "g": "x",
+                "label": "T",
+                "pos": [
+                  2.0,
+                  4.0
+                ]
+              },
+              {
+                "id": "Z",
+                "team": "A",
+                "g": "f",
+                "label": "Z",
+                "pos": [
+                  2.5,
+                  0.8
+                ]
+              },
+              {
+                "id": "H1",
+                "team": "A",
+                "g": "m",
+                "label": "H",
+                "pos": [
+                  -4.0,
+                  3.5
+                ]
+              },
+              {
+                "id": "H2",
+                "team": "A",
+                "g": "f",
+                "label": "H",
+                "pos": [
+                  -4.6,
+                  4.6
+                ]
+              },
+              {
+                "id": "D1",
+                "team": "B",
+                "g": "m",
+                "label": "A",
+                "pos": [
+                  2.8,
+                  -6.5
+                ]
+              },
+              {
+                "id": "D2",
+                "team": "B",
+                "g": "f",
+                "label": "A",
+                "pos": [
+                  -1.0,
+                  -7.0
+                ]
+              }
+            ],
+            "objects": [
+              {
+                "kind": "zone",
+                "rect": [
+                  1.5,
+                  -8.5,
+                  4.5,
+                  -5.0
+                ],
+                "label": "Zielfeld",
+                "color": "green"
+              },
+              {
+                "kind": "zone",
+                "rect": [
+                  -2.5,
+                  -8.5,
+                  0.5,
+                  -5.5
+                ],
+                "label": "Zielfeld",
+                "color": "green"
+              }
+            ],
+            "moves": [
+              {
+                "a": "H1",
+                "t": 2.1,
+                "to": [
+                  -3.3,
+                  0.9
+                ],
+                "style": "approach",
+                "d": 0.9
+              },
+              {
+                "a": "H2",
+                "t": 3.0,
+                "to": [
+                  -4.0,
+                  3.5
+                ],
+                "style": "walk",
+                "d": 0.9
+              },
+              {
+                "a": "H1",
+                "t": 3.8,
+                "to": [
+                  -5.6,
+                  1.6
+                ],
+                "style": "walk",
+                "d": 1.8
+              },
+              {
+                "a": "H1",
+                "t": 5.7,
+                "to": [
+                  -5.2,
+                  5.4
+                ],
+                "style": "walk",
+                "d": 2.8
+              },
+              {
+                "a": "H2",
+                "t": 4.6,
+                "to": [
+                  -3.3,
+                  0.9
+                ],
+                "style": "approach",
+                "d": 0.9
+              }
+            ],
+            "touches": [
+              {
+                "t": 0.5,
+                "a": "T",
+                "act": "toss"
+              },
+              {
+                "t": 1.6,
+                "a": "Z",
+                "act": "set"
+              },
+              {
+                "t": 3.1,
+                "a": "H1",
+                "act": "attack"
+              },
+              {
+                "t": 3.75,
+                "a": "D1",
+                "act": "dig",
+                "to": [
+                  0.5,
+                  -2.5
+                ],
+                "d": 1.4
+              },
+              {
+                "t": 3.0,
+                "a": "T",
+                "act": "toss",
+                "b": "b2"
+              },
+              {
+                "t": 4.1,
+                "a": "Z",
+                "act": "set",
+                "b": "b2"
+              },
+              {
+                "t": 5.6,
+                "a": "H2",
+                "act": "attack",
+                "b": "b2"
+              },
+              {
+                "t": 6.25,
+                "a": "D2",
+                "act": "dig",
+                "b": "b2",
+                "to": [
+                  0.5,
+                  -2.5
+                ],
+                "d": 1.4
+              }
+            ],
+            "cues": [
+              {
+                "t": 1.6,
+                "d": 1.4,
+                "cp": 0,
+                "a": "H1"
+              },
+              {
+                "t": 3.1,
+                "d": 1.2,
+                "cp": 1,
+                "a": "H1"
+              },
+              {
+                "t": 3.9,
+                "d": 1.6,
+                "cp": 2,
+                "a": "H1"
+              }
+            ],
+            "marks": [
+              {
+                "t": 1.6,
+                "label": "Durchgang 1: etwa 70 %"
+              },
+              {
+                "t": 4.1,
+                "label": "Durchgang 2: voller Anlauf"
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "aw-raise-ballkreisel",
+      "title": "Raise mit Ball: Spielen und Nachlaufen in Kleingruppen",
+      "summary": "Pritschen und Baggern in Dreier- und Vierergruppen mit Nachlaufen, Zusatzaufgaben und kooperativem Spiel über das Netz – Puls, Körpertemperatur und Ballgefühl steigen gemeinsam.",
+      "goal": "Herzfrequenz und Körpertemperatur steigen in 6–8 Minuten an, während jeder Spieler viele Pritsch- und Baggerkontakte in Bewegung sammelt.",
+      "rationale": "Die Raise-Phase des RAMP-Modells soll Kreislauf und Muskeltemperatur anheben; mit Ball und Laufaufgaben geschieht das volleyballspezifisch und mit hoher Kontaktzahl statt durch Runden laufen. Das Nachlaufen nach dem eigenen Kontakt koppelt Ballspiel und Fortbewegung, wie es im Spiel ständig vorkommt. Kooperative Zählziele halten die Fehlerquote niedrig und die Intensität im mittleren Bereich, bevor später gesprungen und hart geschlagen wird.",
+      "category": "aufwaermen",
+      "focus": [
+        {
+          "focus": "athletik",
+          "weight": 3
+        },
+        {
+          "focus": "zuspiel",
+          "weight": 2
+        },
+        {
+          "focus": "annahme",
+          "weight": 2
+        }
+      ],
+      "levels": [
+        "einsteiger",
+        "freizeit",
+        "mixedliga",
+        "ambitioniert"
+      ],
+      "durationMin": 8,
+      "players": {
+        "min": 3,
+        "max": 16
+      },
+      "courts": 1,
+      "material": [
+        "baelle",
+        "netz",
+        "huetchen"
+      ],
+      "intensity": 4,
+      "character": "dynamisch",
+      "contactsPerMin": 8,
+      "waitPct": 15,
+      "errors": [
+        {
+          "error": "Nach dem Kontakt bleibt der Spieler stehen und schaut dem Ball nach.",
+          "correction": "Spielen und sofort loslaufen – der hohe Ball gibt genug Zeit."
+        },
+        {
+          "error": "Bälle werden flach gespielt, der nächste Spieler muss hetzen.",
+          "correction": "Hoher Bogen, der Ball kommt deutlich über Kopfhöhe beim Partner an."
+        },
+        {
+          "error": "Beim Nachlaufen kreuzen sich die Wege direkt vor dem nächsten Spieler.",
+          "correction": "Immer außen herum hinter die Gegenreihe laufen, nie durch den Spielraum."
+        }
+      ],
+      "questions": [
+        "Wie hoch musst du spielen, damit dein Nachfolger rechtzeitig unter dem Ball steht?",
+        "Wann entscheidest du dich für Pritschen, wann für Baggern?"
+      ],
+      "mixedHints": [
+        "Gruppen nach Erfahrung mischen: Sichere Spieler bekommen Zusatzaufgaben (nur Bagger, Drehung nach dem Kontakt), Unerfahrene dürfen in Variante leicht fangen und neu anwerfen.",
+        "Gezählt wird als Gruppe – wer sehr präzise spielt, macht die Bälle für die anderen leichter, statt sie zu fordern."
+      ],
+      "safety": [
+        "Laufwege festlegen (immer außen herum zur Gegenreihe), damit niemand in den Spielraum des nächsten Spielers läuft.",
+        "Fehlbällen nicht hinterherhechten; ein Ersatzball liegt bereit, verlorene Bälle werden nach der Serie geholt."
+      ],
+      "tags": [
+        "RAMP-Raise",
+        "Aufwärmen mit Ball",
+        "Pritschen",
+        "Baggern",
+        "Kleingruppe"
+      ],
+      "variants": [
+        {
+          "level": "leicht",
+          "name": "Spielen und Nachlaufen zu dritt",
+          "description": "Zwei Hütchen 4 m auseinander, an einem stehen zwei Spieler hintereinander, am anderen einer. Der Ball wird hoch zur Gegenseite gepritscht oder gebaggert, der Spieler läuft nach seinem Kontakt außen herum hinter die Gegenreihe. Fangen und neu anwerfen ist erlaubt. 3 Minuten, gezählt werden Kontakte der Gruppe.",
+          "progression": "Ohne Fangen; nach 20 Kontakten Abstand auf 5 m – danach Vierer-Kreisel, Variante mittel.",
+          "regression": "Abstand 3 m; Ball wird gefangen und mit Pritschbewegung weitergeworfen.",
+          "constraints": [
+            "Nach dem Kontakt hinter die Gegenreihe",
+            "Fangen erlaubt",
+            "Gruppe zählt die Kontakte"
+          ],
+          "coachingPoints": [
+            "Spiel den Ball hoch über die Stirn deines Gegenübers.",
+            "Nach deinem Kontakt läufst du außen herum hinter die andere Seite.",
+            "Steh unter dem Ball, bevor er fällt – erst laufen, dann spielen."
+          ],
+          "animation": {
+            "view": "hall",
+            "noNet": true,
+            "actors": [
+              {
+                "id": "PA",
+                "team": "A",
+                "g": "f",
+                "pos": [
+                  -2.5,
+                  4.5
+                ]
+              },
+              {
+                "id": "PB",
+                "team": "A",
+                "g": "m",
+                "pos": [
+                  1.5,
+                  4.5
+                ]
+              },
+              {
+                "id": "PC",
+                "team": "A",
+                "g": "m",
+                "pos": [
+                  -3.6,
+                  4.5
+                ]
+              }
+            ],
+            "objects": [
+              {
+                "kind": "cone",
+                "pos": [
+                  -2.5,
+                  5.2
+                ]
+              },
+              {
+                "kind": "cone",
+                "pos": [
+                  1.5,
+                  5.2
+                ]
+              }
+            ],
+            "moves": [
+              {
+                "a": "PC",
+                "t": 0.7,
+                "to": [
+                  -2.5,
+                  4.5
+                ],
+                "style": "walk",
+                "d": 0.6
+              },
+              {
+                "a": "PA",
+                "t": 0.7,
+                "to": [
+                  2.6,
+                  5.0
+                ],
+                "style": "jog"
+              },
+              {
+                "a": "PA",
+                "t": 3.0,
+                "to": [
+                  1.5,
+                  4.5
+                ],
+                "style": "walk",
+                "d": 0.6
+              },
+              {
+                "a": "PB",
+                "t": 2.3,
+                "to": [
+                  -3.6,
+                  5.0
+                ],
+                "style": "jog"
+              },
+              {
+                "a": "PB",
+                "t": 4.6,
+                "to": [
+                  -2.5,
+                  4.5
+                ],
+                "style": "walk",
+                "d": 0.6
+              },
+              {
+                "a": "PC",
+                "t": 3.9,
+                "to": [
+                  2.6,
+                  5.0
+                ],
+                "style": "jog"
+              },
+              {
+                "a": "PC",
+                "t": 6.2,
+                "to": [
+                  1.5,
+                  4.5
+                ],
+                "style": "walk",
+                "d": 0.6
+              },
+              {
+                "a": "PA",
+                "t": 5.5,
+                "to": [
+                  -3.6,
+                  5.0
+                ],
+                "style": "jog"
+              }
+            ],
+            "touches": [
+              {
+                "t": 0.5,
+                "a": "PA",
+                "act": "set"
+              },
+              {
+                "t": 2.1,
+                "a": "PB",
+                "act": "set"
+              },
+              {
+                "t": 3.7,
+                "a": "PC",
+                "act": "pass"
+              },
+              {
+                "t": 5.3,
+                "a": "PA",
+                "act": "set"
+              },
+              {
+                "t": 6.9,
+                "a": "PB",
+                "act": "set"
+              },
+              {
+                "t": 8.5,
+                "a": "PC",
+                "act": "catch"
+              }
+            ],
+            "cues": [
+              {
+                "t": 0.3,
+                "d": 1.2,
+                "cp": 0,
+                "a": "PA"
+              },
+              {
+                "t": 0.8,
+                "d": 1.6,
+                "cp": 1,
+                "a": "PA"
+              },
+              {
+                "t": 3.2,
+                "d": 1.2,
+                "cp": 2,
+                "a": "PC"
+              }
+            ],
+            "marks": [
+              {
+                "t": 0.5,
+                "label": "Spielen …"
+              },
+              {
+                "t": 0.7,
+                "label": "… und nachlaufen"
+              }
+            ]
+          }
+        },
+        {
+          "level": "mittel",
+          "name": "Vierer-Kreisel mit Bodenberührung",
+          "description": "Vier Spieler im Quadrat (4 m). Der Ball wird reihum zum Nachbarn gespielt (Pritschen oder Baggern frei). Nach jedem eigenen Kontakt berührt der Spieler mit beiden Händen den Boden und ist sofort wieder bereit. Die Gruppe zählt Kontakte ohne Fehler; 2 × 2 Minuten, im zweiten Durchgang den Rekord schlagen.",
+          "progression": "Nach dem Kontakt um das eigene Hütchen laufen; Ball auch diagonal spielen.",
+          "regression": "Bodenberührung weglassen; bei schwierigen Bällen Fangen erlaubt.",
+          "constraints": [
+            "Reihum zum Nachbarn",
+            "Nach dem Kontakt Boden berühren",
+            "Gruppe zählt fehlerfreie Kontakte"
+          ],
+          "coachingPoints": [
+            "Spiel den Ball so hoch, dass du nach der Bodenberührung schon wieder bereit bist.",
+            "Ruf den Namen des Spielers, zu dem du spielst.",
+            "Tiefer Ball: Bagger – hoher Ball: Pritschen."
+          ],
+          "animation": {
+            "view": "hall",
+            "noNet": true,
+            "actors": [
+              {
+                "id": "Q1",
+                "team": "A",
+                "g": "f",
+                "pos": [
+                  -2.0,
+                  3.0
+                ]
+              },
+              {
+                "id": "Q2",
+                "team": "A",
+                "g": "m",
+                "pos": [
+                  2.0,
+                  3.0
+                ]
+              },
+              {
+                "id": "Q3",
+                "team": "A",
+                "g": "f",
+                "pos": [
+                  2.0,
+                  7.0
+                ]
+              },
+              {
+                "id": "Q4",
+                "team": "A",
+                "g": "m",
+                "pos": [
+                  -2.0,
+                  7.0
+                ]
+              }
+            ],
+            "touches": [
+              {
+                "t": 0.5,
+                "a": "Q1",
+                "act": "set"
+              },
+              {
+                "t": 1.9,
+                "a": "Q2",
+                "act": "pass"
+              },
+              {
+                "t": 3.3,
+                "a": "Q3",
+                "act": "set"
+              },
+              {
+                "t": 4.7,
+                "a": "Q4",
+                "act": "set"
+              },
+              {
+                "t": 6.1,
+                "a": "Q1",
+                "act": "pass"
+              },
+              {
+                "t": 7.5,
+                "a": "Q2",
+                "act": "catch"
+              }
+            ],
+            "poses": [
+              {
+                "t": 0.85,
+                "a": "Q1",
+                "pose": "squat",
+                "d": 0.7,
+                "reps": 1
+              },
+              {
+                "t": 2.25,
+                "a": "Q2",
+                "pose": "squat",
+                "d": 0.7,
+                "reps": 1
+              },
+              {
+                "t": 3.65,
+                "a": "Q3",
+                "pose": "squat",
+                "d": 0.7,
+                "reps": 1
+              },
+              {
+                "t": 5.05,
+                "a": "Q4",
+                "pose": "squat",
+                "d": 0.7,
+                "reps": 1
+              },
+              {
+                "t": 6.45,
+                "a": "Q1",
+                "pose": "squat",
+                "d": 0.7,
+                "reps": 1
+              }
+            ],
+            "cues": [
+              {
+                "t": 0.9,
+                "d": 1.3,
+                "cp": 0,
+                "a": "Q1"
+              },
+              {
+                "t": 3.1,
+                "d": 1.2,
+                "cp": 1,
+                "a": "Q3"
+              },
+              {
+                "t": 1.6,
+                "d": 1.2,
+                "cp": 2,
+                "a": "Q2"
+              }
+            ],
+            "marks": [
+              {
+                "t": 0.5,
+                "label": "Kontakt – dann Boden berühren"
+              }
+            ]
+          }
+        },
+        {
+          "level": "schwer",
+          "name": "2:2 kooperativ über das Netz mit Platzwechsel",
+          "description": "Zwei Paare spielen über das Netz miteinander, nicht gegeneinander. Jede Seite spielt genau zwei Kontakte: Bagger zum Partner am Netz, Pritschen über das Netz. Wer den Ball über das Netz gespielt hat, tauscht danach mit dem Partner den Platz (vorne/hinten). Ziel: 20 Netzüberquerungen ohne Fehler.",
+          "progression": "Drei Kontakte pro Seite; der Ball muss in die hintere Feldhälfte des Gegenübers gespielt werden.",
+          "regression": "Ohne Platzwechsel; ein Kontakt pro Seite erlaubt.",
+          "constraints": [
+            "Genau zwei Kontakte pro Seite",
+            "Wer übers Netz spielt, wechselt nach hinten",
+            "Kooperativ zählen"
+          ],
+          "coachingPoints": [
+            "Bagger den Ball hoch zu deinem Partner am Netz.",
+            "Pritsch den Ball über das Netz in die Mitte der anderen Hälfte.",
+            "Nach deinem Ball übers Netz wechselst du sofort den Platz mit deinem Partner."
+          ],
+          "animation": {
+            "view": "full",
+            "actors": [
+              {
+                "id": "A1",
+                "team": "A",
+                "g": "f",
+                "pos": [
+                  0.5,
+                  2.5
+                ]
+              },
+              {
+                "id": "A2",
+                "team": "A",
+                "g": "m",
+                "pos": [
+                  -1.0,
+                  6.0
+                ]
+              },
+              {
+                "id": "B1",
+                "team": "B",
+                "g": "m",
+                "pos": [
+                  -1.0,
+                  -2.5
+                ]
+              },
+              {
+                "id": "B2",
+                "team": "B",
+                "g": "f",
+                "pos": [
+                  1.0,
+                  -6.0
+                ]
+              }
+            ],
+            "moves": [
+              {
+                "a": "A1",
+                "t": 0.8,
+                "to": [
+                  0.5,
+                  6.0
+                ],
+                "style": "jog"
+              },
+              {
+                "a": "A2",
+                "t": 0.8,
+                "to": [
+                  -1.0,
+                  2.5
+                ],
+                "style": "jog"
+              },
+              {
+                "a": "B1",
+                "t": 3.8,
+                "to": [
+                  -1.0,
+                  -6.0
+                ],
+                "style": "jog"
+              },
+              {
+                "a": "B2",
+                "t": 3.8,
+                "to": [
+                  1.0,
+                  -2.5
+                ],
+                "style": "jog"
+              },
+              {
+                "a": "A2",
+                "t": 6.8,
+                "to": [
+                  -1.0,
+                  6.0
+                ],
+                "style": "jog"
+              },
+              {
+                "a": "A1",
+                "t": 6.8,
+                "to": [
+                  0.5,
+                  2.5
+                ],
+                "style": "jog"
+              }
+            ],
+            "touches": [
+              {
+                "t": 0.5,
+                "a": "A1",
+                "act": "set"
+              },
+              {
+                "t": 2.1,
+                "a": "B2",
+                "act": "pass"
+              },
+              {
+                "t": 3.5,
+                "a": "B1",
+                "act": "set"
+              },
+              {
+                "t": 5.1,
+                "a": "A1",
+                "act": "pass"
+              },
+              {
+                "t": 6.5,
+                "a": "A2",
+                "act": "set"
+              },
+              {
+                "t": 8.1,
+                "a": "B1",
+                "act": "pass"
+              },
+              {
+                "t": 9.5,
+                "a": "B2",
+                "act": "set"
+              },
+              {
+                "t": 11.1,
+                "a": "A2",
+                "act": "catch"
+              }
+            ],
+            "cues": [
+              {
+                "t": 1.8,
+                "d": 1.4,
+                "cp": 0,
+                "a": "B2"
+              },
+              {
+                "t": 3.2,
+                "d": 1.4,
+                "cp": 1,
+                "a": "B1"
+              },
+              {
+                "t": 0.8,
+                "d": 1.6,
+                "cp": 2,
+                "a": "A1"
+              }
+            ],
+            "marks": [
+              {
+                "t": 0.5,
+                "label": "Pritschen übers Netz"
+              },
+              {
+                "t": 0.8,
+                "label": "Platzwechsel"
+              }
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}

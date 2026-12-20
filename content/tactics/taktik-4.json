@@ -1,0 +1,5088 @@
+{
+  "scenarios": [
+    {
+      "id": "tak-angriffssicherung",
+      "title": "Angriffssicherung: Der Ball vom Block kommt zurück",
+      "topic": "sicherung",
+      "focus": [
+        "stellungsspiel",
+        "feldabwehr",
+        "angriff"
+      ],
+      "levels": [
+        "einsteiger",
+        "freizeit",
+        "mixedliga"
+      ],
+      "summary": "Prallt der Angriff vom Block zurück, entscheidet die Sicherung über den Punkt. Innerer und äußerer Ring, Sicherung bei Angriff über außen und Mitte, Haltung und Blick – und was mit dem gesicherten Ball passiert.",
+      "steps": [
+        {
+          "title": "Warum sichern?",
+          "text": "Im Mixed werden viele Angriffe vom Block berührt. Der Ball prallt dann steil und schnell zurück, meist in einen Halbkreis von 1–3 m um den Angreifer. Bleiben alle auf ihren Positionen stehen, fällt dieser Ball unberührt zu Boden.",
+          "frame": {
+            "players": [
+              {
+                "id": "A-A1",
+                "team": "A",
+                "g": "m",
+                "label": "A1",
+                "pos": [
+                  -3.3,
+                  0.9
+                ],
+                "highlight": true
+              },
+              {
+                "id": "A-Z1",
+                "team": "A",
+                "g": "m",
+                "label": "Z1",
+                "pos": [
+                  2,
+                  0.8
+                ]
+              },
+              {
+                "id": "A-M1",
+                "team": "A",
+                "g": "f",
+                "label": "M1",
+                "pos": [
+                  0.3,
+                  0.8
+                ]
+              },
+              {
+                "id": "A-A2",
+                "team": "A",
+                "g": "f",
+                "label": "A2",
+                "pos": [
+                  3,
+                  6
+                ]
+              },
+              {
+                "id": "A-M2",
+                "team": "A",
+                "g": "m",
+                "label": "M2",
+                "pos": [
+                  0,
+                  7
+                ]
+              },
+              {
+                "id": "A-Z2",
+                "team": "A",
+                "g": "f",
+                "label": "Z2",
+                "pos": [
+                  -3,
+                  6
+                ]
+              },
+              {
+                "id": "B-Z1",
+                "team": "B",
+                "g": "f",
+                "label": "Z1",
+                "pos": [
+                  -3,
+                  -0.4
+                ]
+              },
+              {
+                "id": "B-M1",
+                "team": "B",
+                "g": "m",
+                "label": "M1",
+                "pos": [
+                  -2.2,
+                  -0.4
+                ]
+              },
+              {
+                "id": "B-A1",
+                "team": "B",
+                "g": "f",
+                "label": "A1",
+                "pos": [
+                  3.4,
+                  -3
+                ]
+              },
+              {
+                "id": "B-A2",
+                "team": "B",
+                "g": "m",
+                "label": "A2",
+                "pos": [
+                  -3.5,
+                  -5.6
+                ]
+              },
+              {
+                "id": "B-M2",
+                "team": "B",
+                "g": "f",
+                "label": "M2",
+                "pos": [
+                  -0.6,
+                  -8
+                ]
+              },
+              {
+                "id": "B-Z2",
+                "team": "B",
+                "g": "m",
+                "label": "Z2",
+                "pos": [
+                  3.2,
+                  -6
+                ]
+              }
+            ],
+            "ball": [
+              -3.3,
+              0.9
+            ],
+            "arrows": [
+              {
+                "from": [
+                  -3.3,
+                  0.9
+                ],
+                "to": [
+                  -3,
+                  -0.2
+                ],
+                "kind": "attack",
+                "label": "in den Block"
+              },
+              {
+                "from": [
+                  -3,
+                  -0.2
+                ],
+                "to": [
+                  -2.4,
+                  2.6
+                ],
+                "kind": "ball",
+                "label": "Abpraller"
+              }
+            ],
+            "zones": [
+              {
+                "rect": [
+                  -4.5,
+                  1,
+                  -1,
+                  4
+                ],
+                "color": "red",
+                "label": "hier fällt der Ball"
+              }
+            ]
+          }
+        },
+        {
+          "title": "Innerer Ring",
+          "text": "Drei Spieler bilden einen engen Ring 1–2 m um den Angreifer: Z2 von hinten links, M1 nach ihrem Schein-Anlauf und Z1 nach dem Zuspiel. Sie stehen tief, mit den Armen vor dem Körper, denn abgeprallte Bälle kommen flach und schnell. Wer im inneren Ring steht, bewegt sich mit dem Zuspiel, nicht erst mit dem Schlag.",
+          "frame": {
+            "players": [
+              {
+                "id": "A-A1",
+                "team": "A",
+                "g": "m",
+                "label": "A1",
+                "pos": [
+                  -3.3,
+                  0.9
+                ]
+              },
+              {
+                "id": "A-Z1",
+                "team": "A",
+                "g": "m",
+                "label": "Z1",
+                "pos": [
+                  -0.4,
+                  1.8
+                ],
+                "highlight": true
+              },
+              {
+                "id": "A-M1",
+                "team": "A",
+                "g": "f",
+                "label": "M1",
+                "pos": [
+                  -1.6,
+                  2
+                ],
+                "highlight": true
+              },
+              {
+                "id": "A-A2",
+                "team": "A",
+                "g": "f",
+                "label": "A2",
+                "pos": [
+                  3,
+                  6
+                ]
+              },
+              {
+                "id": "A-M2",
+                "team": "A",
+                "g": "m",
+                "label": "M2",
+                "pos": [
+                  0,
+                  7
+                ]
+              },
+              {
+                "id": "A-Z2",
+                "team": "A",
+                "g": "f",
+                "label": "Z2",
+                "pos": [
+                  -3,
+                  2.6
+                ],
+                "highlight": true
+              },
+              {
+                "id": "B-Z1",
+                "team": "B",
+                "g": "f",
+                "label": "Z1",
+                "pos": [
+                  -3,
+                  -0.4
+                ]
+              },
+              {
+                "id": "B-M1",
+                "team": "B",
+                "g": "m",
+                "label": "M1",
+                "pos": [
+                  -2.2,
+                  -0.4
+                ]
+              },
+              {
+                "id": "B-A1",
+                "team": "B",
+                "g": "f",
+                "label": "A1",
+                "pos": [
+                  3.4,
+                  -3
+                ]
+              },
+              {
+                "id": "B-A2",
+                "team": "B",
+                "g": "m",
+                "label": "A2",
+                "pos": [
+                  -3.5,
+                  -5.6
+                ]
+              },
+              {
+                "id": "B-M2",
+                "team": "B",
+                "g": "f",
+                "label": "M2",
+                "pos": [
+                  -0.6,
+                  -8
+                ]
+              },
+              {
+                "id": "B-Z2",
+                "team": "B",
+                "g": "m",
+                "label": "Z2",
+                "pos": [
+                  3.2,
+                  -6
+                ]
+              }
+            ],
+            "ball": [
+              -3.3,
+              0.9
+            ],
+            "arrows": [
+              {
+                "from": [
+                  -3,
+                  6
+                ],
+                "to": [
+                  -3,
+                  2.6
+                ],
+                "kind": "run"
+              },
+              {
+                "from": [
+                  0.3,
+                  0.8
+                ],
+                "to": [
+                  -1.6,
+                  2
+                ],
+                "kind": "run"
+              },
+              {
+                "from": [
+                  2,
+                  0.8
+                ],
+                "to": [
+                  -0.4,
+                  1.8
+                ],
+                "kind": "run"
+              }
+            ],
+            "zones": [
+              {
+                "rect": [
+                  -4.5,
+                  1.2,
+                  0.5,
+                  3
+                ],
+                "color": "yellow",
+                "label": "innerer Ring"
+              }
+            ]
+          }
+        },
+        {
+          "title": "Äußerer Ring",
+          "text": "M2 und A2 bilden einen zweiten, weiteren Ring auf 4–5 m vom Netz. Sie fangen Bälle ab, die vom Block hoch und weit zurückkommen. Zusammen entsteht ein Halbkreis, in dem jeder Raum einmal besetzt ist.",
+          "frame": {
+            "players": [
+              {
+                "id": "A-A1",
+                "team": "A",
+                "g": "m",
+                "label": "A1",
+                "pos": [
+                  -3.3,
+                  0.9
+                ]
+              },
+              {
+                "id": "A-Z1",
+                "team": "A",
+                "g": "m",
+                "label": "Z1",
+                "pos": [
+                  -0.4,
+                  1.8
+                ]
+              },
+              {
+                "id": "A-M1",
+                "team": "A",
+                "g": "f",
+                "label": "M1",
+                "pos": [
+                  -1.6,
+                  2
+                ]
+              },
+              {
+                "id": "A-A2",
+                "team": "A",
+                "g": "f",
+                "label": "A2",
+                "pos": [
+                  1.2,
+                  5.4
+                ],
+                "highlight": true
+              },
+              {
+                "id": "A-M2",
+                "team": "A",
+                "g": "m",
+                "label": "M2",
+                "pos": [
+                  -1.2,
+                  4.4
+                ],
+                "highlight": true
+              },
+              {
+                "id": "A-Z2",
+                "team": "A",
+                "g": "f",
+                "label": "Z2",
+                "pos": [
+                  -3,
+                  2.6
+                ]
+              },
+              {
+                "id": "B-Z1",
+                "team": "B",
+                "g": "f",
+                "label": "Z1",
+                "pos": [
+                  -3,
+                  -0.4
+                ]
+              },
+              {
+                "id": "B-M1",
+                "team": "B",
+                "g": "m",
+                "label": "M1",
+                "pos": [
+                  -2.2,
+                  -0.4
+                ]
+              },
+              {
+                "id": "B-A1",
+                "team": "B",
+                "g": "f",
+                "label": "A1",
+                "pos": [
+                  3.4,
+                  -3
+                ]
+              },
+              {
+                "id": "B-A2",
+                "team": "B",
+                "g": "m",
+                "label": "A2",
+                "pos": [
+                  -3.5,
+                  -5.6
+                ]
+              },
+              {
+                "id": "B-M2",
+                "team": "B",
+                "g": "f",
+                "label": "M2",
+                "pos": [
+                  -0.6,
+                  -8
+                ]
+              },
+              {
+                "id": "B-Z2",
+                "team": "B",
+                "g": "m",
+                "label": "Z2",
+                "pos": [
+                  3.2,
+                  -6
+                ]
+              }
+            ],
+            "ball": [
+              -3.3,
+              0.9
+            ],
+            "arrows": [
+              {
+                "from": [
+                  0,
+                  7
+                ],
+                "to": [
+                  -1.2,
+                  4.4
+                ],
+                "kind": "run"
+              },
+              {
+                "from": [
+                  3,
+                  6
+                ],
+                "to": [
+                  1.2,
+                  5.4
+                ],
+                "kind": "run"
+              }
+            ],
+            "zones": [
+              {
+                "rect": [
+                  -4.5,
+                  1.2,
+                  0.5,
+                  3
+                ],
+                "color": "yellow",
+                "label": "innerer Ring"
+              },
+              {
+                "rect": [
+                  -3,
+                  3.6,
+                  2.5,
+                  6
+                ],
+                "color": "blue",
+                "label": "äußerer Ring"
+              }
+            ]
+          }
+        },
+        {
+          "title": "Sicherung bei Angriff über die Mitte",
+          "text": "Greift M1 in der Mitte an, verschiebt sich der Ring: Z1 und A1 sichern eng links und rechts, M2 direkt dahinter. Z2 und A2 decken die weiteren Räume an den Seiten. Das Prinzip bleibt gleich: erst eng, dann weit.",
+          "frame": {
+            "players": [
+              {
+                "id": "A-M1",
+                "team": "A",
+                "g": "f",
+                "label": "M1",
+                "pos": [
+                  0.3,
+                  0.8
+                ],
+                "highlight": true
+              },
+              {
+                "id": "A-Z1",
+                "team": "A",
+                "g": "m",
+                "label": "Z1",
+                "pos": [
+                  1.4,
+                  2
+                ]
+              },
+              {
+                "id": "A-A1",
+                "team": "A",
+                "g": "m",
+                "label": "A1",
+                "pos": [
+                  -1.4,
+                  2.2
+                ]
+              },
+              {
+                "id": "A-M2",
+                "team": "A",
+                "g": "m",
+                "label": "M2",
+                "pos": [
+                  0.2,
+                  3.6
+                ]
+              },
+              {
+                "id": "A-Z2",
+                "team": "A",
+                "g": "f",
+                "label": "Z2",
+                "pos": [
+                  -2,
+                  4.6
+                ]
+              },
+              {
+                "id": "A-A2",
+                "team": "A",
+                "g": "f",
+                "label": "A2",
+                "pos": [
+                  2,
+                  4.6
+                ]
+              },
+              {
+                "id": "B-M1",
+                "team": "B",
+                "g": "m",
+                "label": "M1",
+                "pos": [
+                  0.2,
+                  -0.4
+                ]
+              },
+              {
+                "id": "B-Z1",
+                "team": "B",
+                "g": "f",
+                "label": "Z1",
+                "pos": [
+                  -0.8,
+                  -0.4
+                ]
+              },
+              {
+                "id": "B-A1",
+                "team": "B",
+                "g": "f",
+                "label": "A1",
+                "pos": [
+                  3.4,
+                  -3
+                ]
+              },
+              {
+                "id": "B-A2",
+                "team": "B",
+                "g": "m",
+                "label": "A2",
+                "pos": [
+                  -3.4,
+                  -6
+                ]
+              },
+              {
+                "id": "B-M2",
+                "team": "B",
+                "g": "f",
+                "label": "M2",
+                "pos": [
+                  0,
+                  -8
+                ]
+              },
+              {
+                "id": "B-Z2",
+                "team": "B",
+                "g": "m",
+                "label": "Z2",
+                "pos": [
+                  3.2,
+                  -6
+                ]
+              }
+            ],
+            "ball": [
+              0.3,
+              0.8
+            ],
+            "arrows": [],
+            "zones": [
+              {
+                "rect": [
+                  -2.2,
+                  1.4,
+                  2.2,
+                  3
+                ],
+                "color": "yellow",
+                "label": "innerer Ring"
+              },
+              {
+                "rect": [
+                  -3,
+                  3.2,
+                  3,
+                  5.4
+                ],
+                "color": "blue",
+                "label": "äußerer Ring"
+              }
+            ]
+          }
+        },
+        {
+          "title": "Blick auf den Block, Ball hoch in die Mitte",
+          "text": "Wer sichert, schaut auf die Hände der Blocker, nicht auf den Angreifer – dort entscheidet sich, wohin der Ball abprallt. Den gesicherten Ball spielt ihr hoch in die Feldmitte, damit der Zuspieler einen neuen Angriff aufbauen kann. Den zweiten Versuch greift oft eine andere Person an oder schlägt bewusst in den Block, um einen neuen Abpraller zu bekommen.",
+          "frame": {
+            "players": [
+              {
+                "id": "A-A1",
+                "team": "A",
+                "g": "m",
+                "label": "A1",
+                "pos": [
+                  -3.3,
+                  0.9
+                ]
+              },
+              {
+                "id": "A-Z1",
+                "team": "A",
+                "g": "m",
+                "label": "Z1",
+                "pos": [
+                  -0.4,
+                  1.8
+                ]
+              },
+              {
+                "id": "A-M1",
+                "team": "A",
+                "g": "f",
+                "label": "M1",
+                "pos": [
+                  -1.6,
+                  2
+                ]
+              },
+              {
+                "id": "A-A2",
+                "team": "A",
+                "g": "f",
+                "label": "A2",
+                "pos": [
+                  1.2,
+                  5.4
+                ]
+              },
+              {
+                "id": "A-M2",
+                "team": "A",
+                "g": "m",
+                "label": "M2",
+                "pos": [
+                  -1.2,
+                  4.4
+                ]
+              },
+              {
+                "id": "A-Z2",
+                "team": "A",
+                "g": "f",
+                "label": "Z2",
+                "pos": [
+                  -2.6,
+                  2.6
+                ],
+                "highlight": true
+              },
+              {
+                "id": "B-Z1",
+                "team": "B",
+                "g": "f",
+                "label": "Z1",
+                "pos": [
+                  -3,
+                  -0.4
+                ]
+              },
+              {
+                "id": "B-M1",
+                "team": "B",
+                "g": "m",
+                "label": "M1",
+                "pos": [
+                  -2.2,
+                  -0.4
+                ]
+              },
+              {
+                "id": "B-A1",
+                "team": "B",
+                "g": "f",
+                "label": "A1",
+                "pos": [
+                  3.4,
+                  -3
+                ]
+              },
+              {
+                "id": "B-A2",
+                "team": "B",
+                "g": "m",
+                "label": "A2",
+                "pos": [
+                  -3.5,
+                  -5.6
+                ]
+              },
+              {
+                "id": "B-M2",
+                "team": "B",
+                "g": "f",
+                "label": "M2",
+                "pos": [
+                  -0.6,
+                  -8
+                ]
+              },
+              {
+                "id": "B-Z2",
+                "team": "B",
+                "g": "m",
+                "label": "Z2",
+                "pos": [
+                  3.2,
+                  -6
+                ]
+              }
+            ],
+            "ball": [
+              -2.6,
+              2.6
+            ],
+            "arrows": [
+              {
+                "from": [
+                  -3,
+                  -0.2
+                ],
+                "to": [
+                  -2.6,
+                  2.6
+                ],
+                "kind": "ball",
+                "label": "Abpraller"
+              },
+              {
+                "from": [
+                  -2.6,
+                  2.6
+                ],
+                "to": [
+                  0.6,
+                  2.8
+                ],
+                "kind": "ball",
+                "label": "hoch in die Mitte"
+              }
+            ],
+            "zones": []
+          }
+        }
+      ],
+      "quiz": [
+        {
+          "question": "A1 greift über Position 4 an. Du bist M1 und hast gerade den Schein-Anlauf in der Mitte gemacht. Wo bist du jetzt?",
+          "options": [
+            "Tief, 1–2 m neben A1 im inneren Ring",
+            "Am Netz in der Mitte, falls der Ball zurückkommt",
+            "Hinten in der Feldmitte"
+          ],
+          "correct": 0,
+          "explanation": "Nach dem Schein-Anlauf bist du der Person am nächsten, die gleich angreift. Tief im inneren Ring erreichst du steil abprallende Bälle. Am Netz stehend ist der Ball zu schnell an dir vorbei."
+        },
+        {
+          "question": "Der Ball prallt vom gegnerischen Block 2 m hinter euren Angreifer. Du erreichst ihn. Was spielst du?",
+          "options": [
+            "Hoch in die Feldmitte, damit ein neuer Angriff aufgebaut wird",
+            "Sofort mit dem zweiten Kontakt zurück über das Netz",
+            "Flach zurück zu A1"
+          ],
+          "correct": 0,
+          "explanation": "Nach dem Abpraller habt ihr noch zwei Kontakte. Ein hoher Ball in die Mitte gibt dem Zuspieler Zeit und allen Angreifern einen neuen Anlauf. Ein überhasteter zweiter Ball ist meist ein Geschenk für den Gegner.",
+          "frame": {
+            "players": [
+              {
+                "id": "A-A1",
+                "team": "A",
+                "g": "m",
+                "label": "A1",
+                "pos": [
+                  -3.3,
+                  0.9
+                ]
+              },
+              {
+                "id": "A-Z1",
+                "team": "A",
+                "g": "m",
+                "label": "Z1",
+                "pos": [
+                  -0.4,
+                  1.8
+                ]
+              },
+              {
+                "id": "A-M1",
+                "team": "A",
+                "g": "f",
+                "label": "M1",
+                "pos": [
+                  -1.6,
+                  2
+                ]
+              },
+              {
+                "id": "A-A2",
+                "team": "A",
+                "g": "f",
+                "label": "A2",
+                "pos": [
+                  1.2,
+                  5.4
+                ]
+              },
+              {
+                "id": "A-M2",
+                "team": "A",
+                "g": "m",
+                "label": "M2",
+                "pos": [
+                  -1.2,
+                  4.4
+                ]
+              },
+              {
+                "id": "A-Z2",
+                "team": "A",
+                "g": "f",
+                "label": "Z2",
+                "pos": [
+                  -3,
+                  2.6
+                ],
+                "highlight": true
+              },
+              {
+                "id": "B-Z1",
+                "team": "B",
+                "g": "f",
+                "label": "Z1",
+                "pos": [
+                  -3,
+                  -0.4
+                ]
+              },
+              {
+                "id": "B-M1",
+                "team": "B",
+                "g": "m",
+                "label": "M1",
+                "pos": [
+                  -2.2,
+                  -0.4
+                ]
+              },
+              {
+                "id": "B-A1",
+                "team": "B",
+                "g": "f",
+                "label": "A1",
+                "pos": [
+                  3.4,
+                  -3
+                ]
+              },
+              {
+                "id": "B-A2",
+                "team": "B",
+                "g": "m",
+                "label": "A2",
+                "pos": [
+                  -3.5,
+                  -5.6
+                ]
+              },
+              {
+                "id": "B-M2",
+                "team": "B",
+                "g": "f",
+                "label": "M2",
+                "pos": [
+                  -0.6,
+                  -8
+                ]
+              },
+              {
+                "id": "B-Z2",
+                "team": "B",
+                "g": "m",
+                "label": "Z2",
+                "pos": [
+                  3.2,
+                  -6
+                ]
+              }
+            ],
+            "ball": [
+              -2.6,
+              2.6
+            ],
+            "arrows": [
+              {
+                "from": [
+                  -3,
+                  -0.2
+                ],
+                "to": [
+                  -2.6,
+                  2.6
+                ],
+                "kind": "ball"
+              }
+            ],
+            "zones": []
+          }
+        },
+        {
+          "question": "Ihr stellt euch zur Sicherung auf, trotzdem fallen die Abpraller zwischen Angreifer und Sichernde. Was ist der häufigste Grund?",
+          "options": [
+            "Die Sichernden stehen zu hoch und zu weit weg",
+            "Der Angreifer schlägt zu hart",
+            "Der Gegner blockt zu gut"
+          ],
+          "correct": 0,
+          "explanation": "Abpraller kommen flach und schnell nah am Angreifer herunter. Wer aufrecht und 3–4 m entfernt steht, kommt nicht mehr tief genug unter den Ball. Näher heran und tiefer in die Knie lösen das meist sofort."
+        }
+      ]
+    },
+    {
+      "id": "tak-transition-abwehr-angriff",
+      "title": "Übergang Abwehr – Angriff: vom Block in den Konter",
+      "topic": "uebergang",
+      "focus": [
+        "stellungsspiel",
+        "angriff",
+        "zuspiel"
+      ],
+      "levels": [
+        "freizeit",
+        "mixedliga",
+        "ambitioniert"
+      ],
+      "summary": "Nach der Abwehr muss aus Blockern und Abwehrspielern in zwei Sekunden ein Angriff werden. Abwehrziel, Wege der Blocker in den Anlauf, das Konterzuspiel und die Sicherung im Gegenangriff.",
+      "steps": [
+        {
+          "title": "Ausgangslage: Der Block steht",
+          "text": "Der Gegner greift über seine Position 4 an, Z1 und M1 blocken, A1 hat sich zur kurzen Diagonale gelöst. Ab jetzt zählt jede Zehntelsekunde: Wer im Konter angreifen will, muss gedanklich schon beim nächsten Ball sein. Hier geht der Schlag in die Diagonale zu Z2.",
+          "frame": {
+            "players": [
+              {
+                "id": "A-Z1",
+                "team": "A",
+                "g": "m",
+                "label": "Z1",
+                "pos": [
+                  2.9,
+                  0.4
+                ]
+              },
+              {
+                "id": "A-M1",
+                "team": "A",
+                "g": "f",
+                "label": "M1",
+                "pos": [
+                  2,
+                  0.4
+                ]
+              },
+              {
+                "id": "A-A1",
+                "team": "A",
+                "g": "m",
+                "label": "A1",
+                "pos": [
+                  -3.4,
+                  3
+                ]
+              },
+              {
+                "id": "A-A2",
+                "team": "A",
+                "g": "f",
+                "label": "A2",
+                "pos": [
+                  3.6,
+                  5.4
+                ]
+              },
+              {
+                "id": "A-M2",
+                "team": "A",
+                "g": "m",
+                "label": "M2",
+                "pos": [
+                  0.8,
+                  8
+                ]
+              },
+              {
+                "id": "A-Z2",
+                "team": "A",
+                "g": "f",
+                "label": "Z2",
+                "pos": [
+                  -3,
+                  6
+                ]
+              },
+              {
+                "id": "B-Z1",
+                "team": "B",
+                "g": "f",
+                "label": "Z1",
+                "pos": [
+                  -2,
+                  -0.8
+                ]
+              },
+              {
+                "id": "B-A1",
+                "team": "B",
+                "g": "f",
+                "label": "A1",
+                "pos": [
+                  3.3,
+                  -0.9
+                ]
+              },
+              {
+                "id": "B-M1",
+                "team": "B",
+                "g": "m",
+                "label": "M1",
+                "pos": [
+                  0.4,
+                  -1.6
+                ]
+              },
+              {
+                "id": "B-Z2",
+                "team": "B",
+                "g": "m",
+                "label": "Z2",
+                "pos": [
+                  2.4,
+                  -3
+                ]
+              },
+              {
+                "id": "B-M2",
+                "team": "B",
+                "g": "f",
+                "label": "M2",
+                "pos": [
+                  0.6,
+                  -4.6
+                ]
+              },
+              {
+                "id": "B-A2",
+                "team": "B",
+                "g": "m",
+                "label": "A2",
+                "pos": [
+                  -1.6,
+                  -5
+                ]
+              }
+            ],
+            "ball": [
+              3.3,
+              -0.9
+            ],
+            "arrows": [
+              {
+                "from": [
+                  3.3,
+                  -0.9
+                ],
+                "to": [
+                  -3,
+                  6
+                ],
+                "kind": "attack",
+                "label": "Diagonale"
+              }
+            ],
+            "zones": []
+          }
+        },
+        {
+          "title": "Abwehr hoch in die Mitte",
+          "text": "Z2 wehrt den Ball hoch zur Feldmitte ab, etwa 2–3 m vom Netz und leicht rechts. Das Ziel liegt weiter vom Netz weg als bei der Annahme, weil Z1 erst vom Block landen und sich drehen muss. Ein hoher Ball kauft dem ganzen Team Zeit.",
+          "frame": {
+            "players": [
+              {
+                "id": "A-Z1",
+                "team": "A",
+                "g": "m",
+                "label": "Z1",
+                "pos": [
+                  2.9,
+                  0.4
+                ]
+              },
+              {
+                "id": "A-M1",
+                "team": "A",
+                "g": "f",
+                "label": "M1",
+                "pos": [
+                  2,
+                  0.4
+                ]
+              },
+              {
+                "id": "A-A1",
+                "team": "A",
+                "g": "m",
+                "label": "A1",
+                "pos": [
+                  -3.4,
+                  3
+                ]
+              },
+              {
+                "id": "A-A2",
+                "team": "A",
+                "g": "f",
+                "label": "A2",
+                "pos": [
+                  3.6,
+                  5.4
+                ]
+              },
+              {
+                "id": "A-M2",
+                "team": "A",
+                "g": "m",
+                "label": "M2",
+                "pos": [
+                  0.8,
+                  8
+                ]
+              },
+              {
+                "id": "A-Z2",
+                "team": "A",
+                "g": "f",
+                "label": "Z2",
+                "pos": [
+                  -3,
+                  6
+                ],
+                "highlight": true
+              },
+              {
+                "id": "B-Z1",
+                "team": "B",
+                "g": "f",
+                "label": "Z1",
+                "pos": [
+                  -2,
+                  -0.8
+                ]
+              },
+              {
+                "id": "B-A1",
+                "team": "B",
+                "g": "f",
+                "label": "A1",
+                "pos": [
+                  3.3,
+                  -0.9
+                ]
+              },
+              {
+                "id": "B-M1",
+                "team": "B",
+                "g": "m",
+                "label": "M1",
+                "pos": [
+                  0.4,
+                  -1.6
+                ]
+              },
+              {
+                "id": "B-Z2",
+                "team": "B",
+                "g": "m",
+                "label": "Z2",
+                "pos": [
+                  2.4,
+                  -3
+                ]
+              },
+              {
+                "id": "B-M2",
+                "team": "B",
+                "g": "f",
+                "label": "M2",
+                "pos": [
+                  0.6,
+                  -4.6
+                ]
+              },
+              {
+                "id": "B-A2",
+                "team": "B",
+                "g": "m",
+                "label": "A2",
+                "pos": [
+                  -1.6,
+                  -5
+                ]
+              }
+            ],
+            "ball": [
+              -3,
+              6
+            ],
+            "arrows": [
+              {
+                "from": [
+                  -3,
+                  6
+                ],
+                "to": [
+                  1,
+                  2.6
+                ],
+                "kind": "ball",
+                "label": "Abwehr hoch"
+              }
+            ],
+            "zones": [
+              {
+                "rect": [
+                  0,
+                  1.6,
+                  2.4,
+                  3.4
+                ],
+                "color": "green",
+                "label": "Abwehrziel"
+              }
+            ]
+          }
+        },
+        {
+          "title": "Landen – drehen – lösen",
+          "text": "Z1 landet vom Block, dreht sich zur Feldmitte und läuft unter den Ball. M1 landet und geht sofort rückwärts auf etwa 3 m, um Anlauf nehmen zu können. A1 steht schon außen bereit – wer nach dem Block am Netz stehen bleibt, kann nicht angreifen.",
+          "frame": {
+            "players": [
+              {
+                "id": "A-Z1",
+                "team": "A",
+                "g": "m",
+                "label": "Z1",
+                "pos": [
+                  1.1,
+                  2
+                ],
+                "highlight": true
+              },
+              {
+                "id": "A-M1",
+                "team": "A",
+                "g": "f",
+                "label": "M1",
+                "pos": [
+                  0.6,
+                  3
+                ],
+                "highlight": true
+              },
+              {
+                "id": "A-A1",
+                "team": "A",
+                "g": "m",
+                "label": "A1",
+                "pos": [
+                  -4,
+                  3.5
+                ]
+              },
+              {
+                "id": "A-A2",
+                "team": "A",
+                "g": "f",
+                "label": "A2",
+                "pos": [
+                  3.6,
+                  5.4
+                ]
+              },
+              {
+                "id": "A-M2",
+                "team": "A",
+                "g": "m",
+                "label": "M2",
+                "pos": [
+                  0.8,
+                  8
+                ]
+              },
+              {
+                "id": "A-Z2",
+                "team": "A",
+                "g": "f",
+                "label": "Z2",
+                "pos": [
+                  -3,
+                  6
+                ]
+              },
+              {
+                "id": "B-Z1",
+                "team": "B",
+                "g": "f",
+                "label": "Z1",
+                "pos": [
+                  -2.6,
+                  -0.4
+                ]
+              },
+              {
+                "id": "B-M1",
+                "team": "B",
+                "g": "m",
+                "label": "M1",
+                "pos": [
+                  0,
+                  -0.4
+                ]
+              },
+              {
+                "id": "B-A1",
+                "team": "B",
+                "g": "f",
+                "label": "A1",
+                "pos": [
+                  2.6,
+                  -0.4
+                ]
+              },
+              {
+                "id": "B-A2",
+                "team": "B",
+                "g": "m",
+                "label": "A2",
+                "pos": [
+                  -3.2,
+                  -6.6
+                ]
+              },
+              {
+                "id": "B-M2",
+                "team": "B",
+                "g": "f",
+                "label": "M2",
+                "pos": [
+                  0,
+                  -8
+                ]
+              },
+              {
+                "id": "B-Z2",
+                "team": "B",
+                "g": "m",
+                "label": "Z2",
+                "pos": [
+                  3.2,
+                  -6.6
+                ]
+              }
+            ],
+            "ball": [
+              1,
+              2.6
+            ],
+            "arrows": [
+              {
+                "from": [
+                  2.9,
+                  0.4
+                ],
+                "to": [
+                  1.1,
+                  2
+                ],
+                "kind": "run",
+                "label": "drehen"
+              },
+              {
+                "from": [
+                  2,
+                  0.4
+                ],
+                "to": [
+                  0.6,
+                  3
+                ],
+                "kind": "run",
+                "label": "3 m zurück"
+              },
+              {
+                "from": [
+                  -3.4,
+                  3
+                ],
+                "to": [
+                  -4,
+                  3.5
+                ],
+                "kind": "run"
+              }
+            ],
+            "zones": []
+          }
+        },
+        {
+          "title": "Das Konterzuspiel",
+          "text": "Aus der Feldmitte ist das hohe Zuspiel auf Position 4 die sichere Wahl. Kommt die Abwehr gut und M1 ist rechtzeitig zurück, ist auch ein halbhoher Ball in die Mitte möglich. Der gegnerische Block ist nach dem eigenen Angriff oft noch nicht sortiert.",
+          "frame": {
+            "players": [
+              {
+                "id": "A-Z1",
+                "team": "A",
+                "g": "m",
+                "label": "Z1",
+                "pos": [
+                  1.1,
+                  2
+                ]
+              },
+              {
+                "id": "A-M1",
+                "team": "A",
+                "g": "f",
+                "label": "M1",
+                "pos": [
+                  0.6,
+                  3
+                ]
+              },
+              {
+                "id": "A-A1",
+                "team": "A",
+                "g": "m",
+                "label": "A1",
+                "pos": [
+                  -4,
+                  3.5
+                ],
+                "highlight": true
+              },
+              {
+                "id": "A-A2",
+                "team": "A",
+                "g": "f",
+                "label": "A2",
+                "pos": [
+                  3.6,
+                  5.4
+                ]
+              },
+              {
+                "id": "A-M2",
+                "team": "A",
+                "g": "m",
+                "label": "M2",
+                "pos": [
+                  0.8,
+                  8
+                ]
+              },
+              {
+                "id": "A-Z2",
+                "team": "A",
+                "g": "f",
+                "label": "Z2",
+                "pos": [
+                  -3,
+                  6
+                ]
+              },
+              {
+                "id": "B-Z1",
+                "team": "B",
+                "g": "f",
+                "label": "Z1",
+                "pos": [
+                  -2.6,
+                  -0.4
+                ]
+              },
+              {
+                "id": "B-M1",
+                "team": "B",
+                "g": "m",
+                "label": "M1",
+                "pos": [
+                  0,
+                  -0.4
+                ]
+              },
+              {
+                "id": "B-A1",
+                "team": "B",
+                "g": "f",
+                "label": "A1",
+                "pos": [
+                  2.6,
+                  -0.4
+                ]
+              },
+              {
+                "id": "B-A2",
+                "team": "B",
+                "g": "m",
+                "label": "A2",
+                "pos": [
+                  -3.2,
+                  -6.6
+                ]
+              },
+              {
+                "id": "B-M2",
+                "team": "B",
+                "g": "f",
+                "label": "M2",
+                "pos": [
+                  0,
+                  -8
+                ]
+              },
+              {
+                "id": "B-Z2",
+                "team": "B",
+                "g": "m",
+                "label": "Z2",
+                "pos": [
+                  3.2,
+                  -6.6
+                ]
+              }
+            ],
+            "ball": [
+              1.1,
+              2
+            ],
+            "arrows": [
+              {
+                "from": [
+                  1.1,
+                  2
+                ],
+                "to": [
+                  -3.3,
+                  0.9
+                ],
+                "kind": "ball",
+                "label": "hoch auf 4"
+              },
+              {
+                "from": [
+                  1.1,
+                  2
+                ],
+                "to": [
+                  0.4,
+                  0.8
+                ],
+                "kind": "ball",
+                "label": "Mitte halbhoch"
+              },
+              {
+                "from": [
+                  -4,
+                  3.5
+                ],
+                "to": [
+                  -3.3,
+                  0.9
+                ],
+                "kind": "run"
+              },
+              {
+                "from": [
+                  0.6,
+                  3
+                ],
+                "to": [
+                  0.3,
+                  0.8
+                ],
+                "kind": "run"
+              }
+            ],
+            "zones": []
+          }
+        },
+        {
+          "title": "Sicherung im Konter",
+          "text": "Mit dem Zuspiel rücken alle in die Angriffssicherung: Z2, M1 und Z1 eng um A1, M2 und A2 weiter dahinter. Der Konter ist erst vorbei, wenn der Ball im gegnerischen Feld liegt. Danach geht es sofort zurück in die Abwehrgrundstellung.",
+          "frame": {
+            "players": [
+              {
+                "id": "A-A1",
+                "team": "A",
+                "g": "m",
+                "label": "A1",
+                "pos": [
+                  -3.3,
+                  0.9
+                ],
+                "highlight": true
+              },
+              {
+                "id": "A-Z1",
+                "team": "A",
+                "g": "m",
+                "label": "Z1",
+                "pos": [
+                  -0.4,
+                  2
+                ]
+              },
+              {
+                "id": "A-M1",
+                "team": "A",
+                "g": "f",
+                "label": "M1",
+                "pos": [
+                  -1.4,
+                  2.2
+                ]
+              },
+              {
+                "id": "A-Z2",
+                "team": "A",
+                "g": "f",
+                "label": "Z2",
+                "pos": [
+                  -3,
+                  2.8
+                ]
+              },
+              {
+                "id": "A-M2",
+                "team": "A",
+                "g": "m",
+                "label": "M2",
+                "pos": [
+                  -1.2,
+                  4.6
+                ]
+              },
+              {
+                "id": "A-A2",
+                "team": "A",
+                "g": "f",
+                "label": "A2",
+                "pos": [
+                  1.2,
+                  5.4
+                ]
+              },
+              {
+                "id": "B-Z1",
+                "team": "B",
+                "g": "f",
+                "label": "Z1",
+                "pos": [
+                  -3,
+                  -0.4
+                ]
+              },
+              {
+                "id": "B-M1",
+                "team": "B",
+                "g": "m",
+                "label": "M1",
+                "pos": [
+                  -2.2,
+                  -0.4
+                ]
+              },
+              {
+                "id": "B-A1",
+                "team": "B",
+                "g": "f",
+                "label": "A1",
+                "pos": [
+                  3.4,
+                  -3
+                ]
+              },
+              {
+                "id": "B-A2",
+                "team": "B",
+                "g": "m",
+                "label": "A2",
+                "pos": [
+                  -3.5,
+                  -5.6
+                ]
+              },
+              {
+                "id": "B-M2",
+                "team": "B",
+                "g": "f",
+                "label": "M2",
+                "pos": [
+                  -0.6,
+                  -8
+                ]
+              },
+              {
+                "id": "B-Z2",
+                "team": "B",
+                "g": "m",
+                "label": "Z2",
+                "pos": [
+                  3.2,
+                  -6
+                ]
+              }
+            ],
+            "ball": [
+              -3.3,
+              0.9
+            ],
+            "arrows": [
+              {
+                "from": [
+                  -3,
+                  6
+                ],
+                "to": [
+                  -3,
+                  2.8
+                ],
+                "kind": "run"
+              },
+              {
+                "from": [
+                  3.6,
+                  5.4
+                ],
+                "to": [
+                  1.2,
+                  5.4
+                ],
+                "kind": "run"
+              },
+              {
+                "from": [
+                  0.8,
+                  8
+                ],
+                "to": [
+                  -1.2,
+                  4.6
+                ],
+                "kind": "run"
+              }
+            ],
+            "zones": []
+          }
+        }
+      ],
+      "quiz": [
+        {
+          "question": "Du hast als Mittelblockerin geblockt, der Ball ist jetzt bei der Abwehr. Was machst du zuerst?",
+          "options": [
+            "Landen, zum Feld drehen und sofort auf etwa 3 m zurück für den Anlauf",
+            "Am Netz stehen bleiben, falls der Ball zurückkommt",
+            "Zum Ball laufen und die Abwehr sichern"
+          ],
+          "correct": 0,
+          "explanation": "Ohne Abstand zum Netz gibt es keinen Anlauf und damit keinen Angriff aus der Mitte. Die Abwehr sichern die Hinterspieler. Je schneller du zurück bist, desto eher kann Z1 dich anspielen."
+        },
+        {
+          "question": "Du wehrst einen harten Diagonalschlag ab. Wohin zielst du?",
+          "options": [
+            "Hoch in die Feldmitte, 2–3 m vom Netz, leicht rechts",
+            "Flach an die Netzkante zum Zuspieler",
+            "Direkt zurück ins gegnerische Feld"
+          ],
+          "correct": 0,
+          "explanation": "Z1 landet gerade vom Block und braucht Zeit, um unter den Ball zu kommen. Ein hoher Ball mit Abstand zum Netz ist stellbar, ein flacher Ball an die Netzkante oft nicht. Zurück ins gegnerische Feld verschenkt den eigenen Angriff."
+        },
+        {
+          "question": "Z1 hat den gegnerischen Angriff im Block berührt, der Ball fliegt hoch in euer Feld. Darf Z1 den nächsten Ball stellen?",
+          "options": [
+            "Ja – die Blockberührung zählt nicht als Teamkontakt, Z1 darf weiterspielen",
+            "Nein – Z1 hat den Ball schon berührt, jemand anderes muss stellen",
+            "Nein – nach einem Block muss der nächste Kontakt über das Netz gehen"
+          ],
+          "correct": 0,
+          "explanation": "Eine Blockberührung zählt nicht als Teamkontakt; danach hat die Mannschaft noch drei Berührungen (Regel 14.4.1). Den ersten Ball nach dem Block darf jeder spielen, auch der Blockspieler selbst (Regel 14.4.2)."
+        }
+      ]
+    },
+    {
+      "id": "tak-freeball",
+      "title": "Freeball: Ruf, Umstellung, Angriff mit voller Auswahl",
+      "topic": "uebergang",
+      "focus": [
+        "stellungsspiel",
+        "kommunikation",
+        "annahme"
+      ],
+      "levels": [
+        "einsteiger",
+        "freizeit",
+        "mixedliga"
+      ],
+      "summary": "Spielt der Gegner den Ball ohne Angriff herüber, habt ihr die beste Ausgangslage des ganzen Ballwechsels. Erkennen, rufen, umstellen, oben annehmen und alle Angriffsoptionen nutzen – und der Unterschied zum Down-Ball.",
+      "steps": [
+        {
+          "title": "Freeball erkennen",
+          "text": "Ein Freeball ist ein Ball, den der Gegner ohne Angriff über das Netz spielt – meist mit Bagger oder Pritschen aus einer Notlage. Typisches Signal: Der dritte Ball wird weit vom Netz oder von unten gespielt. Wer das früh erkennt, gewinnt Zeit für einen geordneten Angriff.",
+          "frame": {
+            "players": [
+              {
+                "id": "A-Z1",
+                "team": "A",
+                "g": "m",
+                "label": "Z1",
+                "pos": [
+                  2.6,
+                  0.5
+                ]
+              },
+              {
+                "id": "A-M1",
+                "team": "A",
+                "g": "f",
+                "label": "M1",
+                "pos": [
+                  0,
+                  0.5
+                ]
+              },
+              {
+                "id": "A-A1",
+                "team": "A",
+                "g": "m",
+                "label": "A1",
+                "pos": [
+                  -2.6,
+                  0.5
+                ]
+              },
+              {
+                "id": "A-A2",
+                "team": "A",
+                "g": "f",
+                "label": "A2",
+                "pos": [
+                  3.3,
+                  6.3
+                ]
+              },
+              {
+                "id": "A-M2",
+                "team": "A",
+                "g": "m",
+                "label": "M2",
+                "pos": [
+                  0,
+                  8
+                ]
+              },
+              {
+                "id": "A-Z2",
+                "team": "A",
+                "g": "f",
+                "label": "Z2",
+                "pos": [
+                  -3.3,
+                  6.3
+                ]
+              },
+              {
+                "id": "B-M2",
+                "team": "B",
+                "g": "f",
+                "label": "M2",
+                "pos": [
+                  0.8,
+                  -6.5
+                ],
+                "highlight": true
+              },
+              {
+                "id": "B-A2",
+                "team": "B",
+                "g": "m",
+                "label": "A2",
+                "pos": [
+                  -2.6,
+                  -4.8
+                ]
+              },
+              {
+                "id": "B-Z2",
+                "team": "B",
+                "g": "m",
+                "label": "Z2",
+                "pos": [
+                  2.8,
+                  -5
+                ]
+              },
+              {
+                "id": "B-Z1",
+                "team": "B",
+                "g": "f",
+                "label": "Z1",
+                "pos": [
+                  -1.8,
+                  -1.6
+                ]
+              },
+              {
+                "id": "B-M1",
+                "team": "B",
+                "g": "m",
+                "label": "M1",
+                "pos": [
+                  0.2,
+                  -1.8
+                ]
+              },
+              {
+                "id": "B-A1",
+                "team": "B",
+                "g": "f",
+                "label": "A1",
+                "pos": [
+                  3,
+                  -2.6
+                ]
+              }
+            ],
+            "ball": [
+              0.8,
+              -6.5
+            ],
+            "arrows": [
+              {
+                "from": [
+                  0.8,
+                  -6.5
+                ],
+                "to": [
+                  0.4,
+                  5.6
+                ],
+                "kind": "ball",
+                "label": "Freeball"
+              }
+            ],
+            "zones": []
+          }
+        },
+        {
+          "title": "Ruf „Frei!“ und Umstellung",
+          "text": "Wer den Freeball zuerst erkennt, ruft laut „Frei!“. Die Vorderspieler lösen sich vom Netz – Z1 an die Zuspielposition, M1 und A1 auf etwa 3 m in den Anlauf. Die drei Hinterspieler stellen sich wie bei der Annahme in eine Reihe.",
+          "frame": {
+            "players": [
+              {
+                "id": "A-Z1",
+                "team": "A",
+                "g": "m",
+                "label": "Z1",
+                "pos": [
+                  2,
+                  0.9
+                ]
+              },
+              {
+                "id": "A-M1",
+                "team": "A",
+                "g": "f",
+                "label": "M1",
+                "pos": [
+                  0.4,
+                  3
+                ]
+              },
+              {
+                "id": "A-A1",
+                "team": "A",
+                "g": "m",
+                "label": "A1",
+                "pos": [
+                  -3.8,
+                  3.5
+                ]
+              },
+              {
+                "id": "A-A2",
+                "team": "A",
+                "g": "f",
+                "label": "A2",
+                "pos": [
+                  2.8,
+                  5.4
+                ]
+              },
+              {
+                "id": "A-M2",
+                "team": "A",
+                "g": "m",
+                "label": "M2",
+                "pos": [
+                  0.4,
+                  5.6
+                ]
+              },
+              {
+                "id": "A-Z2",
+                "team": "A",
+                "g": "f",
+                "label": "Z2",
+                "pos": [
+                  -2.8,
+                  5.4
+                ]
+              },
+              {
+                "id": "B-M2",
+                "team": "B",
+                "g": "f",
+                "label": "M2",
+                "pos": [
+                  0.8,
+                  -6.5
+                ]
+              },
+              {
+                "id": "B-A2",
+                "team": "B",
+                "g": "m",
+                "label": "A2",
+                "pos": [
+                  -2.6,
+                  -4.8
+                ]
+              },
+              {
+                "id": "B-Z2",
+                "team": "B",
+                "g": "m",
+                "label": "Z2",
+                "pos": [
+                  2.8,
+                  -5
+                ]
+              },
+              {
+                "id": "B-Z1",
+                "team": "B",
+                "g": "f",
+                "label": "Z1",
+                "pos": [
+                  -1.8,
+                  -1.6
+                ]
+              },
+              {
+                "id": "B-M1",
+                "team": "B",
+                "g": "m",
+                "label": "M1",
+                "pos": [
+                  0.2,
+                  -1.8
+                ]
+              },
+              {
+                "id": "B-A1",
+                "team": "B",
+                "g": "f",
+                "label": "A1",
+                "pos": [
+                  3,
+                  -2.6
+                ]
+              }
+            ],
+            "ball": [
+              0.6,
+              -0.8
+            ],
+            "arrows": [
+              {
+                "from": [
+                  2.6,
+                  0.5
+                ],
+                "to": [
+                  2,
+                  0.9
+                ],
+                "kind": "run"
+              },
+              {
+                "from": [
+                  0,
+                  0.5
+                ],
+                "to": [
+                  0.4,
+                  3
+                ],
+                "kind": "run",
+                "label": "lösen"
+              },
+              {
+                "from": [
+                  -2.6,
+                  0.5
+                ],
+                "to": [
+                  -3.8,
+                  3.5
+                ],
+                "kind": "run",
+                "label": "lösen"
+              },
+              {
+                "from": [
+                  0,
+                  8
+                ],
+                "to": [
+                  0.4,
+                  5.6
+                ],
+                "kind": "run"
+              }
+            ],
+            "zones": []
+          }
+        },
+        {
+          "title": "Oben annehmen",
+          "text": "Ein Freeball kommt hoch und langsam – ideal für eine obere Annahme. Gepritscht landet der Ball genauer beim Zuspieler als mit dem Bagger. Zuständig ist, wer den Ball vor dem Körper hat; die anderen öffnen sich zum Ball.",
+          "frame": {
+            "players": [
+              {
+                "id": "A-Z1",
+                "team": "A",
+                "g": "m",
+                "label": "Z1",
+                "pos": [
+                  2,
+                  0.9
+                ]
+              },
+              {
+                "id": "A-M1",
+                "team": "A",
+                "g": "f",
+                "label": "M1",
+                "pos": [
+                  0.4,
+                  3
+                ]
+              },
+              {
+                "id": "A-A1",
+                "team": "A",
+                "g": "m",
+                "label": "A1",
+                "pos": [
+                  -3.8,
+                  3.5
+                ]
+              },
+              {
+                "id": "A-A2",
+                "team": "A",
+                "g": "f",
+                "label": "A2",
+                "pos": [
+                  2.8,
+                  5.4
+                ]
+              },
+              {
+                "id": "A-M2",
+                "team": "A",
+                "g": "m",
+                "label": "M2",
+                "pos": [
+                  0.4,
+                  5.6
+                ],
+                "highlight": true
+              },
+              {
+                "id": "A-Z2",
+                "team": "A",
+                "g": "f",
+                "label": "Z2",
+                "pos": [
+                  -2.8,
+                  5.4
+                ]
+              },
+              {
+                "id": "B-M2",
+                "team": "B",
+                "g": "f",
+                "label": "M2",
+                "pos": [
+                  0.8,
+                  -6.5
+                ]
+              },
+              {
+                "id": "B-A2",
+                "team": "B",
+                "g": "m",
+                "label": "A2",
+                "pos": [
+                  -2.6,
+                  -4.8
+                ]
+              },
+              {
+                "id": "B-Z2",
+                "team": "B",
+                "g": "m",
+                "label": "Z2",
+                "pos": [
+                  2.8,
+                  -5
+                ]
+              },
+              {
+                "id": "B-Z1",
+                "team": "B",
+                "g": "f",
+                "label": "Z1",
+                "pos": [
+                  -1.8,
+                  -1.6
+                ]
+              },
+              {
+                "id": "B-M1",
+                "team": "B",
+                "g": "m",
+                "label": "M1",
+                "pos": [
+                  0.2,
+                  -1.8
+                ]
+              },
+              {
+                "id": "B-A1",
+                "team": "B",
+                "g": "f",
+                "label": "A1",
+                "pos": [
+                  3,
+                  -2.6
+                ]
+              }
+            ],
+            "ball": [
+              0.4,
+              5.6
+            ],
+            "arrows": [
+              {
+                "from": [
+                  0.4,
+                  5.6
+                ],
+                "to": [
+                  2,
+                  0.9
+                ],
+                "kind": "ball",
+                "label": "pritschen"
+              }
+            ],
+            "zones": []
+          }
+        },
+        {
+          "title": "Angriff mit allen Optionen",
+          "text": "Nach einem Freeball ist die Annahme meist perfekt und alle Angreifer stehen bereit. Jetzt sind Schnellangriff in der Mitte, Rückpass und der zweite Ball des Zuspielers realistisch. Wer hier nur hoch auf 4 spielt, verschenkt seinen Vorteil.",
+          "frame": {
+            "players": [
+              {
+                "id": "A-Z1",
+                "team": "A",
+                "g": "m",
+                "label": "Z1",
+                "pos": [
+                  2,
+                  0.9
+                ]
+              },
+              {
+                "id": "A-M1",
+                "team": "A",
+                "g": "f",
+                "label": "M1",
+                "pos": [
+                  0.4,
+                  3
+                ],
+                "highlight": true
+              },
+              {
+                "id": "A-A1",
+                "team": "A",
+                "g": "m",
+                "label": "A1",
+                "pos": [
+                  -3.8,
+                  3.5
+                ],
+                "highlight": true
+              },
+              {
+                "id": "A-A2",
+                "team": "A",
+                "g": "f",
+                "label": "A2",
+                "pos": [
+                  2.8,
+                  5.4
+                ]
+              },
+              {
+                "id": "A-M2",
+                "team": "A",
+                "g": "m",
+                "label": "M2",
+                "pos": [
+                  0.4,
+                  5.6
+                ]
+              },
+              {
+                "id": "A-Z2",
+                "team": "A",
+                "g": "f",
+                "label": "Z2",
+                "pos": [
+                  -2.8,
+                  5.4
+                ]
+              },
+              {
+                "id": "B-Z1",
+                "team": "B",
+                "g": "f",
+                "label": "Z1",
+                "pos": [
+                  -2.6,
+                  -0.4
+                ]
+              },
+              {
+                "id": "B-M1",
+                "team": "B",
+                "g": "m",
+                "label": "M1",
+                "pos": [
+                  0,
+                  -0.4
+                ]
+              },
+              {
+                "id": "B-A1",
+                "team": "B",
+                "g": "f",
+                "label": "A1",
+                "pos": [
+                  2.6,
+                  -0.4
+                ]
+              },
+              {
+                "id": "B-A2",
+                "team": "B",
+                "g": "m",
+                "label": "A2",
+                "pos": [
+                  -3.2,
+                  -6.6
+                ]
+              },
+              {
+                "id": "B-M2",
+                "team": "B",
+                "g": "f",
+                "label": "M2",
+                "pos": [
+                  0,
+                  -8
+                ]
+              },
+              {
+                "id": "B-Z2",
+                "team": "B",
+                "g": "m",
+                "label": "Z2",
+                "pos": [
+                  3.2,
+                  -6.6
+                ]
+              }
+            ],
+            "ball": [
+              2,
+              0.9
+            ],
+            "arrows": [
+              {
+                "from": [
+                  0.4,
+                  3
+                ],
+                "to": [
+                  0.3,
+                  0.8
+                ],
+                "kind": "run",
+                "label": "Schnell Mitte"
+              },
+              {
+                "from": [
+                  -3.8,
+                  3.5
+                ],
+                "to": [
+                  -3.3,
+                  0.9
+                ],
+                "kind": "run"
+              },
+              {
+                "from": [
+                  2,
+                  0.9
+                ],
+                "to": [
+                  0.4,
+                  0.8
+                ],
+                "kind": "ball"
+              },
+              {
+                "from": [
+                  2,
+                  0.9
+                ],
+                "to": [
+                  -3.3,
+                  0.9
+                ],
+                "kind": "ball"
+              }
+            ],
+            "zones": []
+          }
+        },
+        {
+          "title": "Down-Ball: Angriff aus dem Stand",
+          "text": "Schlägt der Gegner aus dem Stand oder weit vom Netz, ist das kein Freeball, sondern ein Down-Ball. Ruf: „Down!“ – niemand springt zum Block, die Vorderspieler gehen einen Schritt vom Netz weg, die Abwehr bleibt etwas tiefer. Der Ball kommt härter als ein Freeball, aber vorhersehbar.",
+          "frame": {
+            "players": [
+              {
+                "id": "A-Z1",
+                "team": "A",
+                "g": "m",
+                "label": "Z1",
+                "pos": [
+                  2.4,
+                  1.6
+                ]
+              },
+              {
+                "id": "A-M1",
+                "team": "A",
+                "g": "f",
+                "label": "M1",
+                "pos": [
+                  0.2,
+                  1.8
+                ]
+              },
+              {
+                "id": "A-A1",
+                "team": "A",
+                "g": "m",
+                "label": "A1",
+                "pos": [
+                  -3,
+                  2.6
+                ]
+              },
+              {
+                "id": "A-A2",
+                "team": "A",
+                "g": "f",
+                "label": "A2",
+                "pos": [
+                  3.2,
+                  7
+                ]
+              },
+              {
+                "id": "A-M2",
+                "team": "A",
+                "g": "m",
+                "label": "M2",
+                "pos": [
+                  0.2,
+                  7.6
+                ]
+              },
+              {
+                "id": "A-Z2",
+                "team": "A",
+                "g": "f",
+                "label": "Z2",
+                "pos": [
+                  -3.2,
+                  7
+                ]
+              },
+              {
+                "id": "B-A1",
+                "team": "B",
+                "g": "f",
+                "label": "A1",
+                "pos": [
+                  2.6,
+                  -3
+                ],
+                "highlight": true
+              },
+              {
+                "id": "B-Z1",
+                "team": "B",
+                "g": "f",
+                "label": "Z1",
+                "pos": [
+                  -1,
+                  -1.8
+                ]
+              },
+              {
+                "id": "B-M1",
+                "team": "B",
+                "g": "m",
+                "label": "M1",
+                "pos": [
+                  0.4,
+                  -1.6
+                ]
+              },
+              {
+                "id": "B-A2",
+                "team": "B",
+                "g": "m",
+                "label": "A2",
+                "pos": [
+                  -2.2,
+                  -4.8
+                ]
+              },
+              {
+                "id": "B-M2",
+                "team": "B",
+                "g": "f",
+                "label": "M2",
+                "pos": [
+                  0.4,
+                  -5.6
+                ]
+              },
+              {
+                "id": "B-Z2",
+                "team": "B",
+                "g": "m",
+                "label": "Z2",
+                "pos": [
+                  2.4,
+                  -5.6
+                ]
+              }
+            ],
+            "ball": [
+              2.6,
+              -3
+            ],
+            "arrows": [
+              {
+                "from": [
+                  2.6,
+                  -3
+                ],
+                "to": [
+                  -1.6,
+                  6.6
+                ],
+                "kind": "attack",
+                "label": "aus dem Stand"
+              }
+            ],
+            "zones": []
+          }
+        }
+      ],
+      "quiz": [
+        {
+          "question": "Der Gegner spielt den dritten Ball mit einem Bagger hoch über das Netz. Du stehst vorne in der Mitte. Was machst du?",
+          "options": [
+            "„Frei!“ rufen, auf etwa 3 m lösen und den Anlauf vorbereiten",
+            "Am Netz bleiben und blocken",
+            "Nach hinten laufen und annehmen"
+          ],
+          "correct": 0,
+          "explanation": "Gegen einen Freeball gibt es nichts zu blocken. Wer sich vom Netz löst, kann angreifen, und die Annahme übernehmen die Hinterspieler. Der Ruf sorgt dafür, dass alle gleichzeitig umstellen."
+        },
+        {
+          "question": "Ein Freeball kommt hoch in die Feldmitte auf dich zu. Wie nimmst du ihn an?",
+          "options": [
+            "Pritschen, hoch zur Zuspielposition",
+            "Mit einem harten Bagger direkt zurück ins gegnerische Feld",
+            "Ausweichen, damit der Zuspieler ihn nimmt"
+          ],
+          "correct": 0,
+          "explanation": "Pritschen ist bei hohen, langsamen Bällen das genaueste Zuspiel. Der Zuspieler braucht den zweiten Ball für sich. Ein direkter Rückschlag verschenkt die beste Angriffschance des Ballwechsels.",
+          "frame": {
+            "players": [
+              {
+                "id": "A-Z1",
+                "team": "A",
+                "g": "m",
+                "label": "Z1",
+                "pos": [
+                  2,
+                  0.9
+                ]
+              },
+              {
+                "id": "A-M1",
+                "team": "A",
+                "g": "f",
+                "label": "M1",
+                "pos": [
+                  0.4,
+                  3
+                ]
+              },
+              {
+                "id": "A-A1",
+                "team": "A",
+                "g": "m",
+                "label": "A1",
+                "pos": [
+                  -3.8,
+                  3.5
+                ]
+              },
+              {
+                "id": "A-A2",
+                "team": "A",
+                "g": "f",
+                "label": "A2",
+                "pos": [
+                  2.8,
+                  5.4
+                ]
+              },
+              {
+                "id": "A-M2",
+                "team": "A",
+                "g": "m",
+                "label": "M2",
+                "pos": [
+                  0.4,
+                  5.6
+                ],
+                "highlight": true
+              },
+              {
+                "id": "A-Z2",
+                "team": "A",
+                "g": "f",
+                "label": "Z2",
+                "pos": [
+                  -2.8,
+                  5.4
+                ]
+              },
+              {
+                "id": "B-M2",
+                "team": "B",
+                "g": "f",
+                "label": "M2",
+                "pos": [
+                  0.8,
+                  -6.5
+                ]
+              },
+              {
+                "id": "B-A2",
+                "team": "B",
+                "g": "m",
+                "label": "A2",
+                "pos": [
+                  -2.6,
+                  -4.8
+                ]
+              },
+              {
+                "id": "B-Z2",
+                "team": "B",
+                "g": "m",
+                "label": "Z2",
+                "pos": [
+                  2.8,
+                  -5
+                ]
+              },
+              {
+                "id": "B-Z1",
+                "team": "B",
+                "g": "f",
+                "label": "Z1",
+                "pos": [
+                  -1.8,
+                  -1.6
+                ]
+              },
+              {
+                "id": "B-M1",
+                "team": "B",
+                "g": "m",
+                "label": "M1",
+                "pos": [
+                  0.2,
+                  -1.8
+                ]
+              },
+              {
+                "id": "B-A1",
+                "team": "B",
+                "g": "f",
+                "label": "A1",
+                "pos": [
+                  3,
+                  -2.6
+                ]
+              }
+            ],
+            "ball": [
+              0.4,
+              5.6
+            ],
+            "arrows": [
+              {
+                "from": [
+                  0.8,
+                  -6.5
+                ],
+                "to": [
+                  0.4,
+                  5.6
+                ],
+                "kind": "ball",
+                "label": "Freeball"
+              }
+            ],
+            "zones": []
+          }
+        },
+        {
+          "question": "Ein gegnerischer Spieler steht 4 m vom Netz und holt zum Schlag aus dem Stand aus. Was ruft ihr?",
+          "options": [
+            "„Down!“ – kein Block, Vorderspieler einen Schritt zurück, Abwehr etwas tiefer",
+            "„Frei!“ – alle lösen sich zum Angriff",
+            "„Block!“ – zwei springen am Netz"
+          ],
+          "correct": 0,
+          "explanation": "Ein Schlag aus dem Stand ist zu hart für einen Freeball-Aufbau, aber zu flach und zu weit weg für einen sinnvollen Block. Die Down-Ball-Stellung verteidigt ihn und hält trotzdem den Weg in den Angriff kurz."
+        }
+      ]
+    },
+    {
+      "id": "tak-aufschlag-zielzonen",
+      "title": "Aufschlagtaktik: Zielzonen, Nahtstellen und Angreifer anspielen",
+      "topic": "aufschlag",
+      "focus": [
+        "aufschlag",
+        "spielverstaendnis"
+      ],
+      "levels": [
+        "einsteiger",
+        "freizeit",
+        "mixedliga"
+      ],
+      "summary": "Mit dem Aufschlag beginnt die Abwehr. Zielzonen statt „irgendwie rein“, Nahtstellen zwischen den Annehmenden, Aufschläge auf den Angreifer und ein Risiko, das zu Spielstand und eigener Technik passt.",
+      "steps": [
+        {
+          "title": "Zielzonen statt „irgendwie rein“",
+          "text": "Teilt das gegnerische Feld in sechs Zonen, nummeriert wie die Positionen. Wer vor dem Aufschlag eine Zone wählt, schlägt bewusster auf als jemand, der nur „rein“ will. Erst kommt die Sicherheit, dann das Ziel: Eine Zone, die du in acht von zehn Fällen triffst, ist dein Standardziel.",
+          "frame": {
+            "players": [
+              {
+                "id": "A-A2",
+                "team": "A",
+                "g": "f",
+                "label": "A2",
+                "pos": [
+                  3,
+                  9.9
+                ],
+                "highlight": true
+              },
+              {
+                "id": "A-Z1",
+                "team": "A",
+                "g": "m",
+                "label": "Z1",
+                "pos": [
+                  2.6,
+                  0.8
+                ]
+              },
+              {
+                "id": "A-M1",
+                "team": "A",
+                "g": "f",
+                "label": "M1",
+                "pos": [
+                  0,
+                  0.8
+                ]
+              },
+              {
+                "id": "A-A1",
+                "team": "A",
+                "g": "m",
+                "label": "A1",
+                "pos": [
+                  -2.6,
+                  0.8
+                ]
+              },
+              {
+                "id": "A-M2",
+                "team": "A",
+                "g": "m",
+                "label": "M2",
+                "pos": [
+                  0,
+                  6.8
+                ]
+              },
+              {
+                "id": "A-Z2",
+                "team": "A",
+                "g": "f",
+                "label": "Z2",
+                "pos": [
+                  -3,
+                  6.5
+                ]
+              },
+              {
+                "id": "B-Z1",
+                "team": "B",
+                "g": "f",
+                "label": "Z1",
+                "pos": [
+                  -2.6,
+                  -0.9
+                ]
+              },
+              {
+                "id": "B-M1",
+                "team": "B",
+                "g": "m",
+                "label": "M1",
+                "pos": [
+                  0,
+                  -4
+                ]
+              },
+              {
+                "id": "B-A1",
+                "team": "B",
+                "g": "f",
+                "label": "A1",
+                "pos": [
+                  3,
+                  -4.4
+                ]
+              },
+              {
+                "id": "B-A2",
+                "team": "B",
+                "g": "m",
+                "label": "A2",
+                "pos": [
+                  -3,
+                  -4.6
+                ]
+              },
+              {
+                "id": "B-M2",
+                "team": "B",
+                "g": "f",
+                "label": "M2",
+                "pos": [
+                  -1.6,
+                  -7
+                ]
+              },
+              {
+                "id": "B-Z2",
+                "team": "B",
+                "g": "m",
+                "label": "Z2",
+                "pos": [
+                  1.6,
+                  -7
+                ]
+              }
+            ],
+            "ball": [
+              3,
+              9.6
+            ],
+            "arrows": [],
+            "zones": [
+              {
+                "rect": [
+                  -4.5,
+                  -9,
+                  -1.5,
+                  -4.5
+                ],
+                "color": "yellow",
+                "label": "Zone 1"
+              },
+              {
+                "rect": [
+                  -1.5,
+                  -9,
+                  1.5,
+                  -4.5
+                ],
+                "color": "blue",
+                "label": "Zone 6"
+              },
+              {
+                "rect": [
+                  1.5,
+                  -9,
+                  4.5,
+                  -4.5
+                ],
+                "color": "yellow",
+                "label": "Zone 5"
+              },
+              {
+                "rect": [
+                  -4.5,
+                  -4.5,
+                  -1.5,
+                  0
+                ],
+                "color": "blue",
+                "label": "Zone 2"
+              },
+              {
+                "rect": [
+                  -1.5,
+                  -4.5,
+                  1.5,
+                  0
+                ],
+                "color": "yellow",
+                "label": "Zone 3"
+              },
+              {
+                "rect": [
+                  1.5,
+                  -4.5,
+                  4.5,
+                  0
+                ],
+                "color": "blue",
+                "label": "Zone 4"
+              }
+            ]
+          }
+        },
+        {
+          "title": "Seitliche Nahtstelle",
+          "text": "Zwischen zwei nebeneinander stehenden Annehmenden ist die Zuständigkeit am unklarsten. Ein Aufschlag genau dorthin erzwingt eine schnelle Entscheidung – oft zögern beide oder laufen zusammen. Achtet darauf, welches Paar sich schon einmal angeschaut hat.",
+          "frame": {
+            "players": [
+              {
+                "id": "A-A2",
+                "team": "A",
+                "g": "f",
+                "label": "A2",
+                "pos": [
+                  3,
+                  9.9
+                ]
+              },
+              {
+                "id": "A-Z1",
+                "team": "A",
+                "g": "m",
+                "label": "Z1",
+                "pos": [
+                  2.6,
+                  0.8
+                ]
+              },
+              {
+                "id": "A-M1",
+                "team": "A",
+                "g": "f",
+                "label": "M1",
+                "pos": [
+                  0,
+                  0.8
+                ]
+              },
+              {
+                "id": "A-A1",
+                "team": "A",
+                "g": "m",
+                "label": "A1",
+                "pos": [
+                  -2.6,
+                  0.8
+                ]
+              },
+              {
+                "id": "A-M2",
+                "team": "A",
+                "g": "m",
+                "label": "M2",
+                "pos": [
+                  0,
+                  6.8
+                ]
+              },
+              {
+                "id": "A-Z2",
+                "team": "A",
+                "g": "f",
+                "label": "Z2",
+                "pos": [
+                  -3,
+                  6.5
+                ]
+              },
+              {
+                "id": "B-Z1",
+                "team": "B",
+                "g": "f",
+                "label": "Z1",
+                "pos": [
+                  -2.6,
+                  -0.9
+                ]
+              },
+              {
+                "id": "B-M1",
+                "team": "B",
+                "g": "m",
+                "label": "M1",
+                "pos": [
+                  0,
+                  -4
+                ],
+                "highlight": true
+              },
+              {
+                "id": "B-A1",
+                "team": "B",
+                "g": "f",
+                "label": "A1",
+                "pos": [
+                  3,
+                  -4.4
+                ]
+              },
+              {
+                "id": "B-A2",
+                "team": "B",
+                "g": "m",
+                "label": "A2",
+                "pos": [
+                  -3,
+                  -4.6
+                ],
+                "highlight": true
+              },
+              {
+                "id": "B-M2",
+                "team": "B",
+                "g": "f",
+                "label": "M2",
+                "pos": [
+                  -1.6,
+                  -7
+                ]
+              },
+              {
+                "id": "B-Z2",
+                "team": "B",
+                "g": "m",
+                "label": "Z2",
+                "pos": [
+                  1.6,
+                  -7
+                ]
+              }
+            ],
+            "ball": [
+              -1.5,
+              -4.4
+            ],
+            "arrows": [
+              {
+                "from": [
+                  3,
+                  9.9
+                ],
+                "to": [
+                  -1.5,
+                  -4.4
+                ],
+                "kind": "serve",
+                "label": "Naht"
+              }
+            ],
+            "zones": [
+              {
+                "rect": [
+                  -2.1,
+                  -5.2,
+                  -1,
+                  -3.6
+                ],
+                "color": "red",
+                "label": "Naht"
+              }
+            ]
+          }
+        },
+        {
+          "title": "Nahtstelle vorne – hinten",
+          "text": "Ein Ball, der knapp über die vordere Person hinwegfliegt, bringt zwei in Konflikt: Die Vordere greift oft noch danach, die Hintere wartet ab. Gute Ziele sind Bälle, die in Schulterhöhe der vorderen Person ankommen. Flatteraufschläge mit flacher Flugkurve eignen sich dafür besonders.",
+          "frame": {
+            "players": [
+              {
+                "id": "A-A2",
+                "team": "A",
+                "g": "f",
+                "label": "A2",
+                "pos": [
+                  3,
+                  9.9
+                ]
+              },
+              {
+                "id": "A-Z1",
+                "team": "A",
+                "g": "m",
+                "label": "Z1",
+                "pos": [
+                  2.6,
+                  0.8
+                ]
+              },
+              {
+                "id": "A-M1",
+                "team": "A",
+                "g": "f",
+                "label": "M1",
+                "pos": [
+                  0,
+                  0.8
+                ]
+              },
+              {
+                "id": "A-A1",
+                "team": "A",
+                "g": "m",
+                "label": "A1",
+                "pos": [
+                  -2.6,
+                  0.8
+                ]
+              },
+              {
+                "id": "A-M2",
+                "team": "A",
+                "g": "m",
+                "label": "M2",
+                "pos": [
+                  0,
+                  6.8
+                ]
+              },
+              {
+                "id": "A-Z2",
+                "team": "A",
+                "g": "f",
+                "label": "Z2",
+                "pos": [
+                  -3,
+                  6.5
+                ]
+              },
+              {
+                "id": "B-Z1",
+                "team": "B",
+                "g": "f",
+                "label": "Z1",
+                "pos": [
+                  -2.6,
+                  -0.9
+                ]
+              },
+              {
+                "id": "B-M1",
+                "team": "B",
+                "g": "m",
+                "label": "M1",
+                "pos": [
+                  0,
+                  -4
+                ],
+                "highlight": true
+              },
+              {
+                "id": "B-A1",
+                "team": "B",
+                "g": "f",
+                "label": "A1",
+                "pos": [
+                  3,
+                  -4.4
+                ]
+              },
+              {
+                "id": "B-A2",
+                "team": "B",
+                "g": "m",
+                "label": "A2",
+                "pos": [
+                  -3,
+                  -4.6
+                ]
+              },
+              {
+                "id": "B-M2",
+                "team": "B",
+                "g": "f",
+                "label": "M2",
+                "pos": [
+                  -1.6,
+                  -7
+                ]
+              },
+              {
+                "id": "B-Z2",
+                "team": "B",
+                "g": "m",
+                "label": "Z2",
+                "pos": [
+                  1.6,
+                  -7
+                ],
+                "highlight": true
+              }
+            ],
+            "ball": [
+              0.8,
+              -5.6
+            ],
+            "arrows": [
+              {
+                "from": [
+                  3,
+                  9.9
+                ],
+                "to": [
+                  0.8,
+                  -5.6
+                ],
+                "kind": "serve",
+                "label": "über die Vordere"
+              }
+            ],
+            "zones": []
+          }
+        },
+        {
+          "title": "Auf den Angreifer, der danach angreifen soll",
+          "text": "Im 4-2 nehmen die Außenangreifer meist mit an. Schlägst du auf die Person, die gleich angreifen soll, muss sie annehmen und dann noch in den Anlauf – ihr Angriff wird langsamer und schwächer. Das gilt besonders für den stärksten Angreifer des Gegners.",
+          "frame": {
+            "players": [
+              {
+                "id": "A-A2",
+                "team": "A",
+                "g": "f",
+                "label": "A2",
+                "pos": [
+                  3,
+                  9.9
+                ]
+              },
+              {
+                "id": "A-Z1",
+                "team": "A",
+                "g": "m",
+                "label": "Z1",
+                "pos": [
+                  2.6,
+                  0.8
+                ]
+              },
+              {
+                "id": "A-M1",
+                "team": "A",
+                "g": "f",
+                "label": "M1",
+                "pos": [
+                  0,
+                  0.8
+                ]
+              },
+              {
+                "id": "A-A1",
+                "team": "A",
+                "g": "m",
+                "label": "A1",
+                "pos": [
+                  -2.6,
+                  0.8
+                ]
+              },
+              {
+                "id": "A-M2",
+                "team": "A",
+                "g": "m",
+                "label": "M2",
+                "pos": [
+                  0,
+                  6.8
+                ]
+              },
+              {
+                "id": "A-Z2",
+                "team": "A",
+                "g": "f",
+                "label": "Z2",
+                "pos": [
+                  -3,
+                  6.5
+                ]
+              },
+              {
+                "id": "B-Z1",
+                "team": "B",
+                "g": "f",
+                "label": "Z1",
+                "pos": [
+                  -2.6,
+                  -0.9
+                ]
+              },
+              {
+                "id": "B-M1",
+                "team": "B",
+                "g": "m",
+                "label": "M1",
+                "pos": [
+                  0,
+                  -4
+                ]
+              },
+              {
+                "id": "B-A1",
+                "team": "B",
+                "g": "f",
+                "label": "A1",
+                "pos": [
+                  3,
+                  -4.4
+                ],
+                "highlight": true
+              },
+              {
+                "id": "B-A2",
+                "team": "B",
+                "g": "m",
+                "label": "A2",
+                "pos": [
+                  -3,
+                  -4.6
+                ]
+              },
+              {
+                "id": "B-M2",
+                "team": "B",
+                "g": "f",
+                "label": "M2",
+                "pos": [
+                  -1.6,
+                  -7
+                ]
+              },
+              {
+                "id": "B-Z2",
+                "team": "B",
+                "g": "m",
+                "label": "Z2",
+                "pos": [
+                  1.6,
+                  -7
+                ]
+              }
+            ],
+            "ball": [
+              3,
+              -4.4
+            ],
+            "arrows": [
+              {
+                "from": [
+                  3,
+                  9.9
+                ],
+                "to": [
+                  3,
+                  -4.4
+                ],
+                "kind": "serve"
+              },
+              {
+                "from": [
+                  3,
+                  -4.4
+                ],
+                "to": [
+                  4,
+                  -3.5
+                ],
+                "kind": "run",
+                "label": "dann Anlauf"
+              },
+              {
+                "from": [
+                  4,
+                  -3.5
+                ],
+                "to": [
+                  3.3,
+                  -0.9
+                ],
+                "kind": "run"
+              }
+            ],
+            "zones": []
+          }
+        },
+        {
+          "title": "Risiko steuern",
+          "text": "Wie viel Risiko du nimmst, hängt vom Spielstand und von deinem Aufschlag ab. Beim knappen Satzende und nach einem Aufschlagfehler im eigenen Team zielst du mit deinem sichersten Aufschlag auf eine große Zone; mit Vorsprung darfst du Ecken und Nahtstellen suchen. Jede Person wählt Ziele, die zu ihrer Technik passen – ein sicherer Aufschlag von unten schlägt einen wackligen Sprungaufschlag.",
+          "frame": {
+            "players": [
+              {
+                "id": "A-A2",
+                "team": "A",
+                "g": "f",
+                "label": "A2",
+                "pos": [
+                  3,
+                  9.9
+                ],
+                "highlight": true
+              },
+              {
+                "id": "A-Z1",
+                "team": "A",
+                "g": "m",
+                "label": "Z1",
+                "pos": [
+                  2.6,
+                  0.8
+                ]
+              },
+              {
+                "id": "A-M1",
+                "team": "A",
+                "g": "f",
+                "label": "M1",
+                "pos": [
+                  0,
+                  0.8
+                ]
+              },
+              {
+                "id": "A-A1",
+                "team": "A",
+                "g": "m",
+                "label": "A1",
+                "pos": [
+                  -2.6,
+                  0.8
+                ]
+              },
+              {
+                "id": "A-M2",
+                "team": "A",
+                "g": "m",
+                "label": "M2",
+                "pos": [
+                  0,
+                  6.8
+                ]
+              },
+              {
+                "id": "A-Z2",
+                "team": "A",
+                "g": "f",
+                "label": "Z2",
+                "pos": [
+                  -3,
+                  6.5
+                ]
+              },
+              {
+                "id": "B-Z1",
+                "team": "B",
+                "g": "f",
+                "label": "Z1",
+                "pos": [
+                  -2.6,
+                  -0.9
+                ]
+              },
+              {
+                "id": "B-M1",
+                "team": "B",
+                "g": "m",
+                "label": "M1",
+                "pos": [
+                  0,
+                  -4
+                ]
+              },
+              {
+                "id": "B-A1",
+                "team": "B",
+                "g": "f",
+                "label": "A1",
+                "pos": [
+                  3,
+                  -4.4
+                ]
+              },
+              {
+                "id": "B-A2",
+                "team": "B",
+                "g": "m",
+                "label": "A2",
+                "pos": [
+                  -3,
+                  -4.6
+                ]
+              },
+              {
+                "id": "B-M2",
+                "team": "B",
+                "g": "f",
+                "label": "M2",
+                "pos": [
+                  -1.6,
+                  -7
+                ]
+              },
+              {
+                "id": "B-Z2",
+                "team": "B",
+                "g": "m",
+                "label": "Z2",
+                "pos": [
+                  1.6,
+                  -7
+                ]
+              }
+            ],
+            "ball": [
+              3,
+              9.6
+            ],
+            "arrows": [],
+            "zones": [
+              {
+                "rect": [
+                  -1.5,
+                  -9,
+                  4.5,
+                  -4.5
+                ],
+                "color": "green",
+                "label": "sicheres Ziel"
+              },
+              {
+                "rect": [
+                  -4.5,
+                  -9,
+                  -3,
+                  -7.5
+                ],
+                "color": "red",
+                "label": "Risikoziel"
+              }
+            ]
+          }
+        }
+      ],
+      "quiz": [
+        {
+          "question": "Der Gegner nimmt in der W an. Zwischen M1 und A2 vorne rechts ist eine Lücke, beide haben sich schon einmal fragend angeschaut. Wohin schlägst du auf?",
+          "options": [
+            "In die Naht zwischen beiden",
+            "Direkt auf die sicherste Annahmeperson",
+            "Möglichst hart in die Feldmitte, egal wohin"
+          ],
+          "correct": 0,
+          "explanation": "Eine unklare Zuständigkeit ist die beste Einladung: Wer zögert, nimmt schlecht an. Ein harter Aufschlag ohne Ziel erhöht nur die Fehlerquote.",
+          "frame": {
+            "players": [
+              {
+                "id": "A-A2",
+                "team": "A",
+                "g": "f",
+                "label": "A2",
+                "pos": [
+                  3,
+                  9.9
+                ]
+              },
+              {
+                "id": "A-Z1",
+                "team": "A",
+                "g": "m",
+                "label": "Z1",
+                "pos": [
+                  2.6,
+                  0.8
+                ]
+              },
+              {
+                "id": "A-M1",
+                "team": "A",
+                "g": "f",
+                "label": "M1",
+                "pos": [
+                  0,
+                  0.8
+                ]
+              },
+              {
+                "id": "A-A1",
+                "team": "A",
+                "g": "m",
+                "label": "A1",
+                "pos": [
+                  -2.6,
+                  0.8
+                ]
+              },
+              {
+                "id": "A-M2",
+                "team": "A",
+                "g": "m",
+                "label": "M2",
+                "pos": [
+                  0,
+                  6.8
+                ]
+              },
+              {
+                "id": "A-Z2",
+                "team": "A",
+                "g": "f",
+                "label": "Z2",
+                "pos": [
+                  -3,
+                  6.5
+                ]
+              },
+              {
+                "id": "B-Z1",
+                "team": "B",
+                "g": "f",
+                "label": "Z1",
+                "pos": [
+                  -2.6,
+                  -0.9
+                ]
+              },
+              {
+                "id": "B-M1",
+                "team": "B",
+                "g": "m",
+                "label": "M1",
+                "pos": [
+                  0,
+                  -4
+                ],
+                "highlight": true
+              },
+              {
+                "id": "B-A1",
+                "team": "B",
+                "g": "f",
+                "label": "A1",
+                "pos": [
+                  3,
+                  -4.4
+                ]
+              },
+              {
+                "id": "B-A2",
+                "team": "B",
+                "g": "m",
+                "label": "A2",
+                "pos": [
+                  -3,
+                  -4.6
+                ],
+                "highlight": true
+              },
+              {
+                "id": "B-M2",
+                "team": "B",
+                "g": "f",
+                "label": "M2",
+                "pos": [
+                  -1.6,
+                  -7
+                ]
+              },
+              {
+                "id": "B-Z2",
+                "team": "B",
+                "g": "m",
+                "label": "Z2",
+                "pos": [
+                  1.6,
+                  -7
+                ]
+              }
+            ],
+            "ball": [
+              3,
+              9.6
+            ],
+            "arrows": [],
+            "zones": []
+          }
+        },
+        {
+          "question": "Stand 23:24 gegen euch, du schlägst auf. Dein Aufschlag von unten ist sicher, dein Flatteraufschlag wackelt. Was machst du?",
+          "options": [
+            "Sicher von unten in eine große Zone",
+            "Flatteraufschlag in die Ecke – jetzt muss Druck her",
+            "Sprungaufschlag probieren"
+          ],
+          "correct": 0,
+          "explanation": "Ein Aufschlagfehler beendet den Satz. Ein sicherer Aufschlag in eine große Zone zwingt den Gegner, den Punkt selbst zu erspielen. Druck mit einer unsicheren Technik ist hier die schlechteste Wahl."
+        },
+        {
+          "question": "Der stärkste gegnerische Außenangreifer steht vorne links und nimmt in dieser Rotation mit an. Wohin zielt dein Aufschlag?",
+          "options": [
+            "Auf ihn – er muss annehmen und danach in den Anlauf",
+            "Weit weg von ihm, damit er nicht ins Spiel kommt",
+            "Auf den gegnerischen Zuspieler am Netz"
+          ],
+          "correct": 0,
+          "explanation": "Wer annimmt, verliert Zeit für den Anlauf und greift schwächer an. Schlägst du weit weg von ihm, kann er sich in Ruhe auf seinen Angriff vorbereiten. Der vordere Zuspieler nimmt im 4-2 in der Regel nicht an."
+        }
+      ]
+    },
+    {
+      "id": "tak-aufschlag-laeufer-kurz-lang",
+      "title": "Aufschlagtaktik: Läufer und Zuspieler stören, kurz und lang variieren",
+      "topic": "aufschlag",
+      "focus": [
+        "aufschlag",
+        "spielverstaendnis"
+      ],
+      "levels": [
+        "freizeit",
+        "mixedliga",
+        "ambitioniert"
+      ],
+      "summary": "Der Aufschlag kann das gegnerische Zuspiel stören, bevor es entsteht: auf den Laufweg der Läuferin, in den Weg des Zuspielers, kurz oder lang. Wann welche Variante wirkt und was sie riskiert.",
+      "steps": [
+        {
+          "title": "Gegner mit Läuferin von Position 1",
+          "text": "Der Gegner spielt 5-1, seine Zuspielerin läuft von Position 1 an der Seitenlinie nach vorne. Ein Aufschlag in Zone 1 auf ihren Laufweg zwingt sie zu warten oder selbst anzunehmen. Nimmt sie an, stellt jemand anderes – meist ungenauer.",
+          "frame": {
+            "players": [
+              {
+                "id": "A-A2",
+                "team": "A",
+                "g": "f",
+                "label": "A2",
+                "pos": [
+                  3,
+                  9.9
+                ]
+              },
+              {
+                "id": "A-Z1",
+                "team": "A",
+                "g": "m",
+                "label": "Z1",
+                "pos": [
+                  2.6,
+                  0.8
+                ]
+              },
+              {
+                "id": "A-M1",
+                "team": "A",
+                "g": "f",
+                "label": "M1",
+                "pos": [
+                  0,
+                  0.8
+                ]
+              },
+              {
+                "id": "A-A1",
+                "team": "A",
+                "g": "m",
+                "label": "A1",
+                "pos": [
+                  -2.6,
+                  0.8
+                ]
+              },
+              {
+                "id": "A-M2",
+                "team": "A",
+                "g": "m",
+                "label": "M2",
+                "pos": [
+                  0,
+                  6.8
+                ]
+              },
+              {
+                "id": "A-Z2",
+                "team": "A",
+                "g": "f",
+                "label": "Z2",
+                "pos": [
+                  -3,
+                  6.5
+                ]
+              },
+              {
+                "id": "B-A2",
+                "team": "B",
+                "g": "m",
+                "label": "D",
+                "pos": [
+                  3.1,
+                  -1
+                ]
+              },
+              {
+                "id": "B-M1",
+                "team": "B",
+                "g": "m",
+                "label": "M1",
+                "pos": [
+                  0,
+                  -1.2
+                ]
+              },
+              {
+                "id": "B-A1",
+                "team": "B",
+                "g": "f",
+                "label": "A1",
+                "pos": [
+                  -2.4,
+                  -4.6
+                ]
+              },
+              {
+                "id": "B-Z2",
+                "team": "B",
+                "g": "m",
+                "label": "Z2",
+                "pos": [
+                  2.6,
+                  -5
+                ]
+              },
+              {
+                "id": "B-M2",
+                "team": "B",
+                "g": "f",
+                "label": "M2",
+                "pos": [
+                  0,
+                  -5.6
+                ]
+              },
+              {
+                "id": "B-Z1",
+                "team": "B",
+                "g": "f",
+                "label": "Z",
+                "pos": [
+                  -4,
+                  -4.9
+                ],
+                "highlight": true
+              }
+            ],
+            "ball": [
+              -2.8,
+              -4
+            ],
+            "arrows": [
+              {
+                "from": [
+                  3,
+                  9.9
+                ],
+                "to": [
+                  -2.8,
+                  -4
+                ],
+                "kind": "serve",
+                "label": "auf den Laufweg"
+              },
+              {
+                "from": [
+                  -4,
+                  -4.9
+                ],
+                "to": [
+                  -2,
+                  -0.8
+                ],
+                "kind": "run",
+                "label": "Läuferin"
+              }
+            ],
+            "zones": [
+              {
+                "rect": [
+                  -4.5,
+                  -5.5,
+                  -1.5,
+                  -2.5
+                ],
+                "color": "red",
+                "label": "Laufweg"
+              }
+            ]
+          }
+        },
+        {
+          "title": "Gegner im 4-2 mit Zuspieler auf Position 4",
+          "text": "Steht der gegnerische Zuspieler vorne links, läuft er mit dem Aufschlag quer zur Zuspielposition. Ein kurzer Aufschlag in die Feldmitte holt die Annehmenden genau in seinen Laufweg. Selbst wenn die Annahme gelingt, kommt sie oft hektisch.",
+          "frame": {
+            "players": [
+              {
+                "id": "A-A2",
+                "team": "A",
+                "g": "f",
+                "label": "A2",
+                "pos": [
+                  3,
+                  9.9
+                ]
+              },
+              {
+                "id": "A-Z1",
+                "team": "A",
+                "g": "m",
+                "label": "Z1",
+                "pos": [
+                  2.6,
+                  0.8
+                ]
+              },
+              {
+                "id": "A-M1",
+                "team": "A",
+                "g": "f",
+                "label": "M1",
+                "pos": [
+                  0,
+                  0.8
+                ]
+              },
+              {
+                "id": "A-A1",
+                "team": "A",
+                "g": "m",
+                "label": "A1",
+                "pos": [
+                  -2.6,
+                  0.8
+                ]
+              },
+              {
+                "id": "A-M2",
+                "team": "A",
+                "g": "m",
+                "label": "M2",
+                "pos": [
+                  0,
+                  6.8
+                ]
+              },
+              {
+                "id": "A-Z2",
+                "team": "A",
+                "g": "f",
+                "label": "Z2",
+                "pos": [
+                  -3,
+                  6.5
+                ]
+              },
+              {
+                "id": "B-Z1",
+                "team": "B",
+                "g": "f",
+                "label": "Z1",
+                "pos": [
+                  0.4,
+                  -0.8
+                ],
+                "highlight": true
+              },
+              {
+                "id": "B-M1",
+                "team": "B",
+                "g": "m",
+                "label": "M1",
+                "pos": [
+                  -0.2,
+                  -4
+                ]
+              },
+              {
+                "id": "B-A1",
+                "team": "B",
+                "g": "f",
+                "label": "A1",
+                "pos": [
+                  -3,
+                  -4.4
+                ]
+              },
+              {
+                "id": "B-A2",
+                "team": "B",
+                "g": "m",
+                "label": "A2",
+                "pos": [
+                  3,
+                  -4.6
+                ]
+              },
+              {
+                "id": "B-M2",
+                "team": "B",
+                "g": "f",
+                "label": "M2",
+                "pos": [
+                  1.4,
+                  -7.1
+                ]
+              },
+              {
+                "id": "B-Z2",
+                "team": "B",
+                "g": "m",
+                "label": "Z2",
+                "pos": [
+                  -1.6,
+                  -7.1
+                ]
+              }
+            ],
+            "ball": [
+              -0.8,
+              -2.6
+            ],
+            "arrows": [
+              {
+                "from": [
+                  3,
+                  9.9
+                ],
+                "to": [
+                  -0.8,
+                  -2.6
+                ],
+                "kind": "serve",
+                "label": "kurz Mitte"
+              },
+              {
+                "from": [
+                  0.4,
+                  -0.8
+                ],
+                "to": [
+                  -2,
+                  -0.8
+                ],
+                "kind": "run",
+                "label": "Zuspielerweg"
+              },
+              {
+                "from": [
+                  -0.2,
+                  -4
+                ],
+                "to": [
+                  -0.6,
+                  -2.8
+                ],
+                "kind": "run"
+              }
+            ],
+            "zones": []
+          }
+        },
+        {
+          "title": "Kurzer Aufschlag",
+          "text": "Kurz heißt: knapp über das Netz, Landung 2–3 m dahinter. Die Annehmenden müssen nach vorne, und wer danach angreifen soll, verliert seinen Anlaufweg. Das Risiko ist der Netzfehler – kurz schlägt nur, wer den Ball auch kurz kontrollieren kann.",
+          "frame": {
+            "players": [
+              {
+                "id": "A-A2",
+                "team": "A",
+                "g": "f",
+                "label": "A2",
+                "pos": [
+                  3,
+                  9.9
+                ]
+              },
+              {
+                "id": "A-Z1",
+                "team": "A",
+                "g": "m",
+                "label": "Z1",
+                "pos": [
+                  2.6,
+                  0.8
+                ]
+              },
+              {
+                "id": "A-M1",
+                "team": "A",
+                "g": "f",
+                "label": "M1",
+                "pos": [
+                  0,
+                  0.8
+                ]
+              },
+              {
+                "id": "A-A1",
+                "team": "A",
+                "g": "m",
+                "label": "A1",
+                "pos": [
+                  -2.6,
+                  0.8
+                ]
+              },
+              {
+                "id": "A-M2",
+                "team": "A",
+                "g": "m",
+                "label": "M2",
+                "pos": [
+                  0,
+                  6.8
+                ]
+              },
+              {
+                "id": "A-Z2",
+                "team": "A",
+                "g": "f",
+                "label": "Z2",
+                "pos": [
+                  -3,
+                  6.5
+                ]
+              },
+              {
+                "id": "B-Z1",
+                "team": "B",
+                "g": "f",
+                "label": "Z1",
+                "pos": [
+                  0.4,
+                  -0.8
+                ]
+              },
+              {
+                "id": "B-M1",
+                "team": "B",
+                "g": "m",
+                "label": "M1",
+                "pos": [
+                  -0.2,
+                  -4
+                ]
+              },
+              {
+                "id": "B-A1",
+                "team": "B",
+                "g": "f",
+                "label": "A1",
+                "pos": [
+                  -3,
+                  -4.4
+                ]
+              },
+              {
+                "id": "B-A2",
+                "team": "B",
+                "g": "m",
+                "label": "A2",
+                "pos": [
+                  2.4,
+                  -2.8
+                ],
+                "highlight": true
+              },
+              {
+                "id": "B-M2",
+                "team": "B",
+                "g": "f",
+                "label": "M2",
+                "pos": [
+                  1.4,
+                  -7.1
+                ]
+              },
+              {
+                "id": "B-Z2",
+                "team": "B",
+                "g": "m",
+                "label": "Z2",
+                "pos": [
+                  -1.6,
+                  -7.1
+                ]
+              }
+            ],
+            "ball": [
+              2,
+              -2.4
+            ],
+            "arrows": [
+              {
+                "from": [
+                  3,
+                  9.9
+                ],
+                "to": [
+                  2,
+                  -2.4
+                ],
+                "kind": "serve",
+                "label": "kurz"
+              },
+              {
+                "from": [
+                  3,
+                  -4.6
+                ],
+                "to": [
+                  2.4,
+                  -2.8
+                ],
+                "kind": "run"
+              }
+            ],
+            "zones": [
+              {
+                "rect": [
+                  -4.5,
+                  -3,
+                  4.5,
+                  0
+                ],
+                "color": "yellow",
+                "label": "kurz: bis 3 m"
+              }
+            ]
+          }
+        },
+        {
+          "title": "Langer Aufschlag",
+          "text": "Lang heißt: knapp vor die Grundlinie, am besten in eine Ecke. Die Annahme muss weit fliegen und wird ungenauer, die Annehmenden bewegen sich rückwärts. Das Risiko ist das Aus – zielt deshalb eher einen Meter vor die Linie.",
+          "frame": {
+            "players": [
+              {
+                "id": "A-A2",
+                "team": "A",
+                "g": "f",
+                "label": "A2",
+                "pos": [
+                  3,
+                  9.9
+                ]
+              },
+              {
+                "id": "A-Z1",
+                "team": "A",
+                "g": "m",
+                "label": "Z1",
+                "pos": [
+                  2.6,
+                  0.8
+                ]
+              },
+              {
+                "id": "A-M1",
+                "team": "A",
+                "g": "f",
+                "label": "M1",
+                "pos": [
+                  0,
+                  0.8
+                ]
+              },
+              {
+                "id": "A-A1",
+                "team": "A",
+                "g": "m",
+                "label": "A1",
+                "pos": [
+                  -2.6,
+                  0.8
+                ]
+              },
+              {
+                "id": "A-M2",
+                "team": "A",
+                "g": "m",
+                "label": "M2",
+                "pos": [
+                  0,
+                  6.8
+                ]
+              },
+              {
+                "id": "A-Z2",
+                "team": "A",
+                "g": "f",
+                "label": "Z2",
+                "pos": [
+                  -3,
+                  6.5
+                ]
+              },
+              {
+                "id": "B-Z1",
+                "team": "B",
+                "g": "f",
+                "label": "Z1",
+                "pos": [
+                  0.4,
+                  -0.8
+                ]
+              },
+              {
+                "id": "B-M1",
+                "team": "B",
+                "g": "m",
+                "label": "M1",
+                "pos": [
+                  -0.2,
+                  -4
+                ]
+              },
+              {
+                "id": "B-A1",
+                "team": "B",
+                "g": "f",
+                "label": "A1",
+                "pos": [
+                  -3,
+                  -4.4
+                ]
+              },
+              {
+                "id": "B-A2",
+                "team": "B",
+                "g": "m",
+                "label": "A2",
+                "pos": [
+                  3,
+                  -4.6
+                ]
+              },
+              {
+                "id": "B-M2",
+                "team": "B",
+                "g": "f",
+                "label": "M2",
+                "pos": [
+                  2.6,
+                  -8
+                ],
+                "highlight": true
+              },
+              {
+                "id": "B-Z2",
+                "team": "B",
+                "g": "m",
+                "label": "Z2",
+                "pos": [
+                  -1.6,
+                  -7.1
+                ]
+              }
+            ],
+            "ball": [
+              2.8,
+              -8.3
+            ],
+            "arrows": [
+              {
+                "from": [
+                  3,
+                  9.9
+                ],
+                "to": [
+                  2.8,
+                  -8.3
+                ],
+                "kind": "serve",
+                "label": "lang"
+              },
+              {
+                "from": [
+                  1.4,
+                  -7.1
+                ],
+                "to": [
+                  2.6,
+                  -8
+                ],
+                "kind": "run"
+              }
+            ],
+            "zones": [
+              {
+                "rect": [
+                  -4.5,
+                  -9,
+                  4.5,
+                  -7.5
+                ],
+                "color": "yellow",
+                "label": "lang: letzte 1,5 m"
+              }
+            ]
+          }
+        },
+        {
+          "title": "Kurz und lang im Wechsel",
+          "text": "Nach ein, zwei kurzen Aufschlägen rückt die Annahme meist nach vorne – dann ist hinten Platz. Beobachtet vor jedem Aufschlag die Grundstellung des Gegners und wählt das Gegenteil. Die Mischung macht die Annahme unsicher, nicht der einzelne Aufschlag.",
+          "frame": {
+            "players": [
+              {
+                "id": "A-A2",
+                "team": "A",
+                "g": "f",
+                "label": "A2",
+                "pos": [
+                  3,
+                  9.9
+                ]
+              },
+              {
+                "id": "A-Z1",
+                "team": "A",
+                "g": "m",
+                "label": "Z1",
+                "pos": [
+                  2.6,
+                  0.8
+                ]
+              },
+              {
+                "id": "A-M1",
+                "team": "A",
+                "g": "f",
+                "label": "M1",
+                "pos": [
+                  0,
+                  0.8
+                ]
+              },
+              {
+                "id": "A-A1",
+                "team": "A",
+                "g": "m",
+                "label": "A1",
+                "pos": [
+                  -2.6,
+                  0.8
+                ]
+              },
+              {
+                "id": "A-M2",
+                "team": "A",
+                "g": "m",
+                "label": "M2",
+                "pos": [
+                  0,
+                  6.8
+                ]
+              },
+              {
+                "id": "A-Z2",
+                "team": "A",
+                "g": "f",
+                "label": "Z2",
+                "pos": [
+                  -3,
+                  6.5
+                ]
+              },
+              {
+                "id": "B-Z1",
+                "team": "B",
+                "g": "f",
+                "label": "Z1",
+                "pos": [
+                  0.4,
+                  -0.8
+                ]
+              },
+              {
+                "id": "B-M1",
+                "team": "B",
+                "g": "m",
+                "label": "M1",
+                "pos": [
+                  -0.2,
+                  -3.2
+                ]
+              },
+              {
+                "id": "B-A1",
+                "team": "B",
+                "g": "f",
+                "label": "A1",
+                "pos": [
+                  -3,
+                  -3.6
+                ]
+              },
+              {
+                "id": "B-A2",
+                "team": "B",
+                "g": "m",
+                "label": "A2",
+                "pos": [
+                  3,
+                  -3.8
+                ]
+              },
+              {
+                "id": "B-M2",
+                "team": "B",
+                "g": "f",
+                "label": "M2",
+                "pos": [
+                  1.4,
+                  -6
+                ]
+              },
+              {
+                "id": "B-Z2",
+                "team": "B",
+                "g": "m",
+                "label": "Z2",
+                "pos": [
+                  -1.6,
+                  -6
+                ]
+              }
+            ],
+            "ball": [
+              -3.4,
+              -8.4
+            ],
+            "arrows": [
+              {
+                "from": [
+                  3,
+                  9.9
+                ],
+                "to": [
+                  -3.4,
+                  -8.4
+                ],
+                "kind": "serve",
+                "label": "jetzt lang"
+              }
+            ],
+            "zones": [
+              {
+                "rect": [
+                  -4.5,
+                  -9,
+                  4.5,
+                  -7.2
+                ],
+                "color": "red",
+                "label": "frei geworden"
+              }
+            ]
+          }
+        }
+      ],
+      "quiz": [
+        {
+          "question": "Die gegnerische Zuspielerin versteckt sich auf Position 1 hinter ihrer Vorderspielerin und läuft mit dem Aufschlag ein. Wohin zielst du?",
+          "options": [
+            "In Zone 1 auf ihren Laufweg",
+            "Weit weg in Zone 5",
+            "Direkt auf den Diagonalangreifer am Netz"
+          ],
+          "correct": 0,
+          "explanation": "Ein Aufschlag auf den Laufweg stört die Läuferin oder zwingt sie zur Annahme – dann stellt eine Notzuspielerin. Zone 5 ist für sie völlig ungefährlich, und der Diagonalangreifer nimmt in der Regel nicht an.",
+          "frame": {
+            "players": [
+              {
+                "id": "A-A2",
+                "team": "A",
+                "g": "f",
+                "label": "A2",
+                "pos": [
+                  3,
+                  9.9
+                ]
+              },
+              {
+                "id": "A-Z1",
+                "team": "A",
+                "g": "m",
+                "label": "Z1",
+                "pos": [
+                  2.6,
+                  0.8
+                ]
+              },
+              {
+                "id": "A-M1",
+                "team": "A",
+                "g": "f",
+                "label": "M1",
+                "pos": [
+                  0,
+                  0.8
+                ]
+              },
+              {
+                "id": "A-A1",
+                "team": "A",
+                "g": "m",
+                "label": "A1",
+                "pos": [
+                  -2.6,
+                  0.8
+                ]
+              },
+              {
+                "id": "A-M2",
+                "team": "A",
+                "g": "m",
+                "label": "M2",
+                "pos": [
+                  0,
+                  6.8
+                ]
+              },
+              {
+                "id": "A-Z2",
+                "team": "A",
+                "g": "f",
+                "label": "Z2",
+                "pos": [
+                  -3,
+                  6.5
+                ]
+              },
+              {
+                "id": "B-A2",
+                "team": "B",
+                "g": "m",
+                "label": "D",
+                "pos": [
+                  3.1,
+                  -1
+                ]
+              },
+              {
+                "id": "B-M1",
+                "team": "B",
+                "g": "m",
+                "label": "M1",
+                "pos": [
+                  0,
+                  -1.2
+                ]
+              },
+              {
+                "id": "B-A1",
+                "team": "B",
+                "g": "f",
+                "label": "A1",
+                "pos": [
+                  -2.4,
+                  -4.6
+                ]
+              },
+              {
+                "id": "B-Z2",
+                "team": "B",
+                "g": "m",
+                "label": "Z2",
+                "pos": [
+                  2.6,
+                  -5
+                ]
+              },
+              {
+                "id": "B-M2",
+                "team": "B",
+                "g": "f",
+                "label": "M2",
+                "pos": [
+                  0,
+                  -5.6
+                ]
+              },
+              {
+                "id": "B-Z1",
+                "team": "B",
+                "g": "f",
+                "label": "Z",
+                "pos": [
+                  -4,
+                  -4.9
+                ],
+                "highlight": true
+              }
+            ],
+            "ball": [
+              3,
+              9.6
+            ],
+            "arrows": [],
+            "zones": []
+          }
+        },
+        {
+          "question": "Nach zwei kurzen Aufschlägen steht die gegnerische Annahme einen Meter weiter vorne. Was schlägst du jetzt?",
+          "options": [
+            "Lang in eine hintere Ecke",
+            "Noch einmal kurz, es hat ja funktioniert",
+            "Hart auf die vordere Mitte"
+          ],
+          "correct": 0,
+          "explanation": "Die Annahme hat auf die kurzen Bälle reagiert und hinten Platz gelassen. Genau diese Reaktion nutzt der Wechsel aus. Ein dritter kurzer Aufschlag trifft auf eine vorbereitete Annahme.",
+          "frame": {
+            "players": [
+              {
+                "id": "A-A2",
+                "team": "A",
+                "g": "f",
+                "label": "A2",
+                "pos": [
+                  3,
+                  9.9
+                ]
+              },
+              {
+                "id": "A-Z1",
+                "team": "A",
+                "g": "m",
+                "label": "Z1",
+                "pos": [
+                  2.6,
+                  0.8
+                ]
+              },
+              {
+                "id": "A-M1",
+                "team": "A",
+                "g": "f",
+                "label": "M1",
+                "pos": [
+                  0,
+                  0.8
+                ]
+              },
+              {
+                "id": "A-A1",
+                "team": "A",
+                "g": "m",
+                "label": "A1",
+                "pos": [
+                  -2.6,
+                  0.8
+                ]
+              },
+              {
+                "id": "A-M2",
+                "team": "A",
+                "g": "m",
+                "label": "M2",
+                "pos": [
+                  0,
+                  6.8
+                ]
+              },
+              {
+                "id": "A-Z2",
+                "team": "A",
+                "g": "f",
+                "label": "Z2",
+                "pos": [
+                  -3,
+                  6.5
+                ]
+              },
+              {
+                "id": "B-Z1",
+                "team": "B",
+                "g": "f",
+                "label": "Z1",
+                "pos": [
+                  0.4,
+                  -0.8
+                ]
+              },
+              {
+                "id": "B-M1",
+                "team": "B",
+                "g": "m",
+                "label": "M1",
+                "pos": [
+                  -0.2,
+                  -3.2
+                ]
+              },
+              {
+                "id": "B-A1",
+                "team": "B",
+                "g": "f",
+                "label": "A1",
+                "pos": [
+                  -3,
+                  -3.6
+                ]
+              },
+              {
+                "id": "B-A2",
+                "team": "B",
+                "g": "m",
+                "label": "A2",
+                "pos": [
+                  3,
+                  -3.8
+                ]
+              },
+              {
+                "id": "B-M2",
+                "team": "B",
+                "g": "f",
+                "label": "M2",
+                "pos": [
+                  1.4,
+                  -6
+                ]
+              },
+              {
+                "id": "B-Z2",
+                "team": "B",
+                "g": "m",
+                "label": "Z2",
+                "pos": [
+                  -1.6,
+                  -6
+                ]
+              }
+            ],
+            "ball": [
+              3,
+              9.6
+            ],
+            "arrows": [],
+            "zones": []
+          }
+        },
+        {
+          "question": "Wann ist ein kurzer Aufschlag eine schlechte Idee?",
+          "options": [
+            "Wenn du ihn nicht sicher knapp über das Netz bringst",
+            "Gegen ein Team mit Läufer",
+            "Immer im Entscheidungssatz"
+          ],
+          "correct": 0,
+          "explanation": "Ein kurzer Aufschlag braucht eine flache, kontrollierte Flugbahn knapp über der Netzkante. Wer ihn nicht sicher beherrscht, produziert Netzfehler. Gegen Läufer kann er sogar besonders wirksam sein."
+        }
+      ]
+    }
+  ]
+}

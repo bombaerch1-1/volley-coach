@@ -288,7 +288,7 @@ function Runner({
               </section>
               {nextEx && nextItem && (
                 <button className="tm-next" onClick={() => goTo(index + 1)}>
-                  <span className="muted small">Als Nächstes · {formatMin(nextItem.durationMin)} min</span>
+                  <span className="muted small">Als Nächstes · {formatMin(nextItem.durationMin)}</span>
                   <strong>{nextEx.title}</strong>
                   <span className="small">{nextEx.variants.find((v) => v.level === nextItem.variant)?.name}</span>
                 </button>
