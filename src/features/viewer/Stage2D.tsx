@@ -4,7 +4,7 @@ import type { Scene } from '../../domain/schema';
 import { actorPaths, compileScene, evaluate } from '../../engine/timeline';
 import { ArrowLine, Court2D, PlayerMarker, ZoneRect, type Orientation } from '../court/Court2D';
 import type { Playback } from './playback';
-import type { Layers } from './Stage3D';
+import type { Layers } from './layers';
 
 interface Props {
   scene: Scene;

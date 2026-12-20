@@ -9,7 +9,7 @@ import { t } from '../../i18n';
 import { useSettings } from '../../stores/settings';
 import { Icon } from '../../components/Icon';
 import { Playback, usePlaybackState } from './playback';
-import { DEFAULT_LAYERS, type CameraPreset, type Layers } from './Stage3D';
+import { DEFAULT_LAYERS, type CameraPreset, type Layers } from './layers';
 import Stage2D from './Stage2D';
 import './player.css';
 

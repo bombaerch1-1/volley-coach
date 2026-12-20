@@ -9,6 +9,12 @@ import { mainFoci } from '../domain/checks';
 import { uid } from '../lib/id';
 
 export const BASIC_MATERIAL: Material[] = ['baelle', 'netz', 'huetchen', 'leibchen', 'stoppuhr'];
+/** Material, das sich ersetzen lässt: Zielfelder mit Hütchen markieren, Bälle ohne Ballwagen in einer Kiste */
+export const SUBSTITUTES: Partial<Record<Material, Material[]>> = { zielfeld: ['huetchen'], ballwagen: ['baelle'] };
+/** In Turnhallen üblich – im Planer vorausgewählt */
+export const GYM_MATERIAL: Material[] = ['matten', 'bank', 'kasten', 'reifen'];
+/** Spieler, die über die Maximalzahl hinaus noch sinnvoll rotieren können (Anteil) */
+export const PLAYER_OVERFLOW = 0.25;
 
 /** Schwerpunkte, die über Schieberegler gewichtet werden */
 export const PLAN_FOCI: Focus[] = ['aufschlag', 'annahme', 'zuspiel', 'angriff', 'block', 'feldabwehr', 'stellungsspiel', 'spielverstaendnis', 'athletik'];
@@ -54,10 +60,10 @@ export function fits(ex: Exercise, input: Pick<PlanInput, 'level' | 'courts' | '
   if (!ex.levels.includes(input.level)) return false;
   if (ex.courts > input.courts) return false;
   const players = input.women + input.men;
-  const maxPlayers = ex.players.max * Math.max(1, ex.courts === 0 ? 2 : input.courts);
+  const maxPlayers = Math.ceil(ex.players.max * Math.max(1, ex.courts === 0 ? 2 : input.courts) * (1 + PLAYER_OVERFLOW));
   if (players < ex.players.min || players > maxPlayers) return false;
   const available = new Set<Material>([...BASIC_MATERIAL, ...input.material]);
-  return ex.material.every((m) => available.has(m));
+  return ex.material.every((m) => available.has(m) || (SUBSTITUTES[m] ?? []).some((s) => available.has(s)));
 }
 
 function focusScore(ex: Exercise, focus: Record<string, number>): number {
@@ -290,7 +296,7 @@ export function fitDuration(items: PlanItem[], total: number): PlanItem[] {
   const factor = flexSum ? (total - fixed) / flexSum : 1;
   for (const it of flex) it.durationMin = Math.max(2, Math.round(it.durationMin * factor));
   const sum = items.reduce((a, b) => a + b.durationMin, 0);
-  const diff = Math.round((total - sum) * 2) / 2;
+  const diff = Math.round((total - sum) * 100) / 100;
   // Rest auf das Abschlussspiel bzw. den längsten Abschnitt buchen
   const target = [...flex].sort((a, b) => (b.block === 'abschluss' ? 1 : 0) - (a.block === 'abschluss' ? 1 : 0) || b.durationMin - a.durationMin)[0];
   if (target && diff !== 0) target.durationMin = Math.max(2, target.durationMin + diff);
@@ -381,7 +387,7 @@ export function blankInput(level: Level = 'freizeit'): PlanInput {
     level,
     courts: 1,
     // in Turnhallen praktisch immer vorhanden; im Planer abwählbar
-    material: ['matten', 'bank'],
+    material: [...GYM_MATERIAL],
     focus: { aufschlag: 10, annahme: 20, zuspiel: 10, angriff: 20, block: 5, feldabwehr: 15, stellungsspiel: 10, spielverstaendnis: 10, athletik: 0 },
     playPracticePlay: false,
   };

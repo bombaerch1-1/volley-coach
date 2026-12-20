@@ -215,13 +215,14 @@ function Runner({
         <button className="btn icon" aria-label="Training beenden" onClick={() => setWrapUp(true)}>
           <Icon name="close" />
         </button>
-        <div className="tm-progress" aria-label={`Abschnitt ${index + 1} von ${plan.items.length}`}>
+        {/* Fortschritt: Antippen springt zum Abschnitt (gleiche Funktion per Tastatur über Zurück/Weiter) */}
+        <div className="tm-progress" role="progressbar" aria-label="Trainingsfortschritt" aria-valuemin={1} aria-valuemax={plan.items.length} aria-valuenow={index + 1} aria-valuetext={`Abschnitt ${index + 1} von ${plan.items.length}`}>
           {plan.items.map((it, i) => (
-            <button
+            <div
               key={it.uid}
               className={`tm-seg${i === index ? ' current' : ''}${session.doneItems.includes(it.uid) ? ' done' : ''}`}
               style={{ flex: it.durationMin, ['--c' as string]: BLOCK_COLORS[it.block ?? 'technik'] }}
-              aria-label={`${i + 1}: ${byId.get(it.exerciseId)?.title ?? ''}`}
+              title={`${i + 1}: ${byId.get(it.exerciseId)?.title ?? ''}`}
               onClick={() => goTo(i, false)}
             />
           ))}
@@ -349,7 +350,7 @@ function Runner({
             </button>
           </div>
           <div className="tm-controls small">
-            <button className="btn" onClick={() => tm.config.mode === 'countdown' ? tm.adjust(60) : tm.reset({ ...tm.config, rounds: tm.config.rounds + 1 })} aria-label="Verlängern">
+            <button className="btn" onClick={() => tm.config.mode === 'countdown' ? tm.adjust(60) : tm.reset({ ...tm.config, rounds: tm.config.rounds + 1 })} title="Abschnitt verlängern">
               +1 {tm.config.mode === 'countdown' ? 'min' : 'Runde'}
             </button>
             <button className="btn" onClick={() => tm.reset(itemTimer(item, ex))} aria-label="Timer zurücksetzen">

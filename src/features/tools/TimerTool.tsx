@@ -53,7 +53,7 @@ export function TimerTool({ initial, large }: { initial?: TimerConfig; large?: b
       </div>
       <div className="row" style={{ justifyContent: 'center' }}>
         {config.mode === 'countdown' && (
-          <button className="btn" onClick={() => tm.adjust(-30)} aria-label="30 Sekunden weniger">
+          <button className="btn" onClick={() => tm.adjust(-30)} title="30 Sekunden weniger">
             −30 s
           </button>
         )}
@@ -64,7 +64,7 @@ export function TimerTool({ initial, large }: { initial?: TimerConfig; large?: b
           <Icon name="replay" />
         </button>
         {config.mode === 'countdown' && (
-          <button className="btn" onClick={() => tm.adjust(30)} aria-label="30 Sekunden mehr">
+          <button className="btn" onClick={() => tm.adjust(30)} title="30 Sekunden mehr">
             +30 s
           </button>
         )}

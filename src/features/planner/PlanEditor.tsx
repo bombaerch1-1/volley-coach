@@ -380,7 +380,7 @@ function InputPanel({ input, setInput, onGenerate, hasItems, neglected }: { inpu
         </div>
       </div>
       <div className="field">
-        Zusätzliches Material <span className="muted small">(Bälle, Netz, Hütchen, Leibchen, Stoppuhr sind immer vorausgesetzt)</span>
+        Vorhandenes Material <span className="muted small">(Bälle, Netz, Hütchen, Leibchen, Stoppuhr werden immer vorausgesetzt; Zielfelder lassen sich mit Hütchen markieren)</span>
         <div className="chips">
           {MATERIALS.filter((m) => !BASIC_MATERIAL.includes(m)).map((m) => (
             <button key={m} className="chip" aria-pressed={input.material.includes(m)} onClick={() => toggleMat(m)}>
@@ -598,7 +598,7 @@ function FocusCompare({ items, byId, target }: { items: PlanItem[]; byId: Map<st
           return (
             <li key={f}>
               <span className="small">{t.focus[f]}</span>
-              <span className="fc-bars" aria-label={`Ziel ${tgt[f] ?? 0} %, Plan ${pct} %`}>
+              <span className="fc-bars" role="img" aria-label={`Ziel ${tgt[f] ?? 0} %, Plan ${pct} %`}>
                 <span className="fc-target" style={{ width: `${tgt[f] ?? 0}%` }} />
                 <span className="fc-actual" style={{ width: `${pct}%`, background: FOCUS_COLORS[f] }} />
               </span>

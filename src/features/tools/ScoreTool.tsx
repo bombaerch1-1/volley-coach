@@ -61,7 +61,7 @@ function BoardView({ b, update, compact }: { b: Board; update: (b: Board) => voi
         <b>Feld {b.id}</b>
         <span className="chip">{MODE_LABEL[c.mode]}</span>
         <span className="muted small">Sätze {s.sets[0]}:{s.sets[1]}{s.setLog.length > 0 && ` (${s.setLog.map((x) => x.join(':')).join(', ')})`}</span>
-        <button className="btn small ghost" onClick={() => setEdit((v) => !v)} aria-expanded={edit}>
+        <button className="btn small ghost" onClick={() => setEdit((v) => !v)} aria-expanded={edit} aria-label={`Feld ${b.id}: Zählweise und Namen einstellen`}>
           <Icon name="settings" />
         </button>
       </div>
@@ -100,7 +100,7 @@ function BoardView({ b, update, compact }: { b: Board; update: (b: Board) => voi
       )}
       <div className="score-row">
         {([0, 1] as const).map((team) => (
-          <button key={team} className={`score-tap team-${team} ${s.washPending === team ? 'pending' : ''}`} onClick={() => tap(team)} aria-label={`${c.mode === 'wash' ? 'Ballwechsel' : 'Punkt'} für ${c.names[team]}, Stand ${s.points[team]}`}>
+          <button key={team} className={`score-tap team-${team} ${s.washPending === team ? 'pending' : ''}`} onClick={() => tap(team)} title={`${c.mode === 'wash' ? 'Ballwechsel' : 'Punkt'} für ${c.names[team]}`}>
             <span className="score-name">{c.names[team]}</span>
             <span className={`score-num badge-num ${compact ? 'compact' : ''}`}>{s.points[team]}</span>
             {s.washPending === team && <span className="chip">1. Ballwechsel</span>}

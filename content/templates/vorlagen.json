@@ -1,0 +1,973 @@
+{
+  "templates": [
+    {
+      "id": "vorlage-saisonstart",
+      "title": "Saisonstart: alle Grundlagen",
+      "description": "Ausgewogene Einheit nach der Sommerpause: viele Ballkontakte, alle Elemente einmal, ruhiger Belastungsanstieg.",
+      "input": {
+        "date": "2025-09-01",
+        "durationMin": 90,
+        "women": 5,
+        "men": 5,
+        "level": "freizeit",
+        "courts": 1,
+        "material": [
+          "matten",
+          "bank",
+          "kasten",
+          "reifen"
+        ],
+        "focus": {
+          "aufschlag": 10,
+          "annahme": 20,
+          "zuspiel": 15,
+          "angriff": 15,
+          "block": 5,
+          "feldabwehr": 15,
+          "stellungsspiel": 10,
+          "spielverstaendnis": 10,
+          "athletik": 0
+        },
+        "playPracticePlay": false,
+        "seasonPhase": "vorbereitung"
+      },
+      "items": [
+        {
+          "uid": "vorlage-saisonstart-1",
+          "exerciseId": "aw-fangspiel-netz",
+          "variant": "mittel",
+          "durationMin": 6,
+          "block": "aufwaermen"
+        },
+        {
+          "uid": "vorlage-saisonstart-2",
+          "exerciseId": "aw-sprunggelenk-balance",
+          "variant": "mittel",
+          "durationMin": 6,
+          "block": "aufwaermen"
+        },
+        {
+          "uid": "vorlage-saisonstart-3",
+          "exerciseId": "ann-bagger-grundlagen",
+          "variant": "mittel",
+          "durationMin": 12,
+          "block": "technik"
+        },
+        {
+          "uid": "vorlage-saisonstart-4",
+          "exerciseId": "zus-annahme-pos4",
+          "variant": "mittel",
+          "durationMin": 11,
+          "block": "technik"
+        },
+        {
+          "uid": "vorlage-saisonstart-5",
+          "exerciseId": "zw-linien-shuffle",
+          "variant": "mittel",
+          "durationMin": 0.75,
+          "block": "zwischen",
+          "reason": "Nach 24 min geringer Intensität (dynamisch, ca. 45 % Wartezeit) – Kreislauf und Aufmerksamkeit wieder hochbringen."
+        },
+        {
+          "uid": "vorlage-saisonstart-6",
+          "exerciseId": "ang-annahme-angriff",
+          "variant": "mittel",
+          "durationMin": 12,
+          "block": "technik"
+        },
+        {
+          "uid": "vorlage-saisonstart-7",
+          "exerciseId": "spf-annahme-fangspiel-3-3",
+          "variant": "mittel",
+          "durationMin": 11,
+          "block": "spielform"
+        },
+        {
+          "uid": "vorlage-saisonstart-8",
+          "exerciseId": "spf-wechselpartner-turnier",
+          "variant": "mittel",
+          "durationMin": 11,
+          "block": "spielform"
+        },
+        {
+          "uid": "vorlage-saisonstart-9",
+          "exerciseId": "spf-king-of-the-court",
+          "variant": "leicht",
+          "durationMin": 14.25,
+          "block": "abschluss"
+        },
+        {
+          "uid": "vorlage-saisonstart-10",
+          "exerciseId": "cd-schulterpflege",
+          "variant": "mittel",
+          "durationMin": 6,
+          "block": "cooldown"
+        }
+      ],
+      "isTemplate": true,
+      "createdAt": 1756684800000,
+      "updatedAt": 1756684800000
+    },
+    {
+      "id": "vorlage-annahme-aufschlag",
+      "title": "Annahme & Aufschlag",
+      "description": "Der Klassiker für Mixed-Teams: Punkte werden über Aufschlag und Annahme entschieden. Annahme zur Zielzone vor Position 2/3.",
+      "input": {
+        "date": "2025-09-01",
+        "durationMin": 90,
+        "women": 5,
+        "men": 5,
+        "level": "freizeit",
+        "courts": 1,
+        "material": [
+          "matten",
+          "bank",
+          "kasten",
+          "reifen"
+        ],
+        "focus": {
+          "aufschlag": 30,
+          "annahme": 40,
+          "zuspiel": 0,
+          "angriff": 0,
+          "block": 0,
+          "feldabwehr": 0,
+          "stellungsspiel": 15,
+          "spielverstaendnis": 15,
+          "athletik": 0
+        },
+        "playPracticePlay": false
+      },
+      "items": [
+        {
+          "uid": "vorlage-annahme-aufschlag-1",
+          "exerciseId": "aw-raise-ballkreisel",
+          "variant": "mittel",
+          "durationMin": 6,
+          "block": "aufwaermen"
+        },
+        {
+          "uid": "vorlage-annahme-aufschlag-2",
+          "exerciseId": "aw-einschlagen-stufen",
+          "variant": "mittel",
+          "durationMin": 6,
+          "block": "aufwaermen"
+        },
+        {
+          "uid": "vorlage-annahme-aufschlag-3",
+          "exerciseId": "ann-serie-zwei-aufschlaeger",
+          "variant": "leicht",
+          "durationMin": 12,
+          "block": "technik"
+        },
+        {
+          "uid": "vorlage-annahme-aufschlag-4",
+          "exerciseId": "auf-taktisch-zielwahl",
+          "variant": "leicht",
+          "durationMin": 12,
+          "block": "technik"
+        },
+        {
+          "uid": "vorlage-annahme-aufschlag-5",
+          "exerciseId": "ste-mixed-rotationsrunde",
+          "variant": "mittel",
+          "durationMin": 12,
+          "block": "technik"
+        },
+        {
+          "uid": "vorlage-annahme-aufschlag-6",
+          "exerciseId": "spf-ansage-aufschlag-4-4",
+          "variant": "mittel",
+          "durationMin": 11,
+          "block": "spielform"
+        },
+        {
+          "uid": "vorlage-annahme-aufschlag-7",
+          "exerciseId": "spf-sicherungsspiel-4-4",
+          "variant": "leicht",
+          "durationMin": 11,
+          "block": "spielform"
+        },
+        {
+          "uid": "vorlage-annahme-aufschlag-8",
+          "exerciseId": "spf-annahme-fangspiel-3-3",
+          "variant": "mittel",
+          "durationMin": 14,
+          "block": "abschluss"
+        },
+        {
+          "uid": "vorlage-annahme-aufschlag-9",
+          "exerciseId": "cd-wade-sprunggelenk",
+          "variant": "mittel",
+          "durationMin": 6,
+          "block": "cooldown"
+        }
+      ],
+      "isTemplate": true,
+      "createdAt": 1756684800001,
+      "updatedAt": 1756684800001
+    },
+    {
+      "id": "vorlage-angriff-zuspiel-42",
+      "title": "Angriff & Zuspiel im 4-2",
+      "description": "Zuspiel von Position 2 durch die festen Zuspieler, Angriff über 4 und 3, Anlauf und Platzierung bei 2,35 m.",
+      "input": {
+        "date": "2025-09-01",
+        "durationMin": 90,
+        "women": 5,
+        "men": 5,
+        "level": "mixedliga",
+        "courts": 1,
+        "material": [
+          "matten",
+          "bank",
+          "kasten",
+          "reifen"
+        ],
+        "focus": {
+          "aufschlag": 0,
+          "annahme": 0,
+          "zuspiel": 35,
+          "angriff": 40,
+          "block": 0,
+          "feldabwehr": 0,
+          "stellungsspiel": 10,
+          "spielverstaendnis": 15,
+          "athletik": 0
+        },
+        "playPracticePlay": false
+      },
+      "items": [
+        {
+          "uid": "vorlage-angriff-zuspiel-42-1",
+          "exerciseId": "aw-raise-ballkreisel",
+          "variant": "mittel",
+          "durationMin": 6,
+          "block": "aufwaermen"
+        },
+        {
+          "uid": "vorlage-angriff-zuspiel-42-2",
+          "exerciseId": "aw-reaktion-anwurf",
+          "variant": "mittel",
+          "durationMin": 6,
+          "block": "aufwaermen"
+        },
+        {
+          "uid": "vorlage-angriff-zuspiel-42-3",
+          "exerciseId": "ang-hinterfeldangriff",
+          "variant": "leicht",
+          "durationMin": 12,
+          "block": "technik"
+        },
+        {
+          "uid": "vorlage-angriff-zuspiel-42-4",
+          "exerciseId": "zus-differenziell-variabel",
+          "variant": "mittel",
+          "durationMin": 11,
+          "block": "technik"
+        },
+        {
+          "uid": "vorlage-angriff-zuspiel-42-5",
+          "exerciseId": "zw-netzpendel-block",
+          "variant": "mittel",
+          "durationMin": 1,
+          "block": "zwischen",
+          "reason": "Nach 24 min geringer Intensität (dynamisch, ca. 25 % Wartezeit) – Kreislauf und Aufmerksamkeit wieder hochbringen."
+        },
+        {
+          "uid": "vorlage-angriff-zuspiel-42-6",
+          "exerciseId": "ste-angriffssicherung",
+          "variant": "leicht",
+          "durationMin": 12,
+          "block": "technik"
+        },
+        {
+          "uid": "vorlage-angriff-zuspiel-42-7",
+          "exerciseId": "spf-angriffsspiel-3-3-quer",
+          "variant": "leicht",
+          "durationMin": 11,
+          "block": "spielform"
+        },
+        {
+          "uid": "vorlage-angriff-zuspiel-42-8",
+          "exerciseId": "spf-wechselpartner-turnier",
+          "variant": "mittel",
+          "durationMin": 11,
+          "block": "spielform"
+        },
+        {
+          "uid": "vorlage-angriff-zuspiel-42-9",
+          "exerciseId": "spf-king-of-the-court",
+          "variant": "leicht",
+          "durationMin": 14,
+          "block": "abschluss"
+        },
+        {
+          "uid": "vorlage-angriff-zuspiel-42-10",
+          "exerciseId": "cd-partner-mobilisation",
+          "variant": "mittel",
+          "durationMin": 6,
+          "block": "cooldown"
+        }
+      ],
+      "isTemplate": true,
+      "createdAt": 1756684800002,
+      "updatedAt": 1756684800002
+    },
+    {
+      "id": "vorlage-abwehr-block",
+      "title": "Abwehr & Block",
+      "description": "Block-Abwehr-Abstimmung, Abwehrgrundstellung, Lob und Finte erlaufen. Viele Trainerbälle vom Kasten, danach spielnah.",
+      "input": {
+        "date": "2025-09-01",
+        "durationMin": 90,
+        "women": 5,
+        "men": 5,
+        "level": "mixedliga",
+        "courts": 1,
+        "material": [
+          "matten",
+          "bank",
+          "kasten",
+          "reifen"
+        ],
+        "focus": {
+          "aufschlag": 0,
+          "annahme": 0,
+          "zuspiel": 0,
+          "angriff": 0,
+          "block": 30,
+          "feldabwehr": 40,
+          "stellungsspiel": 15,
+          "spielverstaendnis": 15,
+          "athletik": 0
+        },
+        "playPracticePlay": false
+      },
+      "items": [
+        {
+          "uid": "vorlage-abwehr-block-1",
+          "exerciseId": "aw-raise-ballkreisel",
+          "variant": "mittel",
+          "durationMin": 6,
+          "block": "aufwaermen"
+        },
+        {
+          "uid": "vorlage-abwehr-block-2",
+          "exerciseId": "aw-reaktion-anwurf",
+          "variant": "mittel",
+          "durationMin": 6,
+          "block": "aufwaermen"
+        },
+        {
+          "uid": "vorlage-abwehr-block-3",
+          "exerciseId": "abw-system-mitte-vor-hinten",
+          "variant": "leicht",
+          "durationMin": 12,
+          "block": "technik"
+        },
+        {
+          "uid": "vorlage-abwehr-block-4",
+          "exerciseId": "blo-block-abwehr-abstimmung",
+          "variant": "leicht",
+          "durationMin": 11,
+          "block": "technik"
+        },
+        {
+          "uid": "vorlage-abwehr-block-5",
+          "exerciseId": "zw-spiegellauf-partner",
+          "variant": "mittel",
+          "durationMin": 1,
+          "block": "zwischen",
+          "reason": "Nach 24 min geringer Intensität (dynamisch, ca. 45 % Wartezeit) – Kreislauf und Aufmerksamkeit wieder hochbringen."
+        },
+        {
+          "uid": "vorlage-abwehr-block-6",
+          "exerciseId": "ste-angriffssicherung",
+          "variant": "leicht",
+          "durationMin": 12,
+          "block": "technik"
+        },
+        {
+          "uid": "vorlage-abwehr-block-7",
+          "exerciseId": "spf-ueberzahl-4-3",
+          "variant": "leicht",
+          "durationMin": 11,
+          "block": "spielform"
+        },
+        {
+          "uid": "vorlage-abwehr-block-8",
+          "exerciseId": "spf-blockduell-4-4",
+          "variant": "leicht",
+          "durationMin": 11,
+          "block": "spielform"
+        },
+        {
+          "uid": "vorlage-abwehr-block-9",
+          "exerciseId": "spf-king-of-the-court",
+          "variant": "leicht",
+          "durationMin": 14,
+          "block": "abschluss"
+        },
+        {
+          "uid": "vorlage-abwehr-block-10",
+          "exerciseId": "cd-schulterpflege",
+          "variant": "mittel",
+          "durationMin": 6,
+          "block": "cooldown"
+        }
+      ],
+      "isTemplate": true,
+      "createdAt": 1756684800003,
+      "updatedAt": 1756684800003
+    },
+    {
+      "id": "vorlage-einsteiger",
+      "title": "Einsteiger: spielen lernen",
+      "description": "Für neue Mitspielerinnen und Mitspieler: Werfen/Fangen als Brücke, Bagger und Pritschen, kleine Spiele mit vielen Kontakten.",
+      "input": {
+        "date": "2025-09-01",
+        "durationMin": 75,
+        "women": 4,
+        "men": 4,
+        "level": "einsteiger",
+        "courts": 1,
+        "material": [
+          "matten",
+          "bank",
+          "kasten",
+          "reifen"
+        ],
+        "focus": {
+          "aufschlag": 15,
+          "annahme": 25,
+          "zuspiel": 25,
+          "angriff": 0,
+          "block": 0,
+          "feldabwehr": 0,
+          "stellungsspiel": 10,
+          "spielverstaendnis": 25,
+          "athletik": 0
+        },
+        "playPracticePlay": false
+      },
+      "items": [
+        {
+          "uid": "vorlage-einsteiger-1",
+          "exerciseId": "aw-raise-ballkreisel",
+          "variant": "leicht",
+          "durationMin": 10,
+          "block": "aufwaermen"
+        },
+        {
+          "uid": "vorlage-einsteiger-2",
+          "exerciseId": "ann-bagger-grundlagen",
+          "variant": "leicht",
+          "durationMin": 15,
+          "block": "technik"
+        },
+        {
+          "uid": "vorlage-einsteiger-3",
+          "exerciseId": "zus-annahme-pos4",
+          "variant": "leicht",
+          "durationMin": 15,
+          "block": "technik"
+        },
+        {
+          "uid": "vorlage-einsteiger-4",
+          "exerciseId": "spf-annahme-fangspiel-3-3",
+          "variant": "leicht",
+          "durationMin": 18,
+          "block": "spielform"
+        },
+        {
+          "uid": "vorlage-einsteiger-5",
+          "exerciseId": "spf-wechselpartner-turnier",
+          "variant": "leicht",
+          "durationMin": 11,
+          "block": "abschluss"
+        },
+        {
+          "uid": "vorlage-einsteiger-6",
+          "exerciseId": "cd-wade-sprunggelenk",
+          "variant": "leicht",
+          "durationMin": 6,
+          "block": "cooldown"
+        }
+      ],
+      "isTemplate": true,
+      "createdAt": 1756684800004,
+      "updatedAt": 1756684800004
+    },
+    {
+      "id": "vorlage-spieltag",
+      "title": "Vor dem Spieltag",
+      "description": "Wettkampfnah und nicht zu lang: Aufschlag unter Druck, Annahme, Rotation im 4-2, viel 6:6. Belastung moderat.",
+      "input": {
+        "date": "2025-09-01",
+        "durationMin": 75,
+        "women": 6,
+        "men": 6,
+        "level": "mixedliga",
+        "courts": 1,
+        "material": [
+          "matten",
+          "bank",
+          "kasten",
+          "reifen"
+        ],
+        "focus": {
+          "aufschlag": 20,
+          "annahme": 20,
+          "zuspiel": 0,
+          "angriff": 15,
+          "block": 0,
+          "feldabwehr": 0,
+          "stellungsspiel": 25,
+          "spielverstaendnis": 20,
+          "athletik": 0
+        },
+        "playPracticePlay": false,
+        "seasonPhase": "wettkampf"
+      },
+      "items": [
+        {
+          "uid": "vorlage-spieltag-1",
+          "exerciseId": "aw-raise-ballkreisel",
+          "variant": "mittel",
+          "durationMin": 10,
+          "block": "aufwaermen"
+        },
+        {
+          "uid": "vorlage-spieltag-2",
+          "exerciseId": "ste-ruf-naht",
+          "variant": "mittel",
+          "durationMin": 15,
+          "block": "technik"
+        },
+        {
+          "uid": "vorlage-spieltag-3",
+          "exerciseId": "auf-duell-annahmewertung",
+          "variant": "mittel",
+          "durationMin": 15,
+          "block": "technik"
+        },
+        {
+          "uid": "vorlage-spieltag-4",
+          "exerciseId": "spf-abschlussspiel-mixed-6-6",
+          "variant": "mittel",
+          "durationMin": 18,
+          "block": "spielform"
+        },
+        {
+          "uid": "vorlage-spieltag-5",
+          "exerciseId": "spf-rotationsspiel-4-2",
+          "variant": "mittel",
+          "durationMin": 11,
+          "block": "abschluss"
+        },
+        {
+          "uid": "vorlage-spieltag-6",
+          "exerciseId": "cd-partner-mobilisation",
+          "variant": "mittel",
+          "durationMin": 6,
+          "block": "cooldown"
+        }
+      ],
+      "isTemplate": true,
+      "createdAt": 1756684800005,
+      "updatedAt": 1756684800005
+    },
+    {
+      "id": "vorlage-play-practice-play",
+      "title": "Play – Practice – Play",
+      "description": "Erst spielen und Probleme sehen, dann gezielt üben, dann wieder spielen: Spielverständnis und Entscheidungen im Vordergrund.",
+      "input": {
+        "date": "2025-09-01",
+        "durationMin": 90,
+        "women": 5,
+        "men": 5,
+        "level": "freizeit",
+        "courts": 1,
+        "material": [
+          "matten",
+          "bank",
+          "kasten",
+          "reifen"
+        ],
+        "focus": {
+          "aufschlag": 0,
+          "annahme": 15,
+          "zuspiel": 0,
+          "angriff": 15,
+          "block": 0,
+          "feldabwehr": 20,
+          "stellungsspiel": 20,
+          "spielverstaendnis": 30,
+          "athletik": 0
+        },
+        "playPracticePlay": true
+      },
+      "items": [
+        {
+          "uid": "vorlage-play-practice-play-1",
+          "exerciseId": "aw-raise-ballkreisel",
+          "variant": "mittel",
+          "durationMin": 6,
+          "block": "aufwaermen"
+        },
+        {
+          "uid": "vorlage-play-practice-play-2",
+          "exerciseId": "aw-einschlagen-stufen",
+          "variant": "mittel",
+          "durationMin": 6,
+          "block": "aufwaermen"
+        },
+        {
+          "uid": "vorlage-play-practice-play-3",
+          "exerciseId": "spf-lueckenspiel-wurf-2-2",
+          "variant": "mittel",
+          "durationMin": 11,
+          "block": "spielform"
+        },
+        {
+          "uid": "vorlage-play-practice-play-4",
+          "exerciseId": "abw-system-mitte-vor-hinten",
+          "variant": "leicht",
+          "durationMin": 12,
+          "block": "technik"
+        },
+        {
+          "uid": "vorlage-play-practice-play-5",
+          "exerciseId": "ste-angriffssicherung",
+          "variant": "leicht",
+          "durationMin": 11,
+          "block": "technik"
+        },
+        {
+          "uid": "vorlage-play-practice-play-6",
+          "exerciseId": "zw-hampelmann-block",
+          "variant": "mittel",
+          "durationMin": 1,
+          "block": "zwischen",
+          "reason": "Nach 24 min geringer Intensität (dynamisch, ca. 40 % Wartezeit) – Kreislauf und Aufmerksamkeit wieder hochbringen."
+        },
+        {
+          "uid": "vorlage-play-practice-play-7",
+          "exerciseId": "ann-aufschlaeger-lesen",
+          "variant": "leicht",
+          "durationMin": 12,
+          "block": "technik"
+        },
+        {
+          "uid": "vorlage-play-practice-play-8",
+          "exerciseId": "spf-king-of-the-court",
+          "variant": "leicht",
+          "durationMin": 11,
+          "block": "spielform"
+        },
+        {
+          "uid": "vorlage-play-practice-play-9",
+          "exerciseId": "spf-kein-ball-faellt-3-3",
+          "variant": "mittel",
+          "durationMin": 14,
+          "block": "abschluss"
+        },
+        {
+          "uid": "vorlage-play-practice-play-10",
+          "exerciseId": "cd-auslaufen-ballspiel",
+          "variant": "mittel",
+          "durationMin": 6,
+          "block": "cooldown"
+        }
+      ],
+      "isTemplate": true,
+      "createdAt": 1756684800006,
+      "updatedAt": 1756684800006
+    },
+    {
+      "id": "vorlage-kurz-60",
+      "title": "Kurze Einheit (60 min)",
+      "description": "Wenn die Halle nur eine Stunde frei ist: kompaktes Aufwärmen, ein Technikblock, eine Spielform, Abschlussspiel.",
+      "input": {
+        "date": "2025-09-01",
+        "durationMin": 60,
+        "women": 5,
+        "men": 5,
+        "level": "freizeit",
+        "courts": 1,
+        "material": [
+          "matten",
+          "bank",
+          "kasten",
+          "reifen"
+        ],
+        "focus": {
+          "aufschlag": 0,
+          "annahme": 25,
+          "zuspiel": 0,
+          "angriff": 25,
+          "block": 0,
+          "feldabwehr": 20,
+          "stellungsspiel": 0,
+          "spielverstaendnis": 30,
+          "athletik": 0
+        },
+        "playPracticePlay": false
+      },
+      "items": [
+        {
+          "uid": "vorlage-kurz-60-1",
+          "exerciseId": "aw-raise-ballkreisel",
+          "variant": "mittel",
+          "durationMin": 10,
+          "block": "aufwaermen"
+        },
+        {
+          "uid": "vorlage-kurz-60-2",
+          "exerciseId": "ang-lob-finte",
+          "variant": "leicht",
+          "durationMin": 12,
+          "block": "technik"
+        },
+        {
+          "uid": "vorlage-kurz-60-3",
+          "exerciseId": "ann-aufschlaeger-lesen",
+          "variant": "leicht",
+          "durationMin": 12,
+          "block": "technik"
+        },
+        {
+          "uid": "vorlage-kurz-60-4",
+          "exerciseId": "spf-king-of-the-court",
+          "variant": "leicht",
+          "durationMin": 14,
+          "block": "spielform"
+        },
+        {
+          "uid": "vorlage-kurz-60-5",
+          "exerciseId": "spf-wechselpartner-turnier",
+          "variant": "mittel",
+          "durationMin": 8,
+          "block": "abschluss"
+        },
+        {
+          "uid": "vorlage-kurz-60-6",
+          "exerciseId": "cd-wade-sprunggelenk",
+          "variant": "mittel",
+          "durationMin": 4,
+          "block": "cooldown"
+        }
+      ],
+      "isTemplate": true,
+      "createdAt": 1756684800007,
+      "updatedAt": 1756684800007
+    },
+    {
+      "id": "vorlage-ambitioniert-komplex",
+      "title": "Ambitioniert: Komplex & Tempo",
+      "description": "Zwei Stunden für erfahrene Teams: Komplexübungen mit Übergang, Sprungaufschlag, Hinterfeldangriff, Wash-Spielformen.",
+      "input": {
+        "date": "2025-09-01",
+        "durationMin": 120,
+        "women": 6,
+        "men": 6,
+        "level": "ambitioniert",
+        "courts": 1,
+        "material": [
+          "matten",
+          "bank",
+          "kasten",
+          "reifen"
+        ],
+        "focus": {
+          "aufschlag": 15,
+          "annahme": 15,
+          "zuspiel": 10,
+          "angriff": 15,
+          "block": 10,
+          "feldabwehr": 15,
+          "stellungsspiel": 10,
+          "spielverstaendnis": 10,
+          "athletik": 0
+        },
+        "playPracticePlay": false
+      },
+      "items": [
+        {
+          "uid": "vorlage-ambitioniert-komplex-1",
+          "exerciseId": "aw-raise-ballkreisel",
+          "variant": "schwer",
+          "durationMin": 8,
+          "block": "aufwaermen"
+        },
+        {
+          "uid": "vorlage-ambitioniert-komplex-2",
+          "exerciseId": "aw-einschlagen-stufen",
+          "variant": "schwer",
+          "durationMin": 8,
+          "block": "aufwaermen"
+        },
+        {
+          "uid": "vorlage-ambitioniert-komplex-3",
+          "exerciseId": "ang-block-loesungen",
+          "variant": "mittel",
+          "durationMin": 12,
+          "block": "technik"
+        },
+        {
+          "uid": "vorlage-ambitioniert-komplex-4",
+          "exerciseId": "auf-duell-annahmewertung",
+          "variant": "schwer",
+          "durationMin": 11,
+          "block": "technik"
+        },
+        {
+          "uid": "vorlage-ambitioniert-komplex-5",
+          "exerciseId": "zw-spiegellauf-partner",
+          "variant": "schwer",
+          "durationMin": 1,
+          "block": "zwischen",
+          "reason": "Nach 25 min geringer Intensität (statisch, ca. 35 % Wartezeit) – Kreislauf und Aufmerksamkeit wieder hochbringen."
+        },
+        {
+          "uid": "vorlage-ambitioniert-komplex-6",
+          "exerciseId": "ann-aufschlaeger-lesen",
+          "variant": "mittel",
+          "durationMin": 12,
+          "block": "technik"
+        },
+        {
+          "uid": "vorlage-ambitioniert-komplex-7",
+          "exerciseId": "abw-konter-komplex",
+          "variant": "mittel",
+          "durationMin": 12,
+          "block": "technik"
+        },
+        {
+          "uid": "vorlage-ambitioniert-komplex-8",
+          "exerciseId": "spf-king-of-the-court",
+          "variant": "mittel",
+          "durationMin": 15,
+          "block": "spielform"
+        },
+        {
+          "uid": "vorlage-ambitioniert-komplex-9",
+          "exerciseId": "spf-ausgleichsspiel-6-6",
+          "variant": "schwer",
+          "durationMin": 15,
+          "block": "spielform"
+        },
+        {
+          "uid": "vorlage-ambitioniert-komplex-10",
+          "exerciseId": "spf-verteilerspiel-6-6",
+          "variant": "mittel",
+          "durationMin": 20,
+          "block": "abschluss"
+        },
+        {
+          "uid": "vorlage-ambitioniert-komplex-11",
+          "exerciseId": "cd-schulterpflege",
+          "variant": "schwer",
+          "durationMin": 6,
+          "block": "cooldown"
+        }
+      ],
+      "isTemplate": true,
+      "createdAt": 1756684800008,
+      "updatedAt": 1756684800008
+    },
+    {
+      "id": "vorlage-athletik-praevention",
+      "title": "Athletik & Prävention",
+      "description": "Sprung-Lande-Technik, Knie- und Schulterprävention, Schnelligkeit – kombiniert mit Abwehr und Spielformen.",
+      "input": {
+        "date": "2025-09-01",
+        "durationMin": 90,
+        "women": 5,
+        "men": 5,
+        "level": "freizeit",
+        "courts": 1,
+        "material": [
+          "matten",
+          "bank",
+          "kasten",
+          "reifen"
+        ],
+        "focus": {
+          "aufschlag": 0,
+          "annahme": 15,
+          "zuspiel": 0,
+          "angriff": 0,
+          "block": 15,
+          "feldabwehr": 20,
+          "stellungsspiel": 0,
+          "spielverstaendnis": 20,
+          "athletik": 30
+        },
+        "playPracticePlay": false
+      },
+      "items": [
+        {
+          "uid": "vorlage-athletik-praevention-1",
+          "exerciseId": "aw-raise-ballkreisel",
+          "variant": "mittel",
+          "durationMin": 6,
+          "block": "aufwaermen"
+        },
+        {
+          "uid": "vorlage-athletik-praevention-2",
+          "exerciseId": "aw-sprung-lande-schule",
+          "variant": "mittel",
+          "durationMin": 6,
+          "block": "aufwaermen"
+        },
+        {
+          "uid": "vorlage-athletik-praevention-3",
+          "exerciseId": "abw-serie-belastung",
+          "variant": "leicht",
+          "durationMin": 14,
+          "block": "technik"
+        },
+        {
+          "uid": "vorlage-athletik-praevention-4",
+          "exerciseId": "ann-aufschlaeger-lesen",
+          "variant": "leicht",
+          "durationMin": 14,
+          "block": "technik"
+        },
+        {
+          "uid": "vorlage-athletik-praevention-5",
+          "exerciseId": "spf-lueckenspiel-wurf-2-2",
+          "variant": "mittel",
+          "durationMin": 16,
+          "block": "spielform"
+        },
+        {
+          "uid": "vorlage-athletik-praevention-6",
+          "exerciseId": "ath-abwehr-sprint-ball",
+          "variant": "leicht",
+          "durationMin": 18,
+          "block": "athletik"
+        },
+        {
+          "uid": "vorlage-athletik-praevention-7",
+          "exerciseId": "spf-ueberzahl-4-3",
+          "variant": "leicht",
+          "durationMin": 10,
+          "block": "abschluss"
+        },
+        {
+          "uid": "vorlage-athletik-praevention-8",
+          "exerciseId": "cd-auslaufen-ballspiel",
+          "variant": "mittel",
+          "durationMin": 6,
+          "block": "cooldown"
+        }
+      ],
+      "isTemplate": true,
+      "createdAt": 1756684800009,
+      "updatedAt": 1756684800009
+    }
+  ]
+}

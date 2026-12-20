@@ -51,7 +51,8 @@ export default defineConfig({
     rollupOptions: {
       output: {
         manualChunks(id: string) {
-          if (id.includes('node_modules/three') || id.includes('@react-three')) return 'three';
+          // three.js/R3F nicht manuell gruppieren: sonst landet React im 3D-Chunk und wird beim Start geladen.
+          // Der Lazy-Import von Stage3D trennt die 3D-Bibliothek automatisch ab.
           if (id.includes('/content/')) return 'content';
           return undefined;
         },

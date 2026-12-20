@@ -13,18 +13,9 @@ import { Figure, type FigureHandle } from './Figure';
 import type { Playback } from './playback';
 import { antennaTexture, ballTexture, floorTexture, netTexture, textTexture } from './textures';
 
-export type CameraPreset = 'trainer' | 'bird' | 'player' | 'free';
-
-export interface Layers {
-  paths: boolean;
-  ball: boolean;
-  zones: boolean;
-  view: boolean;
-  timing: boolean;
-  cues: boolean;
-}
-
-export const DEFAULT_LAYERS: Layers = { paths: true, ball: false, zones: true, view: false, timing: true, cues: true };
+import type { CameraPreset, Layers } from './layers';
+export type { CameraPreset, Layers } from './layers';
+export { DEFAULT_LAYERS } from './layers';
 
 interface StageProps {
   scene: Scene;
