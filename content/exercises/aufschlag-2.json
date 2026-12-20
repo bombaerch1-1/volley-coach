@@ -1,0 +1,1661 @@
+{
+  "exercises": [
+    {
+      "id": "auf-kurz-lang-variation",
+      "title": "Aufschlag kurz und lang variieren",
+      "summary": "Aufschläge im Wechsel kurz hinter das Netz und tief an die Grundlinie – erst frei, dann gegen eine Annehmende und schließlich als Entscheidung: Wo ist der freie Raum?",
+      "goal": "Kurze und lange Aufschläge sicher beherrschen und je nach Position der Annahme gezielt den freien Raum wählen.",
+      "rationale": "Der Wechsel zwischen kurzer und langer Flugbahn erzeugt hohe Variabilität im Bewegungsprogramm und fördert eine anpassungsfähige Technik statt einer starren Einzellösung. In der schweren Stufe ist die Wahl an eine Wahrnehmung gekoppelt (Position der Annehmenden), so wie im Spiel – die Wahrnehmungs-Handlungs-Kopplung wird trainiert, nicht nur die Schlagtechnik (repräsentatives Lerndesign). Zonen und Annahme liefern unmittelbare, externe Rückmeldung.",
+      "category": "technik",
+      "focus": [
+        {
+          "focus": "aufschlag",
+          "weight": 3
+        },
+        {
+          "focus": "spielverstaendnis",
+          "weight": 2
+        },
+        {
+          "focus": "annahme",
+          "weight": 1
+        }
+      ],
+      "levels": [
+        "freizeit",
+        "mixedliga",
+        "ambitioniert"
+      ],
+      "durationMin": 15,
+      "players": {
+        "min": 4,
+        "max": 12
+      },
+      "courts": 1,
+      "material": [
+        "baelle",
+        "netz",
+        "huetchen"
+      ],
+      "intensity": 4,
+      "character": "statisch",
+      "contactsPerMin": 2,
+      "waitPct": 40,
+      "errors": [
+        {
+          "error": "Kurze Aufschläge sind zu lang und landen bei 5–6 m im „Niemandsland“, wo die Annahme bequem steht.",
+          "correction": "Kurze Aufschläge weich treffen und höher über die Netzkante spielen; Zielbild: Ball fällt vor der 3-m-Linie."
+        },
+        {
+          "error": "Lange Aufschläge gehen ins Aus, weil sie zu hoch angesetzt werden.",
+          "correction": "Lang heißt flach: Ball knapp über die Netzkante, der Scheitelpunkt liegt vor dem Netz."
+        },
+        {
+          "error": "Der Aufschläger verrät das Ziel durch eine andere Ausgangsstellung.",
+          "correction": "Gleiche Routine und gleicher Ballwurf für kurz und lang – nur Treffpunkt und Schlagtempo ändern sich."
+        }
+      ],
+      "questions": [
+        "Was verändert sich an deinem Schlag zwischen kurz und lang – und was soll gleich bleiben?",
+        "Wohin schlägst du, wenn die Annehmende weit vorn steht?",
+        "Welche Annehmenden im Gegnerteam haben Probleme mit kurzen Bällen?"
+      ],
+      "mixedHints": [
+        "Wer hart schlägt, übt den weichen kurzen Aufschlag besonders – hier entscheidet Gefühl, nicht Kraft.",
+        "Wer wenig Schlagkraft hat, schlägt die langen Bälle aus 7,5 m und die kurzen von der Grundlinie – beide Ziele bleiben erreichbar."
+      ],
+      "safety": [
+        "Annehmende in der schweren Stufe laufen nach vorn: Bälle im Feld vorher wegrollen.",
+        "Ballholer auf der Gegenseite nur außerhalb der Seitenlinien."
+      ],
+      "tags": [
+        "Aufschlag",
+        "kurz",
+        "lang",
+        "Entscheidung",
+        "freier Raum"
+      ],
+      "variants": [
+        {
+          "level": "leicht",
+          "name": "Kurz – lang im Wechsel",
+          "description": "Auf der Gegenseite sind zwei Zonen markiert: kurz (bis 4 m hinter dem Netz) und lang (letzte 2,5 m vor der Grundlinie). Jede Person schlägt im Wechsel kurz und lang; ein Ballholer sammelt auf der Gegenseite. Punkte: Zone getroffen 1, beide Bälle eines Paares getroffen 3.",
+          "progression": "Zonen verkleinern; drei Bälle in der Folge kurz – lang – kurz.",
+          "regression": "Aufschlag aus 7,5 m oder von unten; kurze Zone bis 4,5 m.",
+          "constraints": [
+            "Immer im Wechsel kurz und lang",
+            "Zwei markierte Zonen",
+            "Wertung pro Paar"
+          ],
+          "coachingPoints": [
+            "Kurz: Ball weich treffen, er steigt über die Netzkante und fällt steil.",
+            "Lang: Ball flach über die Netzkante, er landet kurz vor der Grundlinie.",
+            "Vor jedem Ball das Ziel laut ansagen: „kurz“ oder „lang“."
+          ],
+          "durationMin": 5,
+          "animation": {
+            "view": "full",
+            "actors": [
+              {
+                "id": "S",
+                "team": "A",
+                "g": "f",
+                "label": "S",
+                "pos": [
+                  -2.0,
+                  9.8
+                ]
+              },
+              {
+                "id": "P",
+                "team": "B",
+                "g": "m",
+                "label": "P",
+                "pos": [
+                  3.8,
+                  -10.2
+                ]
+              }
+            ],
+            "objects": [
+              {
+                "kind": "zone",
+                "rect": [
+                  -4.5,
+                  -4,
+                  4.5,
+                  -0.3
+                ],
+                "label": "kurz",
+                "color": "yellow"
+              },
+              {
+                "kind": "zone",
+                "rect": [
+                  -4.5,
+                  -9,
+                  4.5,
+                  -6.5
+                ],
+                "label": "lang",
+                "color": "green"
+              }
+            ],
+            "moves": [
+              {
+                "a": "P",
+                "t": 5.4,
+                "to": [
+                  2.6,
+                  -9.5
+                ],
+                "style": "jog"
+              }
+            ],
+            "touches": [
+              {
+                "t": 1.0,
+                "a": "S",
+                "act": "serve",
+                "to": [
+                  -1.5,
+                  -3.0
+                ],
+                "d": 1.6
+              },
+              {
+                "t": 3.6,
+                "a": "S",
+                "act": "serve",
+                "b": "b2",
+                "to": [
+                  2.5,
+                  -8.3
+                ],
+                "d": 1.4
+              }
+            ],
+            "cues": [
+              {
+                "t": 0.2,
+                "d": 1.0,
+                "cp": 2,
+                "a": "S"
+              },
+              {
+                "t": 1.3,
+                "d": 1.3,
+                "cp": 0
+              },
+              {
+                "t": 3.9,
+                "d": 1.2,
+                "cp": 1
+              }
+            ],
+            "marks": [
+              {
+                "t": 0.2,
+                "label": "Ansage: „kurz“"
+              },
+              {
+                "t": 2.8,
+                "label": "Ansage: „lang“"
+              }
+            ]
+          }
+        },
+        {
+          "level": "mittel",
+          "name": "Kurz – lang gegen eine Annehmende",
+          "description": "Eine Annehmende steht auf Position 6 (ca. 6,5 m vom Netz), eine Fängerin auf der Zuspielposition. Der Aufschläger wechselt frei zwischen kurz und lang, die Annehmende muss nach vorn oder hinten und zur Fängerin annehmen. Aufschläger punktet, wenn die Fängerin einen Schritt machen muss.",
+          "progression": "Annehmende startet in der Mitte bei 5 m und darf erst beim Treffpunkt loslaufen.",
+          "regression": "Aufschläger sagt das Ziel vorher an.",
+          "constraints": [
+            "Aufschläger entscheidet frei",
+            "Annehmende spielt zur Fängerin",
+            "Punkt bei ungenauer Annahme"
+          ],
+          "coachingPoints": [
+            "Gleicher Ballwurf für kurz und lang – die Annehmende soll nichts vorher sehen.",
+            "Kurz heißt: Der Ball fällt vor der Angriffslinie, die Annehmende muss nach vorn.",
+            "Lang heißt: Der Ball fliegt flach auf die Grundlinie zu, die Annehmende muss zurück."
+          ],
+          "durationMin": 5,
+          "animation": {
+            "view": "full",
+            "actors": [
+              {
+                "id": "S",
+                "team": "A",
+                "g": "m",
+                "label": "S",
+                "pos": [
+                  -2.0,
+                  9.8
+                ]
+              },
+              {
+                "id": "R",
+                "team": "B",
+                "g": "f",
+                "label": "A",
+                "pos": [
+                  0,
+                  -6.5
+                ]
+              },
+              {
+                "id": "Z",
+                "team": "B",
+                "g": "f",
+                "label": "Z",
+                "pos": [
+                  -1.5,
+                  -0.8
+                ]
+              }
+            ],
+            "objects": [
+              {
+                "kind": "zone",
+                "rect": [
+                  -4.5,
+                  -4,
+                  4.5,
+                  -0.3
+                ],
+                "label": "kurz",
+                "color": "yellow"
+              },
+              {
+                "kind": "zone",
+                "rect": [
+                  -4.5,
+                  -9,
+                  4.5,
+                  -6.5
+                ],
+                "label": "lang",
+                "color": "green"
+              }
+            ],
+            "moves": [
+              {
+                "a": "R",
+                "t": 1.3,
+                "to": [
+                  -1.0,
+                  -3.8
+                ],
+                "style": "run",
+                "d": 0.9
+              },
+              {
+                "a": "R",
+                "t": 4.2,
+                "to": [
+                  0,
+                  -6.5
+                ],
+                "style": "back"
+              },
+              {
+                "a": "R",
+                "t": 6.3,
+                "to": [
+                  0.8,
+                  -7.4
+                ],
+                "style": "shuffle",
+                "d": 0.6
+              }
+            ],
+            "touches": [
+              {
+                "t": 1.0,
+                "a": "S",
+                "act": "serve"
+              },
+              {
+                "t": 2.6,
+                "a": "R",
+                "act": "pass"
+              },
+              {
+                "t": 4.0,
+                "a": "Z",
+                "act": "catch"
+              },
+              {
+                "t": 6.0,
+                "a": "S",
+                "act": "serve",
+                "b": "b2"
+              },
+              {
+                "t": 7.45,
+                "a": "R",
+                "act": "pass",
+                "b": "b2",
+                "to": [
+                  -1.5,
+                  -1.2
+                ],
+                "d": 1.6
+              }
+            ],
+            "cues": [
+              {
+                "t": 0.2,
+                "d": 1.0,
+                "cp": 0,
+                "a": "S"
+              },
+              {
+                "t": 1.4,
+                "d": 1.2,
+                "cp": 1,
+                "a": "R"
+              },
+              {
+                "t": 6.3,
+                "d": 1.2,
+                "cp": 2,
+                "a": "R"
+              }
+            ],
+            "marks": [
+              {
+                "t": 1.0,
+                "label": "Kurz"
+              },
+              {
+                "t": 6.0,
+                "label": "Lang"
+              }
+            ],
+            "wrong": {
+              "label": "Kurzer Aufschlag zu lang: Ball kommt bei 5–6 m, die Annahme steht bequem",
+              "moves": [
+                {
+                  "a": "R",
+                  "t": 1.3,
+                  "to": [
+                    -0.6,
+                    -5.6
+                  ],
+                  "style": "shuffle",
+                  "d": 0.6
+                }
+              ],
+              "touches": [
+                {
+                  "t": 1.0,
+                  "a": "S",
+                  "act": "serve"
+                },
+                {
+                  "t": 2.5,
+                  "a": "R",
+                  "act": "pass"
+                },
+                {
+                  "t": 3.9,
+                  "a": "Z",
+                  "act": "catch"
+                }
+              ],
+              "cues": [
+                {
+                  "t": 1.3,
+                  "d": 2.0,
+                  "text": "Niemandsland: Die Annehmende spielt den Ball ohne Laufweg genau zur Zuspielerin."
+                }
+              ]
+            }
+          }
+        },
+        {
+          "level": "schwer",
+          "name": "Den freien Raum lesen",
+          "description": "Vor jedem Aufschlag stellt sich die Annehmende auf ein Zeichen des Trainers vorn (4 m) oder hinten (7 m) auf. Der Aufschläger muss in den freien Raum schlagen: Annehmende vorn → lang, hinten → kurz. Richtige Entscheidung und Treffer = 2 Punkte, falsche Entscheidung = 0, Fehler = −1.",
+          "progression": "Die Annehmende darf sich erst beim Ballwurf positionieren – die Entscheidung fällt im letzten Moment.",
+          "regression": "Annehmende bleibt für 3 Aufschläge auf derselben Position.",
+          "constraints": [
+            "Ziel immer im freien Raum",
+            "Annehmende wechselt vor jedem Ball",
+            "Falsche Entscheidung zählt nicht"
+          ],
+          "coachingPoints": [
+            "Schau vor dem Ballwurf zur Annehmenden: Wo ist der freie Raum?",
+            "Steht sie vorn, fliegt dein Ball flach in die letzten drei Meter.",
+            "Steht sie hinten, fällt dein Ball weich direkt hinter die Netzkante."
+          ],
+          "durationMin": 5,
+          "intensity": 5,
+          "animation": {
+            "view": "full",
+            "actors": [
+              {
+                "id": "S",
+                "team": "A",
+                "g": "m",
+                "label": "S",
+                "pos": [
+                  1.0,
+                  9.8
+                ]
+              },
+              {
+                "id": "S2",
+                "team": "A",
+                "g": "f",
+                "label": "S",
+                "pos": [
+                  -2.5,
+                  10.8
+                ]
+              },
+              {
+                "id": "R",
+                "team": "B",
+                "g": "f",
+                "label": "A",
+                "pos": [
+                  1.0,
+                  -6.5
+                ]
+              }
+            ],
+            "objects": [
+              {
+                "kind": "zone",
+                "rect": [
+                  -4.5,
+                  -4,
+                  4.5,
+                  -0.3
+                ],
+                "label": "kurz",
+                "color": "yellow"
+              },
+              {
+                "kind": "zone",
+                "rect": [
+                  -4.5,
+                  -9,
+                  4.5,
+                  -6.5
+                ],
+                "label": "lang",
+                "color": "green"
+              }
+            ],
+            "moves": [
+              {
+                "a": "R",
+                "t": 0.2,
+                "to": [
+                  0.5,
+                  -3.6
+                ],
+                "style": "jog"
+              },
+              {
+                "a": "R",
+                "t": 2.5,
+                "to": [
+                  -1.6,
+                  -6.6
+                ],
+                "style": "run"
+              },
+              {
+                "a": "R",
+                "t": 4.6,
+                "to": [
+                  -1.0,
+                  -7.2
+                ],
+                "style": "jog"
+              },
+              {
+                "a": "R",
+                "t": 6.7,
+                "to": [
+                  1.2,
+                  -3.6
+                ],
+                "style": "run"
+              }
+            ],
+            "touches": [
+              {
+                "t": 2.2,
+                "a": "S",
+                "act": "serve",
+                "to": [
+                  -2.5,
+                  -8.4
+                ],
+                "d": 1.4
+              },
+              {
+                "t": 6.4,
+                "a": "S",
+                "act": "serve",
+                "b": "b2",
+                "to": [
+                  2.2,
+                  -2.8
+                ],
+                "d": 1.6
+              }
+            ],
+            "cues": [
+              {
+                "t": 0.4,
+                "d": 1.2,
+                "cp": 0,
+                "a": "S"
+              },
+              {
+                "t": 2.3,
+                "d": 1.3,
+                "cp": 1
+              },
+              {
+                "t": 6.5,
+                "d": 1.4,
+                "cp": 2
+              }
+            ],
+            "marks": [
+              {
+                "t": 1.5,
+                "label": "Annahme vorn → lang"
+              },
+              {
+                "t": 5.3,
+                "label": "Annahme hinten → kurz"
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "auf-unter-druck",
+      "title": "Aufschlag unter Druck: Serie, Vorbelastung, Matchball",
+      "summary": "Aufschlag mit Konsequenz: Team-Serie ohne Fehler, Aufschlag direkt nach einem Sprint innerhalb von 8 Sekunden und Matchball-Situationen mit Bonuszone und echter Annahme.",
+      "goal": "Die Aufschlagquote unter Ermüdung, Zeitdruck und Ergebnisdruck stabil halten und eine eigene Aufschlagroutine nutzen.",
+      "rationale": "Aufschläge entscheiden Sätze oft in Drucksituationen; wer nur entspannt übt, erlebt die Belastung erstmals im Spiel. Leichter, systematisch gesteigerter Druck (Konsequenz für das Team, erhöhter Puls, Spielstand) bereitet auf diese Bedingungen vor, eine feste Routine hilft, die Aufmerksamkeit nach außen auf das Ziel zu lenken. Die Teamwertung erzeugt sozialen Druck, ohne Einzelne bloßzustellen.",
+      "category": "technik",
+      "focus": [
+        {
+          "focus": "aufschlag",
+          "weight": 3
+        },
+        {
+          "focus": "spielverstaendnis",
+          "weight": 1
+        },
+        {
+          "focus": "athletik",
+          "weight": 1
+        }
+      ],
+      "levels": [
+        "einsteiger",
+        "freizeit",
+        "mixedliga",
+        "ambitioniert"
+      ],
+      "durationMin": 12,
+      "players": {
+        "min": 6,
+        "max": 16
+      },
+      "courts": 1,
+      "material": [
+        "baelle",
+        "netz",
+        "huetchen",
+        "stoppuhr"
+      ],
+      "intensity": 5,
+      "character": "dynamisch",
+      "contactsPerMin": 1.5,
+      "waitPct": 45,
+      "errors": [
+        {
+          "error": "Nach einem Fehler wird hastig der nächste Ball geschlagen.",
+          "correction": "Routine bewusst wiederholen: Ziel anschauen, ausatmen, Ballwurf – auch nach Fehlern."
+        },
+        {
+          "error": "Unter Druck wird übervorsichtig und hoch aufgeschlagen, der Ball kommt langsam und leicht.",
+          "correction": "Sicherheit über die Zielwahl (große Zone, Feldmitte) holen, nicht über eine langsame Flugbahn."
+        },
+        {
+          "error": "Nach dem Sprint wird sofort aufgeschlagen, der Ballwurf ist unruhig.",
+          "correction": "Die 8 Sekunden nutzen: zwei ruhige Atemzüge, dann Routine."
+        }
+      ],
+      "questions": [
+        "Was machst du vor jedem Aufschlag immer gleich?",
+        "Welches Ziel wählst du bei 24:24 – und warum?",
+        "Wie fühlt sich dein Ballwurf nach dem Sprint an, und was hilft dir?"
+      ],
+      "mixedHints": [
+        "Die Teamserie wird gemeinsam gezählt: Wer noch unsicher von oben schlägt, darf von unten aufschlagen – entscheidend ist der Treffer fürs Team.",
+        "Für die Bonuszone gilt für alle dasselbe Ziel; wer viel Schlagkraft hat, bekommt zusätzlich die Aufgabe, flach statt hart zu schlagen."
+      ],
+      "safety": [
+        "Sprint nur auf freier Bahn außerhalb der Aufschlagzone anderer; Abbremsen vor der Grundlinie, nicht an der Wand.",
+        "Nach dem Aufschlag ins Feld laufen nur, wenn kein Ball mehr im Feld liegt."
+      ],
+      "tags": [
+        "Aufschlag",
+        "Druck",
+        "Routine",
+        "Serie",
+        "8-Sekunden-Regel"
+      ],
+      "scoring": {
+        "mode": "bonus",
+        "note": "Teamserie: Treffer +1, Fehler setzt die Serie auf 0. Bonuszone: +1 zusätzlich. Matchball: Fehler = Punkt für das Gegnerteam."
+      },
+      "variants": [
+        {
+          "level": "leicht",
+          "name": "Team-Serie ohne Fehler",
+          "description": "Die Gruppe steht hinter der Grundlinie, jede Person schlägt einen Aufschlag und stellt sich hinten an. Gemeinsames Ziel: 10 Treffer in Folge ins Feld; ein Fehler setzt die Serie auf 0. Einsteiger dürfen von unten oder aus 6 m aufschlagen.",
+          "progression": "Serie 15; nur Aufschläge in die hintere Feldhälfte zählen.",
+          "regression": "Ein Fehler kostet nur 2 Treffer statt der ganzen Serie.",
+          "constraints": [
+            "Jede Person ein Aufschlag",
+            "Gemeinsame Serie",
+            "Fehler = Serie auf 0"
+          ],
+          "coachingPoints": [
+            "Nimm dir vor jedem Aufschlag zwei Sekunden: Ziel anschauen, ausatmen.",
+            "Spiel sicher in die große Feldmitte – die Serie zählt, nicht die Härte.",
+            "Zählt laut mit: Jeder Treffer gehört dem ganzen Team."
+          ],
+          "durationMin": 4,
+          "intensity": 3,
+          "animation": {
+            "view": "full",
+            "actors": [
+              {
+                "id": "S1",
+                "team": "A",
+                "g": "f",
+                "label": "S",
+                "pos": [
+                  1.0,
+                  9.8
+                ]
+              },
+              {
+                "id": "S2",
+                "team": "A",
+                "g": "m",
+                "label": "S",
+                "pos": [
+                  2.2,
+                  11.2
+                ]
+              },
+              {
+                "id": "S3",
+                "team": "A",
+                "g": "f",
+                "label": "S",
+                "pos": [
+                  3.2,
+                  11.8
+                ]
+              }
+            ],
+            "objects": [
+              {
+                "kind": "zone",
+                "rect": [
+                  -4.5,
+                  -9,
+                  4.5,
+                  -0.3
+                ],
+                "label": "Feld = Treffer",
+                "color": "green"
+              }
+            ],
+            "moves": [
+              {
+                "a": "S1",
+                "t": 1.6,
+                "to": [
+                  4.2,
+                  12.4
+                ],
+                "style": "jog"
+              },
+              {
+                "a": "S2",
+                "t": 1.6,
+                "to": [
+                  1.0,
+                  9.8
+                ],
+                "style": "walk"
+              },
+              {
+                "a": "S3",
+                "t": 1.8,
+                "to": [
+                  2.2,
+                  11.2
+                ],
+                "style": "walk"
+              }
+            ],
+            "touches": [
+              {
+                "t": 1.0,
+                "a": "S1",
+                "act": "serve",
+                "to": [
+                  -1.0,
+                  -6.0
+                ],
+                "d": 1.5
+              },
+              {
+                "t": 4.2,
+                "a": "S2",
+                "act": "serve",
+                "b": "b2",
+                "to": [
+                  2.0,
+                  -7.5
+                ],
+                "d": 1.5
+              }
+            ],
+            "cues": [
+              {
+                "t": 0.1,
+                "d": 1.0,
+                "cp": 0,
+                "a": "S1"
+              },
+              {
+                "t": 1.3,
+                "d": 1.2,
+                "cp": 1
+              },
+              {
+                "t": 5.7,
+                "d": 1.3,
+                "cp": 2,
+                "a": "S3"
+              }
+            ],
+            "marks": [
+              {
+                "t": 2.5,
+                "label": "Serie: 1"
+              },
+              {
+                "t": 5.7,
+                "label": "Serie: 2"
+              }
+            ]
+          }
+        },
+        {
+          "level": "mittel",
+          "name": "Aufschlag nach Sprint in 8 Sekunden",
+          "description": "Start am Netz: Sprint zur Grundlinie, Ball aufnehmen, innerhalb von 8 Sekunden aufschlagen (Partner zählt laut mit). Der Partner auf der Gegenseite fängt den Ball und ist als Nächstes dran. Jeder Treffer in die angesagte Hälfte zählt 1 Punkt; Ziel pro Durchgang: 4 aus 5.",
+          "progression": "Zwei Sprints (Netz – Grundlinie – Netz – Grundlinie) vor dem Aufschlag; Zielzone halbieren.",
+          "regression": "Lockerer Lauf statt Sprint; 10 Sekunden Zeit.",
+          "constraints": [
+            "Sprint vor jedem Aufschlag",
+            "Max. 8 Sekunden bis zum Aufschlag",
+            "Ziel vor dem Sprint ansagen"
+          ],
+          "coachingPoints": [
+            "Nach dem Sprint erst ausatmen und das Ziel anschauen, dann der Ballwurf.",
+            "Der Ball fliegt trotz hohem Puls flach in die angesagte Hälfte.",
+            "Vor der Acht ist der Ball unterwegs – nutze die Zeit, aber nicht mehr."
+          ],
+          "durationMin": 4,
+          "intensity": 6,
+          "animation": {
+            "view": "full",
+            "actors": [
+              {
+                "id": "S",
+                "team": "A",
+                "g": "m",
+                "label": "S",
+                "pos": [
+                  2.5,
+                  1.2
+                ]
+              },
+              {
+                "id": "P",
+                "team": "B",
+                "g": "f",
+                "label": "P",
+                "pos": [
+                  -2.0,
+                  -7.0
+                ]
+              }
+            ],
+            "objects": [
+              {
+                "kind": "cone",
+                "pos": [
+                  2.5,
+                  1.2
+                ],
+                "label": "Start"
+              },
+              {
+                "kind": "zone",
+                "rect": [
+                  -4.5,
+                  -9,
+                  0,
+                  -4.5
+                ],
+                "label": "angesagte Hälfte",
+                "color": "green"
+              }
+            ],
+            "moves": [
+              {
+                "a": "S",
+                "t": 0.3,
+                "to": [
+                  2.5,
+                  9.9
+                ],
+                "style": "sprint"
+              }
+            ],
+            "poses": [
+              {
+                "t": 2.1,
+                "a": "S",
+                "pose": "stand",
+                "d": 0.9
+              }
+            ],
+            "touches": [
+              {
+                "t": 4.0,
+                "a": "S",
+                "act": "serve"
+              },
+              {
+                "t": 5.5,
+                "a": "P",
+                "act": "catch"
+              }
+            ],
+            "cues": [
+              {
+                "t": 2.1,
+                "d": 1.1,
+                "cp": 0,
+                "a": "S"
+              },
+              {
+                "t": 4.1,
+                "d": 1.3,
+                "cp": 1
+              },
+              {
+                "t": 0.3,
+                "d": 1.5,
+                "cp": 2,
+                "a": "S"
+              }
+            ],
+            "marks": [
+              {
+                "t": 0.3,
+                "label": "Sprint zur Grundlinie"
+              },
+              {
+                "t": 2.1,
+                "label": "Routine – max. 8 s"
+              }
+            ]
+          }
+        },
+        {
+          "level": "schwer",
+          "name": "Matchball mit Bonuszone",
+          "description": "Zwei Teams, eines schlägt auf, das andere nimmt mit zwei Annehmenden und einer Zuspielerin an. Jeder Durchgang startet bei 24:24: Aufschlagfehler = Punkt für das Annahmeteam, Annahme direkt zur Zuspielerin = Punkt für das Annahmeteam, Treffer in die Bonuszone (Zone 1 tief) oder Annahmefehler = Punkt für das Aufschlagteam. Nach jedem Aufschlag wechselt der Aufschläger.",
+          "progression": "Bonuszone verkleinern; Annahmeteam wechselt nach jedem Punkt seine Formation.",
+          "regression": "Ohne Annahme: nur Bonuszone und Fehler zählen.",
+          "constraints": [
+            "Jeder Ball ist Matchball",
+            "Aufschlagfehler = Gegenpunkt",
+            "Bonuszone tief in Zone 1"
+          ],
+          "coachingPoints": [
+            "Wähle dein Ziel, bevor du an die Linie gehst – bei 24:24 genau wie im Training.",
+            "Die Bonuszone erreichst du flach: Der Ball fliegt knapp über die Netzkante in die Ecke.",
+            "Nach dem Aufschlag sofort ins Feld – der Punkt ist erst vorbei, wenn der Ball liegt."
+          ],
+          "durationMin": 4,
+          "intensity": 5,
+          "animation": {
+            "view": "full",
+            "actors": [
+              {
+                "id": "S",
+                "team": "A",
+                "g": "f",
+                "label": "S",
+                "pos": [
+                  -2.5,
+                  9.9
+                ]
+              },
+              {
+                "id": "M",
+                "team": "A",
+                "g": "m",
+                "label": "M",
+                "pos": [
+                  0,
+                  5.0
+                ]
+              },
+              {
+                "id": "R1",
+                "team": "B",
+                "g": "m",
+                "label": "A",
+                "pos": [
+                  -2.6,
+                  -6.5
+                ]
+              },
+              {
+                "id": "R2",
+                "team": "B",
+                "g": "f",
+                "label": "A",
+                "pos": [
+                  0.8,
+                  -7.0
+                ]
+              },
+              {
+                "id": "Z",
+                "team": "B",
+                "g": "f",
+                "label": "Z",
+                "pos": [
+                  -1.5,
+                  -0.8
+                ]
+              }
+            ],
+            "objects": [
+              {
+                "kind": "zone",
+                "rect": [
+                  -4.5,
+                  -9,
+                  -2.0,
+                  -6.5
+                ],
+                "label": "Bonuszone",
+                "color": "green"
+              }
+            ],
+            "moves": [
+              {
+                "a": "R1",
+                "t": 1.15,
+                "to": [
+                  -3.6,
+                  -7.9
+                ],
+                "style": "crossover",
+                "d": 0.75
+              },
+              {
+                "a": "S",
+                "t": 1.5,
+                "to": [
+                  -2.5,
+                  7.0
+                ],
+                "style": "jog"
+              }
+            ],
+            "poses": [
+              {
+                "t": 3.0,
+                "a": "M",
+                "pose": "celebrate",
+                "d": 1.2
+              },
+              {
+                "t": 3.0,
+                "a": "S",
+                "pose": "celebrate",
+                "d": 1.2
+              }
+            ],
+            "touches": [
+              {
+                "t": 1.0,
+                "a": "S",
+                "act": "serve"
+              },
+              {
+                "t": 2.5,
+                "a": "R1",
+                "act": "pass",
+                "to": [
+                  -6.0,
+                  -4.0
+                ],
+                "d": 1.2
+              }
+            ],
+            "cues": [
+              {
+                "t": 0.1,
+                "d": 1.0,
+                "cp": 0,
+                "a": "S"
+              },
+              {
+                "t": 1.1,
+                "d": 1.3,
+                "cp": 1
+              },
+              {
+                "t": 1.6,
+                "d": 1.4,
+                "cp": 2,
+                "a": "S"
+              }
+            ],
+            "marks": [
+              {
+                "t": 0.1,
+                "label": "Stand 24:24"
+              },
+              {
+                "t": 2.5,
+                "label": "Bonuszone + Annahmefehler"
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "auf-taktisch-zielwahl",
+      "title": "Taktischer Aufschlag: Naht, Angreifer und Wechselweg",
+      "summary": "Aufschlag gegen echte Annahme mit taktischem Ziel: in die Naht zwischen zwei Annehmenden, auf die Angreiferin auf Position 4 und in den Laufweg der Zuspielerin im 4-2.",
+      "goal": "Aufschlagziele aus der gegnerischen Aufstellung ableiten und so platzieren, dass Annahme und Angriffsaufbau des Gegners gestört werden.",
+      "rationale": "Taktisches Aufschlagen ist eine Wahrnehmungs- und Entscheidungsleistung: Die Aufschläger lesen die gegnerische Formation und wählen ein Ziel. Deshalb wird gegen echte Annahmeformationen geübt, deren Reaktion (Zögern, später Anlauf, gestörter Läuferwechsel) die Wirkung unmittelbar sichtbar macht (repräsentatives Lerndesign). Die Bewertung über die Annahmequalität lenkt den Fokus auf den Effekt beim Gegner statt auf die eigene Technik.",
+      "category": "komplex",
+      "focus": [
+        {
+          "focus": "aufschlag",
+          "weight": 3
+        },
+        {
+          "focus": "spielverstaendnis",
+          "weight": 2
+        },
+        {
+          "focus": "annahme",
+          "weight": 1
+        }
+      ],
+      "levels": [
+        "freizeit",
+        "mixedliga",
+        "ambitioniert"
+      ],
+      "durationMin": 18,
+      "players": {
+        "min": 6,
+        "max": 14
+      },
+      "courts": 1,
+      "material": [
+        "baelle",
+        "netz",
+        "huetchen",
+        "leibchen"
+      ],
+      "intensity": 5,
+      "character": "statisch",
+      "contactsPerMin": 1.5,
+      "waitPct": 45,
+      "errors": [
+        {
+          "error": "Das taktische Ziel wird so riskant angespielt, dass viele Aufschläge ins Aus gehen.",
+          "correction": "Ziel mit Sicherheitsabstand wählen: Naht treffen reicht, die Linie muss nicht getroffen werden."
+        },
+        {
+          "error": "Aufschläger schauen nicht auf die gegnerische Aufstellung, sondern schlagen „irgendwohin“.",
+          "correction": "Vor jedem Aufschlag einen Satz sagen: „Ich schlage auf …, weil …“."
+        },
+        {
+          "error": "Kurze Aufschläge in den Wechselweg sind zu hoch und geben der Zuspielerin Zeit.",
+          "correction": "Kurz und zügig: Der Ball fällt kurz hinter der Netzkante, bevor die Zuspielerin ihre Position erreicht."
+        }
+      ],
+      "questions": [
+        "Wo stehen in dieser Rotation die Lücken in der gegnerischen Annahme?",
+        "Warum ist ein Aufschlag auf die Angreiferin auf Position 4 oft wirkungsvoller als einer auf die Mitte?",
+        "Woran erkennst du, dass die Zuspielerin vor dem Aufschlag einen weiten Weg zur Position 2 hat?"
+      ],
+      "mixedHints": [
+        "Die Zielwahl orientiert sich an Rollen und Annahmeleistung, nicht am Geschlecht: Wer im Gegnerteam schwächer annimmt oder angreifen muss, ist das taktische Ziel.",
+        "Wer weniger Schlagkraft hat, punktet über Platzierung – gerade Naht- und Kurzaufschläge brauchen Genauigkeit statt Härte."
+      ],
+      "safety": [
+        "Annahmeteam: Bälle aus dem Feld rollen, bevor der nächste Aufschlag kommt.",
+        "Angriffe in der mittleren Variante nur auf ein leeres Feld oder auf vorher bestimmte Abwehrspieler."
+      ],
+      "tags": [
+        "Aufschlag",
+        "Taktik",
+        "Naht",
+        "4-2",
+        "Läuferwechsel",
+        "Komplex"
+      ],
+      "scoring": {
+        "mode": "bonus",
+        "note": "Annahme wird 0–3 bewertet. Aufschlagteam punktet bei Annahme 0–1, bei Treffer im angesagten taktischen Ziel gibt es einen Bonuspunkt."
+      },
+      "variants": [
+        {
+          "level": "leicht",
+          "name": "Naht zwischen zwei Annehmenden",
+          "description": "Zwei Annehmende stehen auf der Gegenseite nebeneinander; die Naht zwischen ihnen ist mit zwei Hütchen markiert (Korridor 1,2 m). Aufschläger zielen in den Korridor. Punkt für die Aufschläger, wenn der Ball im Korridor landet oder die Annahme die Zuspielposition verfehlt.",
+          "progression": "Drei Annehmende, zwei Nähte; Aufschläger sagen vorher an, welche Naht.",
+          "regression": "Korridor auf 2 m verbreitern; Aufschlag aus 7,5 m.",
+          "constraints": [
+            "Ziel ist der Korridor",
+            "Annehmende dürfen sich nicht absprechen",
+            "Wertung über Annahmequalität"
+          ],
+          "coachingPoints": [
+            "Ziel ist die Linie zwischen den beiden Annehmenden, nicht eine Person.",
+            "Flach und zügig in die Naht – je weniger Zeit, desto mehr Zögern."
+          ],
+          "durationMin": 6,
+          "animation": {
+            "view": "full",
+            "actors": [
+              {
+                "id": "S",
+                "team": "A",
+                "g": "m",
+                "label": "S",
+                "pos": [
+                  1.5,
+                  9.8
+                ]
+              },
+              {
+                "id": "R1",
+                "team": "B",
+                "g": "f",
+                "label": "A",
+                "pos": [
+                  -2.0,
+                  -6.5
+                ]
+              },
+              {
+                "id": "R2",
+                "team": "B",
+                "g": "m",
+                "label": "A",
+                "pos": [
+                  2.0,
+                  -6.5
+                ]
+              }
+            ],
+            "objects": [
+              {
+                "kind": "zone",
+                "rect": [
+                  -0.6,
+                  -9,
+                  0.6,
+                  -4.5
+                ],
+                "label": "Naht",
+                "color": "yellow"
+              },
+              {
+                "kind": "cone",
+                "pos": [
+                  -0.6,
+                  -4.5
+                ]
+              },
+              {
+                "kind": "cone",
+                "pos": [
+                  0.6,
+                  -4.5
+                ]
+              }
+            ],
+            "moves": [
+              {
+                "a": "R1",
+                "t": 1.4,
+                "to": [
+                  -0.8,
+                  -6.8
+                ],
+                "style": "shuffle",
+                "d": 0.6
+              },
+              {
+                "a": "R2",
+                "t": 1.4,
+                "to": [
+                  0.8,
+                  -6.8
+                ],
+                "style": "shuffle",
+                "d": 0.6
+              }
+            ],
+            "poses": [
+              {
+                "t": 2.6,
+                "a": "R1",
+                "pose": "point",
+                "d": 0.8
+              }
+            ],
+            "touches": [
+              {
+                "t": 1.0,
+                "a": "S",
+                "act": "serve",
+                "to": [
+                  0,
+                  -7.0
+                ],
+                "d": 1.45
+              }
+            ],
+            "cues": [
+              {
+                "t": 0.1,
+                "d": 1.0,
+                "cp": 0,
+                "a": "S"
+              },
+              {
+                "t": 1.2,
+                "d": 1.2,
+                "cp": 1
+              }
+            ],
+            "marks": [
+              {
+                "t": 2.45,
+                "label": "Beide zögern = Punkt Aufschlag"
+              }
+            ]
+          }
+        },
+        {
+          "level": "mittel",
+          "name": "Aufschlag auf die Angreiferin",
+          "description": "Annahmeteam im 4-2 mit Zuspielerin am Netz auf Position 2 und drei Annehmenden; die Angreiferin auf Position 4 nimmt mit an. Aufschläger zielen auf sie. Nach der Annahme stellt die Zuspielerin hoch auf Position 4 und die Angreiferin schließt ab. Aufschlagteam punktet bei Annahme 0–1 oder wenn der Angriff nur noch als Ball über das Netz gespielt werden kann.",
+          "progression": "Ziel wechselt nach jedem Ball zwischen Angreiferin Position 4 und Mitte (Trainer zeigt es vorher).",
+          "regression": "Angreiferin steht 1 m weiter hinten und darf aus dem Stand schlagen.",
+          "constraints": [
+            "Ziel ist die Angreiferin auf Position 4",
+            "Annahmeteam spielt den Angriff aus",
+            "Wertung Annahme + Angriff"
+          ],
+          "coachingPoints": [
+            "Schau vor dem Aufschlag, wer auf Position 4 angreifen will – dort ist dein Ziel.",
+            "Der Ball soll die Angreiferin zu einem Schritt zur Seite oder nach hinten zwingen.",
+            "Beobachte nach dem Aufschlag, wie spät sie zum Anlauf kommt."
+          ],
+          "durationMin": 6,
+          "animation": {
+            "view": "full",
+            "actors": [
+              {
+                "id": "S",
+                "team": "A",
+                "g": "m",
+                "label": "S",
+                "pos": [
+                  2.5,
+                  9.8
+                ]
+              },
+              {
+                "id": "H",
+                "team": "B",
+                "g": "f",
+                "label": "H",
+                "pos": [
+                  3.0,
+                  -5.5
+                ]
+              },
+              {
+                "id": "R6",
+                "team": "B",
+                "g": "f",
+                "label": "A",
+                "pos": [
+                  0,
+                  -7.0
+                ]
+              },
+              {
+                "id": "R1",
+                "team": "B",
+                "g": "m",
+                "label": "A",
+                "pos": [
+                  -3.0,
+                  -6.5
+                ]
+              },
+              {
+                "id": "Z",
+                "team": "B",
+                "g": "f",
+                "label": "Z",
+                "pos": [
+                  -1.5,
+                  -0.8
+                ]
+              }
+            ],
+            "moves": [
+              {
+                "a": "H",
+                "t": 1.3,
+                "to": [
+                  2.6,
+                  -5.2
+                ],
+                "style": "shuffle",
+                "d": 0.5
+              },
+              {
+                "a": "H",
+                "t": 2.55,
+                "to": [
+                  4.1,
+                  -3.4
+                ],
+                "style": "run"
+              },
+              {
+                "a": "H",
+                "t": 4.35,
+                "to": [
+                  3.3,
+                  -0.9
+                ],
+                "style": "approach",
+                "d": 0.9
+              }
+            ],
+            "touches": [
+              {
+                "t": 1.0,
+                "a": "S",
+                "act": "serve"
+              },
+              {
+                "t": 2.4,
+                "a": "H",
+                "act": "pass"
+              },
+              {
+                "t": 3.9,
+                "a": "Z",
+                "act": "set"
+              },
+              {
+                "t": 5.4,
+                "a": "H",
+                "act": "attack",
+                "to": [
+                  -1.0,
+                  6.5
+                ],
+                "d": 0.65
+              }
+            ],
+            "cues": [
+              {
+                "t": 0.1,
+                "d": 1.0,
+                "cp": 0,
+                "a": "S"
+              },
+              {
+                "t": 1.3,
+                "d": 1.1,
+                "cp": 1,
+                "a": "H"
+              },
+              {
+                "t": 2.6,
+                "d": 1.5,
+                "cp": 2,
+                "a": "H"
+              }
+            ],
+            "marks": [
+              {
+                "t": 2.4,
+                "label": "Angreiferin muss annehmen"
+              },
+              {
+                "t": 4.35,
+                "label": "…und spät anlaufen"
+              }
+            ]
+          }
+        },
+        {
+          "level": "schwer",
+          "name": "Kurz in den Wechselweg im 4-2",
+          "description": "Annahmeteam in der Rotation, in der die Zuspielerin vorn auf Position 4 steht und nach dem Aufschlag zur Position 2 wechseln muss. Aufschläger spielen kurz in den Bereich zwischen Position 2 und 3, genau in ihren Laufweg. Gewertet wird die Annahme (0–3) und ob die Zuspielerin den Ball im Stand spielen kann. Rotation des Annahmeteams nach 4 Aufschlägen.",
+          "progression": "Aufschläger entscheiden selbst zwischen Wechselweg und Naht – je nach Startposition der Zuspielerin.",
+          "regression": "Zuspielerin startet auf Position 3 (kürzerer Weg); Aufschlag aus 7,5 m.",
+          "constraints": [
+            "Zuspielerin startet auf Position 4",
+            "Ziel kurz zwischen Position 2 und 3",
+            "Wertung Annahme + Zuspiel im Stand"
+          ],
+          "coachingPoints": [
+            "Schau vor dem Aufschlag, wo die Zuspielerin steht – von Position 4 hat sie den weitesten Weg.",
+            "Spiel den Ball kurz hinter das Netz zwischen 2 und 3, genau in ihren Laufweg.",
+            "Lauf nach dem Aufschlag ins Feld: Kommt die Annahme ungenau, ist der Angriff berechenbar."
+          ],
+          "durationMin": 6,
+          "intensity": 5,
+          "animation": {
+            "view": "full",
+            "actors": [
+              {
+                "id": "S",
+                "team": "A",
+                "g": "m",
+                "label": "S",
+                "pos": [
+                  1.0,
+                  9.8
+                ]
+              },
+              {
+                "id": "Z",
+                "team": "B",
+                "g": "f",
+                "label": "Z",
+                "pos": [
+                  2.6,
+                  -1.2
+                ]
+              },
+              {
+                "id": "R",
+                "team": "B",
+                "g": "m",
+                "label": "A",
+                "pos": [
+                  -2.5,
+                  -5.5
+                ]
+              },
+              {
+                "id": "R2",
+                "team": "B",
+                "g": "f",
+                "label": "A",
+                "pos": [
+                  1.5,
+                  -6.8
+                ]
+              },
+              {
+                "id": "M",
+                "team": "B",
+                "g": "m",
+                "label": "M",
+                "pos": [
+                  0.5,
+                  -2.8
+                ]
+              }
+            ],
+            "objects": [
+              {
+                "kind": "zone",
+                "rect": [
+                  -3.0,
+                  -3.5,
+                  0,
+                  -1.0
+                ],
+                "label": "Wechselweg",
+                "color": "yellow"
+              }
+            ],
+            "moves": [
+              {
+                "a": "Z",
+                "t": 1.05,
+                "to": [
+                  -1.5,
+                  -0.8
+                ],
+                "style": "run"
+              },
+              {
+                "a": "R",
+                "t": 1.3,
+                "to": [
+                  -1.6,
+                  -3.3
+                ],
+                "style": "run"
+              },
+              {
+                "a": "S",
+                "t": 1.6,
+                "to": [
+                  1.0,
+                  7.0
+                ],
+                "style": "jog"
+              }
+            ],
+            "touches": [
+              {
+                "t": 1.0,
+                "a": "S",
+                "act": "serve"
+              },
+              {
+                "t": 2.6,
+                "a": "R",
+                "act": "pass"
+              },
+              {
+                "t": 3.9,
+                "a": "Z",
+                "act": "catch"
+              }
+            ],
+            "cues": [
+              {
+                "t": 0.1,
+                "d": 1.0,
+                "cp": 0,
+                "a": "Z"
+              },
+              {
+                "t": 1.2,
+                "d": 1.3,
+                "cp": 1
+              },
+              {
+                "t": 2.7,
+                "d": 1.4,
+                "cp": 2,
+                "a": "S"
+              }
+            ],
+            "marks": [
+              {
+                "t": 1.0,
+                "label": "Zuspielerin wechselt 4 → 2"
+              },
+              {
+                "t": 2.6,
+                "label": "Kurz im Wechselweg"
+              }
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}

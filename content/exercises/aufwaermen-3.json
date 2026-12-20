@@ -1,0 +1,682 @@
+{
+  "exercises": [
+    {
+      "id": "aw-schulter-theraband",
+      "title": "Schulteraktivierung mit Theraband und Wurfaufbau",
+      "summary": "Rotatorenmanschette und Schulterblattmuskulatur mit dem Theraband aktivieren, danach einarmige Würfe über das Netz mit steigender Distanz als Brücke zu Aufschlag und Angriff.",
+      "goal": "Die Schulter ist vor dem ersten Schlag aktiviert: Außenrotatoren und Schulterblattmuskulatur arbeiten, die Wurfbewegung wird schrittweise von locker bis kräftig aufgebaut.",
+      "rationale": "Überkopfsportarten belasten die Schulter durch hohe Wurf- und Schlaggeschwindigkeiten; Defizite in der Außenrotationskraft und der Schulterblattkontrolle gelten als Risikofaktoren für Schulterbeschwerden. Im Handball verringerte ein kurzes Schulter-Aufwärmprogramm mit Theraband-Übungen und gestuftem Wurfaufbau in einer randomisierten Studie die Häufigkeit von Schulterproblemen; für Volleyball wird das Prinzip übertragen. Der Wurfaufbau mit steigender Distanz erhöht die Belastung kontrolliert, bevor mit voller Härte geschlagen wird.",
+      "category": "aufwaermen",
+      "focus": [
+        { "focus": "athletik", "weight": 3 },
+        { "focus": "angriff", "weight": 2 },
+        { "focus": "aufschlag", "weight": 1 }
+      ],
+      "levels": ["einsteiger", "freizeit", "mixedliga", "ambitioniert"],
+      "durationMin": 8,
+      "players": { "min": 4, "max": 16 },
+      "courts": 1,
+      "material": ["theraband", "baelle", "netz"],
+      "intensity": 3,
+      "character": "statisch",
+      "contactsPerMin": 2,
+      "waitPct": 15,
+      "errors": [
+        { "error": "Bei der Außenrotation löst sich der Ellbogen vom Körper, der Arm zieht seitlich nach außen.", "correction": "Ein kleines Handtuch oder den Ballsack zwischen Ellbogen und Rumpf klemmen – es darf nicht herunterfallen." },
+        { "error": "Die Schultern ziehen bei den Bandübungen zu den Ohren hoch.", "correction": "„Mach einen langen Hals“ – Schulterblätter in die Gesäßtaschen schieben, dann erst ziehen." },
+        { "error": "Beim Wurfaufbau wird sofort mit voller Kraft geworfen.", "correction": "Distanz und Tempo in drei Stufen steigern; erst wenn der Ball locker und gerade beim Partner ankommt, die nächste Stufe." }
+      ],
+      "questions": [
+        "Wo spürst du die Bandübung – vorn oder hinten an der Schulter?",
+        "Wie fühlt sich dein Wurfarm nach der dritten Stufe im Vergleich zur ersten an?",
+        "Warum ist es sinnvoll, die Schulter vor dem Einschlagen extra zu aktivieren?"
+      ],
+      "mixedHints": [
+        "Bandstärke nach Kraftniveau wählen, nicht nach Geschlecht: Die letzte Wiederholung soll sauber gelingen; wer zittert oder ausweicht, nimmt das leichtere Band.",
+        "Beim Wurfaufbau bestimmt die Wurfweite des schwächeren Partners die Distanz; wer weiter werfen kann, wirft höher statt härter."
+      ],
+      "safety": [
+        "Theraband vor der Nutzung auf Risse prüfen und nie in Gesichtshöhe loslassen.",
+        "Wurfaufbau in 3 Stufen (locker – mittel – kräftig), insgesamt höchstens 15–20 Würfe; bei Schulterschmerz abbrechen und nur die Bandübungen machen.",
+        "Wurfpaare mit mindestens 3 m Abstand zur Seite, damit Fehlwürfe niemanden treffen."
+      ],
+      "tags": ["RAMP-Activate", "RAMP-Potentiate", "Prävention Schulter", "Rotatorenmanschette", "Theraband"],
+      "variants": [
+        {
+          "level": "leicht",
+          "name": "Außenrotation und Band-Auseinanderziehen",
+          "description": "Jeder Spieler hält ein Theraband mit beiden Händen, Ellbogen 90° gebeugt und am Körper. Übung 1: Unterarme nach außen drehen (Außenrotation), 2 × 12. Übung 2: Band mit gestreckten Armen vor der Brust auseinanderziehen, 2 × 12. Langsam zurück, 1 s Pause in der Endposition.",
+          "progression": "Y-T-W-Positionen und 90/90-Außenrotation mit Partner – Variante mittel.",
+          "regression": "Leichteres Band oder ohne Band nur gegen den eigenen Handwiderstand.",
+          "constraints": ["2 × 12 Wiederholungen pro Übung", "Ellbogen bleiben am Körper", "1 s Pause in der Endposition"],
+          "coachingPoints": [
+            "Drück das Band so weit auseinander, bis es die Brust berührt.",
+            "Klemm das Handtuch unter dem Arm fest, als wäre es ein Geldschein.",
+            "Lass das Band so langsam zurück, wie es gekommen ist."
+          ],
+          "animation": {
+            "view": "hall",
+            "noNet": true,
+            "actors": [
+              { "id": "P1", "team": "A", "g": "f", "pos": [-3, 4] },
+              { "id": "P2", "team": "A", "g": "m", "pos": [-1, 4] },
+              { "id": "P3", "team": "A", "g": "m", "pos": [1, 4] },
+              { "id": "P4", "team": "A", "g": "f", "pos": [3, 4] },
+              { "id": "T", "team": "C", "g": "x", "label": "T", "pos": [0, 1.5] }
+            ],
+            "objects": [
+              { "kind": "band", "from": [-3.35, 3.6], "to": [-2.65, 3.6] },
+              { "kind": "band", "from": [-1.35, 3.6], "to": [-0.65, 3.6] },
+              { "kind": "band", "from": [0.65, 3.6], "to": [1.35, 3.6] },
+              { "kind": "band", "from": [2.65, 3.6], "to": [3.35, 3.6] }
+            ],
+            "poses": [
+              { "t": 0.4, "a": "P1", "pose": "ready", "d": 0.9 },
+              { "t": 0.4, "a": "P2", "pose": "ready", "d": 0.9 },
+              { "t": 0.4, "a": "P3", "pose": "ready", "d": 0.9 },
+              { "t": 0.4, "a": "P4", "pose": "ready", "d": 0.9 },
+              { "t": 1.3, "a": "P1", "pose": "point", "d": 1.2 },
+              { "t": 1.3, "a": "P2", "pose": "point", "d": 1.2 },
+              { "t": 1.3, "a": "P3", "pose": "point", "d": 1.2 },
+              { "t": 1.3, "a": "P4", "pose": "point", "d": 1.2 },
+              { "t": 2.5, "a": "P1", "pose": "ready", "d": 0.9 },
+              { "t": 2.5, "a": "P2", "pose": "ready", "d": 0.9 },
+              { "t": 2.5, "a": "P3", "pose": "ready", "d": 0.9 },
+              { "t": 2.5, "a": "P4", "pose": "ready", "d": 0.9 },
+              { "t": 3.4, "a": "P1", "pose": "point", "d": 1.2 },
+              { "t": 3.4, "a": "P2", "pose": "point", "d": 1.2 },
+              { "t": 3.4, "a": "P3", "pose": "point", "d": 1.2 },
+              { "t": 3.4, "a": "P4", "pose": "point", "d": 1.2 },
+              { "t": 4.6, "a": "P1", "pose": "stand", "d": 0.8 },
+              { "t": 4.6, "a": "P2", "pose": "stand", "d": 0.8 },
+              { "t": 4.6, "a": "P3", "pose": "stand", "d": 0.8 },
+              { "t": 4.6, "a": "P4", "pose": "stand", "d": 0.8 },
+              { "t": 5.4, "a": "P1", "pose": "ready", "d": 1.0 },
+              { "t": 5.4, "a": "P2", "pose": "ready", "d": 1.0 },
+              { "t": 5.4, "a": "P3", "pose": "ready", "d": 1.0 },
+              { "t": 5.4, "a": "P4", "pose": "ready", "d": 1.0 },
+              { "t": 0.4, "a": "T", "pose": "point", "d": 1.0 }
+            ],
+            "cues": [
+              { "t": 1.3, "d": 1.4, "cp": 0, "a": "P2" },
+              { "t": 2.6, "d": 1.4, "cp": 1, "a": "P3" },
+              { "t": 4.6, "d": 1.4, "cp": 2, "a": "P1" }
+            ],
+            "marks": [
+              { "t": 0.4, "label": "Ellbogen am Körper" },
+              { "t": 1.3, "label": "Endposition 1 s" }
+            ]
+          }
+        },
+        {
+          "level": "mittel",
+          "name": "Y-T-W und 90/90-Außenrotation mit Partner",
+          "description": "Paare. Ein Partner hält das Bandende auf Schulterhöhe, der andere arbeitet: 90/90-Außenrotation (Oberarm waagerecht seitlich, Ellbogen 90°, Unterarm von vorn nach oben drehen), 2 × 10 pro Arm. Danach mit eigenem Band Y-T-W: Arme über Kopf (Y), seitlich (T), Ellbogen zur Hüfte ziehen (W), je 8. Rollenwechsel.",
+          "progression": "Theraband-Wurfnachahmung und echte Würfe über das Netz – Variante schwer.",
+          "regression": "Außenrotation nur mit Ellbogen am Körper; Y-T-W ohne Band.",
+          "constraints": ["90/90-Außenrotation 2 × 10", "Y-T-W je 8", "Partner hält Band auf Schulterhöhe"],
+          "coachingPoints": [
+            "Dreh die Hand nach oben, bis sie neben deinem Ohr steht.",
+            "Zeichne mit den Armen ein großes Y an die Hallendecke.",
+            "Dein Ellbogen bleibt auf Schulterhöhe wie auf einer Tischkante."
+          ],
+          "animation": {
+            "view": "hall",
+            "noNet": true,
+            "actors": [
+              { "id": "U1", "team": "A", "g": "m", "pos": [-2.5, 4], "face": 90 },
+              { "id": "H1", "team": "A", "g": "f", "label": "H", "pos": [-0.8, 4], "face": 270 },
+              { "id": "U2", "team": "A", "g": "f", "pos": [1.5, 4], "face": 90 },
+              { "id": "H2", "team": "A", "g": "m", "label": "H", "pos": [3.2, 4], "face": 270 },
+              { "id": "Y1", "team": "A", "g": "f", "pos": [-1.5, 7] },
+              { "id": "Y2", "team": "A", "g": "m", "pos": [1.5, 7] }
+            ],
+            "objects": [
+              { "kind": "band", "from": [-2.3, 4], "to": [-1.0, 4] },
+              { "kind": "band", "from": [1.7, 4], "to": [3.0, 4] }
+            ],
+            "poses": [
+              { "t": 0.4, "a": "U1", "pose": "ready", "d": 0.8 },
+              { "t": 1.2, "a": "U1", "pose": "stretchup", "d": 1.0 },
+              { "t": 2.2, "a": "U1", "pose": "ready", "d": 0.8 },
+              { "t": 3.0, "a": "U1", "pose": "stretchup", "d": 1.0 },
+              { "t": 4.0, "a": "U1", "pose": "ready", "d": 0.8 },
+              { "t": 4.8, "a": "U1", "pose": "stretchup", "d": 1.0 },
+              { "t": 0.6, "a": "U2", "pose": "ready", "d": 0.8 },
+              { "t": 1.4, "a": "U2", "pose": "stretchup", "d": 1.0 },
+              { "t": 2.4, "a": "U2", "pose": "ready", "d": 0.8 },
+              { "t": 3.2, "a": "U2", "pose": "stretchup", "d": 1.0 },
+              { "t": 4.2, "a": "U2", "pose": "ready", "d": 0.8 },
+              { "t": 5.0, "a": "U2", "pose": "stretchup", "d": 1.0 },
+              { "t": 0.4, "a": "H1", "pose": "point", "d": 5.4 },
+              { "t": 0.6, "a": "H2", "pose": "point", "d": 5.4 },
+              { "t": 0.4, "a": "Y1", "pose": "stretchup", "d": 1.4 },
+              { "t": 1.8, "a": "Y1", "pose": "point", "d": 1.4 },
+              { "t": 3.2, "a": "Y1", "pose": "ready", "d": 1.4 },
+              { "t": 4.6, "a": "Y1", "pose": "stretchup", "d": 1.4 },
+              { "t": 0.4, "a": "Y2", "pose": "stretchup", "d": 1.4 },
+              { "t": 1.8, "a": "Y2", "pose": "point", "d": 1.4 },
+              { "t": 3.2, "a": "Y2", "pose": "ready", "d": 1.4 },
+              { "t": 4.6, "a": "Y2", "pose": "stretchup", "d": 1.4 }
+            ],
+            "cues": [
+              { "t": 1.2, "d": 1.6, "cp": 0, "a": "U1" },
+              { "t": 0.5, "d": 1.4, "cp": 1, "a": "Y1" },
+              { "t": 3.0, "d": 1.6, "cp": 2, "a": "U2" }
+            ],
+            "marks": [
+              { "t": 0.4, "label": "90/90-Außenrotation / Y" },
+              { "t": 1.8, "label": "T" },
+              { "t": 3.2, "label": "W" }
+            ]
+          }
+        },
+        {
+          "level": "schwer",
+          "name": "Wurfaufbau über das Netz in drei Stufen",
+          "description": "Nach je 10 Wiederholungen 90/90-Außenrotation werfen Paare einarmig über das Netz (Schlagwurf-Bewegung, Ellbogen über Schulterhöhe). Stufe 1: beide 2,5 m vom Netz (ca. 5 m Wurfweite), locker. Stufe 2: 4,5 m vom Netz (ca. 9 m), mittleres Tempo. Stufe 3: 6,5 m vom Netz (ca. 13 m), kräftig, aber kontrolliert. Je Stufe 4–5 Würfe; der Partner fängt über der Stirn und wirft beidhändig zurück, danach Rollentausch.",
+          "progression": "Stufe 3 mit Anlaufschritt; anschließend direkt ins strukturierte Einschlagen.",
+          "regression": "Nur Stufe 1 und 2; beidhändiger Wurf über Kopf statt einarmig.",
+          "constraints": ["Drei Distanzstufen", "Je Stufe 4–5 Würfe", "Ellbogen beim Wurf über Schulterhöhe"],
+          "coachingPoints": [
+            "Wirf den Ball so, dass er genau in die Hände über der Stirn deines Partners fällt.",
+            "Zeig mit dem Ellbogen vor dem Wurf zur Hallendecke hinter dir.",
+            "Erst wenn der Ball locker ankommt, gehst du einen Schritt zurück."
+          ],
+          "animation": {
+            "view": "full",
+            "actors": [
+              { "id": "A1", "team": "A", "g": "f", "pos": [-2, 2.5] },
+              { "id": "B1", "team": "B", "g": "m", "pos": [-2, -2.5] },
+              { "id": "A2", "team": "A", "g": "m", "pos": [2.5, 2.5] },
+              { "id": "B2", "team": "B", "g": "f", "pos": [2.5, -2.5] }
+            ],
+            "objects": [
+              { "kind": "cone", "pos": [-3.2, 2.5], "label": "1" },
+              { "kind": "cone", "pos": [-3.2, 4.5], "label": "2" },
+              { "kind": "cone", "pos": [-3.2, 6.5], "label": "3" }
+            ],
+            "moves": [
+              { "a": "A1", "t": 2.6, "to": [-2, 4.5], "style": "back", "d": 1.0 },
+              { "a": "B1", "t": 4.0, "to": [-2, -4.5], "style": "back", "d": 1.0 },
+              { "a": "A1", "t": 7.6, "to": [-2, 6.5], "style": "back", "d": 1.0 },
+              { "a": "B1", "t": 9.4, "to": [-2, -6.5], "style": "back", "d": 1.0 }
+            ],
+            "touches": [
+              { "t": 0.6, "a": "A1", "act": "standattack" },
+              { "t": 1.6, "a": "B1", "act": "catch" },
+              { "t": 2.6, "a": "B1", "act": "throw" },
+              { "t": 3.8, "a": "A1", "act": "catch" },
+              { "t": 5.4, "a": "A1", "act": "standattack" },
+              { "t": 6.5, "a": "B1", "act": "catch" },
+              { "t": 7.4, "a": "B1", "act": "throw" },
+              { "t": 8.7, "a": "A1", "act": "catch" },
+              { "t": 10.8, "a": "A1", "act": "standattack" },
+              { "t": 12.0, "a": "B1", "act": "catch" }
+            ],
+            "poses": [
+              { "t": 0.4, "a": "A2", "pose": "ready", "d": 0.8 },
+              { "t": 1.2, "a": "A2", "pose": "stretchup", "d": 1.0 },
+              { "t": 2.2, "a": "A2", "pose": "ready", "d": 0.8 },
+              { "t": 3.0, "a": "A2", "pose": "stretchup", "d": 1.0 },
+              { "t": 0.4, "a": "B2", "pose": "ready", "d": 0.8 },
+              { "t": 1.2, "a": "B2", "pose": "stretchup", "d": 1.0 },
+              { "t": 2.2, "a": "B2", "pose": "ready", "d": 0.8 },
+              { "t": 3.0, "a": "B2", "pose": "stretchup", "d": 1.0 }
+            ],
+            "cues": [
+              { "t": 0.9, "d": 1.4, "cp": 0, "a": "B1" },
+              { "t": 4.9, "d": 1.2, "cp": 1, "a": "A1" },
+              { "t": 7.6, "d": 1.6, "cp": 2, "a": "A1" }
+            ],
+            "marks": [
+              { "t": 0.6, "label": "Stufe 1: 2,5 m, locker" },
+              { "t": 5.4, "label": "Stufe 2: 4,5 m, mittel" },
+              { "t": 10.8, "label": "Stufe 3: 6,5 m, kräftig" }
+            ],
+            "wrong": {
+              "label": "Wurf aus dem Arm mit tiefem Ellbogen",
+              "cues": [
+                { "t": 0.2, "d": 1.8, "text": "Ellbogen unter Schulterhöhe, kein Ausholen – die Last landet vorn in der Schulter.", "a": "A1" },
+                { "t": 10.2, "d": 1.8, "text": "Sofort volle Kraft auf große Distanz ohne Stufen – Überlastungsrisiko.", "a": "A1" }
+              ]
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "aw-rumpf-aktivierung",
+      "title": "Rumpfaktivierung: Stütz, Seitstütz und Anti-Rotation",
+      "summary": "Kurze Stütz- und Anti-Rotationsübungen, die den Rumpf als stabile Verbindung zwischen Beinen und Schlagarm aktivieren.",
+      "goal": "Die Spieler halten Becken und Wirbelsäule in Stütz-, Seitstütz- und Anti-Rotationspositionen stabil, auch wenn Arme oder Beine sich bewegen.",
+      "rationale": "Stütz- und Seitstützübungen sind fester Bestandteil neuromuskulärer Präventionsprogramme wie FIFA 11+, weil ein stabiler Rumpf Landungen und Richtungswechsel kontrollieren hilft. Die isolierte Wirkung von Rumpftraining auf Verletzungsraten ist wissenschaftlich nicht eindeutig belegt; als Baustein eines multimodalen Aufwärmprogramms ist es etabliert. Kurze Haltezeiten aktivieren, ohne vor dem Training zu ermüden.",
+      "category": "aufwaermen",
+      "focus": [
+        { "focus": "athletik", "weight": 3 },
+        { "focus": "angriff", "weight": 1 }
+      ],
+      "levels": ["einsteiger", "freizeit", "mixedliga", "ambitioniert"],
+      "durationMin": 6,
+      "players": { "min": 2, "max": 16 },
+      "courts": 0,
+      "material": ["matten", "theraband"],
+      "intensity": 4,
+      "character": "statisch",
+      "contactsPerMin": 0,
+      "waitPct": 15,
+      "errors": [
+        { "error": "Im Unterarmstütz hängt die Hüfte durch, das Hohlkreuz verstärkt sich.", "correction": "Partner legt einen Stab oder Ball auf den Rücken – Hinterkopf, Brustwirbelsäule und Gesäß sollen ihn berühren." },
+        { "error": "Im Seitstütz kippt das Becken nach hinten, der Körper bildet einen Knick.", "correction": "Körper wie zwischen zwei Glasscheiben halten: Knie, Hüfte und Schulter liegen auf einer Linie." },
+        { "error": "Bei der Anti-Rotation dreht der Oberkörper mit dem Band mit.", "correction": "Bandstärke reduzieren oder näher an den Fixpunkt gehen; der Bauchnabel zeigt die ganze Zeit nach vorn." }
+      ],
+      "questions": [
+        "Bei welcher Spielaktion brauchst du einen stabilen Rumpf am meisten?",
+        "Woran merkst du, dass deine Hüfte im Stütz absinkt?",
+        "Was passiert mit deinem Schlag, wenn der Oberkörper beim Absprung wackelt?"
+      ],
+      "mixedHints": [
+        "Haltezeit individuell nach Leistungsprofil: Wer neu einsteigt, hält 15 s mit sauberer Position; Trainierte 30 s oder die schwerere Variante – Qualität vor Dauer.",
+        "Spieler mit Schulterbeschwerden machen den Stütz auf den Unterarmen statt auf den Händen."
+      ],
+      "safety": [
+        "Auf Matten oder sauberem Boden üben; bei Rückenschmerzen im Stütz die Knie aufsetzen.",
+        "Haltezeiten kurz halten (15–30 s), damit die Rumpfmuskulatur vor dem Training nicht ermüdet."
+      ],
+      "tags": ["RAMP-Activate", "Rumpf", "Stütz", "FIFA 11+"],
+      "variants": [
+        {
+          "level": "leicht",
+          "name": "Unterarmstütz, Seitstütz, Toter Käfer",
+          "description": "Kleine Gruppen auf Matten. 20 s Unterarmstütz, 15 s Seitstütz je Seite, 30 s „Toter Käfer“ (Rückenlage, Arme und Beine angewinkelt, gegengleich langsam strecken). Zwischen den Übungen 10 s Pause. 2 Durchgänge.",
+          "progression": "Partner-Stütz mit Abklatschen und Seitstütz mit Hüftheben – Variante mittel.",
+          "regression": "Stütz und Seitstütz auf den Knien; Toter Käfer nur mit Armen.",
+          "constraints": ["20 s / 15 s / 30 s", "10 s Pause", "2 Durchgänge"],
+          "coachingPoints": [
+            "Mach dich so lang und gerade wie ein Brett.",
+            "Drück den Rücken beim Toten Käfer so fest in die Matte, dass kein Blatt Papier darunter passt.",
+            "Atme ruhig weiter, während du die Position hältst."
+          ],
+          "animation": {
+            "view": "hall",
+            "noNet": true,
+            "actors": [
+              { "id": "P1", "team": "A", "g": "f", "pos": [-3, 4], "face": 90 },
+              { "id": "P2", "team": "A", "g": "m", "pos": [-1, 4], "face": 90 },
+              { "id": "P3", "team": "A", "g": "m", "pos": [1, 4], "face": 90 },
+              { "id": "P4", "team": "A", "g": "f", "pos": [3, 4], "face": 90 }
+            ],
+            "objects": [
+              { "kind": "mat", "rect": [-4, 3.4, 4, 4.6] }
+            ],
+            "poses": [
+              { "t": 0.3, "a": "P1", "pose": "plank", "d": 3.5 },
+              { "t": 0.3, "a": "P2", "pose": "plank", "d": 3.5 },
+              { "t": 0.3, "a": "P3", "pose": "plank", "d": 3.5 },
+              { "t": 0.3, "a": "P4", "pose": "plank", "d": 3.5 },
+              { "t": 3.8, "a": "P1", "pose": "kneel", "d": 0.8 },
+              { "t": 3.8, "a": "P2", "pose": "kneel", "d": 0.8 },
+              { "t": 3.8, "a": "P3", "pose": "kneel", "d": 0.8 },
+              { "t": 3.8, "a": "P4", "pose": "kneel", "d": 0.8 },
+              { "t": 4.6, "a": "P1", "pose": "lie", "d": 4.0 },
+              { "t": 4.6, "a": "P2", "pose": "lie", "d": 4.0 },
+              { "t": 4.6, "a": "P3", "pose": "lie", "d": 4.0 },
+              { "t": 4.6, "a": "P4", "pose": "lie", "d": 4.0 }
+            ],
+            "cues": [
+              { "t": 0.8, "d": 2.0, "cp": 0, "a": "P2" },
+              { "t": 5.0, "d": 2.0, "cp": 1, "a": "P3" },
+              { "t": 7.0, "d": 1.5, "cp": 2, "a": "P1" }
+            ],
+            "marks": [
+              { "t": 0.3, "label": "Unterarmstütz 20 s" },
+              { "t": 4.6, "label": "Toter Käfer" }
+            ]
+          }
+        },
+        {
+          "level": "mittel",
+          "name": "Partner-Stütz mit Abklatschen",
+          "description": "Paare im Liegestütz gegenüber, Köpfe ca. 1 m auseinander. Abwechselnd klatscht jeder mit der rechten, dann linken Hand die Hand des Partners ab, ohne die Hüfte zu verdrehen (2 × 20 s). Danach Seitstütz mit 6 langsamen Hüfthebungen je Seite.",
+          "progression": "Anti-Rotation mit Theraband und Stütz mit Armheben – Variante schwer.",
+          "regression": "Abklatschen auf den Knien; Seitstütz ohne Hüftheben.",
+          "constraints": ["2 × 20 s Abklatschen", "6 Hüfthebungen je Seite", "Hüfte bleibt waagerecht"],
+          "coachingPoints": [
+            "Stell dir ein volles Glas Wasser auf deinem Rücken vor, das nicht kippen darf.",
+            "Klatsche die Hand deines Partners, ohne dass dein Becken wackelt.",
+            "Schieb die Hüfte im Seitstütz zur Hallendecke."
+          ],
+          "animation": {
+            "view": "hall",
+            "noNet": true,
+            "actors": [
+              { "id": "A1", "team": "A", "g": "f", "pos": [-2, 3.2], "face": 180 },
+              { "id": "B1", "team": "A", "g": "m", "pos": [-2, 5.4], "face": 0 },
+              { "id": "A2", "team": "A", "g": "m", "pos": [2, 3.2], "face": 180 },
+              { "id": "B2", "team": "A", "g": "f", "pos": [2, 5.4], "face": 0 }
+            ],
+            "objects": [
+              { "kind": "mat", "rect": [-3, 2.2, -1, 6.4] },
+              { "kind": "mat", "rect": [1, 2.2, 3, 6.4] }
+            ],
+            "poses": [
+              { "t": 0.3, "a": "A1", "pose": "pushup", "d": 5.0, "reps": 5 },
+              { "t": 0.3, "a": "B1", "pose": "pushup", "d": 5.0, "reps": 5 },
+              { "t": 0.3, "a": "A2", "pose": "plank", "d": 5.0 },
+              { "t": 0.3, "a": "B2", "pose": "plank", "d": 5.0 },
+              { "t": 5.6, "a": "A1", "pose": "plank", "d": 3.5 },
+              { "t": 5.6, "a": "B1", "pose": "plank", "d": 3.5 },
+              { "t": 5.6, "a": "A2", "pose": "pushup", "d": 3.5, "reps": 3 },
+              { "t": 5.6, "a": "B2", "pose": "pushup", "d": 3.5, "reps": 3 }
+            ],
+            "cues": [
+              { "t": 0.8, "d": 2.0, "cp": 0, "a": "A2" },
+              { "t": 2.8, "d": 2.0, "cp": 1, "a": "A1" },
+              { "t": 6.0, "d": 2.0, "cp": 2, "a": "B1" }
+            ],
+            "marks": [
+              { "t": 0.3, "label": "Abklatschen im Stütz" },
+              { "t": 5.6, "label": "Rollen tauschen" }
+            ]
+          }
+        },
+        {
+          "level": "schwer",
+          "name": "Anti-Rotation mit Theraband und Stütz mit Armheben",
+          "description": "Paare. Ein Partner hält das Theraband seitlich auf Brusthöhe, der andere steht in leichter Bereitschaftsstellung und drückt das Band vor der Brust gerade nach vorn und zurück (Pallof-Press), 2 × 10 pro Seite, ohne sich mitdrehen zu lassen. Anschließend Unterarmstütz mit abwechselndem Armheben nach vorn, 2 × 8 pro Arm.",
+          "progression": "Pallof-Press im Ausfallschritt oder auf einem Bein; Stütz mit gleichzeitigem Arm- und Gegenbeinheben.",
+          "regression": "Leichteres Band, Partner steht näher; Stütz ohne Armheben.",
+          "constraints": ["Pallof-Press 2 × 10 pro Seite", "Stütz mit Armheben 2 × 8 pro Arm", "Bauchnabel zeigt immer nach vorn"],
+          "coachingPoints": [
+            "Drück das Band so gerade nach vorn, als würdest du auf die Netzkante zeigen.",
+            "Lass dich vom Band nicht einen Zentimeter zur Seite ziehen.",
+            "Heb den Arm im Stütz, ohne dass das Glas auf deinem Rücken überschwappt."
+          ],
+          "animation": {
+            "view": "hall",
+            "noNet": true,
+            "actors": [
+              { "id": "U1", "team": "A", "g": "f", "pos": [-3, 3.5] },
+              { "id": "H1", "team": "A", "g": "m", "label": "H", "pos": [-1.2, 3.5], "face": 270 },
+              { "id": "U2", "team": "A", "g": "m", "pos": [1.5, 3.5] },
+              { "id": "H2", "team": "A", "g": "f", "label": "H", "pos": [3.3, 3.5], "face": 270 },
+              { "id": "S1", "team": "A", "g": "x", "pos": [-1.5, 6.5], "face": 90 },
+              { "id": "S2", "team": "A", "g": "f", "pos": [1.5, 6.5], "face": 90 }
+            ],
+            "objects": [
+              { "kind": "band", "from": [-2.8, 3.4], "to": [-1.4, 3.4] },
+              { "kind": "band", "from": [1.7, 3.4], "to": [3.1, 3.4] },
+              { "kind": "mat", "rect": [-2.6, 6, 2.6, 7] }
+            ],
+            "poses": [
+              { "t": 0.3, "a": "U1", "pose": "ready", "d": 0.8 },
+              { "t": 1.1, "a": "U1", "pose": "point", "d": 1.2 },
+              { "t": 2.3, "a": "U1", "pose": "ready", "d": 0.8 },
+              { "t": 3.1, "a": "U1", "pose": "point", "d": 1.2 },
+              { "t": 4.3, "a": "U1", "pose": "ready", "d": 0.8 },
+              { "t": 5.1, "a": "U1", "pose": "point", "d": 1.2 },
+              { "t": 0.5, "a": "U2", "pose": "ready", "d": 0.8 },
+              { "t": 1.3, "a": "U2", "pose": "point", "d": 1.2 },
+              { "t": 2.5, "a": "U2", "pose": "ready", "d": 0.8 },
+              { "t": 3.3, "a": "U2", "pose": "point", "d": 1.2 },
+              { "t": 4.5, "a": "U2", "pose": "ready", "d": 0.8 },
+              { "t": 5.3, "a": "U2", "pose": "point", "d": 1.2 },
+              { "t": 0.3, "a": "H1", "pose": "ready", "d": 6.2 },
+              { "t": 0.5, "a": "H2", "pose": "ready", "d": 6.2 },
+              { "t": 0.3, "a": "S1", "pose": "plank", "d": 1.5 },
+              { "t": 1.8, "a": "S1", "pose": "point", "d": 0.8 },
+              { "t": 2.6, "a": "S1", "pose": "plank", "d": 1.5 },
+              { "t": 4.1, "a": "S1", "pose": "point", "d": 0.8 },
+              { "t": 4.9, "a": "S1", "pose": "plank", "d": 1.6 },
+              { "t": 0.3, "a": "S2", "pose": "plank", "d": 2.0 },
+              { "t": 2.3, "a": "S2", "pose": "point", "d": 0.8 },
+              { "t": 3.1, "a": "S2", "pose": "plank", "d": 1.5 },
+              { "t": 4.6, "a": "S2", "pose": "point", "d": 0.8 },
+              { "t": 5.4, "a": "S2", "pose": "plank", "d": 1.1 }
+            ],
+            "cues": [
+              { "t": 1.1, "d": 1.6, "cp": 0, "a": "U1" },
+              { "t": 3.3, "d": 1.6, "cp": 1, "a": "U2" },
+              { "t": 1.8, "d": 1.4, "cp": 2, "a": "S1" }
+            ],
+            "marks": [
+              { "t": 1.1, "label": "Pallof-Press: Band nach vorn" },
+              { "t": 1.8, "label": "Stütz: Arm heben" }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "aw-mobil-bws-schulter",
+      "title": "Brustwirbelsäule und Schulter dynamisch mobilisieren",
+      "summary": "Armkreisen, Rotationen und Überkopfpositionen für Brustwirbelsäule und Schultergürtel – die Voraussetzung für eine freie Schlag- und Aufschlagbewegung.",
+      "goal": "Die Spieler bringen Brustwirbelsäule und Schulter aktiv in Rotation und Überkopfposition, damit Ausholbewegung und Bogenspannung beim Schlag ohne Ausweichbewegungen möglich sind.",
+      "rationale": "Eine eingeschränkte Rotation und Streckung der Brustwirbelsäule zwingt bei Überkopfschlägen Schulter und Lendenwirbelsäule zu Ausweichbewegungen. Dynamische Mobilisation durch die volleyballtypischen Bewegungsumfänge bereitet diese Strukturen in der Mobilise-Phase nach RAMP vor; lang gehaltenes statisches Dehnen ist vor Schnellkraftbelastungen nicht nötig. Die Übungen dienen zugleich als ruhiger Übergang zwischen Aktivierung und Potenzierung.",
+      "category": "aufwaermen",
+      "focus": [
+        { "focus": "mobilitaet", "weight": 3 },
+        { "focus": "angriff", "weight": 1 },
+        { "focus": "aufschlag", "weight": 1 }
+      ],
+      "levels": ["einsteiger", "freizeit", "mixedliga", "ambitioniert"],
+      "durationMin": 5,
+      "players": { "min": 2, "max": 16 },
+      "courts": 0,
+      "material": ["matten"],
+      "intensity": 3,
+      "character": "statisch",
+      "contactsPerMin": 0,
+      "waitPct": 10,
+      "errors": [
+        { "error": "Bei der Rotation dreht die Hüfte mit, die Brustwirbelsäule bleibt steif.", "correction": "Knie oder Becken fixieren (Vierfüßlerstand, Seitlage mit Knie auf der Matte); die Drehung kommt aus der Brust." },
+        { "error": "Armkreisen klein und hektisch, die Schulter zieht zum Ohr.", "correction": "Große, langsame Kreise mit langem Hals – „Male mit den Fingern einen großen Kreis an die Wand“." },
+        { "error": "Beim Strecken über Kopf entsteht ein starkes Hohlkreuz.", "correction": "Rippen nach unten „schließen“, Bauch leicht anspannen; Arme nur so weit nach hinten, wie der Rücken ruhig bleibt." }
+      ],
+      "questions": [
+        "Zu welcher Seite kannst du dich leichter drehen – und ist das auch deine Schlagseite?",
+        "Was spürst du beim offenen Buch, wenn du ausatmest?",
+        "Wie hängt die Beweglichkeit deiner Brust mit der Ausholbewegung beim Angriff zusammen?"
+      ],
+      "mixedHints": [
+        "Sehr bewegliche Spieler (oft mit hoher Gelenklaxität) arbeiten mit aktiver Kontrolle in der Endposition statt mit maximalem Umfang.",
+        "Wer viel sitzt oder steife Schultern hat, bekommt mehr Wiederholungen beim offenen Buch und kleinere Armkreise zum Einstieg."
+      ],
+      "safety": [
+        "Nur im schmerzfreien Bewegungsbereich; bei Schulter-Instabilitätsgefühl keine Endpositionen über Kopf erzwingen.",
+        "Mindestens 2 m Abstand beim Armkreisen."
+      ],
+      "tags": ["RAMP-Mobilise", "Brustwirbelsäule", "Schulter", "Dynamische Mobilität"],
+      "variants": [
+        {
+          "level": "leicht",
+          "name": "Armkreisen, Seitneigen, Strecken",
+          "description": "Halbkreis um die Trainerin bzw. den Trainer, 2 m Abstand. Je 10 große Armkreise vorwärts und rückwärts, dann 6 × Seitneigen mit Arm über Kopf je Seite, dann 6 × Strecken zur Decke im Zehenstand. Ruhiges Tempo, Ausatmen in der Endposition.",
+          "progression": "Offenes Buch in Seitlage und Rotation im Vierfüßlerstand – Variante mittel.",
+          "regression": "Armkreisen einarmig; Seitneigen ohne Arm über Kopf.",
+          "constraints": ["10 Armkreise je Richtung", "6 × Seitneigen je Seite", "Ausatmen in der Endposition"],
+          "coachingPoints": [
+            "Male mit den Fingerspitzen einen großen Kreis an die Hallenwand.",
+            "Greif beim Seitneigen über die Netzkante hinweg.",
+            "Strecke die Fingerspitzen so hoch, als wolltest du einen Ball vom Regal holen."
+          ],
+          "animation": {
+            "view": "hall",
+            "noNet": true,
+            "actors": [
+              { "id": "T", "team": "C", "g": "x", "label": "T", "pos": [0, 1.5] },
+              { "id": "P1", "team": "A", "g": "f", "pos": [-3.5, 3.5] },
+              { "id": "P2", "team": "A", "g": "m", "pos": [-1.5, 4.5] },
+              { "id": "P3", "team": "A", "g": "f", "pos": [0.5, 4.8] },
+              { "id": "P4", "team": "A", "g": "m", "pos": [2.5, 4.3] },
+              { "id": "P5", "team": "A", "g": "f", "pos": [4.2, 3.3] }
+            ],
+            "poses": [
+              { "t": 0.3, "a": "P1", "pose": "armcircle", "d": 4.0, "reps": 5 },
+              { "t": 0.3, "a": "P2", "pose": "armcircle", "d": 4.0, "reps": 5 },
+              { "t": 0.3, "a": "P3", "pose": "armcircle", "d": 4.0, "reps": 5 },
+              { "t": 0.3, "a": "P4", "pose": "armcircle", "d": 4.0, "reps": 5 },
+              { "t": 0.3, "a": "P5", "pose": "armcircle", "d": 4.0, "reps": 5 },
+              { "t": 0.3, "a": "T", "pose": "armcircle", "d": 4.0, "reps": 5 },
+              { "t": 4.5, "a": "P1", "pose": "sidestretch", "d": 2.0 },
+              { "t": 4.5, "a": "P2", "pose": "sidestretch", "d": 2.0 },
+              { "t": 4.5, "a": "P3", "pose": "sidestretch", "d": 2.0 },
+              { "t": 4.5, "a": "P4", "pose": "sidestretch", "d": 2.0 },
+              { "t": 4.5, "a": "P5", "pose": "sidestretch", "d": 2.0 },
+              { "t": 6.7, "a": "P1", "pose": "stretchup", "d": 1.6 },
+              { "t": 6.7, "a": "P2", "pose": "stretchup", "d": 1.6 },
+              { "t": 6.7, "a": "P3", "pose": "stretchup", "d": 1.6 },
+              { "t": 6.7, "a": "P4", "pose": "stretchup", "d": 1.6 },
+              { "t": 6.7, "a": "P5", "pose": "stretchup", "d": 1.6 },
+              { "t": 8.3, "a": "P1", "pose": "calfraise", "d": 1.2, "reps": 1 },
+              { "t": 8.3, "a": "P2", "pose": "calfraise", "d": 1.2, "reps": 1 },
+              { "t": 8.3, "a": "P3", "pose": "calfraise", "d": 1.2, "reps": 1 },
+              { "t": 8.3, "a": "P4", "pose": "calfraise", "d": 1.2, "reps": 1 },
+              { "t": 8.3, "a": "P5", "pose": "calfraise", "d": 1.2, "reps": 1 }
+            ],
+            "cues": [
+              { "t": 0.8, "d": 2.2, "cp": 0, "a": "P2" },
+              { "t": 4.6, "d": 1.8, "cp": 1, "a": "P4" },
+              { "t": 6.8, "d": 1.8, "cp": 2, "a": "P3" }
+            ],
+            "marks": [
+              { "t": 0.3, "label": "Armkreisen" },
+              { "t": 4.5, "label": "Seitneigen" },
+              { "t": 6.7, "label": "Strecken im Zehenstand" }
+            ]
+          }
+        },
+        {
+          "level": "mittel",
+          "name": "Offenes Buch und Vierfüßler-Rotation",
+          "description": "Auf Matten. Offenes Buch: Seitlage, Knie 90° angewinkelt und auf der Matte, oberer Arm öffnet sich wie eine Buchseite zur anderen Seite, 8 pro Seite. Vierfüßler-Rotation: eine Hand an den Hinterkopf, Ellbogen zur Decke und dann unter dem Körper durch, 8 pro Seite. Abschluss: 6 × Strecken zur Decke im Stand.",
+          "progression": "Inchworm mit Rotation im Stütz – Variante schwer.",
+          "regression": "Offenes Buch mit kleinerem Bewegungsumfang; Vierfüßler-Rotation nur nach oben.",
+          "constraints": ["Je 8 pro Seite", "Knie bleiben auf der Matte", "Drehung beim Ausatmen"],
+          "coachingPoints": [
+            "Öffne den Arm wie eine Buchseite, bis die Hand die Matte hinter dir sucht.",
+            "Dein Ellbogen zeigt zur Hallendecke, deine Knie bleiben am Boden wie festgeklebt.",
+            "Atme beim Aufdrehen lang aus."
+          ],
+          "animation": {
+            "view": "hall",
+            "noNet": true,
+            "actors": [
+              { "id": "P1", "team": "A", "g": "m", "pos": [-3, 3.5], "face": 90 },
+              { "id": "P2", "team": "A", "g": "f", "pos": [-1, 3.5], "face": 90 },
+              { "id": "P3", "team": "A", "g": "f", "pos": [1, 5.5], "face": 90 },
+              { "id": "P4", "team": "A", "g": "m", "pos": [3, 5.5], "face": 90 }
+            ],
+            "objects": [
+              { "kind": "mat", "rect": [-4, 3, 0, 4] },
+              { "kind": "mat", "rect": [0, 5, 4, 6] }
+            ],
+            "poses": [
+              { "t": 0.3, "a": "P1", "pose": "lie", "d": 1.5 },
+              { "t": 1.8, "a": "P1", "pose": "sidestretch", "d": 1.0 },
+              { "t": 2.8, "a": "P1", "pose": "lie", "d": 1.5 },
+              { "t": 4.3, "a": "P1", "pose": "sidestretch", "d": 1.0 },
+              { "t": 0.3, "a": "P2", "pose": "lie", "d": 1.5 },
+              { "t": 1.8, "a": "P2", "pose": "sidestretch", "d": 1.0 },
+              { "t": 2.8, "a": "P2", "pose": "lie", "d": 1.5 },
+              { "t": 4.3, "a": "P2", "pose": "sidestretch", "d": 1.0 },
+              { "t": 0.3, "a": "P3", "pose": "kneel", "d": 1.2 },
+              { "t": 1.5, "a": "P3", "pose": "point", "d": 1.0 },
+              { "t": 2.5, "a": "P3", "pose": "kneel", "d": 1.2 },
+              { "t": 3.7, "a": "P3", "pose": "point", "d": 1.0 },
+              { "t": 0.3, "a": "P4", "pose": "kneel", "d": 1.2 },
+              { "t": 1.5, "a": "P4", "pose": "point", "d": 1.0 },
+              { "t": 2.5, "a": "P4", "pose": "kneel", "d": 1.2 },
+              { "t": 3.7, "a": "P4", "pose": "point", "d": 1.0 },
+              { "t": 5.6, "a": "P1", "pose": "stretchup", "d": 1.6 },
+              { "t": 5.6, "a": "P2", "pose": "stretchup", "d": 1.6 },
+              { "t": 5.0, "a": "P3", "pose": "stretchup", "d": 1.6 },
+              { "t": 5.0, "a": "P4", "pose": "stretchup", "d": 1.6 }
+            ],
+            "cues": [
+              { "t": 1.8, "d": 1.8, "cp": 0, "a": "P1" },
+              { "t": 1.5, "d": 1.6, "cp": 1, "a": "P3" },
+              { "t": 4.3, "d": 1.4, "cp": 2, "a": "P2" }
+            ],
+            "marks": [
+              { "t": 0.3, "label": "Offenes Buch / Vierfüßler-Rotation" },
+              { "t": 5.0, "label": "Strecken zur Decke" }
+            ]
+          }
+        },
+        {
+          "level": "schwer",
+          "name": "Inchworm mit Rotation im Stütz",
+          "description": "Über die Feldbreite: Aus dem Stand mit gestreckten Beinen die Hände zum Boden führen, mit den Händen nach vorn in den Liegestütz laufen, im Stütz einen Arm zur Decke drehen (Brust öffnet sich zur Seite), wechseln, Füße zu den Händen tippeln und aufrichten mit Strecken über Kopf. 5 Wiederholungen, dann mit großen Armkreisen zurückgehen.",
+          "progression": "Im Stütz zusätzlich einen Ausfallschritt mit dem Fuß neben die Hand, dann rotieren.",
+          "regression": "Knie beim Gehen in den Stütz leicht beugen; Rotation im Unterarmstütz auf den Knien.",
+          "constraints": ["5 Wiederholungen pro Bahn", "Rotation zu beiden Seiten", "Rückweg mit Armkreisen"],
+          "coachingPoints": [
+            "Lauf mit den Händen so weit nach vorn, bis du ein gerades Brett bist.",
+            "Zeig beim Aufdrehen mit der oberen Hand senkrecht zur Hallendecke.",
+            "Mach die Armkreise auf dem Rückweg so groß, als würdest du mit beiden Armen schwimmen."
+          ],
+          "animation": {
+            "view": "hall",
+            "noNet": true,
+            "actors": [
+              { "id": "P1", "team": "A", "g": "f", "pos": [-4, 3], "face": 90 },
+              { "id": "P2", "team": "A", "g": "m", "pos": [-4, 5], "face": 90 },
+              { "id": "P3", "team": "A", "g": "m", "pos": [-4, 7], "face": 90 }
+            ],
+            "objects": [
+              { "kind": "cone", "pos": [-4.6, 2] },
+              { "kind": "cone", "pos": [4.6, 2] },
+              { "kind": "cone", "pos": [-4.6, 8] },
+              { "kind": "cone", "pos": [4.6, 8] }
+            ],
+            "moves": [
+              { "a": "P1", "t": 1.2, "to": [-3, 3], "style": "walk", "d": 1.0 },
+              { "a": "P2", "t": 1.7, "to": [-3, 5], "style": "walk", "d": 1.0 },
+              { "a": "P3", "t": 2.2, "to": [-3, 7], "style": "walk", "d": 1.0 },
+              { "a": "P1", "t": 5.2, "to": [-2, 3], "style": "walk", "d": 0.8 },
+              { "a": "P2", "t": 5.7, "to": [-2, 5], "style": "walk", "d": 0.8 },
+              { "a": "P3", "t": 6.2, "to": [-2, 7], "style": "walk", "d": 0.8 },
+              { "a": "P1", "t": 8.2, "to": [-4, 3], "style": "back", "d": 2.4 },
+              { "a": "P2", "t": 8.7, "to": [-4, 5], "style": "back", "d": 2.4 },
+              { "a": "P3", "t": 9.2, "to": [-4, 7], "style": "back", "d": 2.4 }
+            ],
+            "poses": [
+              { "t": 0.3, "a": "P1", "pose": "hamstring", "d": 0.9 },
+              { "t": 1.2, "a": "P1", "pose": "plank", "d": 1.2 },
+              { "t": 2.4, "a": "P1", "pose": "point", "d": 1.0 },
+              { "t": 3.4, "a": "P1", "pose": "plank", "d": 0.6 },
+              { "t": 4.0, "a": "P1", "pose": "hamstring", "d": 1.0 },
+              { "t": 5.2, "a": "P1", "pose": "stretchup", "d": 1.0 },
+              { "t": 8.2, "a": "P1", "pose": "armcircle", "d": 2.4, "reps": 3 },
+              { "t": 0.8, "a": "P2", "pose": "hamstring", "d": 0.9 },
+              { "t": 1.7, "a": "P2", "pose": "plank", "d": 1.2 },
+              { "t": 2.9, "a": "P2", "pose": "point", "d": 1.0 },
+              { "t": 3.9, "a": "P2", "pose": "plank", "d": 0.6 },
+              { "t": 4.5, "a": "P2", "pose": "hamstring", "d": 1.0 },
+              { "t": 5.7, "a": "P2", "pose": "stretchup", "d": 1.0 },
+              { "t": 8.7, "a": "P2", "pose": "armcircle", "d": 2.4, "reps": 3 },
+              { "t": 1.3, "a": "P3", "pose": "hamstring", "d": 0.9 },
+              { "t": 2.2, "a": "P3", "pose": "plank", "d": 1.2 },
+              { "t": 3.4, "a": "P3", "pose": "point", "d": 1.0 },
+              { "t": 4.4, "a": "P3", "pose": "plank", "d": 0.6 },
+              { "t": 5.0, "a": "P3", "pose": "hamstring", "d": 1.0 },
+              { "t": 6.2, "a": "P3", "pose": "stretchup", "d": 1.0 },
+              { "t": 9.2, "a": "P3", "pose": "armcircle", "d": 2.4, "reps": 3 }
+            ],
+            "cues": [
+              { "t": 1.4, "d": 1.4, "cp": 0, "a": "P1" },
+              { "t": 2.9, "d": 1.4, "cp": 1, "a": "P2" },
+              { "t": 8.6, "d": 2.0, "cp": 2, "a": "P1" }
+            ],
+            "marks": [
+              { "t": 0.3, "label": "Hände zum Boden" },
+              { "t": 2.4, "label": "Rotation im Stütz" },
+              { "t": 8.2, "label": "Rückweg mit Armkreisen" }
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,569 @@
+{
+  "exercises": [
+    {
+      "id": "zus-pritschen-bewegung",
+      "title": "Pritschen nach Bewegung: erst laufen, dann spielen",
+      "summary": "Partnerpritschen mit variablen Zuspielen: Der Ball kommt mal kurz, mal lang, mal seitlich – erst hinlaufen, dann stabil unter dem Ball stehen und gezielt zurückspielen.",
+      "goal": "Die Spieler erreichen variabel zugespielte Bälle rechtzeitig, stehen beim Kontakt stabil unter dem Ball und spielen ihn hoch und genau zum Ziel zurück.",
+      "rationale": "Im Spiel kommt kaum ein Ball genau auf den Kopf; deshalb variiert der Zuwurf in Richtung, Länge und Höhe (Variabilität bzw. differenzielles Lernen statt monotoner Wiederholung). Die Paar- bzw. Netzorganisation sorgt für 6–10 Kontakte pro Minute bei minimaler Wartezeit. Die Rückmeldung entsteht über den Effekt – kommt der Ball beim Partner an, ohne dass er laufen muss – statt über Körperanweisungen (externer Fokus).",
+      "category": "technik",
+      "focus": [
+        { "focus": "zuspiel", "weight": 3 },
+        { "focus": "stellungsspiel", "weight": 1 }
+      ],
+      "levels": ["einsteiger", "freizeit"],
+      "durationMin": 10,
+      "players": { "min": 2, "max": 16 },
+      "courts": 1,
+      "material": ["baelle", "netz", "huetchen"],
+      "intensity": 4,
+      "character": "dynamisch",
+      "contactsPerMin": 7,
+      "waitPct": 10,
+      "errors": [
+        {
+          "error": "Spieler pritscht aus dem Laufen, der Ball wird neben oder hinter dem Kopf gespielt und fliegt seitlich weg.",
+          "correction": "Früher starten und vor dem Kontakt kurz zum Stehen kommen. Zwischenaufgabe: 2–3 Bälle über der Stirn fangen, dann wieder spielen."
+        },
+        {
+          "error": "Ball wird flach und schnell zurückgestoßen, der Partner hat keine Zeit zum Laufen.",
+          "correction": "Höhe vor Tempo: Der Ball soll höher als das Basketballbrett fliegen bzw. über eine Zauberschnur in ca. 4 m Höhe."
+        },
+        {
+          "error": "Ball liegt lange in den Händen oder wird geschlagen (Halten, Doppelberührung).",
+          "correction": "Den Ball nur kurz federn lassen – Aufgabe „Der Ball klatscht nicht“. Einsteiger dürfen zunächst fangen, über die Stirn führen und dann pritschen."
+        }
+      ],
+      "questions": [
+        "Wann musst du losgehen, damit du vor dem Ball an der richtigen Stelle stehst?",
+        "Woran erkennst du schon beim Abwurf, ob der Ball kurz oder lang kommt?",
+        "Was passiert mit deinem Zuspiel, wenn du beim Kontakt noch in Bewegung bist?"
+      ],
+      "mixedHints": [
+        "Paare nach Erfahrung statt nach Geschlecht bilden: Wer sicher pritscht, spielt dem Partner bewusst schwierigere Bälle zu, wer unsicher ist, leichtere – so werden beide gefordert.",
+        "Spieler mit wenig Fingerkraft verkürzen in der leichten Variante den Abstand auf 3–4 m; die Laufaufgabe bleibt gleich."
+      ],
+      "safety": [
+        "Paare mit mindestens 3 m Seitenabstand aufstellen, Laufwege nicht in die Nachbarpaare legen.",
+        "Freie Bälle sofort aus den Laufzonen rollen – Umknickgefahr beim Seitwärtslaufen."
+      ],
+      "tags": ["Pritschen", "Beinarbeit", "Variabilität", "Grundtechnik"],
+      "variants": [
+        {
+          "level": "leicht",
+          "name": "Zuwurf in Laufzonen, Rückspiel zum Werfer",
+          "description": "Paare im Abstand von 4–5 m. A wirft den Ball von unten abwechselnd 1–1,5 m links, rechts, kurz oder lang neben B. B läuft hin, kommt zum Stehen und pritscht den Ball hoch zu A zurück, A fängt. Nach 10 Bällen Rollenwechsel.",
+          "progression": "Zuwurf ohne festes Muster und weiter weg (bis 2 m); danach pritscht A, statt zu werfen (Variante mittel).",
+          "regression": "Nur kurz/lang ohne Seitwärtsbewegung; B darf den Ball fangen, über die Stirn führen und dann pritschen.",
+          "constraints": ["Abstand 4–5 m", "A wirft von unten, B pritscht zurück", "10 Bälle, dann Wechsel"],
+          "coachingPoints": [
+            "Lauf so, dass der Ball über deiner Stirn ankommt – erst stehen, dann spielen.",
+            "Schick den Ball wie durch ein Fenster schräg nach oben zum Partner.",
+            "Der Ball landet in den Händen deines Partners, ohne dass er einen Schritt machen muss."
+          ],
+          "animation": {
+            "view": "hall",
+            "noNet": true,
+            "actors": [
+              { "id": "W", "team": "A", "g": "m", "label": "W", "pos": [0, 2.5] },
+              { "id": "P", "team": "A", "g": "f", "label": "1", "pos": [0, 7] }
+            ],
+            "objects": [{ "kind": "zone", "rect": [-1.8, 5.8, 1.8, 8.2], "label": "Laufzone", "color": "yellow" }],
+            "moves": [
+              { "a": "P", "t": 1.0, "to": [1.2, 7.0], "style": "shuffle", "d": 0.6 },
+              { "a": "P", "t": 4.5, "to": [-1.0, 6.3], "style": "run", "d": 0.8 }
+            ],
+            "touches": [
+              { "t": 1.0, "a": "W", "act": "toss" },
+              { "t": 2.1, "a": "P", "act": "set" },
+              { "t": 3.5, "a": "W", "act": "catch" },
+              { "t": 4.5, "a": "W", "act": "toss" },
+              { "t": 5.6, "a": "P", "act": "set" },
+              { "t": 7.0, "a": "W", "act": "catch" }
+            ],
+            "cues": [
+              { "t": 1.0, "d": 1.1, "cp": 0, "a": "P" },
+              { "t": 2.1, "d": 1.3, "cp": 1, "a": "P" },
+              { "t": 3.4, "d": 1.2, "cp": 2, "a": "W" }
+            ],
+            "marks": [
+              { "t": 1.0, "label": "Abwurf: sofort starten" },
+              { "t": 4.5, "label": "Ball kurz und seitlich" }
+            ],
+            "wrong": {
+              "label": "Ohne Laufen: Ball wird neben dem Kopf gespielt",
+              "moves": [],
+              "cues": [{ "t": 1.6, "d": 1.8, "text": "Füße bleiben stehen – der Ball kommt seitlich, das Zuspiel fliegt am Partner vorbei." }]
+            }
+          }
+        },
+        {
+          "level": "mittel",
+          "name": "Partnerpritschen mit Hütchenlauf",
+          "description": "Paare pritschen sich im Abstand von 4–5 m durchgehend zu. Nach jedem eigenen Zuspiel läuft man zu einem Hütchen 2 m seitlich (abwechselnd links/rechts) oder 2 m nach hinten, tippt es an und ist vor dem nächsten Ball wieder in Position. Ziel: 20 Kontakte ohne Bodenberührung.",
+          "progression": "Hütchen auf 3 m; der Partner spielt den Ball absichtlich leicht versetzt; Zuspiel nur über eine Zauberschnur in 3,5 m Höhe.",
+          "regression": "Nur ein Hütchen hinten; ein Zwischenpass zu sich selbst ist erlaubt.",
+          "constraints": ["Nach jedem Kontakt Hütchenlauf", "Ziel: 20 Kontakte in Folge", "Ball fliegt höher als 4 m"],
+          "coachingPoints": [
+            "Spiel so hoch, dass dein Partner Zeit hat, zum Hütchen und zurück zu kommen.",
+            "Sei zurück, bevor der Ball den höchsten Punkt erreicht.",
+            "Der Ball fällt deinem Partner genau auf die Stirn."
+          ],
+          "animation": {
+            "view": "hall",
+            "noNet": true,
+            "actors": [
+              { "id": "A", "team": "A", "g": "m", "label": "1", "pos": [0, 2.5] },
+              { "id": "B", "team": "A", "g": "f", "label": "2", "pos": [0, 7] }
+            ],
+            "objects": [
+              { "kind": "cone", "pos": [-2, 2.6] },
+              { "kind": "cone", "pos": [2, 7] }
+            ],
+            "moves": [
+              { "a": "A", "t": 1.15, "to": [-1.8, 2.6], "style": "run", "d": 0.55 },
+              { "a": "A", "t": 1.8, "to": [0, 2.5], "style": "run", "d": 0.55 },
+              { "a": "B", "t": 2.65, "to": [1.8, 7.0], "style": "run", "d": 0.55 },
+              { "a": "B", "t": 3.3, "to": [0, 7], "style": "run", "d": 0.55 },
+              { "a": "A", "t": 4.15, "to": [-1.8, 2.6], "style": "run", "d": 0.55 },
+              { "a": "A", "t": 4.8, "to": [0, 2.5], "style": "run", "d": 0.55 },
+              { "a": "B", "t": 5.65, "to": [1.8, 7.0], "style": "run", "d": 0.55 },
+              { "a": "B", "t": 6.3, "to": [0, 7], "style": "run", "d": 0.55 }
+            ],
+            "touches": [
+              { "t": 1.0, "a": "A", "act": "set" },
+              { "t": 2.5, "a": "B", "act": "set" },
+              { "t": 4.0, "a": "A", "act": "set" },
+              { "t": 5.5, "a": "B", "act": "set" },
+              { "t": 7.0, "a": "A", "act": "catch" }
+            ],
+            "cues": [
+              { "t": 1.0, "d": 1.2, "cp": 0, "a": "A" },
+              { "t": 2.7, "d": 1.2, "cp": 1, "a": "B" },
+              { "t": 5.5, "d": 1.3, "cp": 2, "a": "B" }
+            ],
+            "marks": [
+              { "t": 1.15, "label": "Nach dem Spielen: zum Hütchen" },
+              { "t": 3.85, "label": "Zurück vor dem Scheitelpunkt" }
+            ]
+          }
+        },
+        {
+          "level": "schwer",
+          "name": "Netzpritschen kurz/lang mit Kontrollball",
+          "description": "Je ein Spieler pro Netzseite. A spielt den Ball abwechselnd kurz (an die 3-m-Linie) und lang (6–7 m) über das Netz. B läuft hin, spielt einen Kontrollball senkrecht zu sich selbst hoch und pritscht dann über das Netz zurück. Nach 2 Minuten Aufgabenwechsel; gezählt werden Bälle in Folge.",
+          "progression": "Ohne Kontrollball direkt zurück; zusätzlich seitliche Bälle bis zur Seitenlinie.",
+          "regression": "Nur lang oder nur kurz; Abstand zum Netz auf 4 m verkürzen.",
+          "constraints": ["Ball mindestens 1 m über die Netzkante", "Kontrollball mindestens 1 m über Kopfhöhe", "Abwechselnd kurz und lang"],
+          "coachingPoints": [
+            "Lies am Ausholen des Partners, ob der Ball kurz oder lang kommt – und starte sofort.",
+            "Der Kontrollball steigt senkrecht über dir – dann stehst du richtig.",
+            "Spiel den Ball hoch über die Netzkante genau zu deinem Partner."
+          ],
+          "animation": {
+            "view": "full",
+            "actors": [
+              { "id": "P1", "team": "B", "g": "m", "label": "1", "pos": [0.5, -4] },
+              { "id": "P2", "team": "A", "g": "f", "label": "2", "pos": [0, 6] }
+            ],
+            "moves": [
+              { "a": "P2", "t": 1.05, "to": [-1.2, 3.6], "style": "run", "d": 0.8 },
+              { "a": "P2", "t": 5.25, "to": [1.2, 6.8], "style": "run", "d": 1.0 }
+            ],
+            "touches": [
+              { "t": 1.0, "a": "P1", "act": "set" },
+              { "t": 2.6, "a": "P2", "act": "set" },
+              { "t": 3.6, "a": "P2", "act": "set" },
+              { "t": 5.2, "a": "P1", "act": "set" },
+              { "t": 6.9, "a": "P2", "act": "set" },
+              { "t": 7.9, "a": "P2", "act": "set" },
+              { "t": 9.5, "a": "P1", "act": "catch" }
+            ],
+            "cues": [
+              { "t": 1.0, "d": 1.0, "cp": 0, "a": "P2" },
+              { "t": 2.5, "d": 1.1, "cp": 1, "a": "P2" },
+              { "t": 3.6, "d": 1.4, "cp": 2, "a": "P2" }
+            ],
+            "marks": [
+              { "t": 1.0, "label": "Kurz" },
+              { "t": 5.2, "label": "Lang" }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "zus-dreieck-zuspielposition",
+      "title": "Pritsch-Dreieck: aus der Zuspielzone nach Position 4",
+      "summary": "Dreiergruppe am Netz: Der Ball kommt aus dem Hinterfeld in die Zuspielzone zwischen Position 2 und 3, die Zuspielerin richtet sich zur Position 4 aus und stellt hoch vor die Antenne.",
+      "goal": "Die Zuspielerin erreicht die Zuspielzone vor dem Ball, steht beim Kontakt zum Ziel ausgerichtet und spielt einen hohen, netzparallelen Ball, der 0,5–1 m vom Netz entfernt auf Position 4 fällt.",
+      "rationale": "Die Dreiecksform erzwingt einen Richtungswechsel von etwa 90°, wie er beim Zuspiel aus der Annahme auftritt – reines Partnerpritschen bildet das nicht ab. Die festen Orte (Zuspielzone, Ziel auf Position 4) entsprechen dem 4-2 mit Zuspiel von Position 2 (repräsentatives Lerndesign), variierende Anspiele aus dem Hinterfeld erzwingen Anpassung. Der Zielreifen an der Antenne liefert sofortiges Effekt-Feedback ohne Trainerkommentar.",
+      "category": "technik",
+      "focus": [
+        { "focus": "zuspiel", "weight": 3 },
+        { "focus": "annahme", "weight": 1 }
+      ],
+      "levels": ["einsteiger", "freizeit", "mixedliga"],
+      "durationMin": 12,
+      "players": { "min": 3, "max": 12 },
+      "courts": 1,
+      "material": ["baelle", "netz", "reifen", "huetchen"],
+      "intensity": 4,
+      "character": "statisch",
+      "contactsPerMin": 4,
+      "waitPct": 30,
+      "errors": [
+        {
+          "error": "Die Zuspielerin kommt zu spät aus der Grundstellung und spielt den Ball aus der Bewegung, er driftet zur Antenne oder ins Netz.",
+          "correction": "Sobald der Ball das Hinterfeld verlässt, in die Zone laufen und vor dem Kontakt stehen; zwei Hütchen markieren den Standort."
+        },
+        {
+          "error": "Die Zuspielerin steht frontal zum Anspiel und lenkt den Ball nur mit den Armen Richtung Position 4 – er fliegt seitlich weg.",
+          "correction": "Vor dem Kontakt so stehen, dass Position 4 vor einem liegt. Aufgabe: kurz zum Zielreifen schauen, bevor der Ball kommt."
+        },
+        {
+          "error": "Das Zuspiel kommt zu netznah, ein Angreifer könnte nur noch ins Netz schlagen.",
+          "correction": "Zielreifen 0,5–1 m vom Netz entfernt legen; der Ball soll „vom Netz weg“ in den Reifen fallen."
+        }
+      ],
+      "questions": [
+        "Wo stehst du, wenn der Ball das Hinterfeld verlässt – und wo musst du beim Kontakt sein?",
+        "Woran merkst du, ob du zum Ziel ausgerichtet warst?",
+        "Warum ist ein Zuspiel 1 m vom Netz entfernt für den Angriff besser als direkt am Netz?"
+      ],
+      "mixedHints": [
+        "Die Zuspielhöhe richtet sich nach dem Angreifer: Wer weniger Sprungkraft oder einen langsameren Anlauf hat, braucht einen höheren Ball – die Zuspielerin übt beide Höhen bewusst.",
+        "Spielende mit wenig Fingerkraft verkürzen den Weg nach Position 4 auf 3 m (Zielreifen weiter zur Netzmitte); der Bewegungsablauf bleibt gleich."
+      ],
+      "safety": [
+        "Bälle aus dem Netz nicht im Laufweg der Zuspielerin liegen lassen – am Netz keine Bälle unter den Füßen.",
+        "Bei zwei Gruppen pro Netzseite: eine Gruppe spielt nach links, die andere auf der zweiten Netzhälfte gespiegelt, damit keine Bälle in die Nachbargruppe fliegen."
+      ],
+      "tags": ["Zuspiel", "Pritschen", "Zuspielposition", "4-2", "Dreieck"],
+      "variants": [
+        {
+          "level": "leicht",
+          "name": "Dreieck mit Wurf und Fangen",
+          "description": "H (Hinterfeld, Position 6) wirft den Ball beidhändig hoch in die Zuspielzone. Z startet am Netz auf Position 2, läuft in die Zone zwischen 2 und 3 und pritscht hoch zu F auf Position 4 (Reifen). F fängt und wirft den Ball zu H zurück. Nach 6 Bällen Positionswechsel im Uhrzeigersinn.",
+          "progression": "H pritscht statt zu werfen; Zielreifen kleiner bzw. näher an die Antenne.",
+          "regression": "Z startet bereits in der Zone; Abstand nach Position 4 auf 3 m verkürzen.",
+          "constraints": ["Z startet am Netz auf Position 2", "F fängt im Reifen ohne Schritt", "6 Bälle, dann rotieren"],
+          "coachingPoints": [
+            "Sei in der Zone, bevor der Ball den höchsten Punkt erreicht.",
+            "Steh so, dass du die Antenne auf Position 4 vor dir siehst.",
+            "Spiel den Ball 2 m über die Netzkante – er fällt fast senkrecht in den Reifen."
+          ],
+          "animation": {
+            "view": "half",
+            "actors": [
+              { "id": "H", "team": "A", "g": "m", "label": "H", "pos": [0, 6] },
+              { "id": "Z", "team": "A", "g": "f", "label": "Z", "pos": [3.0, 1.0] },
+              { "id": "F", "team": "A", "g": "m", "label": "F", "pos": [-3.3, 1.4] }
+            ],
+            "objects": [
+              { "kind": "zone", "rect": [0.5, 0.2, 2.5, 2.2], "label": "Zuspielzone", "color": "green" },
+              { "kind": "hoop", "pos": [-3.3, 1.4] }
+            ],
+            "moves": [{ "a": "Z", "t": 1.0, "to": [1.5, 0.8], "style": "run", "d": 0.6 }],
+            "touches": [
+              { "t": 1.0, "a": "H", "act": "throw" },
+              { "t": 2.5, "a": "Z", "act": "set" },
+              { "t": 3.9, "a": "F", "act": "catch" },
+              { "t": 4.6, "a": "F", "act": "throw" },
+              { "t": 6.0, "a": "H", "act": "catch" }
+            ],
+            "cues": [
+              { "t": 1.0, "d": 1.2, "cp": 0, "a": "Z" },
+              { "t": 1.9, "d": 1.0, "cp": 1, "a": "Z" },
+              { "t": 2.6, "d": 1.4, "cp": 2 }
+            ],
+            "marks": [{ "t": 1.0, "label": "Ball verlässt Hinterfeld: los" }],
+            "wrong": {
+              "label": "Zuspielerin bleibt auf Position 2 stehen",
+              "moves": [],
+              "cues": [{ "t": 2.0, "d": 1.8, "text": "Der Ball kommt seitlich zur Zuspielerin – das Zuspiel nach 4 wird zu lang und driftet." }]
+            }
+          }
+        },
+        {
+          "level": "mittel",
+          "name": "Durchgehendes Dreieck mit Rücklauf ans Netz",
+          "description": "Wie leicht, aber ohne Fangen: H pritscht in die Zone, Z stellt hoch nach 4, F pritscht den Ball diagonal zurück zu H. Nach jedem Zuspiel läuft Z zurück an Position 2 ans Netz (Blockposition im 4-2) und von dort wieder in die Zone. Ziel: 10 Durchgänge ohne Fehler.",
+          "progression": "Tempo erhöhen: F spielt flacher zu H zurück; Z macht nach dem Rücklauf einen Blocksprung.",
+          "regression": "F fängt und wirft zurück; Z bleibt in der Zone.",
+          "constraints": ["Alle Kontakte gepritscht", "Z nach jedem Zuspiel zurück auf Position 2", "10 Durchgänge ohne Bodenkontakt"],
+          "coachingPoints": [
+            "Nach dem Zuspiel sofort zurück ans Netz – und wieder in die Zone, sobald H den Ball spielt.",
+            "Der Ball fällt 1 m vom Netz entfernt vor der Antenne auf Position 4.",
+            "Jeder Ball gleich hoch – F soll nicht laufen müssen."
+          ],
+          "animation": {
+            "view": "half",
+            "actors": [
+              { "id": "H", "team": "A", "g": "f", "label": "H", "pos": [0, 6] },
+              { "id": "Z", "team": "A", "g": "m", "label": "Z", "pos": [3.0, 1.0] },
+              { "id": "F", "team": "A", "g": "f", "label": "F", "pos": [-3.3, 1.2] }
+            ],
+            "objects": [
+              { "kind": "zone", "rect": [0.5, 0.2, 2.5, 2.2], "label": "Zuspielzone", "color": "green" },
+              { "kind": "hoop", "pos": [-3.3, 1.2] }
+            ],
+            "moves": [
+              { "a": "Z", "t": 0.6, "to": [1.5, 0.8], "style": "run", "d": 0.6 },
+              { "a": "Z", "t": 2.75, "to": [3.0, 1.0], "style": "run", "d": 0.6 },
+              { "a": "Z", "t": 5.5, "to": [1.5, 0.8], "style": "run", "d": 0.6 }
+            ],
+            "touches": [
+              { "t": 1.0, "a": "H", "act": "overhead" },
+              { "t": 2.5, "a": "Z", "act": "set" },
+              { "t": 3.9, "a": "F", "act": "set" },
+              { "t": 5.5, "a": "H", "act": "overhead" },
+              { "t": 7.0, "a": "Z", "act": "set" },
+              { "t": 8.4, "a": "F", "act": "catch" }
+            ],
+            "cues": [
+              { "t": 2.8, "d": 1.2, "cp": 0, "a": "Z" },
+              { "t": 7.1, "d": 1.3, "cp": 1, "a": "F" },
+              { "t": 3.9, "d": 1.2, "cp": 2, "a": "F" }
+            ],
+            "marks": [
+              { "t": 2.75, "label": "Zurück an Position 2" },
+              { "t": 5.5, "label": "H spielt: wieder in die Zone" }
+            ]
+          }
+        },
+        {
+          "level": "schwer",
+          "name": "Ungenaues Anspiel: Zuspielzone verlassen",
+          "description": "H spielt bewusst variabel – mal genau, mal 1,5 m zu tief ins Feld, mal zu nah an Position 2. Z muss sich neu ausrichten und trotzdem gleich hoch nach 4 stellen. F bewertet laut: „gut“ (fangbar ohne Schritt) oder „Schritt“. Wer 8 von 10 „gut“ schafft, tauscht mit H.",
+          "progression": "F ruft während des Anspiels „Mitte“ – dann halbhoch zur Mitte statt nach 4; H spielt schneller und ungenauer.",
+          "regression": "Nur eine Abweichungsrichtung (zu tief ins Feld); Z darf sich den Ball einmal selbst vorlegen.",
+          "constraints": ["Anspiel variiert bewusst", "Zuspielhöhe bleibt konstant", "Bewertung „gut“/„Schritt“ durch F"],
+          "coachingPoints": [
+            "Lauf zuerst dorthin, wo der Ball herunterkommt – zum Ziel ausrichten erst im letzten Schritt.",
+            "Je weiter du vom Netz weg bist, desto höher und weiter nach vorn muss der Ball fliegen.",
+            "Der Ball landet genau bei F, egal wo du gestanden hast."
+          ],
+          "animation": {
+            "view": "half",
+            "actors": [
+              { "id": "H", "team": "A", "g": "m", "label": "H", "pos": [0, 6] },
+              { "id": "Z", "team": "A", "g": "f", "label": "Z", "pos": [1.5, 0.8] },
+              { "id": "F", "team": "A", "g": "f", "label": "F", "pos": [-3.3, 1.2] }
+            ],
+            "objects": [
+              { "kind": "zone", "rect": [0.5, 0.2, 2.5, 2.2], "label": "Zuspielzone", "color": "green" },
+              { "kind": "hoop", "pos": [-3.3, 1.2] }
+            ],
+            "moves": [
+              { "a": "Z", "t": 1.0, "to": [0.6, 2.4], "style": "run", "d": 0.6 },
+              { "a": "Z", "t": 3.0, "to": [1.5, 0.8], "style": "jog", "d": 0.8 },
+              { "a": "Z", "t": 5.6, "to": [2.9, 0.9], "style": "run", "d": 0.5 }
+            ],
+            "touches": [
+              { "t": 1.0, "a": "H", "act": "overhead" },
+              { "t": 2.4, "a": "Z", "act": "set" },
+              { "t": 3.8, "a": "F", "act": "set" },
+              { "t": 5.4, "a": "H", "act": "overhead" },
+              { "t": 6.9, "a": "Z", "act": "set" },
+              { "t": 8.3, "a": "F", "act": "catch" }
+            ],
+            "cues": [
+              { "t": 1.0, "d": 1.2, "cp": 0, "a": "Z" },
+              { "t": 2.4, "d": 1.3, "cp": 1, "a": "Z" },
+              { "t": 7.0, "d": 1.3, "cp": 2, "a": "F" }
+            ],
+            "marks": [
+              { "t": 1.0, "label": "Anspiel zu tief ins Feld" },
+              { "t": 5.4, "label": "Anspiel zu nah an Position 2" }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "zus-annahme-pos4",
+      "title": "Zuspiel aus der Annahme: von Position 2 hoch nach außen",
+      "summary": "Annahme – Zuspiel – Angriff im 4-2: Die feste Zuspielerin löst sich aus ihrer Annahmeposition am Netz (Position 2), läuft in die Zuspielzone und stellt hoch auf Position 4 – vom Wurf bis zum echten Aufschlag.",
+      "goal": "Die Zuspielerin verwertet Annahmen unterschiedlicher Qualität zu einem hohen, angreifbaren Ball auf Position 4 und trifft bei guter Annahme eine bewusste Wahl zwischen Außen und Mitte.",
+      "rationale": "Das Zuspiel wird dort geübt, wo es im Spiel entsteht: nach einer echten Annahme mit wechselnder Qualität statt nach einem perfekten Anwurf (repräsentatives Lerndesign). Die Progression Wurf → Aufschlag von unten → Aufschlag von oben dosiert die Variabilität. Der Abschluss mit Fangen bzw. Angriff gibt der Zuspielerin direktes Ergebnisfeedback und bindet Annahme und Angriff funktionell ein.",
+      "category": "komplex",
+      "focus": [
+        { "focus": "zuspiel", "weight": 3 },
+        { "focus": "annahme", "weight": 2 },
+        { "focus": "angriff", "weight": 1 }
+      ],
+      "levels": ["einsteiger", "freizeit", "mixedliga"],
+      "durationMin": 15,
+      "players": { "min": 6, "max": 12 },
+      "courts": 1,
+      "material": ["baelle", "netz", "reifen", "ballwagen"],
+      "intensity": 5,
+      "character": "dynamisch",
+      "contactsPerMin": 2,
+      "waitPct": 45,
+      "errors": [
+        {
+          "error": "Die Zuspielerin läuft erst los, wenn der Ball angenommen ist – sie kommt zu spät und spielt aus der Bewegung.",
+          "correction": "Startsignal ist der Aufschlag bzw. Wurf: Mit dem Ballkontakt der Gegenseite in die Zone laufen und dort zur Annahme blicken."
+        },
+        {
+          "error": "Hohe Bälle nach 4 werden zu kurz gespielt und kommen in Richtung Netzmitte.",
+          "correction": "Zielpunkt markieren (Reifen 1 m vor der Antenne, 1 m vom Netz) – der Ball muss bis zur Antenne getragen werden."
+        },
+        {
+          "error": "Die Zuspielerin spielt auch schlechte Annahmen schnell zur Mitte.",
+          "correction": "Regel: Mitte nur bei Annahme in der Zone, sonst immer hoch nach außen – die Entscheidung laut benennen („Mitte“/„Außen“)."
+        }
+      ],
+      "questions": [
+        "Wann genau startest du aus deiner Annahmeposition in die Zuspielzone?",
+        "Woran erkennst du schon während des Ballflugs, ob die Annahme gut genug für die Mitte ist?",
+        "Was braucht euer Angreifer auf Position 4 – Höhe, Netzabstand oder Tempo?"
+      ],
+      "mixedHints": [
+        "Zuspielhöhe am Angreifer ausrichten: Angreifer mit kürzerem Anlauf oder geringerer Sprungkraft brauchen mehr Höhe; die Zuspielerin spricht das vorher mit jedem Angreifer ab.",
+        "Aufschläger nach Leistungsprofil einsetzen: Wer hart aufschlägt, schlägt in der mittleren Variante von unten oder aus 7 m, damit die Annahme eine Chance hat."
+      ],
+      "safety": [
+        "Angreifer landen beidbeinig, Knie über den Fußspitzen; Ballholer auf der Gegenseite stehen hinter der 3-m-Linie, nicht am Netz.",
+        "Bälle aus dem Landebereich auf Position 4 sofort entfernen, bevor der nächste Ball kommt."
+      ],
+      "tags": ["Zuspiel", "4-2", "Annahme", "Komplex", "Position 4"],
+      "variants": [
+        {
+          "level": "leicht",
+          "name": "Wurf über das Netz, Fängerin auf 4",
+          "description": "Der Trainer wirft den Ball von der Gegenseite hoch über das Netz zur Annahmespielerin (Position 6). Sie baggert zur Zuspielerin, die von Position 2 am Netz in die Zone läuft und hoch zu F auf Position 4 stellt. F fängt im Reifen. Rotation nach 5 Bällen: Annahme → Fänger → Ballholer → Annahme; die beiden Zuspielerinnen wechseln sich ab.",
+          "progression": "Trainer wirft variabler (kurz/lang, seitlich); F greift aus dem Stand an, statt zu fangen.",
+          "regression": "Die Annahme fängt und wirft zur Zuspielerin; die Zuspielerin startet bereits in der Zone.",
+          "constraints": ["Start der Zuspielerin am Netz auf Position 2", "Abschluss: Fangen im Reifen auf Position 4", "5 Bälle, dann rotieren"],
+          "coachingPoints": [
+            "Lauf los, sobald der Trainer den Ball loslässt.",
+            "Steh in der Zone so, dass du Annahme und Position 4 gleichzeitig im Blick hast.",
+            "Der Ball fällt in den Reifen, ohne dass F einen Schritt macht."
+          ],
+          "animation": {
+            "view": "full",
+            "actors": [
+              { "id": "T", "team": "C", "g": "m", "label": "T", "pos": [0, -4] },
+              { "id": "A", "team": "A", "g": "f", "label": "A", "pos": [0, 6.3] },
+              { "id": "Z", "team": "A", "g": "f", "label": "Z", "pos": [3.0, 0.9] },
+              { "id": "F", "team": "A", "g": "m", "label": "F", "pos": [-3.3, 1.4] }
+            ],
+            "objects": [
+              { "kind": "zone", "rect": [0.5, 0.2, 2.5, 2.2], "label": "Zuspielzone", "color": "green" },
+              { "kind": "hoop", "pos": [-3.3, 1.4] }
+            ],
+            "moves": [{ "a": "Z", "t": 1.0, "to": [1.5, 0.8], "style": "run", "d": 0.6 }],
+            "touches": [
+              { "t": 1.0, "a": "T", "act": "throw" },
+              { "t": 2.6, "a": "A", "act": "pass" },
+              { "t": 4.1, "a": "Z", "act": "set" },
+              { "t": 5.5, "a": "F", "act": "catch" }
+            ],
+            "cues": [
+              { "t": 1.0, "d": 1.2, "cp": 0, "a": "Z" },
+              { "t": 2.4, "d": 1.4, "cp": 1, "a": "Z" },
+              { "t": 4.2, "d": 1.3, "cp": 2, "a": "F" }
+            ],
+            "marks": [{ "t": 1.0, "label": "Wurf = Startsignal" }],
+            "wrong": {
+              "label": "Zuspielerin startet erst bei der Annahme",
+              "moves": [{ "a": "Z", "t": 3.5, "to": [1.5, 0.8], "style": "run", "d": 0.7 }],
+              "cues": [{ "t": 3.4, "d": 1.8, "text": "Zu spät gestartet: Zuspiel aus dem Laufen, der Ball kommt ungenau nach 4." }]
+            }
+          }
+        },
+        {
+          "level": "mittel",
+          "name": "Aufschlag von unten, Abschluss mit Angriff",
+          "description": "Aufschlag von unten von der Gegenseite auf zwei Annehmende (Positionen 5 und 1). Die Zuspielerin läuft mit dem Aufschlag von Position 2 in die Zone und stellt hoch nach 4; die Angreiferin schließt mit Anlauf ab. Rollen rotieren nach 5 Aufschlägen; Ballholer auf der Gegenseite.",
+          "progression": "Aufschlag von oben; die Angreiferin muss in eine von zwei Zielzonen schlagen.",
+          "regression": "Aufschlag aus 6 m; Angriff aus dem Stand oder als Schlagwurf.",
+          "constraints": ["Aufschlag von unten", "Zwei Annehmende", "Zuspiel immer hoch nach 4"],
+          "coachingPoints": [
+            "Mit dem Aufschlag in die Zone – dort kurz stehen, bevor die Annahme kommt.",
+            "Der höchste Punkt des Balls liegt etwa über Position 3 – von dort fällt er steil vor die Antenne.",
+            "Gleiche Höhe bei jedem Ball – so kann die Angreiferin ihren Anlauf immer gleich timen."
+          ],
+          "animation": {
+            "view": "full",
+            "actors": [
+              { "id": "S", "team": "B", "g": "f", "label": "S", "pos": [-1.0, -9.8] },
+              { "id": "A1", "team": "A", "g": "m", "label": "A", "pos": [-2.2, 6.3] },
+              { "id": "A2", "team": "A", "g": "f", "label": "A", "pos": [2.2, 6.3] },
+              { "id": "Z", "team": "A", "g": "m", "label": "Z", "pos": [3.0, 0.9] },
+              { "id": "H", "team": "A", "g": "f", "label": "H", "pos": [-4.0, 3.5] }
+            ],
+            "objects": [{ "kind": "zone", "rect": [0.5, 0.2, 2.5, 2.2], "label": "Zuspielzone", "color": "green" }],
+            "moves": [
+              { "a": "Z", "t": 1.0, "to": [1.5, 0.8], "style": "run", "d": 0.6 },
+              { "a": "A2", "t": 1.6, "to": [1.6, 6.0], "style": "shuffle", "d": 0.5 },
+              { "a": "H", "t": 4.9, "to": [-3.3, 0.9], "style": "approach", "d": 0.85 }
+            ],
+            "touches": [
+              { "t": 1.0, "a": "S", "act": "underserve" },
+              { "t": 2.8, "a": "A2", "act": "pass" },
+              { "t": 4.4, "a": "Z", "act": "set" },
+              { "t": 5.9, "a": "H", "act": "attack", "to": [1.0, -6.5] }
+            ],
+            "cues": [
+              { "t": 1.0, "d": 1.3, "cp": 0, "a": "Z" },
+              { "t": 4.5, "d": 1.3, "cp": 1 },
+              { "t": 3.0, "d": 1.2, "cp": 2, "a": "Z" }
+            ],
+            "marks": [
+              { "t": 1.0, "label": "Aufschlag: Zuspieler startet" },
+              { "t": 4.9, "label": "Anlaufstart" }
+            ]
+          }
+        },
+        {
+          "level": "schwer",
+          "name": "Aufschlag von oben, Wahl Außen oder Mitte",
+          "description": "Aufschlag von oben auf drei Annehmende. Kommt die Annahme in die Zone, darf die Zuspielerin halbhoch zur Mitte spielen, sonst immer hoch nach 4. Beide Angreifer laufen bei jedem Ball an. Wertung: Punkt für das Annahmeteam bei verwertbarem Angriff ins Feld.",
+          "progression": "Die Gegenseite stellt einen Block; die Zuspielerin entscheidet erst nach dem Blick zum Mittelblock.",
+          "regression": "Mitte nur auf Ansage; Aufschläge aus 7 m.",
+          "constraints": ["Mitte nur bei Annahme in der Zone", "Beide Angreifer laufen immer an", "Wertung: verwertbarer Angriff"],
+          "coachingPoints": [
+            "Lies schon im Flug der Annahme: Kommt sie in die Zone, ist die Mitte frei.",
+            "Halbhoch zur Mitte: Der Ball steht kurz über der ausgestreckten Schlaghand der Mitte.",
+            "Bei schlechter Annahme hoch und vom Netz weg nach 4 – Sicherheit vor Tempo."
+          ],
+          "animation": {
+            "view": "full",
+            "actors": [
+              { "id": "S", "team": "B", "g": "m", "label": "S", "pos": [2.0, -10] },
+              { "id": "R1", "team": "A", "g": "f", "label": "A", "pos": [-2.8, 6.0] },
+              { "id": "R2", "team": "A", "g": "m", "label": "A", "pos": [0, 6.8] },
+              { "id": "R3", "team": "A", "g": "f", "label": "A", "pos": [2.8, 6.0] },
+              { "id": "Z", "team": "A", "g": "f", "label": "Z", "pos": [3.0, 0.9] },
+              { "id": "M", "team": "A", "g": "m", "label": "M", "pos": [0.6, 3.0] },
+              { "id": "H", "team": "A", "g": "f", "label": "H", "pos": [-4.0, 3.5] }
+            ],
+            "objects": [{ "kind": "zone", "rect": [0.5, 0.2, 2.5, 2.2], "label": "Zuspielzone", "color": "green" }],
+            "moves": [
+              { "a": "Z", "t": 1.0, "to": [1.5, 0.8], "style": "run", "d": 0.6 },
+              { "a": "R2", "t": 1.4, "to": [0.8, 6.0], "style": "shuffle", "d": 0.5 },
+              { "a": "H", "t": 3.6, "to": [-3.3, 0.9], "style": "approach", "d": 0.9 },
+              { "a": "M", "t": 3.75, "to": [0.3, 0.8], "style": "approach", "d": 0.6 }
+            ],
+            "touches": [
+              { "t": 1.0, "a": "S", "act": "serve" },
+              { "t": 2.45, "a": "R2", "act": "pass" },
+              { "t": 4.0, "a": "Z", "act": "set" },
+              { "t": 4.6, "a": "M", "act": "attack", "to": [-1.5, -5.5] }
+            ],
+            "cues": [
+              { "t": 2.0, "d": 1.3, "cp": 0, "a": "Z" },
+              { "t": 3.9, "d": 1.2, "cp": 1, "a": "M" },
+              { "t": 5.0, "d": 1.4, "cp": 2, "a": "Z" }
+            ],
+            "marks": [{ "t": 2.45, "label": "Annahme in der Zone → Mitte frei" }]
+          }
+        }
+      ]
+    }
+  ]
+}

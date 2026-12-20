@@ -1,0 +1,605 @@
+{
+  "exercises": [
+    {
+      "id": "blo-grundstellung-sidestep",
+      "title": "Blockgrundstellung und Seitwärtsbewegung am Netz",
+      "summary": "Blockbeinarbeit entlang des Netzes: Spiegelblock, Sidestep zum Trainerball und Kreuzschritt über 3 m – immer mit stabilem Absprung und beidbeiniger Landung.",
+      "goal": "Die Blockspieler bewegen sich parallel zum Netz, stoppen vor dem Absprung ab und bringen die Hände senkrecht über die Netzkante, ohne seitlich zu driften.",
+      "rationale": "Ein Block scheitert im Amateurbereich meist an der Beinarbeit, nicht an der Handarbeit: Wer in der Bewegung abspringt, driftet ins Netz oder am Ball vorbei. Die Übung koppelt die Laufwege an einen Auslöser (Partner, Trainerball, Richtungszeichen), damit Wahrnehmung und Bewegung gemeinsam gelernt werden. Die Progression von Spiegelblock über Sidestep bis zum Kreuzschritt erhöht Distanz und Zeitdruck schrittweise, statt isoliert Schrittfolgen ohne Bezug zum Ball zu drillen.",
+      "category": "technik",
+      "focus": [
+        { "focus": "block", "weight": 3 },
+        { "focus": "athletik", "weight": 1 },
+        { "focus": "stellungsspiel", "weight": 1 }
+      ],
+      "levels": ["einsteiger", "freizeit", "mixedliga"],
+      "durationMin": 12,
+      "players": { "min": 4, "max": 12 },
+      "courts": 1,
+      "material": ["baelle", "netz", "huetchen", "kasten"],
+      "intensity": 5,
+      "character": "dynamisch",
+      "contactsPerMin": 2,
+      "waitPct": 40,
+      "errors": [
+        { "error": "Blocker laufen frontal zur Seite und drehen die Schultern vom Netz weg; der Absprung erfolgt schräg.", "correction": "Bis 2 m mit Sidesteps, darüber mit Kreuzschritt laufen; der letzte Schritt stoppt ab, sodass die Brust beim Absprung wieder zum Netz zeigt." },
+        { "error": "Die Hände hängen beim Laufen unten und kommen erst im Sprung hoch – zu spät und oft mit Netzberührung.", "correction": "Hände während der ganzen Bewegung vor dem Körper etwa auf Schulterhöhe mitführen, dann senkrecht nach oben über die Kante schieben." },
+        { "error": "Absprung aus der Laufbewegung: Der Blocker driftet seitlich und landet neben dem Absprungort.", "correction": "Erst ankommen, dann springen: Aufgabe „Lande auf deinem Hütchen“ – Absprung- und Landepunkt sind identisch." }
+      ],
+      "questions": [
+        "Ab welcher Entfernung bist du mit dem Kreuzschritt schneller als mit Sidesteps?",
+        "Wo landest du, wenn du noch in der Bewegung abspringst – und was bedeutet das für deinen Nebenspieler?",
+        "Woran merkst du, dass du rechtzeitig angekommen bist?"
+      ],
+      "mixedHints": [
+        "Spieler mit großer Reichhöhe erreichen die Netzkante schon mit kleinem Sprung und können früher wieder umsetzen; Spieler mit geringerer Reichhöhe brauchen den vollen beidbeinigen Absprung – deshalb ist für sie das rechtzeitige Ankommen noch wichtiger.",
+        "Im Spiegelblock Paare mit ähnlicher Lauf- und Sprunggeschwindigkeit bilden, damit niemand dauerhaft hinterherläuft; danach Partner wechseln."
+      ],
+      "safety": [
+        "Beidbeinig landen, Knie über den Fußspitzen, und vor der Mittellinie aufkommen – nicht unter das Netz landen.",
+        "Hütchen ca. 0,7 m hinter das Netz stellen, nie direkt darunter; Bälle nach dem Blockkontakt sofort aus den Laufwegen räumen.",
+        "Kästen standsicher aufstellen; der Trainer schlägt dosiert und nur, wenn der Blocker angekommen ist."
+      ],
+      "tags": ["Block", "Beinarbeit", "Sidestep", "Kreuzschritt", "Landung"],
+      "variants": [
+        {
+          "level": "leicht",
+          "name": "Spiegelblock zu zweit ohne Ball",
+          "description": "Zwei Spieler stehen sich am Netz gegenüber. Der Führende auf der anderen Seite bewegt sich mit Sidesteps zu einem von drei Hütchen (Abstand 1,5 m), der Blocker spiegelt die Bewegung. Am Hütchen springen beide gleichzeitig und treffen sich mit den Händen über der Netzkante. 6 Sprünge, dann Rollentausch. Mehrere Paare verteilt am Netz.",
+          "progression": "Abstand der Hütchen auf 2,5 m vergrößern und Kreuzschritt erlauben; der Führende wechselt die Richtung ohne Vorwarnung.",
+          "regression": "Ohne Sprung: Am Hütchen nur Arme über die Kante strecken; nur ein Hütchen links und rechts.",
+          "constraints": ["Nur Sidesteps", "Absprung erst nach dem Abstoppen", "Hände treffen sich über der Netzkante, ohne das Netz zu berühren"],
+          "coachingPoints": [
+            "Die Netzkante bleibt beim Laufen immer eine Unterarmlänge vor dir.",
+            "Spring dort ab, wo du ankommst: Landepunkt ist dein Hütchen.",
+            "Triff die Hände deines Partners genau über der Netzkante."
+          ],
+          "intensity": 4,
+          "animation": {
+            "view": "full",
+            "actors": [
+              { "id": "B1", "team": "A", "g": "f", "label": "B", "pos": [0, 0.5], "face": 0 },
+              { "id": "P", "team": "B", "g": "m", "label": "P", "pos": [0, -0.5], "face": 180 }
+            ],
+            "objects": [
+              { "kind": "cone", "pos": [-1.5, 1.2] },
+              { "kind": "cone", "pos": [0, 1.2] },
+              { "kind": "cone", "pos": [1.5, 1.2] }
+            ],
+            "moves": [
+              { "a": "P", "t": 0.5, "to": [-1.5, -0.5], "style": "shuffle", "d": 0.8 },
+              { "a": "B1", "t": 0.7, "to": [-1.5, 0.5], "style": "shuffle", "d": 0.8 },
+              { "a": "P", "t": 2.8, "to": [1.5, -0.5], "style": "shuffle", "d": 1.2 },
+              { "a": "B1", "t": 3.0, "to": [1.5, 0.5], "style": "shuffle", "d": 1.2 },
+              { "a": "P", "t": 5.5, "to": [0, -0.5], "style": "shuffle", "d": 0.8 },
+              { "a": "B1", "t": 5.7, "to": [0, 0.5], "style": "shuffle", "d": 0.8 }
+            ],
+            "poses": [
+              { "t": 1.7, "a": "P", "pose": "jump", "d": 0.7 },
+              { "t": 1.7, "a": "B1", "pose": "jump", "d": 0.7 },
+              { "t": 4.4, "a": "P", "pose": "jump", "d": 0.7 },
+              { "t": 4.4, "a": "B1", "pose": "jump", "d": 0.7 },
+              { "t": 6.7, "a": "P", "pose": "jump", "d": 0.7 },
+              { "t": 6.7, "a": "B1", "pose": "jump", "d": 0.7 }
+            ],
+            "cues": [
+              { "t": 0.7, "d": 1.2, "cp": 0, "a": "B1" },
+              { "t": 3.0, "d": 1.4, "cp": 1, "a": "B1" },
+              { "t": 4.4, "d": 1.2, "cp": 2 }
+            ],
+            "marks": [
+              { "t": 1.7, "label": "Gemeinsamer Absprung" },
+              { "t": 3.0, "label": "Richtungswechsel über 3 m" }
+            ]
+          }
+        },
+        {
+          "level": "mittel",
+          "name": "Sidestep zum Trainerball",
+          "description": "Ein Blocker startet in der Mitte. Zwei Trainer bzw. Helfer stehen gegenüber auf Kästen vor Position 2 und Position 4 (je ca. 2,5 m von der Mitte). Der Blocker läuft mit zwei bis drei Sidesteps vor den Kasten, an dem ein Ball gezeigt wird, und blockt den Schlag. Danach zurück zur Mitte und sofort zur anderen Seite. 4 Blocks pro Durchgang, dann Wechsel; Wartende sammeln Bälle.",
+          "progression": "Trainer zeigen den Ball später; der Blocker muss nach dem Block zur Mitte zurück, bevor die zweite Seite aufgerufen wird.",
+          "regression": "Nur eine Seite und Trainerwurf statt Schlag; Distanz auf 1,5 m verkürzen.",
+          "constraints": ["Start in der Mitte", "Sidesteps, maximal drei Schritte", "Nach jeder Landung zurück zur Mitte"],
+          "coachingPoints": [
+            "Lauf los, sobald du den Ball in der Trainerhand siehst.",
+            "Komm vor dem Kasten zum Stehen, bevor der Trainer ausholt.",
+            "Schieb die Hände so über die Kante, dass der Ball vor dir zurück ins Feld fällt."
+          ],
+          "animation": {
+            "view": "full",
+            "actors": [
+              { "id": "B1", "team": "A", "g": "m", "label": "B", "pos": [0, 0.5] },
+              { "id": "T1", "team": "C", "g": "m", "label": "T", "pos": [2.5, -1.6] },
+              { "id": "T2", "team": "C", "g": "f", "label": "H", "pos": [-2.5, -1.6] }
+            ],
+            "objects": [
+              { "kind": "box", "pos": [2.5, -1.6] },
+              { "kind": "box", "pos": [-2.5, -1.6] },
+              { "kind": "cone", "pos": [0, 1.2] }
+            ],
+            "moves": [
+              { "a": "B1", "t": 0.6, "to": [2.5, 0.5], "style": "shuffle", "d": 1.0 },
+              { "a": "B1", "t": 3.0, "to": [0, 0.5], "style": "shuffle", "d": 1.0 },
+              { "a": "B1", "t": 4.1, "to": [-2.5, 0.5], "style": "shuffle", "d": 1.0 }
+            ],
+            "touches": [
+              { "t": 2.0, "a": "T1", "act": "hit", "b": "b1" },
+              { "t": 2.35, "a": "B1", "act": "block", "b": "b1", "to": [2.3, -3.0], "d": 0.5 },
+              { "t": 5.5, "a": "T2", "act": "hit", "b": "b2" },
+              { "t": 5.85, "a": "B1", "act": "block", "b": "b2", "to": [-2.3, -3.2], "d": 0.5 }
+            ],
+            "cues": [
+              { "t": 0.6, "d": 1.2, "cp": 0, "a": "B1" },
+              { "t": 1.8, "d": 1.2, "cp": 1, "a": "B1" },
+              { "t": 5.2, "d": 1.4, "cp": 2, "a": "B1" }
+            ],
+            "marks": [
+              { "t": 2.0, "label": "Schlag – Absprung" },
+              { "t": 4.0, "label": "Zurück zur Mitte" }
+            ],
+            "wrong": {
+              "label": "Frontal und zu spät gelaufen: Absprung aus der Bewegung, Ball geht vorbei",
+              "moves": [
+                { "a": "B1", "t": 1.1, "to": [2.5, 0.5], "style": "run", "d": 1.4 },
+                { "a": "B1", "t": 3.0, "to": [0, 0.5], "style": "shuffle", "d": 1.0 },
+                { "a": "B1", "t": 4.1, "to": [-2.5, 0.5], "style": "shuffle", "d": 1.0 }
+              ],
+              "touches": [
+                { "t": 2.0, "a": "T1", "act": "hit", "b": "b1", "to": [2.8, 4.0], "d": 1.1 },
+                { "t": 5.5, "a": "T2", "act": "hit", "b": "b2" },
+                { "t": 5.85, "a": "B1", "act": "block", "b": "b2", "to": [-2.3, -3.2], "d": 0.5 }
+              ],
+              "cues": [
+                { "t": 1.4, "d": 1.8, "text": "Noch in der Bewegung, als der Trainer schlägt: Der Ball fliegt an der Außenhand vorbei." }
+              ]
+            }
+          }
+        },
+        {
+          "level": "schwer",
+          "name": "Kreuzschritt über 3 m auf Richtungszeichen",
+          "description": "Blocker startet in der Mitte. Ein Trainer zeigt kurz vor dem Schlag die Seite an; der Blocker läuft mit Kreuzschritt nach Position 4 oder 2 und blockt den Schlag vom Kasten. Nach der Landung sofort über 6 m mit Kreuzschritt auf die andere Seite zum zweiten Kasten. 3 Serien à 2 Blocks, dann Wechsel.",
+          "progression": "Richtungszeichen später geben; nach dem zweiten Block zurück zur Mitte sprinten und einen dritten Ball blocken.",
+          "regression": "Distanz auf 2 m verkürzen und Sidesteps erlauben; Pause zwischen den beiden Seiten.",
+          "constraints": ["Kreuzschritt ab 3 m Distanz", "Richtung erst auf Zeichen", "Landung auf dem Absprungpunkt"],
+          "coachingPoints": [
+            "Lies das Zeichen und lauf mit dem ersten Schritt schon in Richtung Kasten.",
+            "Der letzte Schritt bremst dich so, dass du senkrecht hochkommst.",
+            "Lande und lauf sofort zum zweiten Kasten, ohne nachzuschauen."
+          ],
+          "intensity": 6,
+          "animation": {
+            "view": "full",
+            "actors": [
+              { "id": "B1", "team": "A", "g": "f", "label": "B", "pos": [0, 0.5] },
+              { "id": "T1", "team": "C", "g": "m", "label": "T", "pos": [-3.0, -1.6] },
+              { "id": "T2", "team": "C", "g": "m", "label": "H", "pos": [3.0, -1.6] }
+            ],
+            "objects": [
+              { "kind": "box", "pos": [-3.0, -1.6] },
+              { "kind": "box", "pos": [3.0, -1.6] },
+              { "kind": "cone", "pos": [-3.0, 1.2] },
+              { "kind": "cone", "pos": [3.0, 1.2] }
+            ],
+            "moves": [
+              { "a": "B1", "t": 1.0, "to": [-3.0, 0.5], "style": "crossover", "d": 0.95 },
+              { "a": "B1", "t": 3.1, "to": [3.0, 0.5], "style": "crossover", "d": 1.9 }
+            ],
+            "touches": [
+              { "t": 2.1, "a": "T1", "act": "hit", "b": "b1" },
+              { "t": 2.45, "a": "B1", "act": "block", "b": "b1", "to": [-2.6, -3.0], "d": 0.5 },
+              { "t": 5.3, "a": "T2", "act": "hit", "b": "b2" },
+              { "t": 5.65, "a": "B1", "act": "block", "b": "b2", "to": [2.6, -3.2], "d": 0.5 }
+            ],
+            "cues": [
+              { "t": 0.9, "d": 1.0, "cp": 0, "a": "B1" },
+              { "t": 1.9, "d": 1.2, "cp": 1, "a": "B1" },
+              { "t": 3.2, "d": 1.4, "cp": 2, "a": "B1" }
+            ],
+            "marks": [
+              { "t": 0.8, "label": "Richtungszeichen" },
+              { "t": 3.1, "label": "Landen – sofort umsetzen" }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "blo-timing-kasten",
+      "title": "Block-Timing gegen Trainerangriff vom Kasten",
+      "summary": "Der Trainer schlägt vom Kasten auf der Gegenseite; die Blocker lernen, den Absprung an der Schlagbewegung statt am Ball auszurichten – vom festen Anwurf bis zur Finte.",
+      "goal": "Die Blocker springen so ab, dass ihre Hände genau dann über der Netzkante sind, wenn der Ball das Netz erreicht.",
+      "rationale": "Timing ist ein Wahrnehmungs-Handlungs-Problem: Blocker müssen lernen, welche Information (Anwurf, Schlagarm, Ballhöhe) den Absprung auslöst. Der Kasten erzeugt eine erhöhte, angriffsähnliche Schlagposition mit kontrollierbarer Intensität und hoher Wiederholungszahl. Variierende Anwurfhöhen und eingestreute Finten verhindern, dass sich ein starrer Rhythmus einschleift, und fördern das Lesen der Schlagbewegung.",
+      "category": "technik",
+      "focus": [
+        { "focus": "block", "weight": 3 },
+        { "focus": "spielverstaendnis", "weight": 1 }
+      ],
+      "levels": ["einsteiger", "freizeit", "mixedliga"],
+      "durationMin": 12,
+      "players": { "min": 3, "max": 10 },
+      "courts": 1,
+      "material": ["baelle", "netz", "kasten", "ballwagen"],
+      "intensity": 5,
+      "character": "dynamisch",
+      "contactsPerMin": 2.5,
+      "waitPct": 45,
+      "errors": [
+        { "error": "Blocker springt mit dem Anwurf statt mit dem Schlag und ist beim Ballkontakt schon wieder unten.", "correction": "Auf den Schlagarm schauen: Absprung erst, wenn der Arm nach vorne kommt. Gegen einen springenden Angreifer entsprechend später." },
+        { "error": "Blocker schaut dem Ball nach dem Anwurf hinterher und verliert die Schlaghand aus dem Blick.", "correction": "Blickfolge üben: Ball beim Anwurf – Schlaghand – Ball. Trainer variiert die Anwurfhöhe, damit nur der Blick auf den Arm funktioniert." },
+        { "error": "Springt bei jeder Finte mit und steht beim Lob nicht zur Verfügung.", "correction": "Langsamer, offener Arm des Angreifers = Finte: am Boden bleiben, „Lob!“ rufen und Platz für den Sicherer machen." }
+      ],
+      "questions": [
+        "Woran im Bewegungsablauf des Trainers erkennst du den richtigen Absprungmoment?",
+        "Was ändert sich am Timing, wenn der Angreifer selbst springt?",
+        "Wie erkennst du eine Finte, bevor der Ball die Hand verlässt?"
+      ],
+      "mixedHints": [
+        "Wer eine große Reichhöhe hat, ist schneller über der Kante und darf etwas später springen; wer weniger Reichhöhe hat, springt minimal früher, um zum Ballkontakt am höchsten Punkt zu sein.",
+        "Trainer passt die Schlaghärte individuell an: Einsteiger und Spieler mit wenig Blockerfahrung zuerst gegen dosierte Schläge, erfahrene Blocker gegen härtere und variabel angeworfene Bälle."
+      ],
+      "safety": [
+        "Kasten mit mindestens 1 m Abstand zum Netz stellen, damit der Blocker nicht in den Kasten fällt; Trainer steht sicher auf dem Kasten.",
+        "Schlagintensität dosieren – keine Schläge ins Gesicht; Blocker landen beidbeinig vor der Mittellinie.",
+        "Wartende stehen mindestens 2 m seitlich vom Blockbereich, Bälle aus dem Landebereich entfernen."
+      ],
+      "tags": ["Block", "Timing", "Kasten", "Finte"],
+      "variants": [
+        {
+          "level": "leicht",
+          "name": "Fester Anwurf, Absprung beim Schlag",
+          "description": "Trainer auf dem Kasten direkt gegenüber, 1,5 m vom Netz. Zwei bis drei Blocker stehen hintereinander. Der Trainer hält den Ball, schlägt dosiert in den Block; der Blocker springt, sobald die Schlaghand nach vorne kommt. Nach der Landung geht er seitlich raus, der Nächste rückt nach. 8 Blocks pro Spieler.",
+          "progression": "Trainer schlägt etwas schneller und aus wechselnder Höhe; Blocker muss den Ball in eine Zone vor der 3-m-Linie lenken.",
+          "regression": "Ohne Sprung: Blocker streckt nur die Arme über die Kante; Trainer wirft den Ball statt zu schlagen.",
+          "constraints": ["Trainer schlägt aus dem Stand", "Ein Ball pro Blocker", "Absprung erst bei Armzug nach vorne"],
+          "coachingPoints": [
+            "Schau auf die Schlaghand des Trainers, nicht auf den Ball.",
+            "Spring hoch, sobald die Hand nach vorne kommt.",
+            "Der Ball fällt vor dir zurück ins gegnerische Feld."
+          ],
+          "intensity": 4,
+          "animation": {
+            "view": "full",
+            "actors": [
+              { "id": "B1", "team": "A", "g": "f", "label": "B", "pos": [0, 0.5] },
+              { "id": "B2", "team": "A", "g": "m", "label": "B", "pos": [-1.2, 1.4] },
+              { "id": "T", "team": "C", "g": "m", "label": "T", "pos": [0, -1.6] }
+            ],
+            "objects": [
+              { "kind": "box", "pos": [0, -1.6] },
+              { "kind": "ballcart", "pos": [1.5, -2.5] }
+            ],
+            "moves": [
+              { "a": "B1", "t": 2.8, "to": [1.4, 1.5], "style": "walk", "d": 1.0 },
+              { "a": "B2", "t": 2.8, "to": [0, 0.5], "style": "walk", "d": 1.1 }
+            ],
+            "touches": [
+              { "t": 1.6, "a": "T", "act": "hit", "b": "b1" },
+              { "t": 1.95, "a": "B1", "act": "block", "b": "b1", "to": [0.4, -3.0], "d": 0.55 },
+              { "t": 4.6, "a": "T", "act": "hit", "b": "b2" },
+              { "t": 4.95, "a": "B2", "act": "block", "b": "b2", "to": [-0.4, -3.0], "d": 0.55 }
+            ],
+            "cues": [
+              { "t": 0.4, "d": 1.2, "cp": 0, "a": "B1" },
+              { "t": 1.5, "d": 1.0, "cp": 1, "a": "B1" },
+              { "t": 4.9, "d": 1.4, "cp": 2, "a": "B2" }
+            ],
+            "marks": [
+              { "t": 1.6, "label": "Trainer schlägt – Absprung" },
+              { "t": 1.95, "label": "Hände über der Kante" }
+            ],
+            "wrong": {
+              "label": "Zu früh gesprungen: Beim Ballkontakt ist der Blocker schon wieder unten",
+              "touches": [
+                { "t": 1.6, "a": "T", "act": "hit", "b": "b1", "to": [0.5, 4.5], "d": 1.05 },
+                { "t": 4.6, "a": "T", "act": "hit", "b": "b2" },
+                { "t": 4.95, "a": "B2", "act": "block", "b": "b2", "to": [-0.4, -3.0], "d": 0.55 }
+              ],
+              "poses": [{ "t": 0.9, "a": "B1", "pose": "jump", "d": 0.6 }],
+              "cues": [
+                { "t": 1.2, "d": 1.8, "text": "Gesprungen, als der Trainer den Ball noch hielt – beim Schlag ist der Weg über die Hände frei." }
+              ]
+            }
+          }
+        },
+        {
+          "level": "mittel",
+          "name": "Wechselnde Anwurfhöhe",
+          "description": "Der Trainer wirft sich den Ball selbst an – mal hoch, mal kurz und schnell – und schlägt in den Block. Der Blocker darf nur auf die Schlagbewegung reagieren. Ziel: den Ball in die markierte Zone vor der gegnerischen 3-m-Linie zurücklenken. Serien à 5 Bälle, danach Wechsel. Wer 3 von 5 in die Zone lenkt, rückt in die nächste Stufe.",
+          "progression": "Trainer variiert zusätzlich die Schlagrichtung (Linie/Diagonale); Blocker muss die Hände entsprechend ausrichten.",
+          "regression": "Nur hoher Anwurf; Zone vergrößern bis zur 3-m-Linie über die ganze Breite.",
+          "constraints": ["Anwurfhöhe variiert unangekündigt", "Punkt nur bei Ball in der Zone", "5 Bälle pro Serie"],
+          "coachingPoints": [
+            "Lass den Ball beim Anwurf los und hol dir die Schlaghand ins Bild.",
+            "Je kürzer der Anwurf, desto schneller bist du oben.",
+            "Lenk den Ball in die grüne Zone vor der 3-m-Linie."
+          ],
+          "animation": {
+            "view": "full",
+            "actors": [
+              { "id": "B1", "team": "A", "g": "m", "label": "B", "pos": [0.3, 0.5] },
+              { "id": "T", "team": "C", "g": "m", "label": "T", "pos": [0.3, -1.6] }
+            ],
+            "objects": [
+              { "kind": "box", "pos": [0.3, -1.6] },
+              { "kind": "zone", "rect": [-2.5, -3.0, 2.5, -0.6], "label": "Blockzone", "color": "green" }
+            ],
+            "moves": [
+              { "a": "B1", "t": 2.9, "to": [-0.3, 0.5], "style": "shuffle", "d": 0.5 },
+              { "a": "B1", "t": 3.6, "to": [0.3, 0.5], "style": "shuffle", "d": 0.5 }
+            ],
+            "touches": [
+              { "t": 1.0, "a": "T", "act": "toss", "b": "b1" },
+              { "t": 1.9, "a": "T", "act": "hit", "b": "b1" },
+              { "t": 2.25, "a": "B1", "act": "block", "b": "b1", "to": [-0.8, -2.2], "d": 0.5 },
+              { "t": 4.4, "a": "T", "act": "toss", "b": "b2" },
+              { "t": 4.85, "a": "T", "act": "hit", "b": "b2" },
+              { "t": 5.2, "a": "B1", "act": "block", "b": "b2", "to": [1.2, -2.0], "d": 0.5 }
+            ],
+            "cues": [
+              { "t": 0.9, "d": 1.0, "cp": 0, "a": "B1" },
+              { "t": 4.3, "d": 1.0, "cp": 1, "a": "B1" },
+              { "t": 5.3, "d": 1.4, "cp": 2 }
+            ],
+            "marks": [
+              { "t": 1.0, "label": "Hoher Anwurf" },
+              { "t": 4.4, "label": "Kurzer, schneller Anwurf" }
+            ]
+          }
+        },
+        {
+          "level": "schwer",
+          "name": "Zwei Kästen: Schlag oder Finte",
+          "description": "Zwei Trainer bzw. Helfer stehen auf Kästen vor Position 4 und Position 2 der Gegenseite. Der Blocker startet in der Mitte und läuft zu dem Kasten, an dem angeworfen wird. Dort kommt entweder ein Schlag (blocken) oder eine Finte über den Block (nicht springen, „Lob!“ rufen). Ein Sicherer im Feld spielt die Finte hoch zur Zuspielposition. 6 Aktionen, dann Rotation Blocker → Sicherer → Ballholer.",
+          "progression": "Beide Trainer werfen gleichzeitig an, nur einer spielt den Ball; Finte und Schlag im Verhältnis 1:2.",
+          "regression": "Nur ein Kasten; Finte wird mit offener Hand deutlich angekündigt.",
+          "constraints": ["Lauf erst bei Anwurf", "Bei Finte kein Absprung", "Sicherer spielt jede Finte zur Zuspielposition"],
+          "coachingPoints": [
+            "Lauf zu dem Kasten, an dem der Ball die Hand verlässt.",
+            "Schneller Armzug heißt Schlag – dann spring.",
+            "Offene, langsame Hand heißt Finte: Bleib unten und ruf „Lob!“."
+          ],
+          "intensity": 6,
+          "animation": {
+            "view": "full",
+            "actors": [
+              { "id": "B1", "team": "A", "g": "m", "label": "B", "pos": [0, 0.5] },
+              { "id": "D", "team": "A", "g": "f", "label": "S", "pos": [-0.5, 5.0] },
+              { "id": "T1", "team": "C", "g": "m", "label": "T", "pos": [2.5, -1.6] },
+              { "id": "T2", "team": "C", "g": "f", "label": "H", "pos": [-2.5, -1.6] }
+            ],
+            "objects": [
+              { "kind": "box", "pos": [2.5, -1.6] },
+              { "kind": "box", "pos": [-2.5, -1.6] },
+              { "kind": "zone", "rect": [0.5, 0.2, 2.5, 2.2], "label": "Zuspielzone", "color": "yellow" }
+            ],
+            "moves": [
+              { "a": "B1", "t": 0.7, "to": [2.4, 0.5], "style": "shuffle", "d": 0.95 },
+              { "a": "B1", "t": 2.6, "to": [0, 0.5], "style": "shuffle", "d": 1.0 },
+              { "a": "B1", "t": 3.7, "to": [-2.4, 0.5], "style": "shuffle", "d": 0.95 },
+              { "a": "D", "t": 4.8, "to": [-1.6, 2.6], "style": "run", "d": 0.8 }
+            ],
+            "touches": [
+              { "t": 0.8, "a": "T1", "act": "toss", "b": "b1" },
+              { "t": 1.55, "a": "T1", "act": "hit", "b": "b1" },
+              { "t": 1.9, "a": "B1", "act": "block", "b": "b1", "to": [2.0, -3.0], "d": 0.5 },
+              { "t": 3.9, "a": "T2", "act": "toss", "b": "b2" },
+              { "t": 4.7, "a": "T2", "act": "hit", "b": "b2" },
+              { "t": 5.9, "a": "D", "act": "pass", "b": "b2", "to": [1.5, 1.0], "d": 1.5 }
+            ],
+            "cues": [
+              { "t": 0.7, "d": 1.0, "cp": 0, "a": "B1" },
+              { "t": 1.3, "d": 1.0, "cp": 1, "a": "B1" },
+              { "t": 4.6, "d": 1.6, "cp": 2, "a": "B1" }
+            ],
+            "marks": [
+              { "t": 1.55, "label": "Schlag: Absprung" },
+              { "t": 4.7, "label": "Finte: unten bleiben, Ruf" }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "blo-handstellung-netzkante",
+      "title": "Hände über die Netzkante: Ball ins Feld lenken",
+      "summary": "Handarbeit im Block: Ball über die Netzkante zurückdrücken, kontrolliert in eine Zone abtropfen lassen und als Außenblocker den Ball innerhalb der Antenne halten.",
+      "goal": "Die Blockhände greifen über die Netzkante und lenken den Ball nach unten ins gegnerische Feld statt ins eigene Feld oder ins Aus.",
+      "rationale": "Für Einsteiger ist die Netzkante selbst die größte Hürde: Wer die Hände senkrecht hochstreckt, lässt den Ball zwischen Händen und Netz durchfallen. Mit Partnerwurf aus geringer Höhe ist das Übergreifen ohne Sprungstress erlebbar; Zielzonen und die Antenne liefern anschließend eine klare externe Rückmeldung über die Handausrichtung. So wird die Technik über den Effekt am Ball gesteuert statt über Gelenkwinkel-Anweisungen.",
+      "category": "technik",
+      "focus": [
+        { "focus": "block", "weight": 3 }
+      ],
+      "levels": ["einsteiger", "freizeit"],
+      "durationMin": 10,
+      "players": { "min": 4, "max": 12 },
+      "courts": 1,
+      "material": ["baelle", "netz", "kasten", "zielfeld"],
+      "intensity": 4,
+      "character": "statisch",
+      "contactsPerMin": 3,
+      "waitPct": 35,
+      "errors": [
+        { "error": "Hände werden senkrecht nach oben gestreckt, der Ball fällt zwischen Händen und Netz ins eigene Feld.", "correction": "Hände nach vorne über die Kante schieben, als wolle man den Ball auf der anderen Seite auf den Boden legen." },
+        { "error": "Finger sind geschlossen und weich, der Ball drückt die Hände nach hinten weg.", "correction": "Finger weit gespreizt und fest, Hände etwa ballbreit auseinander – der Ball soll an einer Wand abprallen." },
+        { "error": "Außenblocker hält die Außenhand gerade; der Ball prallt seitlich ins Aus.", "correction": "Außenhand zur Feldmitte des Gegners drehen: Der Ball wird zurück ins Feld gelenkt." }
+      ],
+      "questions": [
+        "Wohin fällt der Ball, wenn deine Hände nur nach oben zeigen?",
+        "Wie musst du die Außenhand stellen, damit ein Schlag an der Antenne im Feld bleibt?",
+        "Was spürst du, wenn die Finger zu weich sind?"
+      ],
+      "mixedHints": [
+        "Bei 2,35 m Netzhöhe reicht Spielern mit großer Reichhöhe oft ein Stand oder Mini-Sprung, um über die Kante zu greifen; Spieler mit geringerer Reichhöhe üben die leichte Variante auf einer stabilen Bank oder mit vollem Sprung – gleiches Ziel, angepasste Ausgangshöhe.",
+        "Partner werfen dosiert und an die Reichhöhe des Blockers angepasst, damit jeder Ball über der Kante erreichbar ist."
+      ],
+      "safety": [
+        "Fingerverletzungen vermeiden: Finger fest gespreizt, Ball nicht mit gestreckten Fingerspitzen anstoßen; zu Beginn weich werfen.",
+        "Netzberührung vermeiden – Blocker steht eine Unterarmlänge vom Netz und landet beidbeinig vor der Mittellinie.",
+        "Kasten mit Abstand zum Netz, Ballwagen außerhalb der Laufwege."
+      ],
+      "tags": ["Block", "Handstellung", "Netzkante", "Antenne", "Einsteiger"],
+      "variants": [
+        {
+          "level": "leicht",
+          "name": "Partnerwurf über die Netzkante",
+          "description": "Ein Partner steht auf der anderen Seite direkt am Netz und wirft den Ball beidhändig knapp über die Netzkante. Der Blocker greift aus dem Stand oder mit kleinem Sprung über die Kante und drückt den Ball in die Zone vor dem Partner. Partner fängt, versetzt sich einen Schritt, nächster Wurf. 10 Würfe, dann Wechsel. Mehrere Paare nebeneinander.",
+          "progression": "Partner wirft etwas höher, sodass ein Sprung nötig wird; Zielzone verkleinern.",
+          "regression": "Netz für diese Paare tiefer spannen oder Blocker steht auf stabiler Bank; Partner hält den Ball zunächst nur über die Kante.",
+          "constraints": ["Wurf aus dem Stand", "Ball muss vor dem Partner aufkommen", "10 Würfe pro Durchgang"],
+          "coachingPoints": [
+            "Leg den Ball auf der anderen Seite direkt vor die Füße deines Partners.",
+            "Mach mit den Händen eine Wand, an der der Ball abprallt.",
+            "Greif mit den Händen über die Kante, bevor der Ball ankommt."
+          ],
+          "intensity": 3,
+          "animation": {
+            "view": "full",
+            "actors": [
+              { "id": "B1", "team": "A", "g": "f", "label": "B", "pos": [0.5, 0.4] },
+              { "id": "P", "team": "B", "g": "m", "label": "P", "pos": [0.5, -1.0] }
+            ],
+            "objects": [
+              { "kind": "zone", "rect": [-0.5, -2.2, 2.5, -0.3], "label": "Zielzone", "color": "green" }
+            ],
+            "moves": [
+              { "a": "B1", "t": 2.6, "to": [1.5, 0.4], "style": "shuffle", "d": 0.6 },
+              { "a": "P", "t": 2.6, "to": [1.5, -1.0], "style": "shuffle", "d": 0.6 }
+            ],
+            "touches": [
+              { "t": 1.2, "a": "P", "act": "throw" },
+              { "t": 1.6, "a": "B1", "act": "block" },
+              { "t": 2.2, "a": "P", "act": "catch" },
+              { "t": 3.8, "a": "P", "act": "throw" },
+              { "t": 4.2, "a": "B1", "act": "block", "to": [1.6, -1.6], "d": 0.55 }
+            ],
+            "cues": [
+              { "t": 0.4, "d": 1.2, "cp": 2, "a": "B1" },
+              { "t": 1.6, "d": 1.2, "cp": 0 },
+              { "t": 3.6, "d": 1.2, "cp": 1, "a": "B1" }
+            ],
+            "marks": [
+              { "t": 1.6, "label": "Hände greifen über die Kante" }
+            ],
+            "wrong": {
+              "label": "Hände nur senkrecht nach oben: Ball fällt ins eigene Feld",
+              "touches": [
+                { "t": 1.2, "a": "P", "act": "throw" },
+                { "t": 1.6, "a": "B1", "act": "block", "to": [0.7, 2.0], "d": 0.75 }
+              ],
+              "moves": [],
+              "cues": [
+                { "t": 1.5, "d": 1.8, "text": "Hände hinter der Netzkante: Der Ball rutscht zwischen Händen und Netz ins eigene Feld." }
+              ]
+            }
+          }
+        },
+        {
+          "level": "mittel",
+          "name": "Abtropfen in die Zone gegen Trainerschlag",
+          "description": "Trainer auf dem Kasten gegenüber Position 3/4 wirft sich an und schlägt dosiert. Zwei Blocker wechseln sich ab und lenken den Ball in eine Zone vor der gegnerischen 3-m-Linie. Nach dem Block geht der Blocker nach hinten raus, der nächste rückt an. Wer 4 Bälle in Folge in die Zone bringt, wechselt zum Ballholen.",
+          "progression": "Trainer schlägt abwechselnd auf die linke und rechte Blockhand; Zone wird schmaler.",
+          "regression": "Trainer wirft beidhändig statt zu schlagen; Zone über die gesamte Breite.",
+          "constraints": ["Zwei Blocker im Wechsel", "Punkt nur bei Ball in der Zone", "Absprung beidbeinig"],
+          "coachingPoints": [
+            "Lass den Ball steil nach unten in die Zone fallen.",
+            "Deine Hände stehen schon über der Kante, wenn der Trainer schlägt.",
+            "Nach der Landung Platz machen – dein Partner braucht die Position."
+          ],
+          "animation": {
+            "view": "full",
+            "actors": [
+              { "id": "B1", "team": "A", "g": "f", "label": "B", "pos": [-1.0, 0.5] },
+              { "id": "B2", "team": "A", "g": "m", "label": "B", "pos": [0.4, 1.6] },
+              { "id": "T", "team": "C", "g": "m", "label": "T", "pos": [-1.0, -1.6] }
+            ],
+            "objects": [
+              { "kind": "box", "pos": [-1.0, -1.6] },
+              { "kind": "zone", "rect": [-3.5, -3.0, 1.5, -0.4], "label": "Abtropfzone", "color": "green" }
+            ],
+            "moves": [
+              { "a": "B1", "t": 2.4, "to": [-2.5, 1.6], "style": "walk", "d": 1.1 },
+              { "a": "B2", "t": 2.4, "to": [-1.0, 0.5], "style": "walk", "d": 1.1 }
+            ],
+            "touches": [
+              { "t": 0.6, "a": "T", "act": "toss", "b": "b1" },
+              { "t": 1.4, "a": "T", "act": "hit", "b": "b1" },
+              { "t": 1.75, "a": "B1", "act": "block", "b": "b1", "to": [-1.8, -2.0], "d": 0.55 },
+              { "t": 3.6, "a": "T", "act": "toss", "b": "b2" },
+              { "t": 4.4, "a": "T", "act": "hit", "b": "b2" },
+              { "t": 4.75, "a": "B2", "act": "block", "b": "b2", "to": [-0.3, -2.2], "d": 0.55 }
+            ],
+            "cues": [
+              { "t": 0.6, "d": 1.0, "cp": 1, "a": "B1" },
+              { "t": 1.8, "d": 1.2, "cp": 0 },
+              { "t": 2.4, "d": 1.2, "cp": 2, "a": "B1" }
+            ],
+            "marks": [
+              { "t": 1.75, "label": "Ball steil in die Zone" },
+              { "t": 2.4, "label": "Blockerwechsel" }
+            ]
+          }
+        },
+        {
+          "level": "schwer",
+          "name": "Außenblock an der Antenne",
+          "description": "Blocker auf Position 4 direkt an der Antenne. Trainer auf dem Kasten gegenüber schlägt zuerst die Linie entlang der Antenne, dann einen Ball Richtung Diagonale. Beim Linienball lenkt die Außenhand den Ball zurück ins Feld; beim Diagonalball versetzt der Blocker einen Schritt nach innen. 2 × 6 Bälle, dann Wechsel; Ball ins Aus zählt als Fehler.",
+          "progression": "Trainer schlägt unangekündigt Linie oder Diagonale; der Blocker muss nach dem Anwurf die Position korrigieren.",
+          "regression": "Nur Linienbälle mit geringer Härte; Blocker steht schon vor dem Anwurf mit gedrehter Außenhand.",
+          "constraints": ["Start direkt an der Antenne", "Ball ins Aus = Fehler", "Außenhand zur Feldmitte des Gegners"],
+          "coachingPoints": [
+            "Lenk den Ball an der Antenne vorbei zurück ins Feld.",
+            "Deine Außenhand zeigt auf die gegnerische Position 6.",
+            "Stell dich vor die Schlaghand, nicht vor den fliegenden Ball."
+          ],
+          "intensity": 5,
+          "animation": {
+            "view": "full",
+            "actors": [
+              { "id": "B1", "team": "A", "g": "m", "label": "B", "pos": [-3.7, 0.5] },
+              { "id": "T", "team": "C", "g": "m", "label": "T", "pos": [-3.5, -1.6] }
+            ],
+            "objects": [
+              { "kind": "box", "pos": [-3.5, -1.6] },
+              { "kind": "zone", "rect": [-4.7, -0.15, -4.4, 0.15], "label": "Antenne", "color": "red" },
+              { "kind": "zone", "rect": [-6.5, -3.0, -4.5, 3.0], "label": "Aus", "color": "red" },
+              { "kind": "zone", "rect": [-4.3, -4.0, 0, -0.4], "label": "Zielfeld", "color": "green" }
+            ],
+            "moves": [
+              { "a": "B1", "t": 2.5, "to": [-2.7, 0.5], "style": "shuffle", "d": 0.6 }
+            ],
+            "touches": [
+              { "t": 0.6, "a": "T", "act": "toss", "b": "b1" },
+              { "t": 1.4, "a": "T", "act": "hit", "b": "b1" },
+              { "t": 1.75, "a": "B1", "act": "block", "b": "b1", "to": [-3.0, -2.6], "d": 0.55 },
+              { "t": 3.3, "a": "T", "act": "toss", "b": "b2" },
+              { "t": 4.1, "a": "T", "act": "hit", "b": "b2" },
+              { "t": 4.45, "a": "B1", "act": "block", "b": "b2", "to": [-1.8, -3.0], "d": 0.55 }
+            ],
+            "cues": [
+              { "t": 0.5, "d": 1.2, "cp": 2, "a": "B1" },
+              { "t": 1.7, "d": 1.4, "cp": 0 },
+              { "t": 3.6, "d": 1.4, "cp": 1, "a": "B1" }
+            ],
+            "marks": [
+              { "t": 1.4, "label": "Linienschlag an der Antenne" },
+              { "t": 4.1, "label": "Schlag Richtung Diagonale" }
+            ],
+            "wrong": {
+              "label": "Außenhand gerade: Ball prallt vom Block ins Aus",
+              "touches": [
+                { "t": 0.6, "a": "T", "act": "toss", "b": "b1" },
+                { "t": 1.4, "a": "T", "act": "hit", "b": "b1" },
+                { "t": 1.75, "a": "B1", "act": "block", "b": "b1", "to": [-6.0, 1.8], "d": 0.9 }
+              ],
+              "moves": [],
+              "cues": [
+                { "t": 1.7, "d": 1.8, "text": "Außenhand zeigt nach vorne statt zur Feldmitte: Der Ball springt seitlich ins Aus – Punkt für den Angreifer." }
+              ]
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

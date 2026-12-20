@@ -1,0 +1,570 @@
+{
+  "exercises": [
+    {
+      "id": "zus-rueckpass",
+      "title": "Rückpass: Zuspiel nach hinten auf Position 2 und 1",
+      "summary": "Die Zuspielerin spielt aus derselben Grundhaltung vorwärts nach 4 oder rückwärts nach 2 bzw. zum Hinterfeldangriff von Position 1 – ohne die Richtung früh zu verraten.",
+      "goal": "Die Zuspielerin spielt Rückpässe in konstanter Höhe und Entfernung und verrät die Zuspielrichtung nicht vorzeitig, sodass der gegnerische Block später reagieren muss.",
+      "rationale": "Im 4-2 mit Zuspiel von Position 2 ist der Rückpass die Option, wenn ein Angreifer hinter der Zuspielerin auf Position 2 angreift (z. B. die Mitte läuft hinter sie) oder ein Hinterspieler von Position 1 angreift. Nur wenn die Richtung bis zum Kontakt offen bleibt, gewinnt der Angriff Zeit gegen den Block (Wahrnehmungs-Handlungs-Kopplung). Deshalb wechseln Vorwärts- und Rückpass zufällig und die Entscheidung fällt spät; diese Kontextinterferenz verbessert Behalten und Transfer ins Spiel.",
+      "category": "technik",
+      "focus": [
+        { "focus": "zuspiel", "weight": 3 },
+        { "focus": "angriff", "weight": 1 }
+      ],
+      "levels": ["freizeit", "mixedliga", "ambitioniert"],
+      "durationMin": 12,
+      "players": { "min": 4, "max": 10 },
+      "courts": 1,
+      "material": ["baelle", "netz", "reifen"],
+      "intensity": 4,
+      "character": "statisch",
+      "contactsPerMin": 3,
+      "waitPct": 35,
+      "errors": [
+        {
+          "error": "Die Zuspielerin dreht sich vor dem Rückpass zum Ziel oder lehnt sich früh nach hinten – der Block liest die Richtung.",
+          "correction": "Gleiche Grundstellung für beide Richtungen. Aufgabe: Ein Beobachter auf der Gegenseite rät die Richtung – ist er erst beim Kontakt sicher, passt es."
+        },
+        {
+          "error": "Der Rückpass wird zu kurz und fällt hinter die Zuspielerin statt auf Position 2.",
+          "correction": "Zielreifen 1 m vor der rechten Antenne; den Ball nach oben-hinten über den eigenen Kopf hinaus schicken."
+        },
+        {
+          "error": "Der Rückpass driftet über das Netz oder an die Antenne.",
+          "correction": "Vor dem Kontakt ca. 50 cm Abstand zum Netz; der Zielreifen liegt 1 m vom Netz entfernt."
+        }
+      ],
+      "questions": [
+        "Ab welchem Moment kann ein Blocker auf der Gegenseite erkennen, wohin du spielst?",
+        "Wann ist ein Rückpass sinnvoller als der hohe Ball nach 4?",
+        "Wie hoch muss der Rückpass für einen Hinterfeldangriff sein – und wie weit vom Netz?"
+      ],
+      "mixedHints": [
+        "Rückpässe sind kurz und brauchen eher Gefühl als Kraft – sie eignen sich auch für Zuspielende mit wenig Fingerkraft. Die Zielhöhe richtet sich nach der Reichhöhe der Angreifenden auf Position 2.",
+        "Für den Hinterfeldangriff von Position 1 kommen meist Angreifende mit hoher Sprungkraft oder Schlaghärte in Frage; die anderen trainieren in dieser Zeit den Rückpass auf Position 2."
+      ],
+      "safety": [
+        "Fänger bzw. Angreifer auf Position 2 achten auf die Antenne und das Netzpolster am Pfosten.",
+        "Beim Hinterfeldangriff den Landebereich vor der 3-m-Linie freihalten; die Zuspielerin geht nach dem Zuspiel einen Schritt vom Netz weg."
+      ],
+      "tags": ["Zuspiel", "Rückpass", "4-2", "Hinterfeldangriff", "Täuschung"],
+      "variants": [
+        {
+          "level": "leicht",
+          "name": "Vorwärts oder rückwärts nach Ansage",
+          "description": "Der Trainer steht auf der eigenen Seite an der 3-m-Linie und wirft den Ball in die Zuspielzone. Kurz vor dem Kontakt ruft er „vorne“ oder „hinten“. Die Zuspielerin stellt hoch zu F4 auf Position 4 oder rückwärts zu F2 auf Position 2; die Fänger fangen im Reifen. Nach 10 Bällen wechseln die Zuspielerinnen.",
+          "progression": "Ansage später (erst, wenn der Ball fällt); zufällige Reihenfolge; zusätzlich Ansage „Mitte“.",
+          "regression": "Feste Reihenfolge vorne – hinten; Ansage schon beim Wurf.",
+          "constraints": ["Ansage kurz vor dem Kontakt", "Zielreifen auf Position 4 und 2", "Gleiche Grundstellung für beide Richtungen"],
+          "coachingPoints": [
+            "Der Ball verlässt deine Hände immer am gleichen Punkt über der Stirn – egal, ob vorne oder hinten.",
+            "Rückpass: Schick den Ball nach oben-hinten, sodass er 1 m vor der rechten Antenne in den Reifen fällt.",
+            "Beide Bälle gleich hoch – die Fänger stehen still."
+          ],
+          "animation": {
+            "view": "half",
+            "actors": [
+              { "id": "T", "team": "C", "g": "f", "label": "T", "pos": [0.5, 4.2] },
+              { "id": "Z", "team": "A", "g": "m", "label": "Z", "pos": [1.5, 0.8] },
+              { "id": "F4", "team": "A", "g": "f", "label": "4", "pos": [-3.3, 1.2] },
+              { "id": "F2", "team": "A", "g": "m", "label": "2", "pos": [3.5, 1.2] }
+            ],
+            "objects": [
+              { "kind": "zone", "rect": [0.5, 0.2, 2.5, 2.2], "label": "Zuspielzone", "color": "green" },
+              { "kind": "hoop", "pos": [-3.3, 1.2] },
+              { "kind": "hoop", "pos": [3.5, 1.2] }
+            ],
+            "touches": [
+              { "t": 1.0, "a": "T", "act": "toss" },
+              { "t": 2.1, "a": "Z", "act": "set" },
+              { "t": 3.2, "a": "F2", "act": "catch" },
+              { "t": 4.0, "a": "T", "act": "toss", "b": "b2" },
+              { "t": 5.1, "a": "Z", "act": "set", "b": "b2" },
+              { "t": 6.5, "a": "F4", "act": "catch", "b": "b2" }
+            ],
+            "cues": [
+              { "t": 1.4, "d": 1.2, "cp": 0, "a": "Z" },
+              { "t": 2.2, "d": 1.2, "cp": 1, "a": "F2" },
+              { "t": 5.2, "d": 1.3, "cp": 2, "a": "F4" }
+            ],
+            "marks": [
+              { "t": 1.8, "label": "Ansage: hinten" },
+              { "t": 4.8, "label": "Ansage: vorne" }
+            ],
+            "wrong": {
+              "label": "Früher Schritt Richtung Position 2 verrät den Rückpass",
+              "moves": [{ "a": "Z", "t": 1.3, "to": [1.9, 0.9], "style": "walk", "d": 0.5 }],
+              "cues": [{ "t": 1.3, "d": 1.8, "text": "Schritt und Drehung vor dem Kontakt: Der Block weiß schon jetzt, wohin der Ball geht." }]
+            }
+          }
+        },
+        {
+          "level": "mittel",
+          "name": "Zwei Angreifer, Beobachter rät mit",
+          "description": "Der Trainer wirft an, zwei Angreifer laufen bei jedem Ball an: H auf Position 4 und D auf Position 2 (z. B. die Mitte, die hinter die Zuspielerin läuft). Die Zuspielerin entscheidet frei. Ein Beobachter auf der Gegenseite bewegt sich beim Kontakt in die vermutete Richtung. Punkt für die Zuspielerin, wenn der Beobachter falsch lag und der Angriff ins Feld geht.",
+          "progression": "Der Beobachter blockt mit Sprung; Rückpass nur noch halbhoch.",
+          "regression": "Nur ein Angreifer; Zuspielerin wechselt in fester Reihenfolge vorne – hinten.",
+          "constraints": ["Beide Angreifer laufen immer an", "Zuspielerin entscheidet frei", "Punkt, wenn der Beobachter falsch rät"],
+          "coachingPoints": [
+            "Lass den Beobachter bis zum Kontakt raten: gleiche Haltung, gleicher Treffpunkt.",
+            "Rückpass so hoch, dass D ihn am höchsten Punkt vor der rechten Antenne treffen kann.",
+            "Schau vor dem Ball kurz auf den Beobachter – spiel dorthin, wo er nicht hingeht."
+          ],
+          "animation": {
+            "view": "full",
+            "actors": [
+              { "id": "T", "team": "C", "g": "m", "label": "T", "pos": [0.5, 4.2] },
+              { "id": "Z", "team": "A", "g": "f", "label": "Z", "pos": [1.5, 0.8] },
+              { "id": "H", "team": "A", "g": "m", "label": "H", "pos": [-4.0, 3.5] },
+              { "id": "D", "team": "A", "g": "f", "label": "D", "pos": [4.0, 3.5] },
+              { "id": "B", "team": "B", "g": "m", "label": "B", "pos": [0, -0.8] }
+            ],
+            "objects": [{ "kind": "zone", "rect": [0.5, 0.2, 2.5, 2.2], "label": "Zuspielzone", "color": "green" }],
+            "moves": [
+              { "a": "B", "t": 2.25, "to": [-1.5, -0.8], "style": "shuffle", "d": 0.65 },
+              { "a": "H", "t": 2.3, "to": [-3.3, 0.9], "style": "approach", "d": 0.9 },
+              { "a": "D", "t": 2.35, "to": [3.4, 1.0], "style": "approach", "d": 0.75 }
+            ],
+            "touches": [
+              { "t": 1.0, "a": "T", "act": "toss" },
+              { "t": 2.2, "a": "Z", "act": "set" },
+              { "t": 3.3, "a": "D", "act": "attack", "to": [-2.0, -6.0] }
+            ],
+            "cues": [
+              { "t": 1.4, "d": 1.2, "cp": 0, "a": "Z" },
+              { "t": 2.3, "d": 1.1, "cp": 1, "a": "D" },
+              { "t": 3.6, "d": 1.3, "cp": 2, "a": "Z" }
+            ],
+            "marks": [
+              { "t": 2.2, "label": "Kontakt: Beobachter rät" },
+              { "t": 3.3, "label": "Angriff von Position 2" }
+            ]
+          }
+        },
+        {
+          "level": "schwer",
+          "name": "Nach der Annahme: 4, 2 oder Hinterfeld 1",
+          "description": "Der Trainer wirft von der Gegenseite, eine Annehmende spielt zur Zuspielerin, die von Position 2 in die Zone läuft. Drei Angreifer laufen an: Position 4, Position 2 und eine Hinterspielerin von Position 1 mit Absprung hinter der 3-m-Linie. Die Zuspielerin wählt; Rückpass zum Hinterfeld nur bei Annahme in der Zone. Wertung: verwertbarer Angriff ins Feld.",
+          "progression": "Die Gegenseite stellt Einer- oder Doppelblock; Rückpass zum Hinterfeld etwas schneller.",
+          "regression": "Nur Position 4 oder Hinterfeld 1; Hinterfeldangriff aus dem Stand als Schlagwurf.",
+          "constraints": ["Drei Angriffsoptionen", "Hinterfeldangriff: Absprung hinter der 3-m-Linie", "Rückpass nach 1 nur bei Annahme in der Zone"],
+          "coachingPoints": [
+            "Rückpass zum Hinterfeld: Der Ball fällt 1 m vor der 3-m-Linie, nicht ans Netz.",
+            "Bei guter Annahme alle drei Optionen offen halten – erst beim Kontakt entscheiden.",
+            "Kommt die Annahme ungenau, hoch nach 4 – das Hinterfeld braucht einen sauberen Ball."
+          ],
+          "animation": {
+            "view": "full",
+            "actors": [
+              { "id": "T", "team": "C", "g": "f", "label": "T", "pos": [0, -5] },
+              { "id": "A", "team": "A", "g": "m", "label": "A", "pos": [-1.5, 6.3] },
+              { "id": "Z", "team": "A", "g": "f", "label": "Z", "pos": [3.0, 0.9] },
+              { "id": "H", "team": "A", "g": "f", "label": "H", "pos": [-4.0, 3.5] },
+              { "id": "D", "team": "A", "g": "m", "label": "D", "pos": [4.0, 3.5] },
+              { "id": "P1", "team": "A", "g": "m", "label": "1", "pos": [3.0, 6.8] }
+            ],
+            "objects": [
+              { "kind": "zone", "rect": [0.5, 0.2, 2.5, 2.2], "label": "Zuspielzone", "color": "green" },
+              { "kind": "zone", "rect": [1.5, 3.2, 3.5, 4.4], "label": "Absprung hinter 3 m", "color": "yellow" }
+            ],
+            "moves": [
+              { "a": "Z", "t": 1.0, "to": [1.5, 0.8], "style": "run", "d": 0.6 },
+              { "a": "H", "t": 4.4, "to": [-3.3, 0.9], "style": "approach", "d": 0.85 },
+              { "a": "P1", "t": 4.4, "to": [2.5, 3.6], "style": "approach", "d": 0.8 },
+              { "a": "D", "t": 4.5, "to": [3.4, 1.0], "style": "approach", "d": 0.7 }
+            ],
+            "touches": [
+              { "t": 1.0, "a": "T", "act": "throw" },
+              { "t": 2.6, "a": "A", "act": "pass" },
+              { "t": 4.1, "a": "Z", "act": "set" },
+              { "t": 5.4, "a": "P1", "act": "attack", "to": [-2.0, -7.0], "d": 0.8 }
+            ],
+            "cues": [
+              { "t": 4.2, "d": 1.3, "cp": 0, "a": "P1" },
+              { "t": 2.6, "d": 1.4, "cp": 1, "a": "Z" },
+              { "t": 5.6, "d": 1.4, "cp": 2, "a": "Z" }
+            ],
+            "marks": [{ "t": 4.1, "label": "Rückpass zum Hinterfeld" }]
+          }
+        }
+      ]
+    },
+    {
+      "id": "zus-ungenaue-annahme",
+      "title": "Zuspiel nach ungenauer Annahme: Laufwege und Bagger-Zuspiel",
+      "summary": "Der Trainer spielt Bälle bewusst neben die Zuspielzone – netznah, an die 3-m-Linie oder ins Hinterfeld. Die Zuspielerin erreicht den Ball, entscheidet zwischen Pritschen und Baggern und stellt hoch auf Position 4.",
+      "goal": "Die Zuspielerin erreicht auch weit abweichende Bälle, wählt die passende Technik (Pritschen, wenn sie unter den Ball kommt, sonst Bagger) und liefert einen hohen, vom Netz abgesetzten Ball nach 4.",
+      "rationale": "Im Amateur-Mixed landen viele Annahmen nicht in der Zone; entscheidend ist dann, dass trotzdem ein angreifbarer Ball entsteht. Die Bälle kommen variabel aus dem Annahmebereich (repräsentativ), die Zuspielerin wählt Laufweg, Technik und Zielhöhe selbst – Entscheidungstraining statt fester Ablauf. Einzige Rückmeldung ist das Ergebnis (kann die Angreiferin schlagen?), also ein externer Fokus.",
+      "category": "technik",
+      "focus": [
+        { "focus": "zuspiel", "weight": 3 },
+        { "focus": "stellungsspiel", "weight": 2 },
+        { "focus": "angriff", "weight": 1 }
+      ],
+      "levels": ["freizeit", "mixedliga", "ambitioniert"],
+      "durationMin": 12,
+      "players": { "min": 3, "max": 10 },
+      "courts": 1,
+      "material": ["baelle", "netz", "reifen", "ballwagen"],
+      "intensity": 6,
+      "character": "dynamisch",
+      "contactsPerMin": 3,
+      "waitPct": 35,
+      "errors": [
+        {
+          "error": "Die Zuspielerin läuft zum Ball, dreht sich aber erst beim Kontakt Richtung Position 4 – der Ball fliegt in die Feldmitte.",
+          "correction": "Den Laufweg so wählen, dass sie in den letzten Schritten schon zu Position 4 blickt (den Ball leicht von der Seite anlaufen)."
+        },
+        {
+          "error": "Tiefe Bälle werden noch gepritscht, obwohl die Zuspielerin nicht mehr darunterkommt (Risiko Halten oder Doppelberührung).",
+          "correction": "Faustregel: Ball unter Stirnhöhe oder Kontakt im Laufen → Bagger; im Zweifel immer hoch baggern."
+        },
+        {
+          "error": "Aus dem Hinterfeld wird flach zum Netz gespielt, die Angreiferin kommt nicht an den Ball.",
+          "correction": "Je weiter weg vom Netz, desto höher und netzferner: Zielpunkt 1,5–2 m vom Netz, Ball fällt steil von oben."
+        }
+      ],
+      "questions": [
+        "Woran erkennst du früh, dass du den Ball nicht mehr pritschen kannst?",
+        "Wie ändert sich dein Zuspiel, wenn du 5 m vom Netz entfernt stehst?",
+        "Was ist für eure Angreifer schlimmer: ein Ball zu nah am Netz oder einer 2 m weg?"
+      ],
+      "mixedHints": [
+        "Beim Bagger-Zuspiel aus dem Hinterfeld brauchen Spielende mit weniger Kraft mehr Schwung aus den Beinen; das Ziel (hoch, 1,5–2 m vom Netz) bleibt für alle gleich.",
+        "Angreifende stellen sich auf hohe, netzferne Bälle ein: Wer weniger Sprungkraft hat, nimmt den Ball weiter vor dem Körper und schlägt platziert statt hart."
+      ],
+      "safety": [
+        "Netznahe Bälle: Die Zuspielerin stoppt vor dem Netz und überläuft die Mittellinie nicht – lieber einen Ball verloren geben.",
+        "Laufwege der Zuspielerin frei von Bällen halten; Ballholer sammeln nach jedem Durchgang."
+      ],
+      "tags": ["Zuspiel", "Laufwege", "Bagger-Zuspiel", "ungenaue Annahme", "4-2"],
+      "variants": [
+        {
+          "level": "leicht",
+          "name": "Abweichung 1–2 m, Pritschen nach 4",
+          "description": "Der Trainer steht auf der Annahmeposition (Position 6) und wirft die Bälle 1–2 m neben die Zuspielzone – mal zu tief ins Feld, mal Richtung Position 2. Die Zuspielerin läuft hin und pritscht hoch zu F auf Position 4, F fängt im Reifen. 8 Bälle, dann wechselt die Zuspielerin.",
+          "progression": "Größere Abweichungen; der Ball kommt flacher und schneller.",
+          "regression": "Abweichung nur in eine Richtung; der Trainer kündigt die Richtung an.",
+          "constraints": ["Abweichung 1–2 m", "Pritschen", "F fängt ohne Schritt"],
+          "coachingPoints": [
+            "Starte, sobald der Ball die Hand des Trainers verlässt – dein Ziel ist der Punkt, an dem er herunterkommt.",
+            "In den letzten Schritten schaust du schon Richtung Position 4.",
+            "Egal von wo: Der Ball fällt 1 m vor der Antenne in den Reifen."
+          ],
+          "animation": {
+            "view": "half",
+            "actors": [
+              { "id": "T", "team": "C", "g": "m", "label": "T", "pos": [0, 6.5] },
+              { "id": "Z", "team": "A", "g": "f", "label": "Z", "pos": [1.5, 0.8] },
+              { "id": "F", "team": "A", "g": "m", "label": "F", "pos": [-3.3, 1.2] }
+            ],
+            "objects": [
+              { "kind": "zone", "rect": [0.5, 0.2, 2.5, 2.2], "label": "Zuspielzone", "color": "green" },
+              { "kind": "hoop", "pos": [-3.3, 1.2] }
+            ],
+            "moves": [
+              { "a": "Z", "t": 1.05, "to": [1.6, 2.3], "style": "run", "d": 0.55 },
+              { "a": "Z", "t": 4.05, "to": [2.7, 0.9], "style": "run", "d": 0.6 }
+            ],
+            "touches": [
+              { "t": 1.0, "a": "T", "act": "toss" },
+              { "t": 2.3, "a": "Z", "act": "set" },
+              { "t": 3.7, "a": "F", "act": "catch" },
+              { "t": 4.0, "a": "T", "act": "toss", "b": "b2" },
+              { "t": 5.3, "a": "Z", "act": "set", "b": "b2" },
+              { "t": 6.7, "a": "F", "act": "catch", "b": "b2" }
+            ],
+            "cues": [
+              { "t": 1.0, "d": 1.2, "cp": 0, "a": "Z" },
+              { "t": 4.3, "d": 1.0, "cp": 1, "a": "Z" },
+              { "t": 5.4, "d": 1.3, "cp": 2, "a": "F" }
+            ],
+            "marks": [
+              { "t": 1.0, "label": "Ball zu tief ins Feld" },
+              { "t": 4.0, "label": "Ball Richtung Position 2" }
+            ],
+            "wrong": {
+              "label": "Zu spät gestartet: Zuspiel aus dem Laufen",
+              "moves": [
+                { "a": "Z", "t": 1.8, "to": [1.6, 2.3], "style": "run", "d": 0.6 },
+                { "a": "Z", "t": 4.8, "to": [2.7, 0.9], "style": "run", "d": 0.6 }
+              ],
+              "cues": [{ "t": 1.8, "d": 1.8, "text": "Start erst, als der Ball fällt: Kontakt aus der Bewegung, der Ball geht in die Feldmitte." }]
+            }
+          }
+        },
+        {
+          "level": "mittel",
+          "name": "Bis zur 3-m-Linie: Pritschen oder Baggern, mit Angriff",
+          "description": "Die Abweichungen werden größer (bis zur 3-m-Linie und Richtung Seitenlinie). Die Zuspielerin entscheidet selbst: Pritschen, wenn sie unter den Ball kommt, sonst Bagger hoch nach 4. Die Angreiferin schließt mit Anlauf ab und meldet zurück: „gut“, „zu nah“ oder „zu flach“.",
+          "progression": "Der Trainer wirft im Wechsel aus zwei Positionen (5 und 1); Angriff gegen Einerblock.",
+          "regression": "Der Ball kommt höher (mehr Zeit); Abschluss mit Fangen statt Angriff.",
+          "constraints": ["Abweichung bis zur 3-m-Linie", "Technik frei wählbar", "Rückmeldung der Angreiferin nach jedem Ball"],
+          "coachingPoints": [
+            "Kommt der Ball unter deine Stirnhöhe, bagger ihn hoch – die Höhe zählt, nicht die Technik.",
+            "Von der 3-m-Linie zielst du auf einen Punkt 1,5 m vom Netz vor der Antenne.",
+            "Der Ball bleibt so lange in der Luft, dass die Angreiferin ganz anlaufen kann."
+          ],
+          "animation": {
+            "view": "half",
+            "actors": [
+              { "id": "T", "team": "C", "g": "f", "label": "T", "pos": [0, 7] },
+              { "id": "Z", "team": "A", "g": "m", "label": "Z", "pos": [1.5, 0.8] },
+              { "id": "H", "team": "A", "g": "f", "label": "H", "pos": [-4.0, 3.5] }
+            ],
+            "objects": [
+              { "kind": "zone", "rect": [0.5, 0.2, 2.5, 2.2], "label": "Zuspielzone", "color": "green" },
+              { "kind": "zone", "rect": [-4.5, 1.0, -2.0, 2.5], "label": "Ziel", "color": "blue" }
+            ],
+            "moves": [
+              { "a": "Z", "t": 1.0, "to": [0.8, 3.2], "style": "run", "d": 0.85 },
+              { "a": "H", "t": 2.75, "to": [-3.1, 1.3], "style": "approach", "d": 0.85 }
+            ],
+            "touches": [
+              { "t": 1.0, "a": "T", "act": "throw" },
+              { "t": 2.2, "a": "Z", "act": "pass" },
+              { "t": 3.8, "a": "H", "act": "attack", "to": [1.5, -6.5] }
+            ],
+            "cues": [
+              { "t": 1.3, "d": 1.2, "cp": 0, "a": "Z" },
+              { "t": 2.2, "d": 1.4, "cp": 1, "a": "Z" },
+              { "t": 3.0, "d": 1.2, "cp": 2, "a": "H" }
+            ],
+            "marks": [{ "t": 2.2, "label": "Bagger-Zuspiel von der 3-m-Linie" }]
+          }
+        },
+        {
+          "level": "schwer",
+          "name": "Netzball und Hinterfeldball direkt nacheinander",
+          "description": "Zwei Bälle direkt nacheinander: erst ein netznaher Ball (die Zuspielerin darf weder Netz noch Mittellinie berühren), dann sofort ein Ball tief ins Hinterfeld, den sie mit langem Laufweg erreicht und per Bagger hoch nach 4 spielt. Die Angreiferin greift beide Bälle an. Serie von 3 Paaren, dann Wechsel.",
+          "progression": "Der Trainer entscheidet zufällig, welcher Ball zuerst kommt; die Gegenseite stellt einen Block.",
+          "regression": "Pause zwischen den Bällen: Der Trainer wirft erst, wenn die Zuspielerin wieder in der Zone steht.",
+          "constraints": ["Zwei Bälle in Folge", "Netzball ohne Netz- und Mittellinienfehler", "Hinterfeldball hoch nach 4"],
+          "coachingPoints": [
+            "Am Netz: Lass den Ball über deine Stirn kommen und spiel ihn vom Netz weg.",
+            "Nach dem ersten Ball sofort der Blick zum Trainer – der zweite kommt gleich.",
+            "Aus dem Hinterfeld: hoch, steil und 1,5–2 m vom Netz entfernt."
+          ],
+          "animation": {
+            "view": "full",
+            "actors": [
+              { "id": "T", "team": "C", "g": "m", "label": "T", "pos": [0, 7] },
+              { "id": "Z", "team": "A", "g": "f", "label": "Z", "pos": [1.5, 0.8] },
+              { "id": "H", "team": "A", "g": "m", "label": "H", "pos": [-4.0, 3.5] }
+            ],
+            "objects": [{ "kind": "zone", "rect": [0.5, 0.2, 2.5, 2.2], "label": "Zuspielzone", "color": "green" }],
+            "moves": [
+              { "a": "Z", "t": 1.0, "to": [2.6, 0.7], "style": "run", "d": 0.5 },
+              { "a": "H", "t": 2.7, "to": [-3.3, 0.9], "style": "approach", "d": 0.85 },
+              { "a": "H", "t": 4.1, "to": [-4.0, 3.6], "style": "jog", "d": 1.0 },
+              { "a": "Z", "t": 4.2, "to": [-0.5, 5.0], "style": "sprint", "d": 1.1 },
+              { "a": "H", "t": 6.2, "to": [-3.0, 1.4], "style": "approach", "d": 0.8 }
+            ],
+            "touches": [
+              { "t": 1.0, "a": "T", "act": "throw" },
+              { "t": 2.3, "a": "Z", "act": "set" },
+              { "t": 3.75, "a": "H", "act": "attack", "to": [1.5, -6.5] },
+              { "t": 4.2, "a": "T", "act": "throw", "b": "b2" },
+              { "t": 5.6, "a": "Z", "act": "pass", "b": "b2" },
+              { "t": 7.2, "a": "H", "act": "attack", "b": "b2", "to": [-1.0, -7.5] }
+            ],
+            "cues": [
+              { "t": 1.0, "d": 1.3, "cp": 0, "a": "Z" },
+              { "t": 2.5, "d": 1.4, "cp": 1, "a": "Z" },
+              { "t": 5.7, "d": 1.4, "cp": 2, "a": "Z" }
+            ],
+            "marks": [
+              { "t": 1.0, "label": "Ball 1: netznah" },
+              { "t": 4.2, "label": "Ball 2: Hinterfeld" }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "zus-zweiter-ball",
+      "title": "Zweiter Ball ohne Zuspieler: Notzuspiel hoch nach außen",
+      "summary": "Wenn die Zuspielerin den ersten Ball spielt oder nicht hinkommt, übernimmt eine Mitspielerin: klarer Ruf, hoher Ball weg vom Netz zur Außenposition – gepritscht oder gebaggert.",
+      "goal": "Alle Feldspieler können den zweiten Ball als hohes, netzfernes Notzuspiel nach Position 4 spielen; die Übernahme wird durch einen klaren Ruf geregelt.",
+      "rationale": "Im 4-2 mit festen Zuspielern spielt die Zuspielerin regelmäßig selbst den ersten Ball – dann entscheidet ein hohes Notzuspiel einer Mitspielerin, ob noch angegriffen werden kann. Die Übung trainiert genau diese Situation mit echten Auslösern (Ball auf die Zuspielerin, Abwehrball) statt isoliert (repräsentatives Lerndesign). Zielzone und Pflicht-Ruf sind Constraints, die das gewünschte Verhalten ohne Technikvortrag hervorrufen.",
+      "category": "technik",
+      "focus": [
+        { "focus": "zuspiel", "weight": 3 },
+        { "focus": "kommunikation", "weight": 2 },
+        { "focus": "angriff", "weight": 1 }
+      ],
+      "levels": ["einsteiger", "freizeit", "mixedliga"],
+      "durationMin": 12,
+      "players": { "min": 4, "max": 12 },
+      "courts": 1,
+      "material": ["baelle", "netz", "huetchen", "kasten"],
+      "intensity": 5,
+      "character": "dynamisch",
+      "contactsPerMin": 3,
+      "waitPct": 35,
+      "errors": [
+        {
+          "error": "Niemand fühlt sich zuständig, der Ball fällt zwischen zwei Spielern auf den Boden.",
+          "correction": "Regel: Die Zuspielerin ruft „Hilfe“, wenn sie selbst annimmt; wer den zweiten Ball spielt, ruft „Ich“, bevor der Ball den höchsten Punkt erreicht."
+        },
+        {
+          "error": "Das Notzuspiel kommt flach und netznah, die Angreiferin kann nicht anlaufen.",
+          "correction": "Zielzone 1,5–2 m vom Netz auf Position 4; der Ball fliegt mindestens 4 m hoch – lieber zu hoch als zu flach."
+        },
+        {
+          "error": "Der Ball wird aus der Bewegung mit verdrehtem Körper gebaggert und fliegt seitlich ins Aus.",
+          "correction": "Vor dem Kontakt anhalten und zu Position 4 ausrichten: Die Plattform zeigt zum Ziel, die Beine geben die Höhe."
+        }
+      ],
+      "questions": [
+        "Wer übernimmt bei euch den zweiten Ball, wenn die Zuspielerin annimmt?",
+        "Warum ist ein hoher Ball 2 m vom Netz besser als ein „schöner“ schneller Ball?",
+        "Wann rufst du – und was rufst du?"
+      ],
+      "mixedHints": [
+        "Alle üben das Notzuspiel – auch diejenigen, die sonst nie zuspielen. Wer im Pritschen unsicher ist, baggert; wichtig ist nur die Höhe.",
+        "Bagger-Notzuspiele aus dem Hinterfeld über 6–8 m brauchen Kraft aus den Beinen; Spielende mit weniger Kraft beginnen in der leichten Variante näher am Ziel (Position 6 statt Position 1)."
+      ],
+      "safety": [
+        "Klare Rufe verhindern Zusammenstöße – ohne Ruf lieber stehen bleiben.",
+        "Angreifer landen beidbeinig und halten bei netzfernen Bällen Abstand zum Netz; der Trainer auf dem Kasten steht stabil, der Kasten ist gegen Verrutschen gesichert."
+      ],
+      "tags": ["Zuspiel", "Notzuspiel", "Kommunikation", "zweiter Ball", "4-2"],
+      "variants": [
+        {
+          "level": "leicht",
+          "name": "Bagger-Notzuspiel aus dem Hinterfeld",
+          "description": "Der Trainer steht am Netz auf Position 2 und wirft den Ball hoch in den Raum zwischen 3-m-Linie und Position 6. Eine Spielerin von Position 6 läuft vor, ruft „Ich“ und baggert hoch in die Zielzone auf Position 4, wo F fängt. Nach 5 Bällen wechselt die Spielerin.",
+          "progression": "Würfe weiter seitlich (Richtung Position 1 oder 5); Abschluss mit Angriff statt Fangen.",
+          "regression": "Wurf direkt auf die Spielerin; Zielzone größer (bis zur Feldmitte).",
+          "constraints": ["Ruf „Ich“ vor jedem Kontakt", "Zielzone 1,5–2 m vom Netz auf Position 4", "Ball mindestens 4 m hoch"],
+          "coachingPoints": [
+            "Ruf „Ich“, sobald du weißt, dass es dein Ball ist.",
+            "Die Plattform zeigt vor dem Kontakt schon zur Zielzone auf Position 4.",
+            "Der Ball fliegt höher als 4 m und fällt in die Zone – lieber zu hoch als zu flach."
+          ],
+          "animation": {
+            "view": "half",
+            "actors": [
+              { "id": "T", "team": "C", "g": "f", "label": "T", "pos": [3.3, 1.0] },
+              { "id": "P", "team": "A", "g": "m", "label": "N", "pos": [0, 7] },
+              { "id": "F", "team": "A", "g": "f", "label": "F", "pos": [-3.0, 2.0] }
+            ],
+            "objects": [{ "kind": "zone", "rect": [-4.5, 1.2, -2.0, 3.0], "label": "Notzuspiel-Ziel", "color": "green" }],
+            "moves": [{ "a": "P", "t": 1.0, "to": [0.3, 5.0], "style": "run", "d": 0.65 }],
+            "touches": [
+              { "t": 1.0, "a": "T", "act": "toss" },
+              { "t": 2.3, "a": "P", "act": "pass" },
+              { "t": 3.9, "a": "F", "act": "catch" }
+            ],
+            "cues": [
+              { "t": 1.2, "d": 1.0, "cp": 0, "a": "P" },
+              { "t": 1.9, "d": 1.1, "cp": 1, "a": "P" },
+              { "t": 2.5, "d": 1.5, "cp": 2 }
+            ],
+            "marks": [{ "t": 1.3, "label": "Ruf: „Ich“" }],
+            "wrong": {
+              "label": "Notzuspiel flach und netznah",
+              "touches": [
+                { "t": 1.0, "a": "T", "act": "toss" },
+                { "t": 2.3, "a": "P", "act": "pass" },
+                { "t": 3.2, "a": "F", "act": "catch" }
+              ],
+              "cues": [{ "t": 2.3, "d": 1.6, "text": "Flacher Ball Richtung Netz: Die Angreiferin hat keine Zeit zum Anlaufen." }]
+            }
+          }
+        },
+        {
+          "level": "mittel",
+          "name": "Zuspielerin nimmt an – die Mitte übernimmt",
+          "description": "Der Trainer wirft von der Gegenseite über das Netz direkt auf die Zuspielerin (Position 2). Sie spielt den ersten Ball hoch in die Feldmitte und ruft „Hilfe“. Die Mitte (Position 3) ruft „Ich“, pritscht oder baggert hoch nach 4, die Angreiferin schließt ab. Nach 5 Bällen rotieren die Rollen.",
+          "progression": "Der Trainer variiert: mal auf die Zuspielerin, mal auf die Annehmenden – wer den zweiten Ball spielt, entscheidet sich im Spiel.",
+          "regression": "Der Trainer wirft von der eigenen Seite; Abschluss mit Fangen auf Position 4.",
+          "constraints": ["Erster Ball immer durch die Zuspielerin", "Rufe „Hilfe“ – „Ich“", "Zweiter Ball hoch nach 4"],
+          "coachingPoints": [
+            "Zuspielerin: Spiel den ersten Ball hoch in die Feldmitte, nicht ans Netz.",
+            "Mitte: Ruf „Ich“, bevor der Ball den höchsten Punkt erreicht.",
+            "Der zweite Ball fällt 1,5 m vom Netz vor der Antenne auf Position 4."
+          ],
+          "animation": {
+            "view": "full",
+            "actors": [
+              { "id": "T", "team": "C", "g": "m", "label": "T", "pos": [0, -5] },
+              { "id": "Z", "team": "A", "g": "f", "label": "Z", "pos": [2.0, 1.4] },
+              { "id": "M", "team": "A", "g": "m", "label": "M", "pos": [0, 1.5] },
+              { "id": "H", "team": "A", "g": "f", "label": "H", "pos": [-4.0, 3.5] }
+            ],
+            "objects": [{ "kind": "zone", "rect": [-4.5, 1.2, -2.0, 3.0], "label": "Notzuspiel-Ziel", "color": "green" }],
+            "moves": [
+              { "a": "M", "t": 2.4, "to": [0.4, 3.4], "style": "run", "d": 0.6 },
+              { "a": "H", "t": 4.5, "to": [-3.1, 1.3], "style": "approach", "d": 0.8 }
+            ],
+            "touches": [
+              { "t": 1.0, "a": "T", "act": "throw" },
+              { "t": 2.6, "a": "Z", "act": "pass" },
+              { "t": 4.0, "a": "M", "act": "set" },
+              { "t": 5.5, "a": "H", "act": "attack", "to": [1.5, -6.0] }
+            ],
+            "cues": [
+              { "t": 2.3, "d": 1.3, "cp": 0, "a": "Z" },
+              { "t": 2.8, "d": 1.2, "cp": 1, "a": "M" },
+              { "t": 4.1, "d": 1.4, "cp": 2, "a": "H" }
+            ],
+            "marks": [
+              { "t": 2.6, "label": "Ruf: „Hilfe“" },
+              { "t": 3.0, "label": "Ruf: „Ich“" }
+            ]
+          }
+        },
+        {
+          "level": "schwer",
+          "name": "Abwehrball auf die Zuspielerin, Notzuspiel von Position 1",
+          "description": "Der Trainer schlägt vom Kasten auf der Gegenseite einen kontrollierten Angriffsball auf die Zuspielerin. Sie wehrt hoch in die Feldmitte ab; die Hinterspielerin von Position 1 läuft ein, ruft und baggert hoch nach 4. Die Angreiferin schließt gegen einen Einerblock ab. Wechsel nach 5 Bällen.",
+          "progression": "Der Trainer entscheidet frei, ob er auf Zuspielerin oder Annahme schlägt; Angreifer auf 4 und 2 – das Notzuspiel geht zur rufenden Angreiferin.",
+          "regression": "Der Trainer wirft, statt zu schlagen; ohne Block.",
+          "constraints": ["Erster Ball auf die Zuspielerin", "Notzuspiel aus dem Hinterfeld", "Abschluss gegen Einerblock"],
+          "coachingPoints": [
+            "Zuspielerin: Wehr den Ball hoch in die Feldmitte ab – das gibt den anderen Zeit.",
+            "Position 1: Lauf ein und steh vor dem Kontakt mit Blick zu Position 4.",
+            "Der Ball geht hoch und vom Netz weg – die Angreiferin entscheidet dann über die Härte."
+          ],
+          "animation": {
+            "view": "full",
+            "actors": [
+              { "id": "T", "team": "C", "g": "m", "label": "T", "pos": [0, -1.5] },
+              { "id": "Z", "team": "A", "g": "f", "label": "Z", "pos": [2.4, 2.4] },
+              { "id": "P1", "team": "A", "g": "m", "label": "1", "pos": [3.0, 6.8] },
+              { "id": "H", "team": "A", "g": "f", "label": "H", "pos": [-4.0, 3.5] },
+              { "id": "B", "team": "B", "g": "m", "label": "B", "pos": [-2.6, -0.7] }
+            ],
+            "objects": [
+              { "kind": "box", "pos": [0, -1.5] },
+              { "kind": "zone", "rect": [-4.5, 1.2, -2.0, 3.0], "label": "Notzuspiel-Ziel", "color": "green" }
+            ],
+            "moves": [
+              { "a": "P1", "t": 2.0, "to": [1.6, 4.6], "style": "run", "d": 0.75 },
+              { "a": "H", "t": 4.1, "to": [-3.1, 1.4], "style": "approach", "d": 0.8 },
+              { "a": "B", "t": 4.3, "to": [-3.1, -0.6], "style": "shuffle", "d": 0.4 }
+            ],
+            "poses": [{ "t": 4.8, "a": "B", "pose": "jump", "d": 0.6 }],
+            "touches": [
+              { "t": 1.0, "a": "T", "act": "hit" },
+              { "t": 2.0, "a": "Z", "act": "dig" },
+              { "t": 3.5, "a": "P1", "act": "pass" },
+              { "t": 5.1, "a": "H", "act": "attack", "to": [2.0, -6.5] }
+            ],
+            "cues": [
+              { "t": 1.6, "d": 1.2, "cp": 0, "a": "Z" },
+              { "t": 2.4, "d": 1.3, "cp": 1, "a": "P1" },
+              { "t": 3.6, "d": 1.4, "cp": 2, "a": "H" }
+            ],
+            "marks": [
+              { "t": 2.0, "label": "Ruf: „Hilfe“" },
+              { "t": 2.6, "label": "Ruf: „Ich“ (Position 1)" }
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}

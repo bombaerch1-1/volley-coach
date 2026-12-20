@@ -1,0 +1,721 @@
+{
+  "exercises": [
+    {
+      "id": "aw-sprung-lande-schule",
+      "title": "Sprung-Lande-Schule",
+      "summary": "Kontrolliertes Abspringen und leises, stabiles Landen – erst beidbeinig, dann einbeinig und mit Reaktionsaufgabe nach der Landung.",
+      "goal": "Die Spieler landen leise, mit gebeugten Knien und Hüfte und mit Knien über den Fußspitzen, auch wenn nach der Landung sofort eine neue Aufgabe kommt.",
+      "rationale": "Ein großer Teil der Knieverletzungen im Volleyball entsteht bei Landungen ohne Gegnerkontakt; als Risikomerkmal gilt u. a. ein nach innen kippendes Knie bei steifer Landung. Neuromuskuläre Aufwärmprogramme mit Sprung- und Landeschulung (z. B. FIFA 11+, Knie-Präventionsprogramme der Verbände) haben in Studien – überwiegend aus dem Fußball und Handball – das Risiko von Knieverletzungen gesenkt, wenn sie regelmäßig durchgeführt werden. Externe Hinweise wie „leise landen“ fördern dabei nachweislich eine weichere Landung als Anweisungen zu Gelenkwinkeln.",
+      "category": "aufwaermen",
+      "focus": [
+        { "focus": "athletik", "weight": 3 },
+        { "focus": "block", "weight": 1 },
+        { "focus": "angriff", "weight": 1 }
+      ],
+      "levels": ["einsteiger", "freizeit", "mixedliga", "ambitioniert"],
+      "durationMin": 8,
+      "players": { "min": 4, "max": 16 },
+      "courts": 0,
+      "material": ["huetchen"],
+      "intensity": 4,
+      "character": "dynamisch",
+      "contactsPerMin": 0,
+      "waitPct": 25,
+      "errors": [
+        { "error": "Die Knie kippen bei der Landung nach innen (X-Bein-Stellung).", "correction": "Hütchen vor die Füße legen: Das Knie zeigt bei der Landung immer zur Hütchenspitze." },
+        { "error": "Laute, steife Landung mit fast gestreckten Beinen.", "correction": "„Lande so leise wie möglich“ – Hüfte und Knie federn die Landung ab, das Gesäß geht nach hinten." },
+        { "error": "Nach der Landung wird sofort weitergesprungen, ohne stabile Position.", "correction": "Jede Landung 2 s einfrieren wie eine Statue, erst dann die nächste Wiederholung." }
+      ],
+      "questions": [
+        "Wie klingt deine Landung – und was machst du, damit sie leiser wird?",
+        "Wohin zeigen deine Knie, wenn du nach der Landung stillstehst?",
+        "Bei welchem Sprung im Spiel ist es am schwierigsten, stabil zu landen?"
+      ],
+      "mixedHints": [
+        "Sprunghöhe ist hier zweitrangig: Spieler mit hoher Sprungkraft springen bewusst nur so hoch, wie sie noch leise landen können.",
+        "Wer wenig Trainingsalter oder Kraftdefizite hat, bleibt bei beidbeinigen Landungen, bis 5 Landungen hintereinander stabil sind; Erfahrene gehen in die einbeinige Stufe."
+      ],
+      "safety": [
+        "Nur auf trockenem, rutschfestem Hallenboden; keine Bälle in der Landezone.",
+        "Niedrig dosieren: höchstens 3 × 5 Sprünge pro Stufe mit Pausen; bei Knieschmerz auf beidbeinige Landungen aus kleiner Höhe zurückgehen.",
+        "Mindestens 2 m Abstand zwischen den Spielern zur Seite und nach vorn."
+      ],
+      "tags": ["RAMP-Activate", "Prävention Knie", "Landetechnik", "FIFA 11+"],
+      "variants": [
+        {
+          "level": "leicht",
+          "name": "Beidbeinig springen, leise landen",
+          "description": "Spieler stehen in einer Reihe mit 2 m Abstand, vor jedem Fuß liegt ein Hütchen. Kleiner Strecksprung aus dem Stand, beidbeinig landen und die Landung 2 s halten. 3 × 5 Wiederholungen, 20 s Pause.",
+          "progression": "Sprung nach vorn über eine Linie und einbeinige Landung – Variante mittel.",
+          "regression": "Nur Kniebeuge in die Landeposition ohne Sprung, dann Zehenstand-Hüpfer.",
+          "constraints": ["Landung 2 s halten", "3 × 5 Sprünge", "Hütchen vor den Füßen als Richtungshilfe"],
+          "coachingPoints": [
+            "Lande so leise wie möglich.",
+            "Dein Knie zeigt bei der Landung zur Hütchenspitze.",
+            "Friere die Landung 2 Sekunden ein wie eine Statue."
+          ],
+          "animation": {
+            "view": "hall",
+            "noNet": true,
+            "actors": [
+              { "id": "P1", "team": "A", "g": "f", "pos": [-3, 4] },
+              { "id": "P2", "team": "A", "g": "m", "pos": [-1, 4] },
+              { "id": "P3", "team": "A", "g": "f", "pos": [1, 4] },
+              { "id": "P4", "team": "A", "g": "m", "pos": [3, 4] },
+              { "id": "T", "team": "C", "g": "x", "label": "T", "pos": [0, 1.5] }
+            ],
+            "objects": [
+              { "kind": "cone", "pos": [-3, 3.5] },
+              { "kind": "cone", "pos": [-1, 3.5] },
+              { "kind": "cone", "pos": [1, 3.5] },
+              { "kind": "cone", "pos": [3, 3.5] }
+            ],
+            "poses": [
+              { "t": 0.5, "a": "P1", "pose": "jump", "d": 0.8, "reps": 1 },
+              { "t": 0.5, "a": "P2", "pose": "jump", "d": 0.8, "reps": 1 },
+              { "t": 0.5, "a": "P3", "pose": "jump", "d": 0.8, "reps": 1 },
+              { "t": 0.5, "a": "P4", "pose": "jump", "d": 0.8, "reps": 1 },
+              { "t": 1.3, "a": "P1", "pose": "squat", "d": 2.0, "reps": 1 },
+              { "t": 1.3, "a": "P2", "pose": "squat", "d": 2.0, "reps": 1 },
+              { "t": 1.3, "a": "P3", "pose": "squat", "d": 2.0, "reps": 1 },
+              { "t": 1.3, "a": "P4", "pose": "squat", "d": 2.0, "reps": 1 },
+              { "t": 4.0, "a": "P1", "pose": "jump", "d": 0.8, "reps": 1 },
+              { "t": 4.0, "a": "P2", "pose": "jump", "d": 0.8, "reps": 1 },
+              { "t": 4.0, "a": "P3", "pose": "jump", "d": 0.8, "reps": 1 },
+              { "t": 4.0, "a": "P4", "pose": "jump", "d": 0.8, "reps": 1 },
+              { "t": 4.8, "a": "P1", "pose": "squat", "d": 2.0, "reps": 1 },
+              { "t": 4.8, "a": "P2", "pose": "squat", "d": 2.0, "reps": 1 },
+              { "t": 4.8, "a": "P3", "pose": "squat", "d": 2.0, "reps": 1 },
+              { "t": 4.8, "a": "P4", "pose": "squat", "d": 2.0, "reps": 1 },
+              { "t": 0.5, "a": "T", "pose": "point", "d": 0.8 }
+            ],
+            "cues": [
+              { "t": 1.3, "d": 1.4, "cp": 0, "a": "P2" },
+              { "t": 4.8, "d": 1.4, "cp": 1, "a": "P3" },
+              { "t": 2.7, "d": 1.2, "cp": 2, "a": "P1" }
+            ],
+            "marks": [
+              { "t": 0.5, "label": "Strecksprung" },
+              { "t": 1.3, "label": "Landung 2 s halten" }
+            ],
+            "wrong": {
+              "label": "Steife Landung mit Knie nach innen",
+              "poses": [
+                { "t": 0.5, "a": "P1", "pose": "jump", "d": 0.8, "reps": 1 },
+                { "t": 0.5, "a": "P2", "pose": "jump", "d": 0.8, "reps": 1 },
+                { "t": 0.5, "a": "P3", "pose": "jump", "d": 0.8, "reps": 1 },
+                { "t": 0.5, "a": "P4", "pose": "jump", "d": 0.8, "reps": 1 },
+                { "t": 1.3, "a": "P1", "pose": "stand", "d": 2.0 },
+                { "t": 1.3, "a": "P2", "pose": "stand", "d": 2.0 },
+                { "t": 1.3, "a": "P3", "pose": "stand", "d": 2.0 },
+                { "t": 1.3, "a": "P4", "pose": "stand", "d": 2.0 },
+                { "t": 4.0, "a": "P1", "pose": "jump", "d": 0.8, "reps": 1 },
+                { "t": 4.0, "a": "P2", "pose": "jump", "d": 0.8, "reps": 1 },
+                { "t": 4.0, "a": "P3", "pose": "jump", "d": 0.8, "reps": 1 },
+                { "t": 4.0, "a": "P4", "pose": "jump", "d": 0.8, "reps": 1 },
+                { "t": 4.8, "a": "P1", "pose": "stand", "d": 2.0 },
+                { "t": 4.8, "a": "P2", "pose": "stand", "d": 2.0 },
+                { "t": 4.8, "a": "P3", "pose": "stand", "d": 2.0 },
+                { "t": 4.8, "a": "P4", "pose": "stand", "d": 2.0 }
+              ],
+              "cues": [
+                { "t": 1.3, "d": 2.2, "text": "Laute, steife Landung – Knie kippen nach innen: hohe Last für Kreuzband und Patellasehne.", "a": "P2" },
+                { "t": 4.8, "d": 1.8, "text": "Kein Abfedern über Hüfte und Knie, keine stabile Endposition.", "a": "P3" }
+              ]
+            }
+          }
+        },
+        {
+          "level": "mittel",
+          "name": "Linien-Sprünge mit einbeiniger Landung",
+          "description": "Jeder Spieler springt beidbeinig über eine Linie nach vorn und landet auf einem Bein, Landung 2 s halten; zurückgehen und seitlich über die Linie springen, wieder einbeinig landen. Pro Bein 2 × 4 Sprünge.",
+          "progression": "Nach der Landung folgt eine Reaktionsaufgabe des Partners – Variante schwer.",
+          "regression": "Beidbeinig landen und erst nach 1 s auf ein Bein verlagern.",
+          "constraints": ["Einbeinige Landung", "2 s halten", "Sprungrichtung vorwärts und seitwärts"],
+          "coachingPoints": [
+            "Lande so leise, dass du die Landung nicht hörst.",
+            "Halte dein Knie über dem Hütchen vor deinem Fuß.",
+            "Steh nach der Landung still wie ein Flamingo."
+          ],
+          "animation": {
+            "view": "hall",
+            "noNet": true,
+            "actors": [
+              { "id": "P1", "team": "A", "g": "m", "pos": [-3, 5] },
+              { "id": "P2", "team": "A", "g": "f", "pos": [0, 5] },
+              { "id": "P3", "team": "A", "g": "m", "pos": [3, 5] }
+            ],
+            "objects": [
+              { "kind": "line", "from": [-4.5, 4.3], "to": [4.5, 4.3] },
+              { "kind": "cone", "pos": [-3, 3.2] },
+              { "kind": "cone", "pos": [0, 3.2] },
+              { "kind": "cone", "pos": [3, 3.2] }
+            ],
+            "moves": [
+              { "a": "P1", "t": 0.5, "to": [-3, 3.7], "style": "walk", "d": 0.7 },
+              { "a": "P2", "t": 0.5, "to": [0, 3.7], "style": "walk", "d": 0.7 },
+              { "a": "P3", "t": 0.5, "to": [3, 3.7], "style": "walk", "d": 0.7 },
+              { "a": "P1", "t": 3.4, "to": [-3, 5], "style": "back", "d": 1.0 },
+              { "a": "P2", "t": 3.4, "to": [0, 5], "style": "back", "d": 1.0 },
+              { "a": "P3", "t": 3.4, "to": [3, 5], "style": "back", "d": 1.0 },
+              { "a": "P1", "t": 5.0, "to": [-2.0, 5], "style": "walk", "d": 0.7 },
+              { "a": "P2", "t": 5.0, "to": [1.0, 5], "style": "walk", "d": 0.7 },
+              { "a": "P3", "t": 5.0, "to": [4.0, 5], "style": "walk", "d": 0.7 }
+            ],
+            "poses": [
+              { "t": 0.5, "a": "P1", "pose": "jump", "d": 0.7, "reps": 1 },
+              { "t": 0.5, "a": "P2", "pose": "jump", "d": 0.7, "reps": 1 },
+              { "t": 0.5, "a": "P3", "pose": "jump", "d": 0.7, "reps": 1 },
+              { "t": 1.2, "a": "P1", "pose": "quadstretch", "d": 2.0 },
+              { "t": 1.2, "a": "P2", "pose": "quadstretch", "d": 2.0 },
+              { "t": 1.2, "a": "P3", "pose": "quadstretch", "d": 2.0 },
+              { "t": 5.0, "a": "P1", "pose": "jump", "d": 0.7, "reps": 1 },
+              { "t": 5.0, "a": "P2", "pose": "jump", "d": 0.7, "reps": 1 },
+              { "t": 5.0, "a": "P3", "pose": "jump", "d": 0.7, "reps": 1 },
+              { "t": 5.7, "a": "P1", "pose": "quadstretch", "d": 2.0 },
+              { "t": 5.7, "a": "P2", "pose": "quadstretch", "d": 2.0 },
+              { "t": 5.7, "a": "P3", "pose": "quadstretch", "d": 2.0 }
+            ],
+            "cues": [
+              { "t": 1.2, "d": 1.4, "cp": 0, "a": "P2" },
+              { "t": 5.7, "d": 1.4, "cp": 1, "a": "P1" },
+              { "t": 2.4, "d": 1.0, "cp": 2, "a": "P3" }
+            ],
+            "marks": [
+              { "t": 0.5, "label": "Sprung nach vorn" },
+              { "t": 5.0, "label": "Sprung zur Seite" }
+            ]
+          }
+        },
+        {
+          "level": "schwer",
+          "name": "Landung mit Reaktionsaufgabe",
+          "description": "Paare. Springerin bzw. Springer macht einen weiten Sprung nach vorn über die Linie und landet beidbeinig. Direkt bei der Landung zeigt der Partner eine Richtung (links, rechts, vorn): Es folgt sofort ein stabiler Ausfall- oder Seit-Ausfallschritt in diese Richtung, 1 s halten. 3 × 4 Wiederholungen, dann Rollentausch.",
+          "progression": "Einbeinige Landung vor der Reaktion; Partner zeigt schon in der Flugphase.",
+          "regression": "Partner kündigt die Richtung vor dem Sprung an.",
+          "constraints": ["Richtungszeichen erst bei der Landung", "Reaktion als Ausfallschritt", "3 × 4 Wiederholungen"],
+          "coachingPoints": [
+            "Lande leise und sei sofort bereit für das Zeichen.",
+            "Dein Knie zeigt beim Ausfallschritt dorthin, wohin dein Partner zeigt.",
+            "Stopp im Ausfallschritt so stabil, dass dich niemand umschubsen könnte."
+          ],
+          "animation": {
+            "view": "hall",
+            "noNet": true,
+            "actors": [
+              { "id": "S1", "team": "A", "g": "f", "pos": [-3, 6] },
+              { "id": "Z1", "team": "A", "g": "m", "label": "P", "pos": [-3, 2], "face": 180 },
+              { "id": "S2", "team": "A", "g": "m", "pos": [0.5, 6] },
+              { "id": "Z2", "team": "A", "g": "f", "label": "P", "pos": [0.5, 2], "face": 180 },
+              { "id": "S3", "team": "A", "g": "f", "pos": [4, 6] },
+              { "id": "Z3", "team": "A", "g": "m", "label": "P", "pos": [4, 2], "face": 180 }
+            ],
+            "objects": [
+              { "kind": "line", "from": [-4.5, 5.2], "to": [5, 5.2] }
+            ],
+            "moves": [
+              { "a": "S1", "t": 0.5, "to": [-3, 4.6], "style": "run", "d": 0.7 },
+              { "a": "S2", "t": 0.5, "to": [0.5, 4.6], "style": "run", "d": 0.7 },
+              { "a": "S3", "t": 0.5, "to": [4, 4.6], "style": "run", "d": 0.7 },
+              { "a": "S1", "t": 1.6, "to": [-3.8, 4.6], "style": "shuffle", "d": 0.5 },
+              { "a": "S2", "t": 1.6, "to": [1.3, 4.6], "style": "shuffle", "d": 0.5 },
+              { "a": "S3", "t": 1.6, "to": [4, 3.9], "style": "walk", "d": 0.5 },
+              { "a": "S1", "t": 3.6, "to": [-3, 6], "style": "walk", "d": 1.2 },
+              { "a": "S2", "t": 3.6, "to": [0.5, 6], "style": "walk", "d": 1.2 },
+              { "a": "S3", "t": 3.6, "to": [4, 6], "style": "walk", "d": 1.2 },
+              { "a": "S1", "t": 5.4, "to": [-3, 4.6], "style": "run", "d": 0.7 },
+              { "a": "S2", "t": 5.4, "to": [0.5, 4.6], "style": "run", "d": 0.7 },
+              { "a": "S3", "t": 5.4, "to": [4, 4.6], "style": "run", "d": 0.7 },
+              { "a": "S1", "t": 6.5, "to": [-3, 3.9], "style": "walk", "d": 0.5 },
+              { "a": "S2", "t": 6.5, "to": [-0.3, 4.6], "style": "shuffle", "d": 0.5 },
+              { "a": "S3", "t": 6.5, "to": [4.8, 4.6], "style": "shuffle", "d": 0.5 }
+            ],
+            "poses": [
+              { "t": 0.5, "a": "S1", "pose": "jump", "d": 0.7, "reps": 1 },
+              { "t": 0.5, "a": "S2", "pose": "jump", "d": 0.7, "reps": 1 },
+              { "t": 0.5, "a": "S3", "pose": "jump", "d": 0.7, "reps": 1 },
+              { "t": 1.2, "a": "S1", "pose": "squat", "d": 0.4, "reps": 1 },
+              { "t": 1.2, "a": "S2", "pose": "squat", "d": 0.4, "reps": 1 },
+              { "t": 1.2, "a": "S3", "pose": "squat", "d": 0.4, "reps": 1 },
+              { "t": 1.2, "a": "Z1", "pose": "point", "d": 1.2 },
+              { "t": 1.2, "a": "Z2", "pose": "point", "d": 1.2 },
+              { "t": 1.2, "a": "Z3", "pose": "point", "d": 1.2 },
+              { "t": 1.6, "a": "S1", "pose": "sidelunge", "d": 1.6, "reps": 1 },
+              { "t": 1.6, "a": "S2", "pose": "sidelunge", "d": 1.6, "reps": 1 },
+              { "t": 1.6, "a": "S3", "pose": "lunge", "d": 1.6, "reps": 1 },
+              { "t": 5.4, "a": "S1", "pose": "jump", "d": 0.7, "reps": 1 },
+              { "t": 5.4, "a": "S2", "pose": "jump", "d": 0.7, "reps": 1 },
+              { "t": 5.4, "a": "S3", "pose": "jump", "d": 0.7, "reps": 1 },
+              { "t": 6.1, "a": "S1", "pose": "squat", "d": 0.4, "reps": 1 },
+              { "t": 6.1, "a": "S2", "pose": "squat", "d": 0.4, "reps": 1 },
+              { "t": 6.1, "a": "S3", "pose": "squat", "d": 0.4, "reps": 1 },
+              { "t": 6.1, "a": "Z1", "pose": "point", "d": 1.2 },
+              { "t": 6.1, "a": "Z2", "pose": "point", "d": 1.2 },
+              { "t": 6.1, "a": "Z3", "pose": "point", "d": 1.2 },
+              { "t": 6.5, "a": "S1", "pose": "lunge", "d": 1.6, "reps": 1 },
+              { "t": 6.5, "a": "S2", "pose": "sidelunge", "d": 1.6, "reps": 1 },
+              { "t": 6.5, "a": "S3", "pose": "sidelunge", "d": 1.6, "reps": 1 }
+            ],
+            "cues": [
+              { "t": 1.0, "d": 1.2, "cp": 0, "a": "S1" },
+              { "t": 1.8, "d": 1.4, "cp": 1, "a": "S2" },
+              { "t": 6.6, "d": 1.4, "cp": 2, "a": "S3" }
+            ],
+            "marks": [
+              { "t": 1.2, "label": "Landung = Zeichen des Partners" },
+              { "t": 1.6, "label": "Reaktion: Ausfallschritt" }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "aw-knie-kraftkette",
+      "title": "Knie-Präventionsblock: Kniebeuge, Ausfallschritt, Nordics",
+      "summary": "Kraftbetonter Aktivierungsblock nach dem Muster des FIFA-11+-Programms (Teil 2): Kniebeuge mit Zehenstand, Ausfallschritte und Nordic Hamstrings in niedriger Dosierung.",
+      "goal": "Die Spieler aktivieren Oberschenkel-, Gesäß- und hintere Oberschenkelmuskulatur und führen Kniebeuge und Ausfallschritt mit stabiler Beinachse aus.",
+      "rationale": "Das FIFA-11+-Programm kombiniert Laufformen, Kraft-, Sprung- und Gleichgewichtsübungen; in kontrollierten Studien (v. a. Fußball) senkte regelmäßige Durchführung (mind. 2× pro Woche) die Verletzungsrate der unteren Extremität deutlich. Kniebeuge und Ausfallschritt schulen die Beinachse unter Last, Nordic Hamstrings stärken die hintere Oberschenkelmuskulatur exzentrisch – beides gilt als Baustein zur Vorbeugung von Knie- und Oberschenkelverletzungen. Für Volleyball ist die Studienlage dünner; die Übertragung beruht auf den ähnlichen Belastungen beim Springen und Abstoppen.",
+      "category": "aufwaermen",
+      "focus": [
+        { "focus": "athletik", "weight": 3 },
+        { "focus": "mobilitaet", "weight": 1 }
+      ],
+      "levels": ["einsteiger", "freizeit", "mixedliga", "ambitioniert"],
+      "durationMin": 8,
+      "players": { "min": 4, "max": 16 },
+      "courts": 0,
+      "material": ["matten", "bank"],
+      "intensity": 4,
+      "character": "dynamisch",
+      "contactsPerMin": 0,
+      "waitPct": 25,
+      "errors": [
+        { "error": "Beim Ausfallschritt kippt das vordere Knie nach innen.", "correction": "Partner hält ein Hütchen vor den Fuß: Das Knie zeigt beim Absenken auf das Hütchen." },
+        { "error": "Bei der Kniebeuge heben die Fersen ab, das Gewicht liegt auf den Zehen.", "correction": "Gesäß nach hinten schieben, als würdest du dich auf eine Bank setzen; der ganze Fuß drückt in den Boden." },
+        { "error": "Bei den Nordic Hamstrings knickt die Hüfte ein, der Körper fällt sofort.", "correction": "Körper bleibt ein gerades Brett von Knie bis Kopf; nur so weit nach vorn, wie du langsam bremsen kannst – dann mit den Händen abfangen." }
+      ],
+      "questions": [
+        "Wo spürst du die Arbeit bei den Nordics – und wie lange kannst du den Fall bremsen?",
+        "Woran erkennst du, dass dein Knie beim Ausfallschritt stabil bleibt?",
+        "Warum macht man diese Übungen vor dem Training und nicht nur im Kraftraum?"
+      ],
+      "mixedHints": [
+        "Dosierung nach Trainingsalter: Wer neu im Krafttraining ist, startet mit 3 Nordics und halbem Bewegungsweg; Trainierte gehen auf 5–7 Wiederholungen.",
+        "Partner beim Nordic nach Körpergewicht zusammenstellen: Der Haltende muss die Fersen sicher fixieren können – bei großem Gewichtsunterschied Füße zusätzlich unter eine Sprossenwand oder Bank."
+      ],
+      "safety": [
+        "Nordic Hamstrings nur auf Matten und mit niedrigem Volumen (3–7 Wiederholungen); bei bestehenden Oberschenkelproblemen auslassen. Neu eingeführt kann deutlicher Muskelkater auftreten – deshalb vorsichtig steigern.",
+        "Kniebeuge und Ausfallschritt im schmerzfreien Bereich; bei Kniebeschwerden Tiefe reduzieren."
+      ],
+      "tags": ["RAMP-Activate", "Prävention Knie", "FIFA 11+", "Nordic Hamstrings"],
+      "variants": [
+        {
+          "level": "leicht",
+          "name": "Kniebeuge mit Zehenstand und Ausfallschritt am Ort",
+          "description": "Paare stehen sich gegenüber und spiegeln sich. Runde 1: 8 Kniebeugen, oben jeweils in den Zehenstand. Runde 2: je 6 Ausfallschritte pro Bein am Ort, der Partner beobachtet die Kniestellung. Dann Rollen tauschen. Insgesamt 2 Durchgänge.",
+          "progression": "Ausfallschritte im Gehen und Nordic Hamstrings einführen – Variante mittel.",
+          "regression": "Kniebeuge nur bis zur halben Tiefe, an der Wand oder an einer Bank als Tiefenbegrenzung.",
+          "constraints": ["8 Kniebeugen mit Zehenstand", "6 Ausfallschritte pro Bein", "Partner gibt Rückmeldung zur Kniestellung"],
+          "coachingPoints": [
+            "Setz dich so weit nach hinten, als stünde eine Bank hinter dir.",
+            "Drück dich oben so hoch, als wolltest du über eine Mauer schauen.",
+            "Dein vorderes Knie zeigt beim Ausfallschritt auf deinen Partner."
+          ],
+          "animation": {
+            "view": "hall",
+            "noNet": true,
+            "actors": [
+              { "id": "P1", "team": "A", "g": "f", "pos": [-2.5, 3], "face": 180 },
+              { "id": "P2", "team": "A", "g": "m", "pos": [-2.5, 5], "face": 0 },
+              { "id": "P3", "team": "A", "g": "m", "pos": [2.5, 3], "face": 180 },
+              { "id": "P4", "team": "A", "g": "f", "pos": [2.5, 5], "face": 0 }
+            ],
+            "poses": [
+              { "t": 0.4, "a": "P1", "pose": "squat", "d": 4.4, "reps": 3 },
+              { "t": 0.4, "a": "P2", "pose": "squat", "d": 4.4, "reps": 3 },
+              { "t": 4.8, "a": "P1", "pose": "calfraise", "d": 1.2, "reps": 1 },
+              { "t": 4.8, "a": "P2", "pose": "calfraise", "d": 1.2, "reps": 1 },
+              { "t": 0.4, "a": "P3", "pose": "lunge", "d": 5.6, "reps": 4 },
+              { "t": 0.4, "a": "P4", "pose": "point", "d": 5.6 },
+              { "t": 6.4, "a": "P1", "pose": "squat", "d": 3.0, "reps": 2 },
+              { "t": 6.4, "a": "P2", "pose": "squat", "d": 3.0, "reps": 2 },
+              { "t": 6.4, "a": "P4", "pose": "lunge", "d": 4.2, "reps": 3 },
+              { "t": 6.4, "a": "P3", "pose": "point", "d": 4.2 }
+            ],
+            "cues": [
+              { "t": 0.8, "d": 1.6, "cp": 0, "a": "P1" },
+              { "t": 4.8, "d": 1.2, "cp": 1, "a": "P2" },
+              { "t": 2.5, "d": 2.0, "cp": 2, "a": "P3" }
+            ],
+            "marks": [
+              { "t": 0.4, "label": "Kniebeuge / Ausfallschritt" },
+              { "t": 6.4, "label": "Rollentausch" }
+            ],
+            "wrong": {
+              "label": "Kniebeuge und Ausfallschritt mit Knie nach innen",
+              "cues": [
+                { "t": 0.8, "d": 2.2, "text": "Fersen heben ab, Knie kippen nach innen – Last wandert auf das Kniegelenk.", "a": "P1" },
+                { "t": 3.0, "d": 2.2, "text": "Vorderes Knie fällt nach innen: Partner zeigt mit dem Hütchen die richtige Linie.", "a": "P3" }
+              ]
+            }
+          }
+        },
+        {
+          "level": "mittel",
+          "name": "Ausfallschritte im Gehen und Nordics Stufe 1",
+          "description": "Station 1: Ausfallschritte im Gehen über die Feldbreite (2 Bahnen). Station 2 auf Matten: Nordic Hamstrings paarweise – Partner fixiert die Fersen, der Übende lässt sich mit geradem Körper langsam nach vorn sinken und fängt sich mit den Händen ab, 3–5 Wiederholungen. Gruppen wechseln nach 2 Minuten.",
+          "progression": "Einbeinige Kniebeuge an der Bank und mehr Nordic-Wiederholungen – Variante schwer.",
+          "regression": "Nordics nur zur Hälfte absinken; Ausfallschritte am Ort mit Hand am Partner.",
+          "constraints": ["Nordics 3–5 Wiederholungen", "Ausfallschritte 2 Bahnen", "Stationswechsel nach 2 Minuten"],
+          "coachingPoints": [
+            "Sink bei den Nordics so langsam wie ein Baum, der gefällt wird.",
+            "Dein Körper bleibt ein gerades Brett vom Knie bis zum Kopf.",
+            "Setz beim Ausfallschritt den Fuß auf eine gedachte Schiene, nicht auf ein Seil."
+          ],
+          "animation": {
+            "view": "hall",
+            "noNet": true,
+            "actors": [
+              { "id": "L1", "team": "A", "g": "f", "pos": [-4.5, 2] },
+              { "id": "L2", "team": "A", "g": "m", "pos": [-4.5, 3.5] },
+              { "id": "N1", "team": "A", "g": "m", "label": "N", "pos": [-2, 7], "face": 0 },
+              { "id": "H1", "team": "A", "g": "f", "label": "H", "pos": [-2, 7.8], "face": 0 },
+              { "id": "N2", "team": "A", "g": "f", "label": "N", "pos": [2, 7], "face": 0 },
+              { "id": "H2", "team": "A", "g": "m", "label": "H", "pos": [2, 7.8], "face": 0 }
+            ],
+            "objects": [
+              { "kind": "mat", "rect": [-3, 5.5, -1, 8.3] },
+              { "kind": "mat", "rect": [1, 5.5, 3, 8.3] },
+              { "kind": "cone", "pos": [-5, 1.2] },
+              { "kind": "cone", "pos": [4.5, 1.2] }
+            ],
+            "moves": [
+              { "a": "L1", "t": 0.3, "to": [4, 2], "style": "walk", "d": 10 },
+              { "a": "L2", "t": 0.8, "to": [4, 3.5], "style": "walk", "d": 10 }
+            ],
+            "poses": [
+              { "t": 0.3, "a": "L1", "pose": "lunge", "d": 10, "reps": 7 },
+              { "t": 0.8, "a": "L2", "pose": "lunge", "d": 10, "reps": 7 },
+              { "t": 0.5, "a": "N1", "pose": "kneel", "d": 2.5 },
+              { "t": 3.0, "a": "N1", "pose": "pushup", "d": 1.0, "reps": 1 },
+              { "t": 4.0, "a": "N1", "pose": "kneel", "d": 3.0 },
+              { "t": 7.0, "a": "N1", "pose": "pushup", "d": 1.0, "reps": 1 },
+              { "t": 8.0, "a": "N1", "pose": "kneel", "d": 2.5 },
+              { "t": 0.5, "a": "H1", "pose": "kneel", "d": 10 },
+              { "t": 1.0, "a": "N2", "pose": "kneel", "d": 2.5 },
+              { "t": 3.5, "a": "N2", "pose": "pushup", "d": 1.0, "reps": 1 },
+              { "t": 4.5, "a": "N2", "pose": "kneel", "d": 3.0 },
+              { "t": 7.5, "a": "N2", "pose": "pushup", "d": 1.0, "reps": 1 },
+              { "t": 8.5, "a": "N2", "pose": "kneel", "d": 2.0 },
+              { "t": 1.0, "a": "H2", "pose": "kneel", "d": 9.5 }
+            ],
+            "cues": [
+              { "t": 1.0, "d": 2.0, "cp": 0, "a": "N1" },
+              { "t": 4.6, "d": 2.0, "cp": 1, "a": "N2" },
+              { "t": 6.0, "d": 2.0, "cp": 2, "a": "L1" }
+            ],
+            "marks": [
+              { "t": 0.5, "label": "Nordics: langsam absinken" },
+              { "t": 3.0, "label": "Mit den Händen abfangen" }
+            ]
+          }
+        },
+        {
+          "level": "schwer",
+          "name": "Einbeinige Kniebeuge an der Bank und Nordics Stufe 2",
+          "description": "Station 1: Einbeinige Kniebeuge zur Bank – langsam auf einem Bein absenken, bis das Gesäß die Bank antippt, wieder aufstehen; 5 pro Bein. Station 2: Seitliche Ausfallschritte mit Arm in Abwehrhaltung, 6 pro Seite. Station 3: Nordic Hamstrings 5–7 Wiederholungen, Absinken über 3–4 s. Stationswechsel nach 90 s.",
+          "progression": "Bank niedriger stellen oder durch eine Matte ersetzen; Nordics mit Pause in halber Höhe.",
+          "regression": "Kniebeuge beidbeinig zur Bank; Nordics nur 3 Wiederholungen mit Bremsen bis zur Hälfte.",
+          "constraints": ["5 einbeinige Kniebeugen pro Bein", "Nordics 5–7 Wiederholungen", "Wechsel nach 90 s"],
+          "coachingPoints": [
+            "Tipp die Bank so sanft an, als läge ein rohes Ei darauf.",
+            "Dein Knie bleibt beim Absenken über deinem zweiten Zeh.",
+            "Bremse den Fall bei den Nordics bis tief in die Bewegung hinein."
+          ],
+          "animation": {
+            "view": "hall",
+            "noNet": true,
+            "actors": [
+              { "id": "K1", "team": "A", "g": "f", "pos": [-3.5, 3], "face": 180 },
+              { "id": "K2", "team": "A", "g": "m", "pos": [-1.5, 3], "face": 180 },
+              { "id": "S1", "team": "A", "g": "m", "pos": [2.5, 3] },
+              { "id": "N1", "team": "A", "g": "f", "label": "N", "pos": [-1, 7], "face": 0 },
+              { "id": "H1", "team": "A", "g": "m", "label": "H", "pos": [-1, 7.8], "face": 0 },
+              { "id": "N2", "team": "A", "g": "m", "label": "N", "pos": [2.5, 7], "face": 0 },
+              { "id": "H2", "team": "A", "g": "f", "label": "H", "pos": [2.5, 7.8], "face": 0 }
+            ],
+            "objects": [
+              { "kind": "bench", "rect": [-4.2, 2.3, -0.8, 2.6] },
+              { "kind": "mat", "rect": [-2, 5.5, 0, 8.3] },
+              { "kind": "mat", "rect": [1.5, 5.5, 3.5, 8.3] }
+            ],
+            "poses": [
+              { "t": 0.4, "a": "K1", "pose": "squat", "d": 9, "reps": 4 },
+              { "t": 0.9, "a": "K2", "pose": "squat", "d": 9, "reps": 4 },
+              { "t": 0.4, "a": "S1", "pose": "sidelunge", "d": 9.5, "reps": 6 },
+              { "t": 0.5, "a": "N1", "pose": "kneel", "d": 1.0 },
+              { "t": 1.5, "a": "N1", "pose": "kneel", "d": 3.5 },
+              { "t": 5.0, "a": "N1", "pose": "pushup", "d": 1.0, "reps": 1 },
+              { "t": 6.0, "a": "N1", "pose": "kneel", "d": 3.8 },
+              { "t": 0.5, "a": "H1", "pose": "kneel", "d": 9.3 },
+              { "t": 1.0, "a": "N2", "pose": "kneel", "d": 4.0 },
+              { "t": 5.0, "a": "N2", "pose": "plank", "d": 1.0 },
+              { "t": 6.0, "a": "N2", "pose": "pushup", "d": 1.0, "reps": 1 },
+              { "t": 7.0, "a": "N2", "pose": "kneel", "d": 2.8 },
+              { "t": 1.0, "a": "H2", "pose": "kneel", "d": 8.8 }
+            ],
+            "cues": [
+              { "t": 1.2, "d": 2.0, "cp": 0, "a": "K1" },
+              { "t": 3.5, "d": 2.0, "cp": 1, "a": "K2" },
+              { "t": 2.5, "d": 2.4, "cp": 2, "a": "N1" }
+            ],
+            "marks": [
+              { "t": 0.4, "label": "Stationen parallel" },
+              { "t": 5.0, "label": "Nordics: Abfangen" }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "aw-sprunggelenk-balance",
+      "title": "Sprunggelenk-Propriozeption mit Partnerball",
+      "summary": "Einbeinstand, Zehenstand und einbeinige Hops mit Fang- und Wurfaufgaben – das Sprunggelenk muss stabilisieren, während die Aufmerksamkeit beim Ball ist.",
+      "goal": "Die Spieler stabilisieren das Sprunggelenk im Einbeinstand und nach einbeinigen Hops, auch wenn Blick und Hände mit dem Ball beschäftigt sind.",
+      "rationale": "Umknicktraumen des Sprunggelenks sind im Volleyball die häufigste akute Verletzung, oft bei der Landung am Netz. Gleichgewichts- und Propriozeptionstraining senkt nach systematischen Übersichtsarbeiten das Risiko erneuter Sprunggelenksverletzungen, besonders bei Spielern mit früheren Distorsionen. Die Ballaufgabe lenkt die Aufmerksamkeit nach außen, sodass die Stabilisation – wie im Spiel – weitgehend automatisch erfolgen muss.",
+      "category": "aufwaermen",
+      "focus": [
+        { "focus": "athletik", "weight": 3 },
+        { "focus": "zuspiel", "weight": 1 }
+      ],
+      "levels": ["einsteiger", "freizeit", "mixedliga", "ambitioniert"],
+      "durationMin": 6,
+      "players": { "min": 2, "max": 16 },
+      "courts": 0,
+      "material": ["baelle", "matten"],
+      "intensity": 3,
+      "character": "statisch",
+      "contactsPerMin": 6,
+      "waitPct": 10,
+      "errors": [
+        { "error": "Das Standbein ist durchgestreckt, die Balance wird über Arme und Oberkörper gesucht.", "correction": "Standbein leicht beugen wie in der Bereitschaftsstellung; die Fußsohle „greift“ den Boden." },
+        { "error": "Landung nach dem Hop auf der Ferse mit lautem Aufprall.", "correction": "Auf dem Vorfuß zuerst aufsetzen und leise abrollen – „Lande wie eine Katze“." },
+        { "error": "Spieler setzen das freie Bein ständig ab.", "correction": "Bewegungsaufgabe verkleinern (Ball näher an den Körper werfen), bis 30 s ohne Absetzen gelingen." }
+      ],
+      "questions": [
+        "Wann wackelst du mehr – beim Fangen oder beim Werfen? Warum?",
+        "Was macht dein Fuß, damit du stehen bleibst?",
+        "Welches Bein ist heute stabiler, und woran liegt das vielleicht?"
+      ],
+      "mixedHints": [
+        "Spieler mit früheren Umknickverletzungen arbeiten zuerst auf hartem Boden und gehen erst auf die Matte, wenn 30 s Einbeinstand mit Ball sicher gelingen.",
+        "Wurfstärke an den Partner anpassen: Wer viel Balance-Erfahrung hat, bekommt Würfe weiter weg vom Körper."
+      ],
+      "safety": [
+        "Auf Matten nur einbeinig stehen, nicht springen; Hops nur auf dem Hallenboden.",
+        "Mindestens 3 m Abstand zwischen den Paaren, damit verlorene Bälle niemanden unter die Füße rollen."
+      ],
+      "tags": ["RAMP-Activate", "Prävention Sprunggelenk", "Propriozeption", "Balance"],
+      "variants": [
+        {
+          "level": "leicht",
+          "name": "Einbeinstand mit Zuwerfen",
+          "description": "Paare stehen sich in 3 m Abstand gegenüber, beide auf einem Bein. Ball wird von unten zugeworfen und gefangen. Nach jedem Fang einmal in den Zehenstand drücken. 30 s pro Bein, 2 Durchgänge.",
+          "progression": "Auf Matte stehen, Würfe seitlich neben den Körper – Variante mittel.",
+          "regression": "Freies Bein darf mit der Fußspitze leicht den Boden berühren.",
+          "constraints": ["30 s pro Bein", "Ball von unten zuwerfen", "Nach jedem Fang ein Zehenstand"],
+          "coachingPoints": [
+            "Fang den Ball, ohne dass dein freier Fuß den Boden berührt.",
+            "Drück dich nach dem Fangen so hoch, als wolltest du größer werden.",
+            "Wirf so, dass der Ball genau vor dem Bauch deines Partners ankommt."
+          ],
+          "animation": {
+            "view": "hall",
+            "noNet": true,
+            "actors": [
+              { "id": "A1", "team": "A", "g": "f", "pos": [-2, 3] },
+              { "id": "A2", "team": "A", "g": "m", "pos": [-2, 6] },
+              { "id": "B1", "team": "A", "g": "m", "pos": [2, 3] },
+              { "id": "B2", "team": "A", "g": "f", "pos": [2, 6] }
+            ],
+            "touches": [
+              { "t": 0.5, "a": "A1", "act": "toss" },
+              { "t": 1.5, "a": "A2", "act": "catch" },
+              { "t": 3.2, "a": "A2", "act": "toss" },
+              { "t": 4.2, "a": "A1", "act": "catch" },
+              { "t": 5.9, "a": "A1", "act": "toss" },
+              { "t": 6.9, "a": "A2", "act": "catch" },
+              { "t": 1.0, "a": "B2", "act": "toss", "b": "b2" },
+              { "t": 2.0, "a": "B1", "act": "catch", "b": "b2" },
+              { "t": 3.7, "a": "B1", "act": "toss", "b": "b2" },
+              { "t": 4.7, "a": "B2", "act": "catch", "b": "b2" },
+              { "t": 6.4, "a": "B2", "act": "toss", "b": "b2" },
+              { "t": 7.4, "a": "B1", "act": "catch", "b": "b2" }
+            ],
+            "poses": [
+              { "t": 1.9, "a": "A2", "pose": "calfraise", "d": 0.9, "reps": 1 },
+              { "t": 2.4, "a": "B1", "pose": "calfraise", "d": 0.9, "reps": 1 },
+              { "t": 4.6, "a": "A1", "pose": "calfraise", "d": 0.9, "reps": 1 },
+              { "t": 5.1, "a": "B2", "pose": "calfraise", "d": 0.9, "reps": 1 }
+            ],
+            "cues": [
+              { "t": 1.2, "d": 1.4, "cp": 0, "a": "A2" },
+              { "t": 2.4, "d": 1.2, "cp": 1, "a": "B1" },
+              { "t": 5.6, "d": 1.3, "cp": 2, "a": "A1" }
+            ],
+            "marks": [
+              { "t": 1.5, "label": "Fangen auf einem Bein" },
+              { "t": 1.9, "label": "Zehenstand" }
+            ]
+          }
+        },
+        {
+          "level": "mittel",
+          "name": "Matte und seitliche Würfe",
+          "description": "Wie leicht, aber der Fänger steht einbeinig auf einer Turnmatte (weicher Untergrund) und der Partner wirft abwechselnd links und rechts neben den Körper. Nach 5 Würfen auf demselben Bein drei langsame einbeinige Zehenstände. Je Bein 2 × 30 s.",
+          "progression": "Einbeinige Hops über ein Linienkreuz mit Fangaufgabe – Variante schwer.",
+          "regression": "Matte weglassen; Würfe nur zentral.",
+          "constraints": ["Fänger einbeinig auf der Matte", "Würfe abwechselnd links/rechts", "Nach 5 Würfen 3 Zehenstände"],
+          "coachingPoints": [
+            "Greif mit den Händen weit zur Seite, dein Bauchnabel bleibt über dem Standfuß.",
+            "Halte die Matte unter dir so ruhig wie eine Wasseroberfläche.",
+            "Wirf mal links, mal rechts – aber immer erreichbar."
+          ],
+          "animation": {
+            "view": "hall",
+            "noNet": true,
+            "actors": [
+              { "id": "F1", "team": "A", "g": "f", "label": "F", "pos": [-3, 3] },
+              { "id": "W1", "team": "A", "g": "m", "label": "W", "pos": [-3, 6] },
+              { "id": "F2", "team": "A", "g": "m", "label": "F", "pos": [0.5, 3] },
+              { "id": "W2", "team": "A", "g": "f", "label": "W", "pos": [0.5, 6] },
+              { "id": "F3", "team": "A", "g": "f", "label": "F", "pos": [4, 3] },
+              { "id": "W3", "team": "A", "g": "m", "label": "W", "pos": [4, 6] }
+            ],
+            "objects": [
+              { "kind": "mat", "rect": [-3.6, 2.4, -2.4, 3.6] },
+              { "kind": "mat", "rect": [-0.1, 2.4, 1.1, 3.6] },
+              { "kind": "mat", "rect": [3.4, 2.4, 4.6, 3.6] }
+            ],
+            "moves": [
+              { "a": "W1", "t": 2.2, "to": [-2.2, 6], "style": "shuffle", "d": 0.5 },
+              { "a": "W2", "t": 2.2, "to": [1.3, 6], "style": "shuffle", "d": 0.5 },
+              { "a": "W1", "t": 4.9, "to": [-3.8, 6], "style": "shuffle", "d": 0.7 },
+              { "a": "W2", "t": 4.9, "to": [-0.3, 6], "style": "shuffle", "d": 0.7 }
+            ],
+            "touches": [
+              { "t": 0.5, "a": "W1", "act": "toss" },
+              { "t": 1.5, "a": "F1", "act": "catch" },
+              { "t": 2.0, "a": "F1", "act": "toss" },
+              { "t": 3.0, "a": "W1", "act": "catch" },
+              { "t": 3.4, "a": "W1", "act": "toss" },
+              { "t": 4.4, "a": "F1", "act": "catch" },
+              { "t": 4.8, "a": "F1", "act": "toss" },
+              { "t": 5.8, "a": "W1", "act": "catch" },
+              { "t": 6.3, "a": "W1", "act": "toss" },
+              { "t": 7.3, "a": "F1", "act": "catch" },
+              { "t": 0.8, "a": "W2", "act": "toss", "b": "b2" },
+              { "t": 1.8, "a": "F2", "act": "catch", "b": "b2" },
+              { "t": 2.3, "a": "F2", "act": "toss", "b": "b2" },
+              { "t": 3.3, "a": "W2", "act": "catch", "b": "b2" },
+              { "t": 3.7, "a": "W2", "act": "toss", "b": "b2" },
+              { "t": 4.7, "a": "F2", "act": "catch", "b": "b2" },
+              { "t": 5.2, "a": "F2", "act": "toss", "b": "b2" },
+              { "t": 6.2, "a": "W2", "act": "catch", "b": "b2" },
+              { "t": 6.7, "a": "W2", "act": "toss", "b": "b2" },
+              { "t": 7.7, "a": "F2", "act": "catch", "b": "b2" }
+            ],
+            "poses": [
+              { "t": 0.5, "a": "F3", "pose": "calfraise", "d": 6.0, "reps": 3 },
+              { "t": 0.5, "a": "W3", "pose": "point", "d": 6.0 }
+            ],
+            "cues": [
+              { "t": 1.1, "d": 1.4, "cp": 0, "a": "F1" },
+              { "t": 2.5, "d": 1.8, "cp": 1, "a": "F3" },
+              { "t": 3.4, "d": 1.2, "cp": 2, "a": "W1" }
+            ],
+            "marks": [
+              { "t": 1.5, "label": "Fangen auf weichem Untergrund" },
+              { "t": 0.5, "label": "Paar 3: Zehenstände" }
+            ]
+          }
+        },
+        {
+          "level": "schwer",
+          "name": "Linienkreuz-Hops mit Fangen",
+          "description": "Ein Linienkreuz aus Klebeband oder Hallenlinien. Der Übende hüpft einbeinig vor-zurück und seitlich über das Kreuz (je 4 Hops), landet leise und hält 1 s. Nach jeder Hop-Serie wirft der Partner einen Ball zu, der auf einem Bein gefangen und zurückgeworfen wird. 2 × pro Bein.",
+          "progression": "Partner wirft direkt nach dem letzten Hop ohne Haltephase; Hops diagonal.",
+          "regression": "Hops nur vor-zurück; Landung 2 s halten.",
+          "constraints": ["Einbeinige Hops über das Linienkreuz", "Jede Landung 1 s halten", "Fangen nach der Serie auf einem Bein"],
+          "coachingPoints": [
+            "Lande auf dem Vorfuß so leise wie eine Katze.",
+            "Spring nur so weit, dass du sofort stillstehen kannst.",
+            "Fang den Ball, ohne die Linie mit dem freien Fuß zu berühren."
+          ],
+          "animation": {
+            "view": "hall",
+            "noNet": true,
+            "actors": [
+              { "id": "H1", "team": "A", "g": "m", "label": "H", "pos": [-2, 3] },
+              { "id": "W1", "team": "A", "g": "f", "label": "W", "pos": [-2, 6.5] },
+              { "id": "H2", "team": "A", "g": "f", "label": "H", "pos": [2.5, 3] },
+              { "id": "W2", "team": "A", "g": "m", "label": "W", "pos": [2.5, 6.5] }
+            ],
+            "objects": [
+              { "kind": "line", "from": [-2.8, 3.4], "to": [-1.2, 3.4] },
+              { "kind": "line", "from": [-2, 2.6], "to": [-2, 4.2] },
+              { "kind": "line", "from": [1.7, 3.4], "to": [3.3, 3.4] },
+              { "kind": "line", "from": [2.5, 2.6], "to": [2.5, 4.2] }
+            ],
+            "moves": [
+              { "a": "H1", "t": 0.4, "to": [-2, 3.8], "style": "walk", "d": 0.45 },
+              { "a": "H1", "t": 1.6, "to": [-2, 3.0], "style": "walk", "d": 0.45 },
+              { "a": "H1", "t": 2.8, "to": [-1.6, 3.0], "style": "walk", "d": 0.45 },
+              { "a": "H1", "t": 4.0, "to": [-2.4, 3.0], "style": "walk", "d": 0.45 },
+              { "a": "H2", "t": 0.7, "to": [2.9, 3], "style": "walk", "d": 0.45 },
+              { "a": "H2", "t": 1.9, "to": [2.1, 3], "style": "walk", "d": 0.45 },
+              { "a": "H2", "t": 3.1, "to": [2.1, 3.8], "style": "walk", "d": 0.45 },
+              { "a": "H2", "t": 4.3, "to": [2.1, 3.0], "style": "walk", "d": 0.45 }
+            ],
+            "poses": [
+              { "t": 0.4, "a": "H1", "pose": "jump", "d": 0.45, "reps": 1 },
+              { "t": 1.6, "a": "H1", "pose": "jump", "d": 0.45, "reps": 1 },
+              { "t": 2.8, "a": "H1", "pose": "jump", "d": 0.45, "reps": 1 },
+              { "t": 4.0, "a": "H1", "pose": "jump", "d": 0.45, "reps": 1 },
+              { "t": 0.7, "a": "H2", "pose": "jump", "d": 0.45, "reps": 1 },
+              { "t": 1.9, "a": "H2", "pose": "jump", "d": 0.45, "reps": 1 },
+              { "t": 3.1, "a": "H2", "pose": "jump", "d": 0.45, "reps": 1 },
+              { "t": 4.3, "a": "H2", "pose": "jump", "d": 0.45, "reps": 1 }
+            ],
+            "touches": [
+              { "t": 5.3, "a": "W1", "act": "toss" },
+              { "t": 6.4, "a": "H1", "act": "catch" },
+              { "t": 7.3, "a": "H1", "act": "toss" },
+              { "t": 8.4, "a": "W1", "act": "catch" },
+              { "t": 5.6, "a": "W2", "act": "toss", "b": "b2" },
+              { "t": 6.7, "a": "H2", "act": "catch", "b": "b2" },
+              { "t": 7.6, "a": "H2", "act": "toss", "b": "b2" },
+              { "t": 8.7, "a": "W2", "act": "catch", "b": "b2" }
+            ],
+            "cues": [
+              { "t": 0.9, "d": 1.2, "cp": 0, "a": "H1" },
+              { "t": 2.4, "d": 1.4, "cp": 1, "a": "H2" },
+              { "t": 6.0, "d": 1.4, "cp": 2, "a": "H1" }
+            ],
+            "marks": [
+              { "t": 0.4, "label": "Hop vor – zurück – seitlich" },
+              { "t": 5.3, "label": "Ball nach der Serie" }
+            ],
+            "wrong": {
+              "label": "Landung auf der Ferse mit steifem Knöchel",
+              "cues": [
+                { "t": 0.9, "d": 1.6, "text": "Ferse zuerst, laut und steif: Das Sprunggelenk kann nicht abfedern und kippt leichter um.", "a": "H1" },
+                { "t": 2.8, "d": 1.6, "text": "Zu weite Hops – keine stabile Landung, freier Fuß muss abstützen.", "a": "H2" }
+              ]
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

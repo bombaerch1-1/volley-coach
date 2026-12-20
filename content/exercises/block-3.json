@@ -1,0 +1,636 @@
+{
+  "exercises": [
+    {
+      "id": "blo-block-abwehr-abstimmung",
+      "title": "Block-Abwehr-Abstimmung: Linie oder Diagonale zumachen",
+      "summary": "Der Block nimmt per Handzeichen die Linie oder die Diagonale weg, die Abwehr stellt sich in den offenen Bereich außerhalb des Blockschattens – vom Trainerschlag bis zum echten Angriff mit Lob.",
+      "goal": "Block und Abwehr arbeiten nach einem gemeinsamen Plan: Der Block schließt einen Schlagkorridor, die Abwehrspieler stehen im offenen Korridor und sichern den Bereich hinter dem Block gegen Lobs.",
+      "rationale": "Block und Feldabwehr sind keine getrennten Elemente: Wer im Blockschatten steht, verschenkt einen Abwehrspieler, wer im offenen Korridor fehlt, verschenkt den Punkt. Das Handzeichen vor dem Angriff macht die Absprache sichtbar und trainierbar. Durch den schrittweisen Übergang vom Trainerschlag zum echten Angreifer mit Lob-Option lernen die Spieler, die Abstimmung unter spielnahen Wahrnehmungsbedingungen anzuwenden.",
+      "category": "komplex",
+      "focus": [
+        { "focus": "block", "weight": 3 },
+        { "focus": "feldabwehr", "weight": 2 },
+        { "focus": "kommunikation", "weight": 2 }
+      ],
+      "levels": ["freizeit", "mixedliga", "ambitioniert"],
+      "durationMin": 15,
+      "players": { "min": 6, "max": 12 },
+      "courts": 1,
+      "material": ["baelle", "netz", "kasten", "huetchen"],
+      "intensity": 5,
+      "character": "dynamisch",
+      "contactsPerMin": 1.5,
+      "waitPct": 45,
+      "errors": [
+        { "error": "Abwehrspieler stellen sich hinter den Block in den Blockschatten.", "correction": "Vor jedem Angriff prüfen: Sehe ich den Angreifer an den Blockhänden vorbei? Wenn nicht, einen Schritt in den offenen Korridor." },
+        { "error": "Der Blocker zeigt das Handzeichen, hält sich aber nicht daran und springt mittig vor den Ball.", "correction": "Das Handzeichen ist ein Versprechen: Außenhand konsequent auf die angesagte Seite, Abwehr verlässt sich darauf." },
+        { "error": "Niemand ist für den Lob hinter dem Block zuständig.", "correction": "Bei „Linie zu“ rückt Position 1 vor und sichert den Bereich hinter dem Block, bei „Diagonale zu“ übernimmt die Mitte bzw. der Spieler von Position 4." }
+      ],
+      "questions": [
+        "Woran erkennst du als Abwehrspieler, dass du im Blockschatten stehst?",
+        "Welche Absprache trefft ihr gegen einen Angreifer, der fast nur diagonal schlägt?",
+        "Wer übernimmt den Lob hinter dem Block, wenn die Linie zu ist?"
+      ],
+      "mixedHints": [
+        "Gegen Angreifer mit hoher Schlaghärte lohnt sich „Diagonale zu“ mit tiefer Linienabwehr; gegen Angreifer, die viel platzieren oder lobben, rückt ein Abwehrspieler hinter den Block vor – die Entscheidung richtet sich nach dem Angreiferprofil.",
+        "Blocker mit geringerer Reichhöhe nehmen eher einen Korridor sicher weg („Linie zu“), statt den Ball direkt blocken zu wollen – das macht sie zum verlässlichen Teil der Abwehr."
+      ],
+      "safety": [
+        "Abwehrspieler halten 1–2 m Abstand zueinander und rufen, um Zusammenstöße im offenen Korridor zu vermeiden.",
+        "Trainerschläge vom Kasten dosieren, bis die Abwehrspieler ihre Position sicher gefunden haben.",
+        "Blocker landen beidbeinig vor der Mittellinie; Bälle aus dem Landebereich räumen."
+      ],
+      "tags": ["Block", "Abwehr", "Blockschatten", "Handzeichen", "Linie", "Diagonale"],
+      "variants": [
+        {
+          "level": "leicht",
+          "name": "Linie zu – Abwehr in der Diagonale",
+          "description": "Trainer auf dem Kasten gegenüber unserer Position 2. Der Blocker auf Position 2 zeigt „Linie zu“ und stellt sich auf die Linie. Eine Abwehrspielerin steht auf Position 5 in der offenen Diagonale, ein Spieler auf Position 1 rückt hinter den Block. Der Trainer schlägt in die Diagonale oder in den Block. Abwehr hoch in die Zuspielzone. 10 Bälle, dann Rotation.",
+          "progression": "Trainer schlägt zusätzlich Lobs hinter den Block; Position 1 muss sie erlaufen.",
+          "regression": "Trainer wirft statt zu schlagen; Abwehrzone mit Hütchen markiert.",
+          "constraints": ["Handzeichen vor jedem Ball", "Block steht auf der Linie", "Abwehr nur außerhalb des Blockschattens"],
+          "coachingPoints": [
+            "Stell dich so, dass du den Trainer an der Innenhand des Blocks vorbei siehst.",
+            "Blocker: Deine Außenhand steht auf der Linie, egal wohin der Trainer schaut.",
+            "Spiel die Abwehr hoch in die gelbe Zuspielzone."
+          ],
+          "intensity": 4,
+          "animation": {
+            "view": "full",
+            "actors": [
+              { "id": "Z", "team": "A", "g": "m", "label": "B", "pos": [3.4, 0.5] },
+              { "id": "D5", "team": "A", "g": "f", "label": "D", "pos": [-2.6, 6.0] },
+              { "id": "D1", "team": "A", "g": "m", "label": "D", "pos": [2.8, 4.5] },
+              { "id": "T", "team": "C", "g": "m", "label": "T", "pos": [3.2, -1.6] }
+            ],
+            "objects": [
+              { "kind": "box", "pos": [3.2, -1.6] },
+              { "kind": "zone", "rect": [2.4, 0.8, 4.5, 4.0], "label": "Blockschatten", "color": "red" },
+              { "kind": "zone", "rect": [-4.5, 4.0, -1.0, 8.5], "label": "Diagonale", "color": "green" },
+              { "kind": "zone", "rect": [0.5, 0.2, 2.5, 2.2], "label": "Zuspielzone", "color": "yellow" }
+            ],
+            "moves": [],
+            "touches": [
+              { "t": 0.6, "a": "T", "act": "toss", "b": "b1" },
+              { "t": 1.4, "a": "T", "act": "hit", "b": "b1" },
+              { "t": 2.45, "a": "D5", "act": "dig", "b": "b1", "to": [1.5, 1.0], "d": 1.5 },
+              { "t": 4.0, "a": "T", "act": "toss", "b": "b2" },
+              { "t": 4.8, "a": "T", "act": "hit", "b": "b2" },
+              { "t": 5.15, "a": "Z", "act": "block", "b": "b2", "to": [3.0, -2.8], "d": 0.5 }
+            ],
+            "poses": [
+              { "t": 1.35, "a": "Z", "pose": "jump", "d": 0.7 }
+            ],
+            "cues": [
+              { "t": 0.5, "d": 1.4, "cp": 0, "a": "D5" },
+              { "t": 4.2, "d": 1.2, "cp": 1, "a": "Z" },
+              { "t": 2.5, "d": 1.4, "cp": 2, "a": "D5" }
+            ],
+            "marks": [
+              { "t": 0.2, "label": "Handzeichen: Linie zu" },
+              { "t": 1.4, "label": "Schlag in die Diagonale" }
+            ],
+            "wrong": {
+              "label": "Abwehr im Blockschatten: Die Diagonale ist frei",
+              "moves": [
+                { "a": "D5", "t": 0.2, "to": [1.6, 5.5], "style": "walk", "d": 1.0 }
+              ],
+              "touches": [
+                { "t": 0.6, "a": "T", "act": "toss", "b": "b1" },
+                { "t": 1.4, "a": "T", "act": "hit", "b": "b1", "to": [-2.6, 6.2], "d": 1.1 }
+              ],
+              "cues": [
+                { "t": 1.2, "d": 2.0, "text": "Die Abwehrspielerin steht hinter dem Block und sieht den Trainer nicht – der Diagonalball fällt frei." }
+              ]
+            }
+          }
+        },
+        {
+          "level": "mittel",
+          "name": "Diagonale zu – Abwehr auf der Linie gegen echten Angriff",
+          "description": "Gegenüber greift ein Angreifer von deren Position 4 nach Trainerzuwurf an. Doppelblock (Position 2 und Mitte) zeigt „Diagonale zu“ und versetzt nach innen. Position 1 verteidigt tief auf der Linie, Position 5 sichert die lange Diagonale. Der Angreifer darf frei wählen. Punkt für die Abwehrseite bei Blockpunkt oder Abwehr in die Zuspielzone. 12 Angriffe.",
+          "progression": "Blocker entscheiden kurz vor dem Angriff per Ruf zwischen Linie und Diagonale; Abwehr passt sich an.",
+          "regression": "Angreifer schlägt aus dem Stand vom Kasten; Block nur als Einerblock.",
+          "constraints": ["Handzeichen Diagonale zu", "Doppelblock versetzt nach innen", "Linienabwehr tief auf Position 1"],
+          "coachingPoints": [
+            "Block: Stellt euch so, dass der Angreifer die Diagonale nicht mehr sieht.",
+            "Linienabwehr: Steh auf der Seitenlinie, Blick zwischen Block und Antenne.",
+            "Spiel die Abwehr hoch in die Feldmitte vor die Zuspielzone."
+          ],
+          "animation": {
+            "view": "full",
+            "actors": [
+              { "id": "Z", "team": "A", "g": "f", "label": "Z", "pos": [3.0, 0.5] },
+              { "id": "M", "team": "A", "g": "m", "label": "M", "pos": [0, 0.5] },
+              { "id": "D1", "team": "A", "g": "m", "label": "D", "pos": [3.8, 6.0] },
+              { "id": "D5", "team": "A", "g": "f", "label": "D", "pos": [-2.8, 5.8] },
+              { "id": "T", "team": "C", "g": "m", "label": "T", "pos": [-1.2, -0.8] },
+              { "id": "H", "team": "B", "g": "m", "label": "H", "pos": [4.2, -3.6] }
+            ],
+            "objects": [
+              { "kind": "zone", "rect": [0.6, 0.8, 3.0, 4.0], "label": "Blockschatten", "color": "red" },
+              { "kind": "zone", "rect": [3.0, 4.0, 4.5, 8.5], "label": "Linie", "color": "green" }
+            ],
+            "moves": [
+              { "a": "M", "t": 0.8, "to": [1.6, 0.5], "style": "shuffle", "d": 0.8 },
+              { "a": "Z", "t": 1.0, "to": [2.5, 0.5], "style": "shuffle", "d": 0.4 },
+              { "a": "H", "t": 1.1, "to": [3.3, -1.0], "style": "approach", "d": 0.9 }
+            ],
+            "touches": [
+              { "t": 0.6, "a": "T", "act": "toss" },
+              { "t": 2.1, "a": "H", "act": "attack" },
+              { "t": 2.75, "a": "D1", "act": "dig" },
+              { "t": 4.25, "a": "Z", "act": "catch" }
+            ],
+            "poses": [
+              { "t": 2.05, "a": "Z", "pose": "jump", "d": 0.7 },
+              { "t": 2.05, "a": "M", "pose": "jump", "d": 0.7 }
+            ],
+            "cues": [
+              { "t": 0.6, "d": 1.2, "cp": 0, "a": "M" },
+              { "t": 1.4, "d": 1.2, "cp": 1, "a": "D1" },
+              { "t": 2.8, "d": 1.4, "cp": 2, "a": "D1" }
+            ],
+            "marks": [
+              { "t": 0.2, "label": "Handzeichen: Diagonale zu" },
+              { "t": 2.1, "label": "Schlag entlang der Linie" }
+            ]
+          }
+        },
+        {
+          "level": "schwer",
+          "name": "Komplette Abwehrformation mit Lob-Option",
+          "description": "Sechs Spieler auf unserer Seite: Doppelblock (Position 2 und Mitte), Position 4 löst sich vom Netz in die kurze Diagonale, Positionen 5, 6 und 1 stellen sich nach Ansage „Linie zu“ auf. Der Angreifer gegenüber wählt zwischen hartem Diagonalschlag und Lob hinter den Block. Position 1 rückt vor und nimmt den Lob. Ballwechsel wird nach der Abwehr mit Zuspiel und Angriff zu Ende gespielt. 3 × 6 Angriffe.",
+          "progression": "Angreifer gegenüber dürfen von Position 4 und 2 angreifen; Blocker sagen die Absprache je nach Angreifer neu an.",
+          "regression": "Nur harte Schläge, kein Lob; feste Positionen mit Hütchen markieren.",
+          "constraints": ["Positionen erst mit dem Zuspiel einnehmen", "Lob gehört Position 1", "Ballwechsel zu Ende spielen"],
+          "coachingPoints": [
+            "Lauf mit dem Zuspiel des Gegners in deine Abwehrposition und steh vor dem Schlag.",
+            "Position 1: Wird die Hand des Angreifers langsam, sprintest du hinter den Block.",
+            "Spiel jeden Lob hoch in die Feldmitte."
+          ],
+          "intensity": 6,
+          "animation": {
+            "view": "full",
+            "actors": [
+              { "id": "Z", "team": "A", "g": "f", "label": "Z", "pos": [3.0, 0.5] },
+              { "id": "M", "team": "A", "g": "m", "label": "M", "pos": [0, 0.5] },
+              { "id": "A4", "team": "A", "g": "f", "label": "H", "pos": [-3.0, 0.5] },
+              { "id": "D5", "team": "A", "g": "m", "label": "D", "pos": [-3.0, 6.5] },
+              { "id": "D6", "team": "A", "g": "f", "label": "D", "pos": [0, 7.5] },
+              { "id": "D1", "team": "A", "g": "m", "label": "D", "pos": [3.0, 6.5] },
+              { "id": "T", "team": "C", "g": "m", "label": "T", "pos": [-1.2, -0.8] },
+              { "id": "H", "team": "B", "g": "f", "label": "H", "pos": [4.2, -3.6] }
+            ],
+            "objects": [
+              { "kind": "zone", "rect": [2.0, 0.8, 4.5, 3.4], "label": "Lob-Zone", "color": "yellow" }
+            ],
+            "moves": [
+              { "a": "M", "t": 0.8, "to": [2.2, 0.5], "style": "shuffle", "d": 0.95 },
+              { "a": "D1", "t": 0.9, "to": [2.6, 4.2], "style": "run", "d": 1.0 },
+              { "a": "D5", "t": 0.9, "to": [-3.4, 6.0], "style": "jog", "d": 0.6 },
+              { "a": "D6", "t": 0.9, "to": [-0.5, 7.0], "style": "jog", "d": 0.6 },
+              { "a": "A4", "t": 0.9, "to": [-2.6, 3.2], "style": "run", "d": 0.9 },
+              { "a": "H", "t": 1.1, "to": [3.3, -1.0], "style": "approach", "d": 0.9 }
+            ],
+            "touches": [
+              { "t": 0.6, "a": "T", "act": "toss" },
+              { "t": 2.1, "a": "H", "act": "tip" },
+              { "t": 3.1, "a": "D1", "act": "pass", "to": [1.5, 1.0], "d": 1.4 }
+            ],
+            "poses": [
+              { "t": 1.95, "a": "Z", "pose": "jump", "d": 0.7 },
+              { "t": 1.95, "a": "M", "pose": "jump", "d": 0.7 }
+            ],
+            "cues": [
+              { "t": 0.9, "d": 1.2, "cp": 0, "a": "D5" },
+              { "t": 2.0, "d": 1.2, "cp": 1, "a": "D1" },
+              { "t": 3.1, "d": 1.3, "cp": 2, "a": "D1" }
+            ],
+            "marks": [
+              { "t": 0.6, "label": "Zuspiel gegenüber: Positionen einnehmen" },
+              { "t": 2.1, "label": "Lob hinter den Block" }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "blo-uebergang-angriff",
+      "title": "Übergang Block – Angriff: Landen, abdrehen, anlaufen",
+      "summary": "Nach dem Block auf Position 4 landet der Spieler sicher, dreht vom Netz ab, holt sich den Anlaufweg und schließt den Gegenangriff ab – bis zur Kette Block, Angriff, Block.",
+      "goal": "Der Blocker kommt nach der Landung in maximal zwei Sekunden auf seine Anlaufposition hinter der 3-m-Linie und greift mit vollem Anlauf an.",
+      "rationale": "Im Mixed-Spiel entscheiden Gegenangriffe nach Block oder Abwehr viele Ballwechsel; trotzdem wird der Übergang selten isoliert trainiert. Die Übung koppelt die Landung direkt an den nächsten Handlungsschritt, damit das Abdrehen nicht als eigene Bewegung, sondern als Teil der Spielhandlung automatisiert wird. Die Abfolge mit echtem Angreifer und Abwehrball bildet die Zeitstruktur des Spiels ab.",
+      "category": "komplex",
+      "focus": [
+        { "focus": "block", "weight": 3 },
+        { "focus": "angriff", "weight": 2 },
+        { "focus": "athletik", "weight": 1 }
+      ],
+      "levels": ["freizeit", "mixedliga", "ambitioniert"],
+      "durationMin": 15,
+      "players": { "min": 5, "max": 12 },
+      "courts": 1,
+      "material": ["baelle", "netz", "kasten", "huetchen"],
+      "intensity": 7,
+      "character": "dynamisch",
+      "contactsPerMin": 2,
+      "waitPct": 40,
+      "errors": [
+        { "error": "Blocker bleibt nach der Landung am Netz stehen und schaut dem Ball nach; der Anlauf wird zu kurz.", "correction": "Mit der Landung nach außen abdrehen (Netz im Rücken vermeiden) und rückwärts bzw. seitlich bis hinter die 3-m-Linie laufen, dabei den Ball beobachten." },
+        { "error": "Abdrehen zur Feldmitte: Der Blocker verliert Ball und Zuspieler aus dem Blick.", "correction": "Immer zur Seitenlinie abdrehen, damit Ball und Zuspieler im Blick bleiben." },
+        { "error": "Landung einbeinig oder in der Drehung – hohe Belastung für Knie und Sprunggelenk.", "correction": "Erst beidbeinig landen und stabilisieren, dann drehen und laufen." }
+      ],
+      "questions": [
+        "Woher weißt du, wann du vom Netz weggehen darfst?",
+        "Wie weit musst du zurück, damit dein Anlauf vollständig ist?",
+        "Was ändert sich, wenn die Abwehr ungenau zum Zuspieler kommt?"
+      ],
+      "mixedHints": [
+        "Spieler mit kurzem, explosivem Anlauf brauchen weniger Weg zurück als Spieler mit langem Anlauf; jeder markiert sich seinen Startpunkt mit einem Hütchen.",
+        "Der Zuspieler passt das Übergangszuspiel an: höher für Angreifer, die mehr Zeit für den Anlauf brauchen, etwas schneller für Angreifer mit kurzem Anlauf."
+      ],
+      "safety": [
+        "Beidbeinige Landung vor der Mittellinie hat Vorrang vor Tempo – erst stabil landen, dann drehen.",
+        "Gegner-Angreifer landen nicht unter dem Netz; beim Übergang auf liegende Bälle im Laufweg achten.",
+        "Hohe Belastung: nach 6–8 Wiederholungen wechseln, ausreichende Pausen für Spieler mit Knie- oder Sprunggelenksbeschwerden."
+      ],
+      "tags": ["Block", "Übergang", "Gegenangriff", "Landung", "Anlauf"],
+      "variants": [
+        {
+          "level": "leicht",
+          "name": "Block vom Kasten, Freeball, Angriff",
+          "description": "Blocker auf Position 4 blockt einen Schlag vom Kasten, landet, dreht zur Seitenlinie ab und läuft hinter die 3-m-Linie zum Hütchen. Ein zweiter Trainer wirft einen Freeball zum Zuspieler (Position 2/3), dieser stellt hoch auf Position 4, der Spieler greift an. 6 Durchgänge, dann Wechsel.",
+          "progression": "Freeball kommt schneller nach der Landung; Zuspiel halbhoch.",
+          "regression": "Ohne Block: nur Absprung am Netz, Landung, Abdrehen; Angriff aus dem Stand oder mit kurzem Anlauf.",
+          "constraints": ["Abdrehen zur Seitenlinie", "Anlaufstart am Hütchen hinter der 3-m-Linie", "Hohes Zuspiel"],
+          "coachingPoints": [
+            "Lande beidbeinig und dreh dich zur Seitenlinie weg.",
+            "Lauf zu deinem Hütchen und schau dabei zum Ball.",
+            "Schlag den Ball in die freie Feldhälfte gegenüber."
+          ],
+          "intensity": 6,
+          "animation": {
+            "view": "full",
+            "actors": [
+              { "id": "A4", "team": "A", "g": "f", "label": "H", "pos": [-3.0, 0.5] },
+              { "id": "Z", "team": "A", "g": "m", "label": "Z", "pos": [1.5, 0.8] },
+              { "id": "T1", "team": "C", "g": "m", "label": "T", "pos": [-2.8, -1.6] },
+              { "id": "T2", "team": "C", "g": "f", "label": "H", "pos": [2.5, 5.0] }
+            ],
+            "objects": [
+              { "kind": "box", "pos": [-2.8, -1.6] },
+              { "kind": "cone", "pos": [-4.0, 3.6] }
+            ],
+            "moves": [
+              { "a": "A4", "t": 2.0, "to": [-4.0, 3.5], "style": "back", "d": 1.1 },
+              { "a": "A4", "t": 4.3, "to": [-3.3, 0.9], "style": "approach", "d": 0.9 }
+            ],
+            "touches": [
+              { "t": 1.0, "a": "T1", "act": "hit", "b": "b1" },
+              { "t": 1.35, "a": "A4", "act": "block", "b": "b1", "to": [-2.8, -2.8], "d": 0.5 },
+              { "t": 2.6, "a": "T2", "act": "toss", "b": "b2" },
+              { "t": 3.7, "a": "Z", "act": "set", "b": "b2" },
+              { "t": 5.3, "a": "A4", "act": "attack", "b": "b2", "to": [1.0, -6.0], "d": 0.65 }
+            ],
+            "cues": [
+              { "t": 1.6, "d": 1.2, "cp": 0, "a": "A4" },
+              { "t": 2.9, "d": 1.2, "cp": 1, "a": "A4" },
+              { "t": 5.2, "d": 1.2, "cp": 2, "a": "A4" }
+            ],
+            "marks": [
+              { "t": 1.35, "label": "Block" },
+              { "t": 3.1, "label": "Am Hütchen: Anlaufposition" }
+            ],
+            "wrong": {
+              "label": "Am Netz stehen geblieben: Anlauf zu kurz, Angriff nur aus dem Stand",
+              "moves": [
+                { "a": "A4", "t": 3.6, "to": [-3.4, 1.8], "style": "back", "d": 0.7 },
+                { "a": "A4", "t": 4.6, "to": [-3.3, 1.0], "style": "jog", "d": 0.5 }
+              ],
+              "touches": [
+                { "t": 1.0, "a": "T1", "act": "hit", "b": "b1" },
+                { "t": 1.35, "a": "A4", "act": "block", "b": "b1", "to": [-2.8, -2.8], "d": 0.5 },
+                { "t": 2.6, "a": "T2", "act": "toss", "b": "b2" },
+                { "t": 3.7, "a": "Z", "act": "set", "b": "b2" },
+                { "t": 5.3, "a": "A4", "act": "standattack", "b": "b2", "to": [-1.0, -5.0], "d": 1.0 }
+              ],
+              "cues": [
+                { "t": 2.0, "d": 2.0, "text": "Blocker schaut dem Ball nach und bleibt am Netz – für einen vollen Anlauf fehlt jetzt der Weg." }
+              ]
+            }
+          }
+        },
+        {
+          "level": "mittel",
+          "name": "Angeblockter Ball, Abwehr, Gegenangriff",
+          "description": "Gegenüber greift ein Angreifer von deren Position 2 an. Unser Blocker auf Position 4 berührt den Ball, der Ball fliegt ins eigene Feld; die Mitte hinten wehrt zum Zuspieler ab, der Zuspieler löst sich von Position 2 und stellt auf Position 4. Der Blocker dreht ab, holt den Anlauf und greift an. 8 Durchgänge, Rotation.",
+          "progression": "Abwehrball absichtlich ungenau; Zuspieler wählt zwischen Position 4 und schnellem Ball in die Mitte.",
+          "regression": "Angreifer gegenüber schlägt aus dem Stand vom Kasten; Abwehr durch Trainerwurf ersetzt.",
+          "constraints": ["Block berührt den Ball", "Abwehr zum Zuspieler", "Angriff nur mit vollem Anlauf"],
+          "coachingPoints": [
+            "Nach der Landung abdrehen, solange der Ball noch in der Luft ist.",
+            "Steh am Hütchen, bevor der Zuspieler den Ball berührt.",
+            "Greif mit vollem Anlauf an und schlag an den gegnerischen Block vorbei."
+          ],
+          "animation": {
+            "view": "full",
+            "actors": [
+              { "id": "A4", "team": "A", "g": "m", "label": "H", "pos": [-3.0, 0.5] },
+              { "id": "Z", "team": "A", "g": "f", "label": "Z", "pos": [3.0, 0.5] },
+              { "id": "D6", "team": "A", "g": "f", "label": "D", "pos": [-1.5, 4.0] },
+              { "id": "T", "team": "C", "g": "m", "label": "T", "pos": [-1.2, -0.8] },
+              { "id": "H", "team": "B", "g": "m", "label": "D", "pos": [-4.2, -3.6] }
+            ],
+            "objects": [
+              { "kind": "cone", "pos": [-4.0, 3.6] }
+            ],
+            "moves": [
+              { "a": "H", "t": 1.2, "to": [-3.3, -1.0], "style": "approach", "d": 0.9 },
+              { "a": "Z", "t": 2.6, "to": [1.5, 0.8], "style": "run", "d": 0.6 },
+              { "a": "A4", "t": 3.0, "to": [-4.0, 3.5], "style": "back", "d": 1.1 },
+              { "a": "A4", "t": 5.5, "to": [-3.3, 0.9], "style": "approach", "d": 0.9 }
+            ],
+            "touches": [
+              { "t": 0.6, "a": "T", "act": "toss" },
+              { "t": 2.2, "a": "H", "act": "attack" },
+              { "t": 2.5, "a": "A4", "act": "block" },
+              { "t": 3.5, "a": "D6", "act": "dig" },
+              { "t": 5.0, "a": "Z", "act": "set" },
+              { "t": 6.5, "a": "A4", "act": "attack", "to": [1.5, -6.5], "d": 0.6 }
+            ],
+            "cues": [
+              { "t": 2.9, "d": 1.2, "cp": 0, "a": "A4" },
+              { "t": 4.2, "d": 1.2, "cp": 1, "a": "A4" },
+              { "t": 6.3, "d": 1.2, "cp": 2, "a": "A4" }
+            ],
+            "marks": [
+              { "t": 2.5, "label": "Ball angeblockt" },
+              { "t": 5.0, "label": "Übergangszuspiel" }
+            ]
+          }
+        },
+        {
+          "level": "schwer",
+          "name": "Kette: Block – Angriff – Block",
+          "description": "Wie mittel, nach dem eigenen Gegenangriff schlägt ein Trainer vom Kasten sofort den nächsten Ball (Gegenangriff des Gegners). Der Spieler muss nach seinem Angriff landen, zurück ans Netz und erneut blocken. 4 Ketten pro Spieler, dann Wechsel; Pausen mindestens doppelt so lang wie die Belastung.",
+          "progression": "Zweiter Block als Doppelblock mit der Mitte; Trainer variiert die Seite.",
+          "regression": "Zweiter Block nur angedeutet (Arme über die Kante ohne Sprung); längere Pause nach dem Angriff.",
+          "constraints": ["Drei Aktionen am Stück", "Landung immer beidbeinig", "Nach dem Angriff sofort zurück ans Netz"],
+          "coachingPoints": [
+            "Nach dem Block: abdrehen und zum Hütchen, Blick zum Ball.",
+            "Nach dem Angriff: lande und schieb dich sofort seitlich zurück vor den Kasten.",
+            "Komm vor dem Kasten zum Stehen, bevor der Trainer schlägt."
+          ],
+          "intensity": 8,
+          "animation": {
+            "view": "full",
+            "actors": [
+              { "id": "A4", "team": "A", "g": "f", "label": "H", "pos": [-3.0, 0.5] },
+              { "id": "Z", "team": "A", "g": "m", "label": "Z", "pos": [3.0, 0.5] },
+              { "id": "D6", "team": "A", "g": "m", "label": "D", "pos": [-1.5, 4.0] },
+              { "id": "T", "team": "C", "g": "m", "label": "T", "pos": [-1.2, -0.8] },
+              { "id": "T2", "team": "C", "g": "m", "label": "T", "pos": [-2.8, -1.8] },
+              { "id": "H", "team": "B", "g": "m", "label": "D", "pos": [-4.2, -3.6] }
+            ],
+            "objects": [
+              { "kind": "box", "pos": [-2.8, -1.8] },
+              { "kind": "cone", "pos": [-4.0, 3.6] }
+            ],
+            "moves": [
+              { "a": "H", "t": 1.2, "to": [-3.3, -1.0], "style": "approach", "d": 0.9 },
+              { "a": "Z", "t": 2.6, "to": [1.5, 0.8], "style": "run", "d": 0.6 },
+              { "a": "A4", "t": 3.0, "to": [-4.0, 3.5], "style": "back", "d": 1.1 },
+              { "a": "A4", "t": 5.5, "to": [-3.3, 0.9], "style": "approach", "d": 0.9 },
+              { "a": "A4", "t": 7.1, "to": [-2.9, 0.5], "style": "shuffle", "d": 0.5 }
+            ],
+            "touches": [
+              { "t": 0.6, "a": "T", "act": "toss", "b": "b1" },
+              { "t": 2.2, "a": "H", "act": "attack", "b": "b1" },
+              { "t": 2.5, "a": "A4", "act": "block", "b": "b1" },
+              { "t": 3.5, "a": "D6", "act": "dig", "b": "b1" },
+              { "t": 5.0, "a": "Z", "act": "set", "b": "b1" },
+              { "t": 6.5, "a": "A4", "act": "attack", "b": "b1", "to": [1.5, -6.5], "d": 0.6 },
+              { "t": 8.0, "a": "T2", "act": "hit", "b": "b2" },
+              { "t": 8.35, "a": "A4", "act": "block", "b": "b2", "to": [-2.6, -3.0], "d": 0.5 }
+            ],
+            "cues": [
+              { "t": 3.0, "d": 1.2, "cp": 0, "a": "A4" },
+              { "t": 6.9, "d": 1.2, "cp": 1, "a": "A4" },
+              { "t": 7.7, "d": 1.2, "cp": 2, "a": "A4" }
+            ],
+            "marks": [
+              { "t": 6.5, "label": "Eigener Gegenangriff" },
+              { "t": 8.0, "label": "Sofort wieder Block" }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "blo-zuspieler-block-position2",
+      "title": "Zuspieler im Block auf Position 2: blocken und lösen",
+      "summary": "Im 4-2 blockt der vordere Zuspieler auf Position 2 gegen den gegnerischen Hauptangreifer und muss sich danach sofort zum Stellen lösen – vom Freeball bis zur Entscheidung zwischen Außen und Mitte.",
+      "goal": "Der Zuspieler blockt auf Position 2 vollwertig mit, landet, löst sich in die Zuspielposition zwischen 2 und 3 und spielt ein präzises Übergangszuspiel.",
+      "rationale": "Im 4-2-System mit festen Zuspielern auf Position 2 steht der Zuspieler häufig dem stärksten gegnerischen Angreifer gegenüber. Wer hier nicht blockt, öffnet die Linie; wer zu lange blockt, fehlt beim Übergangszuspiel. Die Übung verbindet beide Aufgaben in der realen Reihenfolge, sodass Block und Lösen vom Netz als eine Handlungskette gelernt werden.",
+      "category": "komplex",
+      "focus": [
+        { "focus": "block", "weight": 3 },
+        { "focus": "zuspiel", "weight": 2 },
+        { "focus": "stellungsspiel", "weight": 1 }
+      ],
+      "levels": ["freizeit", "mixedliga", "ambitioniert"],
+      "durationMin": 15,
+      "players": { "min": 5, "max": 12 },
+      "courts": 1,
+      "material": ["baelle", "netz", "kasten"],
+      "intensity": 6,
+      "character": "dynamisch",
+      "contactsPerMin": 2,
+      "waitPct": 40,
+      "errors": [
+        { "error": "Zuspieler verzichtet auf den Block, um früher stellen zu können – die Linie auf Position 2 ist offen.", "correction": "Blocken hat Vorrang; durch schnelles Lösen nach der Landung ist trotzdem genug Zeit für das Zuspiel." },
+        { "error": "Nach dem Block stellt der Zuspieler direkt am Netz, ohne sich zu lösen; das Zuspiel wird zu netznah und flach.", "correction": "Nach der Landung ein bis zwei Schritte rückwärts in die Zuspielposition und den Körper zur Position 4 ausrichten." },
+        { "error": "Der Zuspieler schaut nach der Landung zum Netz statt zum Abwehrspieler und reagiert zu spät auf ungenaue Abwehr.", "correction": "Mit der Landung zum Feld drehen und den Abwehrball sofort aufnehmen." }
+      ],
+      "questions": [
+        "Wie viel Zeit hast du zwischen Landung und Zuspiel ungefähr?",
+        "Wohin bewegst du dich nach dem Block, wenn die Abwehr ungenau ist?",
+        "Wann stellst du schnell in die Mitte und wann hoch nach außen?"
+      ],
+      "mixedHints": [
+        "Zuspieler mit geringerer Reichhöhe gegen sehr hoch treffende Angreifer: Block als „Soft-Block“ zur Ballverlangsamung einsetzen und schneller zum Stellen kommen; wer eine große Reichhöhe hat, blockt aktiv über die Kante.",
+        "Das Übergangszuspiel richtet sich nach dem Anlauf der Angreifer: höher für Angreifer mit langem Anlauf, schneller für Angreifer mit kurzem, explosivem Anlauf."
+      ],
+      "safety": [
+        "Beidbeinig landen und nicht unter das Netz geraten – besonders wenn der Zuspieler schon in Gedanken beim Lösen ist.",
+        "Abwehr und Zuspieler rufen, damit sich Zuspieler und Abwehrspieler beim Lösen nicht in die Quere laufen.",
+        "Trainerschläge vom Kasten an das Blockniveau des Zuspielers anpassen."
+      ],
+      "tags": ["4-2", "Zuspieler", "Block Position 2", "Übergang", "Mixed"],
+      "variants": [
+        {
+          "level": "leicht",
+          "name": "Block vom Kasten, lösen, Freeball stellen",
+          "description": "Der Zuspieler blockt auf Position 2 einen Schlag vom Kasten. Nach der Landung löst er sich mit zwei Rückwärtsschritten in die Zuspielposition. Ein Trainer wirft einen Freeball in die Zuspielzone; der Zuspieler stellt hoch zu einer Fängerin auf Position 4. 8 Durchgänge, dann Wechsel der Zuspieler.",
+          "progression": "Freeball kommt ungenauer, Zuspieler muss laufen; statt Fängerin greift eine Spielerin an.",
+          "regression": "Block ohne Sprung (Arme über die Kante); Freeball erst nach Ruf „Bereit“ des Zuspielers.",
+          "constraints": ["Block hat Vorrang", "Zwei Schritte rückwärts in die Zuspielposition", "Hohes Zuspiel auf Position 4"],
+          "coachingPoints": [
+            "Lande und geh mit zwei Schritten rückwärts in die gelbe Zone.",
+            "Dreh dich so, dass du Position 4 vor dir hast, bevor der Ball kommt.",
+            "Stell den Ball hoch über die Fängerin auf Position 4."
+          ],
+          "intensity": 5,
+          "animation": {
+            "view": "full",
+            "actors": [
+              { "id": "Z", "team": "A", "g": "f", "label": "Z", "pos": [3.0, 0.5] },
+              { "id": "F", "team": "A", "g": "f", "label": "F", "pos": [-3.3, 1.2] },
+              { "id": "T1", "team": "C", "g": "m", "label": "T", "pos": [3.0, -1.6] },
+              { "id": "T2", "team": "C", "g": "m", "label": "T", "pos": [0.5, 5.5] }
+            ],
+            "objects": [
+              { "kind": "box", "pos": [3.0, -1.6] },
+              { "kind": "zone", "rect": [1.0, 0.2, 3.0, 2.2], "label": "Zuspielzone", "color": "yellow" }
+            ],
+            "moves": [
+              { "a": "Z", "t": 2.1, "to": [2.0, 1.0], "style": "back", "d": 0.8 }
+            ],
+            "touches": [
+              { "t": 1.2, "a": "T1", "act": "hit", "b": "b1" },
+              { "t": 1.55, "a": "Z", "act": "block", "b": "b1", "to": [2.6, -2.8], "d": 0.5 },
+              { "t": 2.9, "a": "T2", "act": "toss", "b": "b2" },
+              { "t": 4.0, "a": "Z", "act": "set", "b": "b2" },
+              { "t": 5.5, "a": "F", "act": "catch", "b": "b2" }
+            ],
+            "cues": [
+              { "t": 1.9, "d": 1.2, "cp": 0, "a": "Z" },
+              { "t": 3.0, "d": 1.0, "cp": 1, "a": "Z" },
+              { "t": 4.0, "d": 1.4, "cp": 2 }
+            ],
+            "marks": [
+              { "t": 1.55, "label": "Block auf Position 2" },
+              { "t": 2.9, "label": "Gelöst: Zuspielposition" }
+            ],
+            "wrong": {
+              "label": "Am Netz geblieben: Zuspiel netznah und mit dem Rücken zum Feld",
+              "moves": [],
+              "touches": [
+                { "t": 1.2, "a": "T1", "act": "hit", "b": "b1" },
+                { "t": 1.55, "a": "Z", "act": "block", "b": "b1", "to": [2.6, -2.8], "d": 0.5 },
+                { "t": 2.9, "a": "T2", "act": "toss", "b": "b2" },
+                { "t": 4.0, "a": "Z", "act": "set", "b": "b2", "to": [-2.0, 0.6], "d": 1.3 }
+              ],
+              "cues": [
+                { "t": 2.6, "d": 2.0, "text": "Zuspieler bleibt am Netz: Der Ball muss aus der Netzkante gestellt werden und wird zu kurz und netznah." }
+              ]
+            }
+          }
+        },
+        {
+          "level": "mittel",
+          "name": "Block gegen Außenangreifer, Abwehr, Übergang",
+          "description": "Gegenüber greift ein Angreifer von deren Position 4 an. Der Zuspieler blockt auf unserer Position 2 im Einerblock, der Ball geht in die Diagonale zur Abwehr auf Position 5. Der Zuspieler löst sich und stellt zum Angreifer auf Position 4, der sich vorher vom Netz gelöst hat. 10 Angriffe, Rotation der Abwehr.",
+          "progression": "Angreifer gegenüber wählt Linie oder Diagonale; bei Linienball wehrt Position 1 ab.",
+          "regression": "Schlag vom Kasten statt echter Angreifer; Abwehr durch Fangen und Zuwerfen ersetzt.",
+          "constraints": ["Einerblock auf Position 2", "Position 4 löst sich vor dem Angriff vom Netz", "Übergang immer zu Ende spielen"],
+          "coachingPoints": [
+            "Stell den Block vor die Schlagschulter des Angreifers.",
+            "Lande, dreh dich zum Feld und lauf dem Abwehrball entgegen.",
+            "Stell so hoch, dass Position 4 mit vollem Anlauf schlagen kann."
+          ],
+          "animation": {
+            "view": "full",
+            "actors": [
+              { "id": "Z", "team": "A", "g": "m", "label": "Z", "pos": [3.0, 0.5] },
+              { "id": "A4", "team": "A", "g": "m", "label": "H", "pos": [-3.0, 0.5] },
+              { "id": "D5", "team": "A", "g": "f", "label": "D", "pos": [-2.8, 6.0] },
+              { "id": "T", "team": "C", "g": "m", "label": "T", "pos": [-1.2, -0.8] },
+              { "id": "H", "team": "B", "g": "f", "label": "H", "pos": [4.2, -3.6] }
+            ],
+            "objects": [],
+            "moves": [
+              { "a": "H", "t": 1.1, "to": [3.3, -1.0], "style": "approach", "d": 0.9 },
+              { "a": "A4", "t": 1.3, "to": [-4.0, 3.5], "style": "back", "d": 1.2 },
+              { "a": "Z", "t": 2.7, "to": [2.0, 0.9], "style": "back", "d": 0.7 },
+              { "a": "A4", "t": 4.9, "to": [-3.3, 0.9], "style": "approach", "d": 0.9 }
+            ],
+            "touches": [
+              { "t": 0.6, "a": "T", "act": "toss" },
+              { "t": 2.1, "a": "H", "act": "attack" },
+              { "t": 2.75, "a": "D5", "act": "dig" },
+              { "t": 4.3, "a": "Z", "act": "set" },
+              { "t": 5.9, "a": "A4", "act": "attack", "to": [0.5, -6.5], "d": 0.6 }
+            ],
+            "poses": [
+              { "t": 1.95, "a": "Z", "pose": "jump", "d": 0.7 }
+            ],
+            "cues": [
+              { "t": 1.2, "d": 1.2, "cp": 0, "a": "Z" },
+              { "t": 2.7, "d": 1.2, "cp": 1, "a": "Z" },
+              { "t": 4.2, "d": 1.3, "cp": 2, "a": "Z" }
+            ],
+            "marks": [
+              { "t": 2.1, "label": "Angriff an der Blockhand vorbei" },
+              { "t": 4.3, "label": "Übergangszuspiel" }
+            ]
+          }
+        },
+        {
+          "level": "schwer",
+          "name": "Block, Abwehr hinter dem Block, Zuspiel mit Entscheidung",
+          "description": "Der Zuspieler blockt auf Position 2, der Ball wird angeblockt und fliegt hoch nach hinten zu Position 1. Der Zuspieler löst sich und entscheidet je nach Abwehrqualität: gute Abwehr = schneller Ball in die Mitte, ungenaue Abwehr = hoch auf Position 4. Beide Angreifer laufen immer an. 3 × 6 Angriffe.",
+          "progression": "Gegenüber stehen zwei Blocker, die den Übergangsangriff blocken; Zuspieler muss den freien Angreifer wählen.",
+          "regression": "Feste Ansage, wohin gestellt wird; nur ein Angreifer.",
+          "constraints": ["Beide Angreifer laufen an", "Gute Abwehr = Mitte, ungenaue Abwehr = Position 4", "Block berührt den Ball"],
+          "coachingPoints": [
+            "Lande und lies sofort, wo der Abwehrball hinfliegt.",
+            "Kommt der Ball genau, spiel schnell in die Mitte.",
+            "Kommt der Ball ungenau, stell hoch auf Position 4."
+          ],
+          "intensity": 7,
+          "animation": {
+            "view": "full",
+            "actors": [
+              { "id": "Z", "team": "A", "g": "f", "label": "Z", "pos": [3.0, 0.5] },
+              { "id": "M", "team": "A", "g": "m", "label": "M", "pos": [0, 0.5] },
+              { "id": "A4", "team": "A", "g": "f", "label": "H", "pos": [-3.0, 0.5] },
+              { "id": "D1", "team": "A", "g": "m", "label": "D", "pos": [3.0, 6.0] },
+              { "id": "T", "team": "C", "g": "m", "label": "T", "pos": [-1.2, -0.8] },
+              { "id": "H", "team": "B", "g": "m", "label": "H", "pos": [4.2, -3.6] }
+            ],
+            "objects": [
+              { "kind": "zone", "rect": [1.0, 0.2, 3.0, 2.2], "label": "Zuspielzone", "color": "yellow" }
+            ],
+            "moves": [
+              { "a": "H", "t": 1.1, "to": [3.3, -1.0], "style": "approach", "d": 0.9 },
+              { "a": "A4", "t": 2.6, "to": [-4.0, 3.5], "style": "back", "d": 1.2 },
+              { "a": "Z", "t": 2.9, "to": [2.0, 0.9], "style": "back", "d": 0.7 },
+              { "a": "M", "t": 2.9, "to": [0.6, 3.0], "style": "back", "d": 1.1 },
+              { "a": "M", "t": 4.5, "to": [0.3, 0.8], "style": "approach", "d": 0.8 },
+              { "a": "A4", "t": 4.6, "to": [-3.3, 0.9], "style": "approach", "d": 0.9 }
+            ],
+            "touches": [
+              { "t": 0.6, "a": "T", "act": "toss" },
+              { "t": 2.1, "a": "H", "act": "attack" },
+              { "t": 2.4, "a": "Z", "act": "block" },
+              { "t": 3.4, "a": "D1", "act": "dig" },
+              { "t": 4.9, "a": "Z", "act": "set" },
+              { "t": 5.5, "a": "M", "act": "attack", "to": [-1.5, -5.0], "d": 0.55 }
+            ],
+            "cues": [
+              { "t": 2.8, "d": 1.2, "cp": 0, "a": "Z" },
+              { "t": 4.0, "d": 1.4, "cp": 1, "a": "Z" },
+              { "t": 5.6, "d": 1.2, "cp": 2 }
+            ],
+            "marks": [
+              { "t": 2.4, "label": "Ball angeblockt" },
+              { "t": 4.9, "label": "Gute Abwehr: schnell in die Mitte" }
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}

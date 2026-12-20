@@ -1,0 +1,1378 @@
+{
+  "cards": [
+    {
+      "id": "reg-aufschlagteam-freie-position",
+      "title": "Aufschlagmannschaft steht „durcheinander“",
+      "area": "international",
+      "topic": "aufstellung",
+      "situation": "Team A schlägt auf, Aufschläger ist der Spieler auf Position 1. Die Zuspielerin steht laut Aufstellung auf Position 6 (Hinterspielerin), wartet beim Aufschlagschlag aber schon vorne rechts am Netz. Dafür steht der Spieler von Position 2 hinten in der Mitte. Team B reklamiert einen Positionsfehler.",
+      "question": "Wie entscheidet der Schiedsrichter?",
+      "options": [
+        "Positionsfehler von Team A: Punkt und Aufschlag für Team B",
+        "Kein Fehler: Die aufschlagende Mannschaft darf beim Aufschlag beliebige Positionen im eigenen Feld einnehmen",
+        "Kein Fehler, aber Verwarnung wegen Spielverzögerung",
+        "Aufschlag wird nach Korrektur der Positionen wiederholt"
+      ],
+      "correct": 1,
+      "explanation": "Seit den Regeln 2025–2028 muss nur noch die annehmende Mannschaft im Moment des Aufschlagschlags in Rotationsordnung stehen; die aufschlagende Mannschaft darf beliebige Positionen einnehmen, muss aber im eigenen Feld stehen (7.4). Die Zuspielerin bleibt trotzdem Hinterspielerin: Sie darf aus der Vorderzone keinen Angriffsschlag über Netzhöhe vollenden und nicht blocken. Die Aufschlagreihenfolge (Rotation) gilt unverändert.",
+      "sources": [
+        {
+          "document": "FIVB/DVV Offizielle Volleyballregeln 2025–2028 (FIVB-Original, sinngemäß übersetzt)",
+          "rule": "7.4, 7.4.4",
+          "url": "https://www.fivb.com/wp-content/uploads/2025/01/FIVB-Volleyball_Rules2025_2028-EN-v05.pdf",
+          "asOf": "2025-01-01"
+        },
+        {
+          "document": "BVV Schiedsrichter-Lehrwart: Regelinformation zur Saison 25/26 (V2.0)",
+          "rule": "1) Positionen (Regel 7.4)",
+          "url": "https://volleyball.bayern/fileadmin/user_upload/BVV/Downloads/Schiedrichter/Regelinfomation_25-26_V2.0.pdf",
+          "asOf": "2025-08-24"
+        },
+        {
+          "document": "FIVB Casebook 2025 (Rules of the Game – Volleyball Casebook)",
+          "rule": "Fall 2.8",
+          "url": "https://inside.cev.eu/media/n40ey4ap/casebook-2025.pdf",
+          "asOf": "2025"
+        }
+      ],
+      "isNew": true,
+      "frame": {
+        "players": [
+          {
+            "id": "A1",
+            "team": "A",
+            "g": "m",
+            "label": "1",
+            "pos": [
+              2.5,
+              9.8
+            ]
+          },
+          {
+            "id": "A2",
+            "team": "A",
+            "g": "m",
+            "label": "2",
+            "pos": [
+              0,
+              6.3
+            ],
+            "highlight": true
+          },
+          {
+            "id": "A3",
+            "team": "A",
+            "g": "f",
+            "label": "3",
+            "pos": [
+              0,
+              1.5
+            ]
+          },
+          {
+            "id": "A4",
+            "team": "A",
+            "g": "f",
+            "label": "4",
+            "pos": [
+              -3,
+              1.5
+            ]
+          },
+          {
+            "id": "A5",
+            "team": "A",
+            "g": "m",
+            "label": "5",
+            "pos": [
+              -3,
+              7
+            ]
+          },
+          {
+            "id": "A6",
+            "team": "A",
+            "g": "f",
+            "label": "Z",
+            "pos": [
+              2.5,
+              0.8
+            ],
+            "highlight": true
+          },
+          {
+            "id": "B1",
+            "team": "B",
+            "g": "f",
+            "label": "1",
+            "pos": [
+              -3,
+              -7
+            ]
+          },
+          {
+            "id": "B2",
+            "team": "B",
+            "g": "m",
+            "label": "2",
+            "pos": [
+              -3,
+              -1.5
+            ]
+          },
+          {
+            "id": "B3",
+            "team": "B",
+            "g": "f",
+            "label": "3",
+            "pos": [
+              0,
+              -1.5
+            ]
+          },
+          {
+            "id": "B4",
+            "team": "B",
+            "g": "m",
+            "label": "4",
+            "pos": [
+              3,
+              -1.5
+            ]
+          },
+          {
+            "id": "B5",
+            "team": "B",
+            "g": "f",
+            "label": "5",
+            "pos": [
+              3,
+              -7
+            ]
+          },
+          {
+            "id": "B6",
+            "team": "B",
+            "g": "m",
+            "label": "6",
+            "pos": [
+              0,
+              -7
+            ]
+          }
+        ],
+        "ball": [
+          2.5,
+          9.8
+        ],
+        "arrows": [
+          {
+            "from": [
+              2.5,
+              9.8
+            ],
+            "to": [
+              -1,
+              -6
+            ],
+            "kind": "serve",
+            "label": "Aufschlag"
+          }
+        ],
+        "zones": [
+          {
+            "rect": [
+              -4.5,
+              0,
+              4.5,
+              3
+            ],
+            "color": "yellow",
+            "label": "Vorderzone A"
+          }
+        ]
+      }
+    },
+    {
+      "id": "reg-annahme-ferse-fussspitze",
+      "title": "Annahme: Ferse auf Höhe der Fußspitze",
+      "area": "international",
+      "topic": "aufstellung",
+      "situation": "Team B nimmt an. Im Moment des Aufschlagschlags steht die Spielerin auf Position 1 sehr weit vorne: Die Ferse ihres hinteren Fußes ist genau auf Höhe der Fußspitze des vorderen Fußes ihres Vordermanns auf Position 2. Ihr vorderer Fuß steht bereits deutlich weiter vorne als er.",
+      "question": "Wie entscheidet der Schiedsrichter?",
+      "options": [
+        "Positionsfehler, weil ihr vorderer Fuß vor dem Spieler auf Position 2 steht",
+        "Kein Positionsfehler: Ein Teil ihres Fußes ist auf gleicher Höhe wie der vordere Fuß des Vorderspielers",
+        "Positionsfehler, weil ihr Oberkörper vor dem Vorderspieler ist",
+        "Nur ein Fehler, wenn sie anschließend den Ball annimmt"
+      ],
+      "correct": 1,
+      "explanation": "Maßgeblich ist die Position der Füße am Boden. Ein Hinterspieler muss mit mindestens einem Teil eines Fußes auf gleicher Höhe oder weiter von der Mittellinie entfernt stehen als der vordere Fuß seines Vorderspielers (7.4.3.1). Ferse auf Höhe der Fußspitze ist damit korrekt (Casebook 2.7). Laut FIVB-Auslegung sollen Schiedsrichter nur pfeifen, wenn ein Hinterspieler vollständig vor dem zugehörigen Vorderspieler steht.",
+      "sources": [
+        {
+          "document": "FIVB/DVV Offizielle Volleyballregeln 2025–2028 (FIVB-Original, sinngemäß übersetzt)",
+          "rule": "7.4.3.1",
+          "url": "https://www.fivb.com/wp-content/uploads/2025/01/FIVB-Volleyball_Rules2025_2028-EN-v05.pdf",
+          "asOf": "2025-01-01"
+        },
+        {
+          "document": "FIVB Casebook 2025 (Rules of the Game – Volleyball Casebook)",
+          "rule": "Fall 2.7",
+          "url": "https://inside.cev.eu/media/n40ey4ap/casebook-2025.pdf",
+          "asOf": "2025"
+        },
+        {
+          "document": "FIVB Refereeing Guidelines and Instructions 2025",
+          "rule": "Rule 7 Item 5",
+          "url": "https://inside.cev.eu/media/bm4jik3r/new-guidelines-instructions-2025.pdf",
+          "asOf": "2025-05-29"
+        }
+      ],
+      "isNew": false,
+      "frame": {
+        "players": [
+          {
+            "id": "A1",
+            "team": "A",
+            "g": "m",
+            "label": "1",
+            "pos": [
+              2.5,
+              9.8
+            ]
+          },
+          {
+            "id": "A2",
+            "team": "A",
+            "g": "f",
+            "label": "2",
+            "pos": [
+              3,
+              1.5
+            ]
+          },
+          {
+            "id": "A3",
+            "team": "A",
+            "g": "m",
+            "label": "3",
+            "pos": [
+              0,
+              1.5
+            ]
+          },
+          {
+            "id": "A4",
+            "team": "A",
+            "g": "f",
+            "label": "4",
+            "pos": [
+              -3,
+              1.5
+            ]
+          },
+          {
+            "id": "A5",
+            "team": "A",
+            "g": "m",
+            "label": "5",
+            "pos": [
+              -3,
+              7
+            ]
+          },
+          {
+            "id": "A6",
+            "team": "A",
+            "g": "f",
+            "label": "6",
+            "pos": [
+              0,
+              7
+            ]
+          },
+          {
+            "id": "B1",
+            "team": "B",
+            "g": "f",
+            "label": "1",
+            "pos": [
+              -2.6,
+              -3.0
+            ],
+            "highlight": true
+          },
+          {
+            "id": "B2",
+            "team": "B",
+            "g": "m",
+            "label": "2",
+            "pos": [
+              -3.3,
+              -2.7
+            ],
+            "highlight": true
+          },
+          {
+            "id": "B3",
+            "team": "B",
+            "g": "f",
+            "label": "3",
+            "pos": [
+              0,
+              -1.5
+            ]
+          },
+          {
+            "id": "B4",
+            "team": "B",
+            "g": "m",
+            "label": "4",
+            "pos": [
+              3,
+              -1.5
+            ]
+          },
+          {
+            "id": "B5",
+            "team": "B",
+            "g": "f",
+            "label": "5",
+            "pos": [
+              3,
+              -7
+            ]
+          },
+          {
+            "id": "B6",
+            "team": "B",
+            "g": "m",
+            "label": "6",
+            "pos": [
+              0,
+              -7
+            ]
+          }
+        ],
+        "ball": [
+          2.5,
+          9.8
+        ],
+        "arrows": [
+          {
+            "from": [
+              2.5,
+              9.8
+            ],
+            "to": [
+              -2.6,
+              -5.5
+            ],
+            "kind": "serve"
+          }
+        ],
+        "zones": []
+      }
+    },
+    {
+      "id": "reg-annahme-zeitpunkt-schlag",
+      "title": "Läufer startet schon beim Aufwurf",
+      "area": "international",
+      "topic": "aufstellung",
+      "situation": "Team B nimmt an und spielt ausnahmsweise mit Läufer: Der Zuspieler steht auf Position 1 hinter der Spielerin auf Position 2. Schon beim Hochwerfen des Balls durch die Aufschlägerin von Team A läuft er los. Im Moment des Aufschlagschlags steht er gerade noch mit einem Fuß auf gleicher Höhe wie seine Vorderspielerin, kurz danach ist er vor ihr.",
+      "question": "Wie entscheidet der Schiedsrichter?",
+      "options": [
+        "Positionsfehler, weil er sich schon beim Aufwurf bewegt hat",
+        "Kein Positionsfehler: Entscheidend ist die Stellung im Moment des Aufschlagschlags",
+        "Positionsfehler, weil er unmittelbar nach dem Schlag vor seiner Vorderspielerin stand",
+        "Wiederholung, weil die Annahme gestört wurde"
+      ],
+      "correct": 1,
+      "explanation": "Nach dem Regeltext zählt die Stellung im Moment des Aufschlagschlags (7.4, DVV-Wortlaut „im Moment des Aufschlags“); danach dürfen die Spieler beider Mannschaften ihre Positionen verlassen (7.4.4). Ein Hinterspieler, der beim Schlag mit einem Fuß noch auf gleicher Höhe steht, ist korrekt (7.4.3.1). Ein Positionsfehler läge vor, wenn er schon beim Schlag vollständig vor seiner Vorderspielerin stünde (7.5.1).",
+      "sources": [
+        {
+          "document": "FIVB/DVV Offizielle Volleyballregeln 2025–2028 (FIVB-Original, sinngemäß übersetzt)",
+          "rule": "7.4, 7.4.3.1, 7.4.4, 7.5.1",
+          "url": "https://www.fivb.com/wp-content/uploads/2025/01/FIVB-Volleyball_Rules2025_2028-EN-v05.pdf",
+          "asOf": "2025-01-01"
+        },
+        {
+          "document": "BVV Schiedsrichter-Lehrwart: Regelinformation zur Saison 25/26 (V2.0)",
+          "rule": "1) Positionen (Regel 7.4)",
+          "url": "https://volleyball.bayern/fileadmin/user_upload/BVV/Downloads/Schiedrichter/Regelinfomation_25-26_V2.0.pdf",
+          "asOf": "2025-08-24"
+        },
+        {
+          "document": "FIVB Refereeing Guidelines and Instructions 2025",
+          "rule": "Rule 7 Item 8",
+          "url": "https://inside.cev.eu/media/bm4jik3r/new-guidelines-instructions-2025.pdf",
+          "asOf": "2025-05-29"
+        }
+      ],
+      "isNew": false,
+      "uncertain": "Die FIVB hat in ihren eigenen Wettbewerben 2025 den Aufwurf als maßgeblichen Zeitpunkt getestet (Refereeing Guidelines 2025), Swiss Volley hat das übernommen. Für den BVV gilt laut Regeltext der Schlag; eine ausdrückliche BVV-Aussage zum Aufwurf wurde nicht gefunden.",
+      "frame": {
+        "players": [
+          {
+            "id": "A1",
+            "team": "A",
+            "g": "f",
+            "label": "1",
+            "pos": [
+              2.5,
+              9.8
+            ]
+          },
+          {
+            "id": "A2",
+            "team": "A",
+            "g": "f",
+            "label": "2",
+            "pos": [
+              3,
+              1.5
+            ]
+          },
+          {
+            "id": "A3",
+            "team": "A",
+            "g": "m",
+            "label": "3",
+            "pos": [
+              0,
+              1.5
+            ]
+          },
+          {
+            "id": "A4",
+            "team": "A",
+            "g": "f",
+            "label": "4",
+            "pos": [
+              -3,
+              1.5
+            ]
+          },
+          {
+            "id": "A5",
+            "team": "A",
+            "g": "m",
+            "label": "5",
+            "pos": [
+              -3,
+              7
+            ]
+          },
+          {
+            "id": "A6",
+            "team": "A",
+            "g": "f",
+            "label": "6",
+            "pos": [
+              0,
+              7
+            ]
+          },
+          {
+            "id": "B1",
+            "team": "B",
+            "g": "m",
+            "label": "Z",
+            "pos": [
+              -2.6,
+              -2.1
+            ],
+            "highlight": true
+          },
+          {
+            "id": "B2",
+            "team": "B",
+            "g": "f",
+            "label": "2",
+            "pos": [
+              -3.3,
+              -1.9
+            ],
+            "highlight": true
+          },
+          {
+            "id": "B3",
+            "team": "B",
+            "g": "f",
+            "label": "3",
+            "pos": [
+              0,
+              -1.5
+            ]
+          },
+          {
+            "id": "B4",
+            "team": "B",
+            "g": "m",
+            "label": "4",
+            "pos": [
+              3,
+              -1.5
+            ]
+          },
+          {
+            "id": "B5",
+            "team": "B",
+            "g": "f",
+            "label": "5",
+            "pos": [
+              3,
+              -7
+            ]
+          },
+          {
+            "id": "B6",
+            "team": "B",
+            "g": "m",
+            "label": "6",
+            "pos": [
+              0,
+              -7
+            ]
+          }
+        ],
+        "ball": [
+          2.5,
+          9.8
+        ],
+        "arrows": [
+          {
+            "from": [
+              2.5,
+              9.8
+            ],
+            "to": [
+              1,
+              -6
+            ],
+            "kind": "serve"
+          },
+          {
+            "from": [
+              -2.6,
+              -2.1
+            ],
+            "to": [
+              -1.6,
+              -0.8
+            ],
+            "kind": "run",
+            "label": "Läufer"
+          }
+        ],
+        "zones": []
+      }
+    },
+    {
+      "id": "reg-aufschlagteam-fuss-freizone",
+      "title": "Aufschlagmannschaft: Fuß in der Freizone",
+      "area": "international",
+      "topic": "aufstellung",
+      "situation": "Team A schlägt auf. Weil die Aufschlagmannschaft seit 2025 frei stehen darf, wartet der Mittelblocker von Team A beim Aufschlagschlag ganz rechts außen am Netz, um schnell zum Block zu kommen. Ein Fuß steht im Feld, der andere vollständig außerhalb der Seitenlinie in der Freizone.",
+      "question": "Wie entscheidet der Schiedsrichter?",
+      "options": [
+        "Kein Fehler: Die Aufschlagmannschaft darf beliebig stehen",
+        "Positionsfehler von Team A: Punkt und Aufschlag für Team B",
+        "Kein Fehler, weil der andere Fuß noch im Feld steht",
+        "Aufschlagfehler, der Aufschlag wird wiederholt"
+      ],
+      "correct": 1,
+      "explanation": "Die Neuerung in 7.4 erlaubt der aufschlagenden Mannschaft beliebige Positionen, aber im Moment des Aufschlagschlags muss weiterhin jede Mannschaft (außer dem Aufschläger) in ihrem eigenen Feld stehen. Ein Fuß mit Kontakt zur Freizone ist deshalb ein Positionsfehler (Casebook 2.6): Punkt und Aufschlag für Team B (7.5.4). Die Seitenlinie gehört zum Feld (1.3.2) – wer nur die Linie berührt, steht korrekt.",
+      "sources": [
+        {
+          "document": "FIVB/DVV Offizielle Volleyballregeln 2025–2028 (FIVB-Original, sinngemäß übersetzt)",
+          "rule": "7.4, 7.5.4, 1.3.2",
+          "url": "https://www.fivb.com/wp-content/uploads/2025/01/FIVB-Volleyball_Rules2025_2028-EN-v05.pdf",
+          "asOf": "2025-01-01"
+        },
+        {
+          "document": "FIVB Casebook 2025 (Rules of the Game – Volleyball Casebook)",
+          "rule": "Fall 2.6",
+          "url": "https://inside.cev.eu/media/n40ey4ap/casebook-2025.pdf",
+          "asOf": "2025"
+        },
+        {
+          "document": "BVV Schiedsrichter-Lehrwart: Regelinformation zur Saison 25/26 (V2.0)",
+          "rule": "1) Positionen (Regel 7.4)",
+          "url": "https://volleyball.bayern/fileadmin/user_upload/BVV/Downloads/Schiedrichter/Regelinfomation_25-26_V2.0.pdf",
+          "asOf": "2025-08-24"
+        }
+      ],
+      "isNew": true,
+      "frame": {
+        "players": [
+          {
+            "id": "A1",
+            "team": "A",
+            "g": "m",
+            "label": "1",
+            "pos": [
+              2.5,
+              9.8
+            ]
+          },
+          {
+            "id": "A2",
+            "team": "A",
+            "g": "f",
+            "label": "2",
+            "pos": [
+              3,
+              1.5
+            ]
+          },
+          {
+            "id": "A3",
+            "team": "A",
+            "g": "m",
+            "label": "3",
+            "pos": [
+              4.6,
+              0.8
+            ],
+            "highlight": true
+          },
+          {
+            "id": "A4",
+            "team": "A",
+            "g": "f",
+            "label": "4",
+            "pos": [
+              -3,
+              1.5
+            ]
+          },
+          {
+            "id": "A5",
+            "team": "A",
+            "g": "m",
+            "label": "5",
+            "pos": [
+              -3,
+              7
+            ]
+          },
+          {
+            "id": "A6",
+            "team": "A",
+            "g": "f",
+            "label": "6",
+            "pos": [
+              0,
+              7
+            ]
+          },
+          {
+            "id": "B1",
+            "team": "B",
+            "g": "f",
+            "label": "1",
+            "pos": [
+              -3,
+              -7
+            ]
+          },
+          {
+            "id": "B2",
+            "team": "B",
+            "g": "m",
+            "label": "2",
+            "pos": [
+              -3,
+              -1.5
+            ]
+          },
+          {
+            "id": "B3",
+            "team": "B",
+            "g": "f",
+            "label": "3",
+            "pos": [
+              0,
+              -1.5
+            ]
+          },
+          {
+            "id": "B4",
+            "team": "B",
+            "g": "m",
+            "label": "4",
+            "pos": [
+              3,
+              -1.5
+            ]
+          },
+          {
+            "id": "B5",
+            "team": "B",
+            "g": "f",
+            "label": "5",
+            "pos": [
+              3,
+              -7
+            ]
+          },
+          {
+            "id": "B6",
+            "team": "B",
+            "g": "m",
+            "label": "6",
+            "pos": [
+              0,
+              -7
+            ]
+          }
+        ],
+        "ball": [
+          2.5,
+          9.8
+        ],
+        "arrows": [
+          {
+            "from": [
+              2.5,
+              9.8
+            ],
+            "to": [
+              0,
+              -6
+            ],
+            "kind": "serve"
+          }
+        ],
+        "zones": [
+          {
+            "rect": [
+              4.5,
+              0,
+              7.5,
+              9
+            ],
+            "color": "red",
+            "label": "Freizone"
+          }
+        ]
+      }
+    },
+    {
+      "id": "reg-positionsfehler-aufschlag-aus",
+      "title": "Positionsfehler der Annahme, Aufschlag im Aus",
+      "area": "international",
+      "topic": "aufstellung",
+      "situation": "Team A schlägt auf. Im Moment des Aufschlagschlags steht der Spieler auf Position 6 von Team B vollständig vor seiner Vorderspielerin auf Position 3. Der Aufschlag fliegt anschließend klar hinter die Grundlinie von Team B ins Aus. Die zweite Schiedsrichterin hat den Positionsfehler gesehen.",
+      "question": "Wie entscheidet der Schiedsrichter?",
+      "options": [
+        "Aufschlagfehler: Punkt und Aufschlag für Team B",
+        "Positionsfehler von Team B: Punkt für Team A, Team A behält den Aufschlag",
+        "Doppelfehler: Wiederholung",
+        "Es zählt, was zuerst gepfiffen wurde"
+      ],
+      "correct": 1,
+      "explanation": "Der Positionsfehler entsteht im Moment des Aufschlagschlags, das „Aus“ erst danach. Wird der Aufschlag erst nach einem korrekten Schlag fehlerhaft (aus, über einen Sichtblock), wird der Positionsfehler der annehmenden Mannschaft geahndet (12.7.2, 7.5.3). Anders, wenn der Aufschläger schon beim Schlag einen Fehler macht (z. B. falsche Reihenfolge, nicht korrekte Ausführung): Dann zählt der Aufschlagfehler (12.7.1, 7.5.2).",
+      "sources": [
+        {
+          "document": "FIVB/DVV Offizielle Volleyballregeln 2025–2028 (FIVB-Original, sinngemäß übersetzt)",
+          "rule": "7.5.2, 7.5.3, 12.7.1, 12.7.2",
+          "url": "https://www.fivb.com/wp-content/uploads/2025/01/FIVB-Volleyball_Rules2025_2028-EN-v05.pdf",
+          "asOf": "2025-01-01"
+        }
+      ],
+      "isNew": false,
+      "frame": {
+        "players": [
+          {
+            "id": "A1",
+            "team": "A",
+            "g": "f",
+            "label": "1",
+            "pos": [
+              2.5,
+              9.8
+            ]
+          },
+          {
+            "id": "A2",
+            "team": "A",
+            "g": "f",
+            "label": "2",
+            "pos": [
+              3,
+              1.5
+            ]
+          },
+          {
+            "id": "A3",
+            "team": "A",
+            "g": "m",
+            "label": "3",
+            "pos": [
+              0,
+              1.5
+            ]
+          },
+          {
+            "id": "A4",
+            "team": "A",
+            "g": "f",
+            "label": "4",
+            "pos": [
+              -3,
+              1.5
+            ]
+          },
+          {
+            "id": "A5",
+            "team": "A",
+            "g": "m",
+            "label": "5",
+            "pos": [
+              -3,
+              7
+            ]
+          },
+          {
+            "id": "A6",
+            "team": "A",
+            "g": "f",
+            "label": "6",
+            "pos": [
+              0,
+              7
+            ]
+          },
+          {
+            "id": "B1",
+            "team": "B",
+            "g": "f",
+            "label": "1",
+            "pos": [
+              -3,
+              -7
+            ]
+          },
+          {
+            "id": "B2",
+            "team": "B",
+            "g": "m",
+            "label": "2",
+            "pos": [
+              -3,
+              -1.5
+            ]
+          },
+          {
+            "id": "B3",
+            "team": "B",
+            "g": "f",
+            "label": "3",
+            "pos": [
+              -0.2,
+              -2.0
+            ],
+            "highlight": true
+          },
+          {
+            "id": "B4",
+            "team": "B",
+            "g": "m",
+            "label": "4",
+            "pos": [
+              3,
+              -1.5
+            ]
+          },
+          {
+            "id": "B5",
+            "team": "B",
+            "g": "f",
+            "label": "5",
+            "pos": [
+              3,
+              -7
+            ]
+          },
+          {
+            "id": "B6",
+            "team": "B",
+            "g": "m",
+            "label": "6",
+            "pos": [
+              0.4,
+              -1.0
+            ],
+            "highlight": true
+          }
+        ],
+        "ball": [
+          0.8,
+          -10.3
+        ],
+        "arrows": [
+          {
+            "from": [
+              2.5,
+              9.8
+            ],
+            "to": [
+              0.8,
+              -10.3
+            ],
+            "kind": "serve",
+            "label": "Aus"
+          }
+        ],
+        "zones": []
+      }
+    },
+    {
+      "id": "reg-rotationsfehler-nach-ballwechsel",
+      "title": "Falscher Aufschläger erst nach dem Ballwechsel bemerkt",
+      "area": "international",
+      "topic": "aufstellung",
+      "situation": "Beim Stand von 14:12 für Team A schlägt bei Team A die falsche Spielerin auf. Team A gewinnt den Ballwechsel (15:12). Erst jetzt meldet der Schreiber, dass eine andere Spielerin an der Reihe gewesen wäre; der Fehler begann genau mit diesem Aufschlag.",
+      "question": "Wie entscheidet der Schiedsrichter?",
+      "options": [
+        "Der Punkt für Team A zählt, nur die Reihenfolge wird korrigiert",
+        "Der Punkt von Team A wird gestrichen, Team B erhält einen Punkt und den Aufschlag (14:13); die Rotation von Team A wird korrigiert",
+        "Der Ballwechsel wird wiederholt",
+        "Team B erhält zwei Punkte: einen für den Rotationsfehler, einen für den Ballwechsel"
+      ],
+      "correct": 1,
+      "explanation": "Ein Rotationsfehler liegt vor, wenn der Aufschlag nicht gemäß der Rotationsfolge ausgeführt wird (7.7.1). Wird er erst nach dem Ballwechsel festgestellt, erhält der Gegner nur einen einzigen Punkt, unabhängig vom Ausgang (7.7.1.1, Casebook 2.5). Da der Fehlerzeitpunkt feststeht, werden alle Punkte gestrichen, die Team A seitdem erzielt hat (7.7.2) – hier der 15. Punkt. Die Rotationsfolge von Team A wird korrigiert (7.7.1.2).",
+      "sources": [
+        {
+          "document": "FIVB/DVV Offizielle Volleyballregeln 2025–2028 (FIVB-Original, sinngemäß übersetzt)",
+          "rule": "7.7.1, 7.7.1.1, 7.7.1.2, 7.7.2",
+          "url": "https://www.fivb.com/wp-content/uploads/2025/01/FIVB-Volleyball_Rules2025_2028-EN-v05.pdf",
+          "asOf": "2025-01-01"
+        },
+        {
+          "document": "FIVB Casebook 2025 (Rules of the Game – Volleyball Casebook)",
+          "rule": "Fall 2.5",
+          "url": "https://inside.cev.eu/media/n40ey4ap/casebook-2025.pdf",
+          "asOf": "2025"
+        }
+      ],
+      "isNew": false
+    },
+    {
+      "id": "reg-rotation-korrektur-8-sekunden",
+      "title": "Falscher Aufschläger merkt es nach dem Pfiff",
+      "area": "international",
+      "topic": "aufschlag",
+      "situation": "Der erste Schiedsrichter pfeift zum Aufschlag. Der Spieler von Team B mit dem Ball merkt, dass eigentlich seine Mitspielerin an der Reihe ist, und gibt ihr den Ball. Sie geht in die Aufschlagzone und schlägt 6 Sekunden nach dem Pfiff korrekt auf.",
+      "question": "Wie entscheidet der Schiedsrichter?",
+      "options": [
+        "Rotationsfehler: Punkt und Aufschlag für Team A",
+        "Erlaubt: Die richtige Aufschlägerin darf aufschlagen, wenn der Schlag innerhalb von 8 Sekunden nach dem Pfiff erfolgt; kein zweiter Pfiff",
+        "Der Schiedsrichter muss neu pfeifen, sonst gilt es als Aufschlag vor dem Pfiff",
+        "Verzögerungsverwarnung, danach erneuter Pfiff"
+      ],
+      "correct": 1,
+      "explanation": "Für den Rotationsfehler ist entscheidend, wer den Aufschlag tatsächlich ausführt (7.7.1). Bemerkt die Mannschaft den Irrtum nach dem Pfiff, darf die richtige Spielerin aufschlagen, sofern der Schlag innerhalb von 8 Sekunden nach dem Pfiff erfolgt (12.4.4). Der erste Schiedsrichter pfeift nicht erneut (Casebook 3.29). Wird die Zeit überschritten, ist es ein Aufschlagfehler.",
+      "sources": [
+        {
+          "document": "FIVB/DVV Offizielle Volleyballregeln 2025–2028 (FIVB-Original, sinngemäß übersetzt)",
+          "rule": "7.7.1, 12.4.4",
+          "url": "https://www.fivb.com/wp-content/uploads/2025/01/FIVB-Volleyball_Rules2025_2028-EN-v05.pdf",
+          "asOf": "2025-01-01"
+        },
+        {
+          "document": "FIVB Casebook 2025 (Rules of the Game – Volleyball Casebook)",
+          "rule": "Fall 3.29",
+          "url": "https://inside.cev.eu/media/n40ey4ap/casebook-2025.pdf",
+          "asOf": "2025"
+        }
+      ],
+      "isNew": false,
+      "frame": {
+        "players": [
+          {
+            "id": "A1",
+            "team": "A",
+            "g": "m",
+            "label": "1",
+            "pos": [
+              3,
+              7
+            ]
+          },
+          {
+            "id": "A2",
+            "team": "A",
+            "g": "f",
+            "label": "2",
+            "pos": [
+              3,
+              1.5
+            ]
+          },
+          {
+            "id": "A3",
+            "team": "A",
+            "g": "m",
+            "label": "3",
+            "pos": [
+              0,
+              1.5
+            ]
+          },
+          {
+            "id": "A4",
+            "team": "A",
+            "g": "f",
+            "label": "4",
+            "pos": [
+              -3,
+              1.5
+            ]
+          },
+          {
+            "id": "A5",
+            "team": "A",
+            "g": "m",
+            "label": "5",
+            "pos": [
+              -3,
+              7
+            ]
+          },
+          {
+            "id": "A6",
+            "team": "A",
+            "g": "f",
+            "label": "6",
+            "pos": [
+              0,
+              7
+            ]
+          },
+          {
+            "id": "B1",
+            "team": "B",
+            "g": "f",
+            "label": "1",
+            "pos": [
+              -3.0,
+              -10.2
+            ],
+            "highlight": true
+          },
+          {
+            "id": "B2",
+            "team": "B",
+            "g": "m",
+            "label": "2",
+            "pos": [
+              -1.8,
+              -9.6
+            ],
+            "highlight": true
+          },
+          {
+            "id": "B3",
+            "team": "B",
+            "g": "f",
+            "label": "3",
+            "pos": [
+              0,
+              -1.5
+            ]
+          },
+          {
+            "id": "B4",
+            "team": "B",
+            "g": "m",
+            "label": "4",
+            "pos": [
+              3,
+              -1.5
+            ]
+          },
+          {
+            "id": "B5",
+            "team": "B",
+            "g": "f",
+            "label": "5",
+            "pos": [
+              3,
+              -7
+            ]
+          },
+          {
+            "id": "B6",
+            "team": "B",
+            "g": "m",
+            "label": "6",
+            "pos": [
+              0,
+              -7
+            ]
+          }
+        ],
+        "ball": [
+          -1.8,
+          -9.6
+        ],
+        "arrows": [
+          {
+            "from": [
+              -1.8,
+              -9.6
+            ],
+            "to": [
+              -3.0,
+              -10.2
+            ],
+            "kind": "ball",
+            "label": "Ball übergeben"
+          }
+        ],
+        "zones": []
+      }
+    },
+    {
+      "id": "reg-aufschlag-vor-pfiff",
+      "title": "Aufschlag vor dem Pfiff",
+      "area": "international",
+      "topic": "aufschlag",
+      "situation": "Die Aufschlägerin von Team A ist schnell: Noch bevor der erste Schiedsrichter gepfiffen hat, schlägt sie auf. Der Ball landet unberührt im Feld von Team B, dessen Spieler noch nicht annahmebereit waren.",
+      "question": "Wie entscheidet der Schiedsrichter?",
+      "options": [
+        "Punkt für Team A",
+        "Aufschlagfehler: Punkt und Aufschlag für Team B",
+        "Der Aufschlag wird annulliert und wiederholt",
+        "Verzögerungsverwarnung für Team A"
+      ],
+      "correct": 2,
+      "explanation": "Ein Aufschlag, der vor dem Pfiff des ersten Schiedsrichters ausgeführt wird, wird annulliert und wiederholt (12.4.5). Ein Punkt oder Aufschlagfehler ergibt sich daraus nicht. Der Schiedsrichter gibt den Aufschlag erst frei, wenn beide Mannschaften spielbereit sind und die Aufschlägerin den Ball hat (12.3).",
+      "sources": [
+        {
+          "document": "FIVB/DVV Offizielle Volleyballregeln 2025–2028 (FIVB-Original, sinngemäß übersetzt)",
+          "rule": "12.3, 12.4.5",
+          "url": "https://www.fivb.com/wp-content/uploads/2025/01/FIVB-Volleyball_Rules2025_2028-EN-v05.pdf",
+          "asOf": "2025-01-01"
+        }
+      ],
+      "isNew": false
+    },
+    {
+      "id": "reg-aufschlag-aufwurf-misslungen",
+      "title": "Aufwurf misslingt",
+      "area": "international",
+      "topic": "aufschlag",
+      "situation": "Der Aufschläger von Team B wirft den Ball nach dem Pfiff zu weit nach hinten. Er schlägt nicht, sondern lässt den Ball auf den Boden fallen, hebt ihn auf und möchte innerhalb der 8 Sekunden noch einmal aufwerfen.",
+      "question": "Wie entscheidet der Schiedsrichter?",
+      "options": [
+        "Erlaubt, solange die 8 Sekunden nicht überschritten sind",
+        "Aufschlagfehler: Es ist nur ein Hochwerfen erlaubt – Punkt und Aufschlag für Team A",
+        "Wiederholung mit neuem Pfiff",
+        "Erlaubt, aber nur einmal pro Satz"
+      ],
+      "correct": 1,
+      "explanation": "Regel 12.4.2 erlaubt nur ein einziges Hochwerfen oder Loslassen des Balls; Prellen und Bewegen des Balls in den Händen vorher sind erlaubt. Eine Wiederholung nach misslungenem Aufwurf sieht der Regeltext 2025–2028 nicht vor. Der Aufschlag gilt als nicht korrekt ausgeführt (12.6.1.2): Team A erhält Punkt und Aufschlag.",
+      "sources": [
+        {
+          "document": "FIVB/DVV Offizielle Volleyballregeln 2025–2028 (FIVB-Original, sinngemäß übersetzt)",
+          "rule": "12.4.2, 12.6.1.2",
+          "url": "https://www.fivb.com/wp-content/uploads/2025/01/FIVB-Volleyball_Rules2025_2028-EN-v05.pdf",
+          "asOf": "2025-01-01"
+        }
+      ],
+      "isNew": false,
+      "uncertain": "Die Regel „nur ein Aufwurf“ (12.4.2) ist gesichert. Die Folge „Aufschlagfehler“ ist aus 12.6.1.2 abgeleitet; ein ausdrücklicher Casebook-Fall wurde nicht gefunden."
+    },
+    {
+      "id": "reg-sieben-spieler-auf-dem-feld",
+      "title": "Sieben Spieler auf dem Feld",
+      "area": "international",
+      "topic": "aufstellung",
+      "situation": "Nach einem Wechsel von Team A hat der ausgewechselte Spieler das Feld noch nicht verlassen – Team A steht mit 7 Spielern auf dem Feld. Der erste Schiedsrichter bemerkt das, bevor er zum Aufschlag pfeift.",
+      "question": "Wie entscheidet der Schiedsrichter?",
+      "options": [
+        "Positionsfehler: Punkt und Aufschlag für Team B",
+        "Er pfeift nicht frei, erinnert Team A und verhängt nötigenfalls eine Verzögerungssanktion",
+        "Kein Problem: Der Spieler geht einfach raus, nie mit Folgen",
+        "Unzulässige Auswechslung: Punkte von Team A werden gestrichen"
+      ],
+      "correct": 1,
+      "explanation": "Es müssen immer 6 Spieler je Mannschaft im Spiel sein (7.3.1). Der erste Schiedsrichter gibt den Aufschlag erst frei, wenn beide Mannschaften spielbereit sind (12.3). Bei 5 oder 7 Spielern wartet er, erinnert die Mannschaft und verhängt nötigenfalls eine Verzögerungssanktion (Guidelines Regel 12 Nr. 6, Casebook 2.4). Hat er trotzdem gepfiffen, wird der Ballwechsel sofort gestoppt und ohne Sanktion wiederholt.",
+      "sources": [
+        {
+          "document": "FIVB/DVV Offizielle Volleyballregeln 2025–2028 (FIVB-Original, sinngemäß übersetzt)",
+          "rule": "7.3.1, 12.3",
+          "url": "https://www.fivb.com/wp-content/uploads/2025/01/FIVB-Volleyball_Rules2025_2028-EN-v05.pdf",
+          "asOf": "2025-01-01"
+        },
+        {
+          "document": "FIVB Casebook 2025 (Rules of the Game – Volleyball Casebook)",
+          "rule": "Fall 2.4",
+          "url": "https://inside.cev.eu/media/n40ey4ap/casebook-2025.pdf",
+          "asOf": "2025"
+        },
+        {
+          "document": "FIVB Refereeing Guidelines and Instructions 2025",
+          "rule": "Rule 12 Item 6",
+          "url": "https://inside.cev.eu/media/bm4jik3r/new-guidelines-instructions-2025.pdf",
+          "asOf": "2025-05-29"
+        }
+      ],
+      "isNew": false,
+      "frame": {
+        "players": [
+          {
+            "id": "A1",
+            "team": "A",
+            "g": "m",
+            "label": "1",
+            "pos": [
+              3,
+              7
+            ]
+          },
+          {
+            "id": "A2",
+            "team": "A",
+            "g": "f",
+            "label": "2",
+            "pos": [
+              3,
+              1.5
+            ]
+          },
+          {
+            "id": "A3",
+            "team": "A",
+            "g": "m",
+            "label": "3",
+            "pos": [
+              0,
+              1.5
+            ]
+          },
+          {
+            "id": "A4",
+            "team": "A",
+            "g": "f",
+            "label": "4",
+            "pos": [
+              -3,
+              1.5
+            ]
+          },
+          {
+            "id": "A5",
+            "team": "A",
+            "g": "m",
+            "label": "5",
+            "pos": [
+              -3,
+              7
+            ]
+          },
+          {
+            "id": "A6",
+            "team": "A",
+            "g": "f",
+            "label": "6",
+            "pos": [
+              0,
+              7
+            ]
+          },
+          {
+            "id": "A7",
+            "team": "A",
+            "g": "m",
+            "label": "Aus",
+            "pos": [
+              4.0,
+              3.6
+            ],
+            "highlight": true
+          },
+          {
+            "id": "B1",
+            "team": "B",
+            "g": "f",
+            "label": "1",
+            "pos": [
+              -3,
+              -7
+            ]
+          },
+          {
+            "id": "B2",
+            "team": "B",
+            "g": "m",
+            "label": "2",
+            "pos": [
+              -3,
+              -1.5
+            ]
+          },
+          {
+            "id": "B3",
+            "team": "B",
+            "g": "f",
+            "label": "3",
+            "pos": [
+              0,
+              -1.5
+            ]
+          },
+          {
+            "id": "B4",
+            "team": "B",
+            "g": "m",
+            "label": "4",
+            "pos": [
+              3,
+              -1.5
+            ]
+          },
+          {
+            "id": "B5",
+            "team": "B",
+            "g": "f",
+            "label": "5",
+            "pos": [
+              3,
+              -7
+            ]
+          },
+          {
+            "id": "B6",
+            "team": "B",
+            "g": "m",
+            "label": "6",
+            "pos": [
+              0,
+              -7
+            ]
+          }
+        ],
+        "arrows": [
+          {
+            "from": [
+              4.0,
+              3.6
+            ],
+            "to": [
+              5.5,
+              3.6
+            ],
+            "kind": "run",
+            "label": "muss raus"
+          }
+        ],
+        "zones": []
+      }
+    }
+  ]
+}

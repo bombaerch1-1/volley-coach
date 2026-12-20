@@ -1,0 +1,113 @@
+.player {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  outline: none;
+}
+.player-stage {
+  position: relative;
+  aspect-ratio: 16 / 10;
+  border-radius: var(--radius-l);
+  overflow: hidden;
+  background: var(--surface-2);
+  border: 1px solid var(--border);
+}
+.player-loading {
+  display: grid;
+  place-items: center;
+  height: 100%;
+  color: var(--text-2);
+}
+.player-cues {
+  position: absolute;
+  left: 12px;
+  right: 12px;
+  bottom: 12px;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  align-items: flex-start;
+  pointer-events: none;
+}
+.player-cues .cue,
+.player-cues .cue-mark {
+  background: rgb(10 20 14 / 86%);
+  color: #fff;
+  border-left: 4px solid #facc15;
+  padding: 8px 12px;
+  border-radius: 10px;
+  font-weight: 650;
+  max-width: 90%;
+  animation: pop 180ms var(--ease);
+}
+.player-cues .cue-mark {
+  border-left-color: #60a5fa;
+  font-size: 0.92em;
+}
+.player-wrong-badge,
+.player-speed-badge {
+  position: absolute;
+  top: 12px;
+  left: 12px;
+  background: #b91c1c;
+  color: #fff;
+  font-weight: 700;
+  padding: 6px 12px;
+  border-radius: 999px;
+}
+.player-speed-badge {
+  left: auto;
+  right: 72px;
+  background: #1d4ed8;
+}
+.player-close {
+  position: absolute;
+  top: 10px;
+  right: 10px;
+  background: rgb(255 255 255 / 92%);
+  color: #111;
+}
+.player-timeline {
+  position: relative;
+}
+.player-marks span {
+  position: absolute;
+  top: 2px;
+  width: 4px;
+  height: 8px;
+  margin-left: -2px;
+  background: #3b82f6;
+  border-radius: 2px;
+  pointer-events: none;
+}
+.player-controls {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+.player-controls > .row:nth-child(2) {
+  justify-content: flex-start;
+}
+.player-layers {
+  padding: 6px 0;
+}
+.player-fs {
+  position: fixed;
+  inset: 0;
+  z-index: 70;
+  background: var(--bg);
+  padding: calc(env(safe-area-inset-top) + 8px) 12px calc(env(safe-area-inset-bottom) + 8px);
+}
+.player-fs .player-stage {
+  flex: 1;
+  aspect-ratio: auto;
+  min-height: 0;
+}
+.player-large .btn {
+  min-height: 56px;
+  min-width: 56px;
+  font-size: 1.05rem;
+}
+.player-large .player-cues .cue {
+  font-size: 1.3rem;
+}

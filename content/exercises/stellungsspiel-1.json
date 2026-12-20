@@ -1,0 +1,650 @@
+{
+  "exercises": [
+    {
+      "id": "ste-wechsel-nach-aufschlag",
+      "title": "Positionswechsel nach dem eigenen Aufschlag im 4-2",
+      "summary": "Mit dem eigenen Aufschlag wechseln Zuspieler und Spezialisten sofort auf ihre Spielpositionen – der vordere Zuspieler nach Position 2, Angreifer und Abwehrspieler auf ihre Stammpositionen.",
+      "goal": "Alle Spieler starten den Wechsel mit dem Aufschlagkontakt und stehen spielbereit, bevor der Gegner den zweiten Ball spielt; der Zuspieler erreicht die Zuspielposition vor dem zurückkommenden Ball.",
+      "rationale": "Im 4-2 mit Zuspiel von Position 2 muss der vordere Zuspieler in zwei von drei Rotationen nach dem eigenen Aufschlag quer laufen. Wer den Wechsel nur trocken übt, startet im Spiel zu spät – deshalb ist der Startreiz immer der echte Aufschlagkontakt und jeder Durchgang endet mit einem Ball, der zurückkommt. Vom kurzen Weg (Position 3) über den Dreifachwechsel von Position 4 bis zum echten Gegenangriff steigt der Zeitdruck schrittweise.",
+      "category": "komplex",
+      "focus": [
+        { "focus": "stellungsspiel", "weight": 3 },
+        { "focus": "kommunikation", "weight": 2 },
+        { "focus": "zuspiel", "weight": 1 }
+      ],
+      "levels": ["einsteiger", "freizeit", "mixedliga"],
+      "durationMin": 15,
+      "players": { "min": 6, "max": 12 },
+      "courts": 1,
+      "material": ["baelle", "netz", "leibchen"],
+      "intensity": 4,
+      "character": "dynamisch",
+      "contactsPerMin": 1.5,
+      "waitPct": 45,
+      "errors": [
+        { "error": "Der Zuspieler läuft schon beim Hochwerfen des Aufschlägers los – Positionsfehler.", "correction": "Startsignal ist der Treffpunkt des Aufschlags. Bis dahin in der eigenen Rotationsposition bleiben (vorn/hinten und links/rechts zu den Nachbarn)." },
+        { "error": "Der Zuspieler startet erst, wenn der Gegner annimmt, und steht beim zurückkommenden Ball noch im Laufweg.", "correction": "Mit dem Aufschlagkontakt sofort quer laufen und auf dem Weg schon zum Netz ausgerichtet bleiben." },
+        { "error": "Spieler kreuzen sich am Netz und stoßen zusammen.", "correction": "Laufwege vorher festlegen: Der Zuspieler läuft netznah, alle anderen laufen hinter ihm herum." },
+        { "error": "Nach dem Wechsel stehen alle aufrecht und schauen dem Ball nach.", "correction": "Am Zielort sofort in Block- bzw. Abwehrbereitschaft gehen, bevor der Gegner den zweiten Ball spielt." }
+      ],
+      "questions": [
+        "Ab welchem Moment darfst du deine Position verlassen – und warum nicht früher?",
+        "Welcher Laufweg ist für dich der kürzeste, ohne einen Mitspieler zu kreuzen?",
+        "Wo stehst du, wenn der Gegner sehr schnell angreift und du es nicht ganz bis Position 2 schaffst?"
+      ],
+      "mixedHints": [
+        "Die Wechselwege folgen den Rollen, nicht dem Geschlecht: Legt fest, wer mit großer Reichhöhe in der Mitte blockt und wer mit sicherer Annahme hinten links abwehrt, und prüft vorab, dass in jeder Rotation mind. 3 Frauen auf dem Feld stehen.",
+        "Weniger erfahrene oder langsamere Spieler bekommen in der leichten Variante den kurzen Weg (Position 3 → 2), schnellere den langen Weg von Position 4."
+      ],
+      "safety": [
+        "Laufwege kreuzen sich am Netz: feste Regel „Zuspieler vorn, alle anderen hinten herum“, sonst drohen Zusammenstöße.",
+        "Bälle, die nach dem Aufschlag im gegnerischen Feld liegen bleiben, sofort aus dem Feld rollen."
+      ],
+      "tags": ["Positionswechsel", "4-2", "Aufschlag", "Zuspielposition", "Spezialisierung"],
+      "variants": [
+        {
+          "level": "leicht",
+          "name": "Kurzer Wechsel von Position 3 mit Freeball",
+          "description": "Team A (6 Spieler) schlägt auf. Der Zuspieler steht auf Position 3 und tauscht mit dem Aufschlagkontakt mit dem Spieler auf Position 2; der Aufschläger läuft auf Position 1. Sobald alle stehen, wirft der Trainer von der Gegenseite einen hohen Freeball, das Team spielt Annahme – Zuspiel – Fangen auf Position 4. Nach 3 Durchgängen rotiert das Team eine Position weiter.",
+          "progression": "Trainer wirft früher und flacher, dann Variante mittel mit dem langen Weg.",
+          "regression": "Wechsel zuerst ohne Ball im Gehen auf Pfiff des Trainers, danach auf echten Aufschlag.",
+          "constraints": ["Start erst mit dem Aufschlagkontakt", "Zuspieler läuft netznah, Partner hinten herum", "Ball wird auf Position 4 gefangen"],
+          "coachingPoints": [
+            "Der Treffpunkt des Aufschlags ist dein Startschuss – erst dann los.",
+            "Lauf hinter dem Zuspieler herum, damit sein Weg zum Netz frei bleibt.",
+            "Steh mit Blick zum Netz auf der Zuspielposition, bevor der Freeball über das Netz fliegt."
+          ],
+          "animation": {
+            "view": "full",
+            "actors": [
+              { "id": "S", "team": "A", "g": "m", "label": "S", "pos": [3, 9.8] },
+              { "id": "Z", "team": "A", "g": "f", "label": "Z", "pos": [0, 1.5] },
+              { "id": "M", "team": "A", "g": "m", "label": "M", "pos": [3, 1.5] },
+              { "id": "H", "team": "A", "g": "f", "label": "H", "pos": [-3, 1.5] },
+              { "id": "A5", "team": "A", "g": "f", "label": "A", "pos": [-3, 7] },
+              { "id": "A6", "team": "A", "g": "m", "label": "A", "pos": [0, 7] },
+              { "id": "T", "team": "C", "g": "m", "label": "T", "pos": [0, -3] }
+            ],
+            "objects": [
+              { "kind": "zone", "rect": [1.5, 0.2, 3.5, 2.0], "label": "Zuspielposition", "color": "green" }
+            ],
+            "moves": [
+              { "a": "Z", "t": 1.1, "to": [2.5, 0.8], "style": "run" },
+              { "a": "M", "t": 1.1, "to": [1.5, 2.6], "style": "run" },
+              { "a": "M", "t": 1.8, "to": [0, 1.5], "style": "run" },
+              { "a": "S", "t": 1.4, "to": [3, 7], "style": "jog" }
+            ],
+            "touches": [
+              { "t": 1.0, "a": "S", "act": "serve", "to": [-1, -6], "d": 1.5 },
+              { "t": 3.6, "a": "T", "act": "throw", "b": "b2" },
+              { "t": 4.9, "a": "A6", "act": "pass", "b": "b2" },
+              { "t": 6.4, "a": "Z", "act": "set", "b": "b2" },
+              { "t": 7.8, "a": "H", "act": "catch", "b": "b2" }
+            ],
+            "cues": [
+              { "t": 0.8, "d": 1.3, "cp": 0, "a": "Z" },
+              { "t": 1.6, "d": 1.4, "cp": 1, "a": "M" },
+              { "t": 3.4, "d": 1.4, "cp": 2, "a": "Z" }
+            ],
+            "marks": [
+              { "t": 1.0, "label": "Aufschlagkontakt: Wechsel" },
+              { "t": 3.6, "label": "Freeball vom Trainer" }
+            ]
+          }
+        },
+        {
+          "level": "mittel",
+          "name": "Dreifachwechsel von Position 4",
+          "description": "Der Zuspieler steht vorn auf Position 4, der Außenangreifer auf 3, der Mittelblocker auf 2. Mit dem Aufschlagkontakt läuft der Zuspieler netznah nach Position 2, Mitte und Außen laufen hinten herum auf 3 und 4. Gegner (2–3 Spieler) nimmt an und spielt den dritten Ball bewusst als Freeball zurück. Team A setzt sich vom Netz ab, nimmt an und schließt mit Angriff über Position 4 ab.",
+          "progression": "Gegner darf nach der Annahme auch direkt angreifen; Team A muss dann aus der Blockstellung reagieren.",
+          "regression": "Gegner fängt die Annahme und wirft den Freeball erst, wenn Team A „Fertig“ ruft.",
+          "constraints": ["Zuspieler startet auf Position 4", "Wechsel nur mit dem Aufschlagkontakt", "Abschluss mit Angriff über Position 4"],
+          "coachingPoints": [
+            "Vom Treffpunkt des Aufschlags an in wenigen schnellen Schritten quer zur Zuspielposition.",
+            "Angreifer laufen hinter dem Zuspieler zu ihrer Position – sein Weg am Netz bleibt frei.",
+            "Kann der Gegner nur rüberspielen: vom Netz absetzen bis an die Angriffslinie."
+          ],
+          "animation": {
+            "view": "full",
+            "actors": [
+              { "id": "Z2", "team": "A", "g": "m", "label": "Z2", "pos": [3, 9.8] },
+              { "id": "Z", "team": "A", "g": "f", "label": "Z", "pos": [-3, 1.5] },
+              { "id": "H", "team": "A", "g": "m", "label": "H", "pos": [0, 1.5] },
+              { "id": "M", "team": "A", "g": "f", "label": "M", "pos": [3, 1.5] },
+              { "id": "A5", "team": "A", "g": "f", "label": "A", "pos": [-3, 7] },
+              { "id": "A6", "team": "A", "g": "m", "label": "A", "pos": [0, 7] },
+              { "id": "BR", "team": "B", "g": "m", "label": "A", "pos": [-1, -6] },
+              { "id": "BZ", "team": "B", "g": "f", "label": "Z", "pos": [-1.5, -0.8] }
+            ],
+            "objects": [
+              { "kind": "zone", "rect": [1.5, 0.2, 3.5, 2.0], "label": "Zuspielposition", "color": "green" }
+            ],
+            "moves": [
+              { "a": "Z", "t": 1.1, "to": [2.5, 0.8], "style": "run" },
+              { "a": "M", "t": 1.1, "to": [1.5, 2.6], "style": "run" },
+              { "a": "M", "t": 1.8, "to": [0, 1.2], "style": "run" },
+              { "a": "H", "t": 1.1, "to": [-1.5, 2.8], "style": "run" },
+              { "a": "H", "t": 1.8, "to": [-3, 1.2], "style": "run" },
+              { "a": "Z2", "t": 1.4, "to": [3, 7], "style": "jog" },
+              { "a": "H", "t": 4.1, "to": [-4, 3.5], "style": "back" },
+              { "a": "M", "t": 4.1, "to": [0.6, 3.0], "style": "back" },
+              { "a": "A5", "t": 4.2, "to": [-2.6, 6.6], "style": "shuffle" },
+              { "a": "H", "t": 7.45, "to": [-3.3, 0.9], "style": "approach", "d": 0.9 }
+            ],
+            "touches": [
+              { "t": 1.0, "a": "Z2", "act": "serve" },
+              { "t": 2.5, "a": "BR", "act": "pass" },
+              { "t": 4.0, "a": "BZ", "act": "set" },
+              { "t": 5.5, "a": "A5", "act": "pass" },
+              { "t": 7.0, "a": "Z", "act": "set" },
+              { "t": 8.45, "a": "H", "act": "attack", "to": [1.5, -6.5] }
+            ],
+            "cues": [
+              { "t": 0.8, "d": 1.3, "cp": 0, "a": "Z" },
+              { "t": 1.6, "d": 1.4, "cp": 1, "a": "H" },
+              { "t": 4.1, "d": 1.4, "cp": 2, "a": "H" }
+            ],
+            "marks": [
+              { "t": 1.0, "label": "Aufschlag: Dreifachwechsel" },
+              { "t": 4.0, "label": "Freeball vom Gegner" }
+            ]
+          }
+        },
+        {
+          "level": "schwer",
+          "name": "Wechsel vorn und hinten gegen echten Angriff",
+          "description": "Volle Rotation mit sechs Spielern: Vorn läuft der Zuspieler von Position 4 nach 2 (Dreifachwechsel), hinten tauschen die Abwehrspezialisten (Außen nach Position 5, Mitte nach Position 6), der Aufschläger geht auf Position 1. Der Gegner (3–6 Spieler) spielt den Angriff aus, Team A wehrt ab und kontert über Position 4.",
+          "progression": "Gegner greift über die Mitte schnell an – der Wechsel muss bis zur Annahme des Gegners abgeschlossen sein.",
+          "regression": "Gegner greift nur aus dem Stand an; Team A wechselt vorn, hinten bleiben alle auf ihren Rotationspositionen.",
+          "constraints": ["Wechsel vorn und hinten gleichzeitig", "Gegner spielt echten Angriff", "Konter über Position 4"],
+          "coachingPoints": [
+            "Alle starten mit dem Treffpunkt – hinten tauschen die Spezialisten mit Abstand zueinander.",
+            "Bis der Gegner zuspielt, steht jeder auf seiner Abwehrposition und ist tief.",
+            "Nach der Abwehr setzen sich die Vorderspieler sofort ab und laufen an."
+          ],
+          "animation": {
+            "view": "full",
+            "actors": [
+              { "id": "Z2", "team": "A", "g": "m", "label": "Z2", "pos": [3, 9.8] },
+              { "id": "Z", "team": "A", "g": "f", "label": "Z", "pos": [-3, 1.5] },
+              { "id": "H", "team": "A", "g": "m", "label": "H", "pos": [0, 1.5] },
+              { "id": "M", "team": "A", "g": "f", "label": "M", "pos": [3, 1.5] },
+              { "id": "M2", "team": "A", "g": "m", "label": "M", "pos": [-3, 7] },
+              { "id": "H2", "team": "A", "g": "f", "label": "H", "pos": [0, 7] },
+              { "id": "BR", "team": "B", "g": "m", "label": "A", "pos": [1, -6] },
+              { "id": "BZ", "team": "B", "g": "f", "label": "Z", "pos": [-1.5, -0.8] },
+              { "id": "BH", "team": "B", "g": "m", "label": "H", "pos": [4, -3.5] }
+            ],
+            "objects": [],
+            "moves": [
+              { "a": "Z", "t": 1.1, "to": [2.5, 0.8], "style": "run" },
+              { "a": "M", "t": 1.1, "to": [1.5, 2.6], "style": "run" },
+              { "a": "M", "t": 1.8, "to": [0, 1.0], "style": "run" },
+              { "a": "H", "t": 1.1, "to": [-1.5, 2.8], "style": "run" },
+              { "a": "H", "t": 1.8, "to": [-3, 1.0], "style": "run" },
+              { "a": "Z2", "t": 1.4, "to": [3, 7], "style": "jog" },
+              { "a": "H2", "t": 1.2, "to": [-3, 7], "style": "jog" },
+              { "a": "M2", "t": 1.2, "to": [-1.5, 8.2], "style": "jog" },
+              { "a": "M2", "t": 2.0, "to": [0, 7.4], "style": "jog" },
+              { "a": "BH", "t": 4.45, "to": [3.3, -0.9], "style": "approach", "d": 0.9 },
+              { "a": "H", "t": 5.5, "to": [-4, 3.5], "style": "run" },
+              { "a": "H", "t": 7.95, "to": [-3.3, 0.9], "style": "approach", "d": 0.9 }
+            ],
+            "touches": [
+              { "t": 1.0, "a": "Z2", "act": "serve" },
+              { "t": 2.5, "a": "BR", "act": "pass" },
+              { "t": 4.0, "a": "BZ", "act": "set" },
+              { "t": 5.45, "a": "BH", "act": "attack" },
+              { "t": 6.1, "a": "H2", "act": "dig" },
+              { "t": 7.5, "a": "Z", "act": "set" },
+              { "t": 8.95, "a": "H", "act": "attack", "to": [-1.5, -6] }
+            ],
+            "cues": [
+              { "t": 0.8, "d": 1.4, "cp": 0, "a": "H2" },
+              { "t": 3.6, "d": 1.6, "cp": 1, "a": "H2" },
+              { "t": 6.2, "d": 1.4, "cp": 2, "a": "H" }
+            ],
+            "marks": [
+              { "t": 1.0, "label": "Aufschlag: Wechsel vorn und hinten" },
+              { "t": 5.45, "label": "Angriff Gegner" }
+            ],
+            "wrong": {
+              "label": "Zuspieler startet erst beim gegnerischen Zuspiel – die Abwehr findet keinen Zuspieler",
+              "moves": [
+                { "a": "Z", "t": 4.4, "to": [2.5, 0.8], "style": "jog" },
+                { "a": "M", "t": 1.1, "to": [1.5, 2.6], "style": "run" },
+                { "a": "M", "t": 1.8, "to": [0, 1.0], "style": "run" },
+                { "a": "H", "t": 1.1, "to": [-1.5, 2.8], "style": "run" },
+                { "a": "H", "t": 1.8, "to": [-3, 1.0], "style": "run" },
+                { "a": "Z2", "t": 1.4, "to": [3, 7], "style": "jog" },
+                { "a": "H2", "t": 1.2, "to": [-3, 7], "style": "jog" },
+                { "a": "M2", "t": 1.2, "to": [-1.5, 8.2], "style": "jog" },
+                { "a": "M2", "t": 2.0, "to": [0, 7.4], "style": "jog" },
+                { "a": "BH", "t": 4.45, "to": [3.3, -0.9], "style": "approach", "d": 0.9 }
+              ],
+              "touches": [
+                { "t": 1.0, "a": "Z2", "act": "serve" },
+                { "t": 2.5, "a": "BR", "act": "pass" },
+                { "t": 4.0, "a": "BZ", "act": "set" },
+                { "t": 5.45, "a": "BH", "act": "attack" },
+                { "t": 6.1, "a": "H2", "act": "dig", "to": [2.4, 1.0], "d": 1.4 }
+              ],
+              "cues": [
+                { "t": 5.0, "d": 2.4, "text": "Zuspieler ist noch unterwegs – die gute Abwehr fällt auf die leere Zuspielposition.", "a": "Z" }
+              ]
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "ste-laeuferwechsel",
+      "title": "Läuferwechsel: Zuspieler läuft aus dem Hinterfeld vor",
+      "summary": "Für Rotationen mit Läufer: Der Zuspieler aus dem Hinterfeld steht regelkonform versteckt hinter einem Vorderspieler und läuft mit dem gegnerischen Aufschlag auf die Zuspielposition.",
+      "goal": "Der Läufer steht spätestens bei der Annahme stabil auf der Zuspielposition und spielt den zweiten Ball kontrolliert; vorn bleiben drei Angreifer verfügbar.",
+      "rationale": "Läuferwechsel nutzt das Team nur gelegentlich – genau deshalb fehlt im Spiel die Routine. Der Laufweg wird gegen den echten Ball (Wurf, dann Aufschlag) trainiert, weil Startzeitpunkt und Lesen der Annahme nur so gekoppelt werden. Vom kurzen Weg aus Position 1 bis zum langen Weg aus Position 6 mit drei Angriffsoptionen steigen Zeitdruck und Entscheidungsanforderung.",
+      "category": "komplex",
+      "focus": [
+        { "focus": "stellungsspiel", "weight": 3 },
+        { "focus": "zuspiel", "weight": 2 },
+        { "focus": "annahme", "weight": 1 },
+        { "focus": "kommunikation", "weight": 1 }
+      ],
+      "levels": ["freizeit", "mixedliga", "ambitioniert"],
+      "durationMin": 15,
+      "players": { "min": 6, "max": 12 },
+      "courts": 1,
+      "material": ["baelle", "netz", "huetchen"],
+      "intensity": 5,
+      "character": "dynamisch",
+      "contactsPerMin": 1.5,
+      "waitPct": 50,
+      "errors": [
+        { "error": "Der Läufer steht vor dem Aufschlag schon neben oder vor dem Vorderspieler seiner Spalte – Positionsfehler.", "correction": "Bis zum Treffpunkt klar hinter dem Vorderspieler bleiben (maßgeblich ist der Bodenkontakt der Füße), erst dann nach vorn." },
+        { "error": "Der Läufer startet erst, wenn die Annahme gespielt ist, und muss im Laufen stellen.", "correction": "Mit dem Aufschlagkontakt sprinten, auf der Zuspielposition abbremsen, dann zum Ball orientieren." },
+        { "error": "Annehmende spielen dem laufenden Zuspieler hinterher statt in die Zielzone.", "correction": "Annahme immer in die Zone zwischen Position 2 und 3 – der Läufer ist bis dahin dort." },
+        { "error": "Läufer kreuzt den Weg eines Annehmenden.", "correction": "Laufweg rechts außen und netznah wählen, Annehmende bleiben hinter der Angriffslinie." }
+      ],
+      "questions": [
+        "Hinter welchem Spieler musst du vor dem Aufschlag stehen, damit kein Positionsfehler entsteht?",
+        "Woran erkennst du früh, ob der Aufschlag genau auf deinen Laufweg kommt?",
+        "Was gewinnt ihr durch den Läufer – und in welchen Rotationen lohnt er sich für euch nicht?"
+      ],
+      "mixedHints": [
+        "Mit Läufer stehen drei Angreifer vorn: Plant, welche Spieler mit hoher Schlagkraft oder großer Reichhöhe dann bevorzugt angespielt werden, und haltet in jeder Rotation die 3-Frauen-Regel ein.",
+        "Wer als Läufer weniger antrittsschnell ist, versteckt sich näher am Netz (kurzer Weg); die Annahme wird dann bewusst etwas höher gespielt, damit mehr Zeit bleibt."
+      ],
+      "safety": [
+        "Läufer und Annehmende laufen aufeinander zu: Läufer bleibt netznah rechts, Annehmende bewegen sich nach vorn-innen.",
+        "Am Netz kontrolliert abbremsen – nicht ins Netz oder gegen den Pfosten laufen (Pfostenpolster prüfen)."
+      ],
+      "tags": ["Läufer", "Läuferwechsel", "4-2", "Annahmeformation", "Positionsregeln"],
+      "variants": [
+        {
+          "level": "leicht",
+          "name": "Laufweg aus Position 1 auf Trainerwurf",
+          "description": "Der Trainer wirft von der Gegenseite einen hohen Ball über das Netz zu einem von zwei Annehmenden. Der Zuspieler startet auf Position 1 versteckt hinter dem Spieler auf Position 2, läuft mit dem Abwurf ein und stellt hoch auf Position 4, dort fängt der Angreifer. Nach 4 Bällen wechseln die Rollen.",
+          "progression": "Würfe schneller und flacher, danach Aufschlag von unten statt Wurf.",
+          "regression": "Läufer startet 2 m näher am Netz; Wurf höher und langsamer.",
+          "constraints": ["Start erst mit dem Abwurf", "Annahme in die Zielzone", "Angreifer fängt"],
+          "coachingPoints": [
+            "Der Ball verlässt die Hand des Trainers – jetzt sprinten.",
+            "Auf der Zuspielposition abbremsen und zur Annahme schauen, bevor der Ball kommt.",
+            "Stell den Ball so hoch, dass er kurz vor der Antenne auf Position 4 herunterfällt."
+          ],
+          "animation": {
+            "view": "full",
+            "actors": [
+              { "id": "T", "team": "C", "g": "m", "label": "T", "pos": [0, -2.5] },
+              { "id": "Z", "team": "A", "g": "f", "label": "Z", "pos": [3.6, 4.0] },
+              { "id": "D", "team": "A", "g": "m", "label": "D", "pos": [3.2, 2.0] },
+              { "id": "A1", "team": "A", "g": "m", "label": "A", "pos": [-1.5, 6.3] },
+              { "id": "A2", "team": "A", "g": "f", "label": "A", "pos": [1.5, 6.3] },
+              { "id": "H", "team": "A", "g": "f", "label": "H", "pos": [-3.3, 1.2] }
+            ],
+            "objects": [
+              { "kind": "zone", "rect": [1.5, 0.2, 3.5, 2.0], "label": "Zuspielposition", "color": "green" }
+            ],
+            "moves": [
+              { "a": "Z", "t": 1.0, "to": [2.5, 0.8], "style": "run" }
+            ],
+            "touches": [
+              { "t": 1.0, "a": "T", "act": "throw" },
+              { "t": 2.3, "a": "A2", "act": "pass" },
+              { "t": 3.8, "a": "Z", "act": "set" },
+              { "t": 5.2, "a": "H", "act": "catch" }
+            ],
+            "cues": [
+              { "t": 0.7, "d": 1.3, "cp": 0, "a": "Z" },
+              { "t": 2.1, "d": 1.3, "cp": 1, "a": "Z" },
+              { "t": 3.6, "d": 1.4, "cp": 2, "a": "Z" }
+            ],
+            "marks": [{ "t": 1.0, "label": "Abwurf: Läufer startet" }]
+          }
+        },
+        {
+          "level": "mittel",
+          "name": "Läufer aus Position 1 gegen Aufschlag",
+          "description": "Aufschlag von der gegenüberliegenden Grundlinie auf drei Annehmende. Der Zuspieler startet auf Position 1 hinter Position 2, die Vorderspieler stehen regelkonform. Zuspiel hoch auf Position 4 mit Angriff, die Mitte läuft als Täuschung an. Der Läufer ruft „Bin da“, sobald er steht.",
+          "progression": "Aufschläge gezielt auf den Laufweg (Position 1) und kurz hinter das Netz.",
+          "regression": "Aufschlag von unten aus 6–7 m; nur zwei Annehmende.",
+          "constraints": ["Start mit dem Aufschlagkontakt", "Positionsregeln vor dem Aufschlag einhalten", "Abschluss mit Angriff Position 4"],
+          "coachingPoints": [
+            "Treffpunkt des Aufschlags = Start, nicht erst die Annahme.",
+            "Ruf „Bin da“, sobald du auf der Zuspielposition stehst.",
+            "Spiel den zweiten Ball vor die Antenne auf Position 4, hoch genug für den vollen Anlauf."
+          ],
+          "animation": {
+            "view": "full",
+            "actors": [
+              { "id": "S", "team": "B", "g": "m", "label": "S", "pos": [-2, -9.8] },
+              { "id": "Z", "team": "A", "g": "f", "label": "Z", "pos": [3.5, 3.4] },
+              { "id": "D", "team": "A", "g": "m", "label": "D", "pos": [3.0, 1.8] },
+              { "id": "M", "team": "A", "g": "f", "label": "M", "pos": [-0.5, 1.3] },
+              { "id": "H", "team": "A", "g": "m", "label": "H", "pos": [-3.3, 3.8] },
+              { "id": "A5", "team": "A", "g": "f", "label": "A", "pos": [-2.6, 6.2] },
+              { "id": "A6", "team": "A", "g": "m", "label": "A", "pos": [0, 6.8] }
+            ],
+            "objects": [
+              { "kind": "zone", "rect": [1.5, 0.2, 3.5, 2.0], "label": "Zuspielposition", "color": "green" }
+            ],
+            "moves": [
+              { "a": "Z", "t": 1.05, "to": [2.5, 0.8], "style": "run" },
+              { "a": "H", "t": 2.6, "to": [-4.0, 3.6], "style": "jog" },
+              { "a": "M", "t": 2.6, "to": [0.6, 3.0], "style": "jog" },
+              { "a": "D", "t": 2.6, "to": [4.0, 3.2], "style": "jog" },
+              { "a": "M", "t": 3.5, "to": [0.3, 0.8], "style": "approach", "d": 0.8 },
+              { "a": "H", "t": 4.45, "to": [-3.3, 0.9], "style": "approach", "d": 0.9 }
+            ],
+            "touches": [
+              { "t": 1.0, "a": "S", "act": "serve" },
+              { "t": 2.5, "a": "A6", "act": "pass" },
+              { "t": 4.0, "a": "Z", "act": "set" },
+              { "t": 5.45, "a": "H", "act": "attack", "to": [1.5, -6.5] }
+            ],
+            "cues": [
+              { "t": 0.7, "d": 1.3, "cp": 0, "a": "Z" },
+              { "t": 2.1, "d": 1.3, "cp": 1, "a": "Z" },
+              { "t": 3.7, "d": 1.3, "cp": 2, "a": "Z" }
+            ],
+            "marks": [{ "t": 1.0, "label": "Aufschlag: Läufer startet" }],
+            "wrong": {
+              "label": "Läufer startet erst bei der Annahme – der Ball ist vor ihm da",
+              "moves": [
+                { "a": "Z", "t": 2.5, "to": [2.5, 0.8], "style": "jog", "d": 1.8 },
+                { "a": "H", "t": 2.6, "to": [-4.0, 3.6], "style": "jog" }
+              ],
+              "touches": [
+                { "t": 1.0, "a": "S", "act": "serve" },
+                { "t": 2.5, "a": "A6", "act": "pass", "to": [2.4, 0.9], "d": 1.5 }
+              ],
+              "cues": [
+                { "t": 2.9, "d": 2.0, "text": "Läufer noch unterwegs – die Annahme fällt auf die leere Zuspielposition.", "a": "Z" }
+              ]
+            }
+          }
+        },
+        {
+          "level": "schwer",
+          "name": "Langer Weg aus Position 6 mit drei Optionen",
+          "description": "Rotation mit dem Zuspieler auf Position 6: Er steht hinter dem Mittelblocker (Position 3) und läuft mit dem Aufschlag diagonal vor. Zwei Annehmende plus Außenangreifer in der Annahme. Der Zuspieler wählt frei zwischen schnellem Ball Mitte, hoch Position 4 und Position 2; alle Vorderspieler laufen an.",
+          "progression": "Aufschläger zielen auf die Laufbahn des Läufers; nach dem Angriff spielt der Trainer sofort einen zweiten Ball als Abwehrball ein.",
+          "regression": "Läufer aus Position 1 statt 6; nur Zuspiel hoch auf Position 4.",
+          "constraints": ["Läufer aus Position 6", "Alle Vorderspieler laufen an", "Zuspieler entscheidet frei"],
+          "coachingPoints": [
+            "Mit dem Treffpunkt diagonal zur Zuspielposition – dicht am Mittelblocker vorbei.",
+            "Die Mitte setzt sich sofort nach dem Aufschlag ab, damit ihr Anlauf zum schnellen Ball passt.",
+            "Spiel den schnellen Ball knapp über die Netzkante vor die Schlaghand der Mitte."
+          ],
+          "animation": {
+            "view": "full",
+            "actors": [
+              { "id": "S", "team": "B", "g": "m", "label": "S", "pos": [2.5, -10] },
+              { "id": "Z", "team": "A", "g": "f", "label": "Z", "pos": [0.5, 3.4] },
+              { "id": "M", "team": "A", "g": "m", "label": "M", "pos": [0.3, 1.4] },
+              { "id": "H", "team": "A", "g": "f", "label": "H", "pos": [-3.4, 4.0] },
+              { "id": "D", "team": "A", "g": "m", "label": "D", "pos": [3.4, 2.0] },
+              { "id": "R5", "team": "A", "g": "f", "label": "A", "pos": [-2.8, 6.2] },
+              { "id": "R1", "team": "A", "g": "m", "label": "A", "pos": [2.8, 6.2] }
+            ],
+            "objects": [
+              { "kind": "zone", "rect": [1.0, 0.2, 3.0, 2.0], "label": "Zuspielposition", "color": "green" }
+            ],
+            "moves": [
+              { "a": "Z", "t": 1.05, "to": [2.0, 0.8], "style": "run" },
+              { "a": "M", "t": 1.1, "to": [0.6, 3.0], "style": "back" },
+              { "a": "H", "t": 2.6, "to": [-4.0, 3.6], "style": "jog" },
+              { "a": "D", "t": 2.6, "to": [4.0, 3.2], "style": "jog" },
+              { "a": "H", "t": 3.4, "to": [-3.3, 0.9], "style": "approach", "d": 0.9 },
+              { "a": "M", "t": 3.55, "to": [0.3, 0.8], "style": "approach", "d": 0.8 }
+            ],
+            "touches": [
+              { "t": 1.0, "a": "S", "act": "serve" },
+              { "t": 2.45, "a": "R1", "act": "pass" },
+              { "t": 3.95, "a": "Z", "act": "set" },
+              { "t": 4.55, "a": "M", "act": "attack", "to": [-1, -6] }
+            ],
+            "cues": [
+              { "t": 0.7, "d": 1.3, "cp": 0, "a": "Z" },
+              { "t": 1.2, "d": 1.4, "cp": 1, "a": "M" },
+              { "t": 3.6, "d": 1.3, "cp": 2, "a": "Z" }
+            ],
+            "marks": [
+              { "t": 1.0, "label": "Aufschlag: Läufer und Mitte starten" },
+              { "t": 3.95, "label": "Zuspiel schnell Mitte" }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "ste-angriffssicherung",
+      "title": "Angriffssicherung: Sicherungskorb um den Angreifer",
+      "summary": "Beim eigenen Angriff schließen die Mitspieler einen Halbkreis um den Angreifer, um Blockabpraller aufzufangen – vom Trainer-Zweitball bis zur vollen 3-2-Sicherung gegen echten Block.",
+      "goal": "Bei jedem eigenen Angriff stehen drei Spieler tief und nah (1,5–3 m) um den Angreifer, zwei decken den Raum dahinter; Abpraller werden hoch in die Feldmitte gespielt und ein zweiter Angriff aufgebaut.",
+      "rationale": "Gegen blockende Teams fallen viele Bälle direkt vor den Angreifer zurück – ohne Sicherung sind das geschenkte Punkte. Sicherung ist vor allem eine Wahrnehmungsaufgabe (Zuspiel lesen, Angreifer begleiten), deshalb wird sie immer mit echtem Zuspiel und Angriff geübt. Der Trainer-Zweitball garantiert in der leichten Variante viele Sicherungsaktionen, der echte Block in den höheren Varianten bringt die Unvorhersehbarkeit des Spiels.",
+      "category": "komplex",
+      "focus": [
+        { "focus": "stellungsspiel", "weight": 3 },
+        { "focus": "feldabwehr", "weight": 2 },
+        { "focus": "angriff", "weight": 2 },
+        { "focus": "kommunikation", "weight": 1 }
+      ],
+      "levels": ["freizeit", "mixedliga", "ambitioniert"],
+      "durationMin": 15,
+      "players": { "min": 6, "max": 12 },
+      "courts": 1,
+      "material": ["baelle", "netz", "kasten"],
+      "intensity": 5,
+      "character": "dynamisch",
+      "contactsPerMin": 2,
+      "waitPct": 40,
+      "errors": [
+        { "error": "Sicherer stehen aufrecht und schauen dem Angriff zu.", "correction": "Mit dem Zuspiel tief gehen, Gewicht nach vorn: Der Abpraller kommt schnell und flach." },
+        { "error": "Sicherer stehen zu weit weg, hinter der Angriffslinie.", "correction": "Nahe Sicherer 1,5–2 m vom Angreifer im Halbkreis, tiefe Sicherer füllen die Lücken dahinter." },
+        { "error": "Der Abpraller wird direkt über das Netz zurückgespielt.", "correction": "Abpraller hoch in die Feldmitte spielen – so entsteht ein neuer, kontrollierter Angriff." },
+        { "error": "Der Zuspieler bleibt nach dem Zuspiel stehen.", "correction": "Nach dem Zuspiel zwei, drei Schritte Richtung Angreifer folgen und tief bleiben." }
+      ],
+      "questions": [
+        "Wohin fallen die meisten Blockabpraller eurer Gegner – direkt vor den Angreifer oder weiter ins Feld?",
+        "Wer ist für den Raum direkt hinter dem Angreifer zuständig, wer für die Feldmitte?",
+        "Wie spielst du einen Abpraller, damit dein Team einen zweiten echten Angriff hat?"
+      ],
+      "mixedHints": [
+        "Gegen Blockspieler mit großer Reichhöhe fallen Abpraller steil und kurz – Sicherer rücken näher heran; gegen niedrigere Blocks kommen sie flacher und weiter ins Feld.",
+        "Angreifer mit hoher Schlagkraft erzeugen schnelle Abpraller: Hier brauchen die Sicherer eine tiefe, stabile Position statt Bewegung im Moment des Schlags."
+      ],
+      "safety": [
+        "Sicherer halten seitlich mind. eine Armlänge Abstand zum Landepunkt des Angreifers, damit niemand auf einen Fuß landet.",
+        "Trainer auf dem Kasten: Kasten standsicher, Pfostenpolster vorhanden, Angreifer schlagen nicht auf den Körper des Trainers."
+      ],
+      "tags": ["Sicherung", "Blockabpraller", "3-2-Sicherung", "Angriff", "Übergang"],
+      "variants": [
+        {
+          "level": "leicht",
+          "name": "Zweitball vom Trainer gegen den Sicherungskorb",
+          "description": "Zuspiel hoch auf Position 4, der Angreifer schlägt ins gegnerische Feld. Sofort danach wirft der Trainer, der auf der Gegenseite am Netz steht, einen zweiten Ball als „Abpraller“ hinter den Angreifer. Zwei Sicherer haben sich beim Zuspiel tief um den Angreifer gestellt und spielen den Ball hoch zum Zuspieler. Rotation nach 5 Angriffen.",
+          "progression": "Trainer wirft schneller und variabler (kurz vor den Angreifer, tief in die Mitte); ein dritter Sicherer kommt dazu.",
+          "regression": "Sicherer stehen von Beginn an in der Sicherungsstellung; Trainer wirft hoch und langsam.",
+          "constraints": ["Sicherungsstellung beim Zuspiel einnehmen", "Abpraller hoch zur Zuspielposition", "5 Angriffe pro Runde"],
+          "coachingPoints": [
+            "Mit dem Zuspiel tief in den Halbkreis hinter den Angreifer – du stehst, bevor er abspringt.",
+            "Spiel den Abpraller hoch in die Zone des Zuspielers, nicht über das Netz."
+          ],
+          "animation": {
+            "view": "full",
+            "actors": [
+              { "id": "Z", "team": "A", "g": "f", "label": "Z", "pos": [2.5, 0.8] },
+              { "id": "H", "team": "A", "g": "m", "label": "H", "pos": [-4.0, 3.5] },
+              { "id": "S1", "team": "A", "g": "f", "label": "S", "pos": [-2.0, 5.0] },
+              { "id": "S2", "team": "A", "g": "m", "label": "S", "pos": [0.5, 4.5] },
+              { "id": "T", "team": "C", "g": "m", "label": "T", "pos": [-2.5, -1.0] }
+            ],
+            "objects": [
+              { "kind": "zone", "rect": [-4.5, 1.5, -0.5, 4.0], "label": "Sicherungsraum", "color": "yellow" }
+            ],
+            "moves": [
+              { "a": "H", "t": 1.45, "to": [-3.3, 0.9], "style": "approach", "d": 0.9 },
+              { "a": "S1", "t": 1.1, "to": [-3.0, 2.8], "style": "run" },
+              { "a": "S2", "t": 1.1, "to": [-1.6, 2.5], "style": "run" }
+            ],
+            "touches": [
+              { "t": 1.0, "a": "Z", "act": "set" },
+              { "t": 2.45, "a": "H", "act": "attack", "to": [1.5, -6.5] },
+              { "t": 2.8, "a": "T", "act": "throw", "b": "b2" },
+              { "t": 3.8, "a": "S1", "act": "dig", "b": "b2" },
+              { "t": 5.2, "a": "Z", "act": "catch", "b": "b2" }
+            ],
+            "cues": [
+              { "t": 1.1, "d": 1.4, "cp": 0, "a": "S1" },
+              { "t": 3.4, "d": 1.4, "cp": 1, "a": "S1" }
+            ],
+            "marks": [
+              { "t": 2.45, "label": "Angriff" },
+              { "t": 2.8, "label": "Zweitball = Abpraller" }
+            ]
+          }
+        },
+        {
+          "level": "mittel",
+          "name": "Echter Block, drei nahe Sicherer",
+          "description": "Ein Blockspieler (oder der Trainer auf dem Kasten) blockt gegenüber Position 4. Zuspiel hoch auf Position 4; Mittelangreifer, Spieler von Position 5 und der Zuspieler bilden den nahen Sicherungskorb. Prallt der Ball vom Block zurück, wird er hoch zur Zuspielposition gespielt, der Zuspieler läuft wieder ein.",
+          "progression": "Blockspieler blockt aktiv ins Feld; Angreifer schlagen bewusst in die Blockhände, um mehr Abpraller zu erzeugen.",
+          "regression": "Blockspieler hält die Hände nur passiv hoch, Angriff aus dem Stand.",
+          "constraints": ["Ein Blockspieler gegenüber Position 4", "Drei nahe Sicherer", "Abpraller hoch zur Zuspielposition"],
+          "coachingPoints": [
+            "Folge dem Zuspiel zum Angreifer und sei tief, wenn er abspringt.",
+            "Schau auf die Blockhände – von dort kommt der Ball zurück.",
+            "Abpraller hoch in die Feldmitte, der Zuspieler holt ihn dort ab."
+          ],
+          "animation": {
+            "view": "full",
+            "actors": [
+              { "id": "Z", "team": "A", "g": "f", "label": "Z", "pos": [2.5, 0.8] },
+              { "id": "H", "team": "A", "g": "m", "label": "H", "pos": [-4.0, 3.5] },
+              { "id": "M", "team": "A", "g": "f", "label": "M", "pos": [0.6, 3.0] },
+              { "id": "A5", "team": "A", "g": "f", "label": "A", "pos": [-3.0, 7.0] },
+              { "id": "BB", "team": "B", "g": "m", "label": "B", "pos": [-3.0, -0.5] }
+            ],
+            "objects": [],
+            "moves": [
+              { "a": "H", "t": 1.45, "to": [-3.3, 0.9], "style": "approach", "d": 0.9 },
+              { "a": "M", "t": 1.2, "to": [-1.8, 2.3], "style": "run" },
+              { "a": "A5", "t": 1.1, "to": [-3.2, 3.3], "style": "run" },
+              { "a": "Z", "t": 1.3, "to": [-0.7, 1.8], "style": "run" },
+              { "a": "Z", "t": 3.6, "to": [1.5, 1.0], "style": "run" }
+            ],
+            "touches": [
+              { "t": 1.0, "a": "Z", "act": "set" },
+              { "t": 2.45, "a": "H", "act": "attack" },
+              { "t": 2.75, "a": "BB", "act": "block" },
+              { "t": 3.5, "a": "A5", "act": "dig" },
+              { "t": 4.9, "a": "Z", "act": "catch" }
+            ],
+            "cues": [
+              { "t": 1.2, "d": 1.3, "cp": 0, "a": "A5" },
+              { "t": 1.9, "d": 1.2, "cp": 1, "a": "M" },
+              { "t": 3.3, "d": 1.4, "cp": 2, "a": "A5" }
+            ],
+            "marks": [
+              { "t": 2.45, "label": "Angriff in den Block" },
+              { "t": 2.75, "label": "Abpraller" }
+            ]
+          }
+        },
+        {
+          "level": "schwer",
+          "name": "3-2-Sicherung mit zweitem Angriff",
+          "description": "Sechs Spieler gegen Zweierblock. Beim Zuspiel auf Position 4 bilden Zuspieler, Mitte und Position 5 den nahen Korb, Position 6 und 1 decken die Lücken dahinter (3-2). Jeder gesicherte Abpraller wird über die Mitte zum Zuspieler gespielt und mit einem zweiten Angriff abgeschlossen. Wechsel der Rollen nach 5 Angriffen.",
+          "progression": "Zuspiel wechselt zwischen Position 4, Mitte und Position 2 – der Korb muss sich jedes Mal neu formen.",
+          "regression": "Einerblock und nur nahe Sicherer; zweiter Angriff als Lob.",
+          "constraints": ["Zweierblock", "3 nahe und 2 tiefe Sicherer", "Gesicherter Ball endet mit zweitem Angriff"],
+          "coachingPoints": [
+            "Nahe Sicherer stehen tief im Halbkreis 1,5–2 m um den Angreifer, bevor er abspringt.",
+            "Tiefe Sicherer füllen die Lücken zwischen den nahen – jeder sieht den Angreifer.",
+            "Nach dem Abpraller laut „Nochmal!“ – der Angreifer setzt sich ab und läuft neu an."
+          ],
+          "animation": {
+            "view": "full",
+            "actors": [
+              { "id": "Z", "team": "A", "g": "f", "label": "Z", "pos": [2.5, 0.8] },
+              { "id": "H", "team": "A", "g": "m", "label": "H", "pos": [-4.0, 3.5] },
+              { "id": "M", "team": "A", "g": "m", "label": "M", "pos": [0.6, 3.0] },
+              { "id": "A5", "team": "A", "g": "f", "label": "A", "pos": [-3.0, 7.0] },
+              { "id": "A6", "team": "A", "g": "m", "label": "A", "pos": [0, 7.0] },
+              { "id": "A1", "team": "A", "g": "f", "label": "A", "pos": [3.0, 7.0] },
+              { "id": "BB", "team": "B", "g": "m", "label": "B", "pos": [-3.0, -0.5] },
+              { "id": "BB2", "team": "B", "g": "f", "label": "B", "pos": [-2.2, -0.5] }
+            ],
+            "objects": [],
+            "moves": [
+              { "a": "H", "t": 1.45, "to": [-3.3, 0.9], "style": "approach", "d": 0.9 },
+              { "a": "H", "t": 3.0, "to": [-4.0, 3.4], "style": "back" },
+              { "a": "H", "t": 5.35, "to": [-3.3, 0.9], "style": "approach", "d": 0.9 },
+              { "a": "M", "t": 1.2, "to": [-1.9, 2.3], "style": "run" },
+              { "a": "A5", "t": 1.1, "to": [-3.3, 3.4], "style": "run" },
+              { "a": "Z", "t": 1.3, "to": [-0.8, 1.9], "style": "run" },
+              { "a": "Z", "t": 3.5, "to": [1.5, 0.8], "style": "run" },
+              { "a": "A6", "t": 1.1, "to": [-1.3, 4.8], "style": "run" },
+              { "a": "A1", "t": 1.1, "to": [1.0, 5.2], "style": "run" }
+            ],
+            "touches": [
+              { "t": 1.0, "a": "Z", "act": "set" },
+              { "t": 2.45, "a": "H", "act": "attack" },
+              { "t": 2.75, "a": "BB", "act": "block" },
+              { "t": 3.45, "a": "M", "act": "dig" },
+              { "t": 4.95, "a": "Z", "act": "set" },
+              { "t": 6.4, "a": "H", "act": "attack", "to": [1.5, -7] }
+            ],
+            "poses": [
+              { "t": 2.35, "a": "BB2", "pose": "jump", "d": 0.7 }
+            ],
+            "cues": [
+              { "t": 1.3, "d": 1.3, "cp": 0, "a": "M" },
+              { "t": 1.5, "d": 1.4, "cp": 1, "a": "A6" },
+              { "t": 3.4, "d": 1.5, "cp": 2, "a": "H" }
+            ],
+            "marks": [
+              { "t": 2.75, "label": "Block: Abpraller" },
+              { "t": 4.95, "label": "Zweiter Angriff" }
+            ],
+            "wrong": {
+              "label": "Ohne Sicherung: alle schauen zu, der Abpraller fällt frei",
+              "moves": [
+                { "a": "H", "t": 1.45, "to": [-3.3, 0.9], "style": "approach", "d": 0.9 }
+              ],
+              "touches": [
+                { "t": 1.0, "a": "Z", "act": "set" },
+                { "t": 2.45, "a": "H", "act": "attack" },
+                { "t": 2.75, "a": "BB", "act": "block", "to": [-2.2, 2.0], "d": 0.7 }
+              ],
+              "cues": [
+                { "t": 2.2, "d": 2.2, "text": "Niemand rückt nach – der Abpraller fällt direkt hinter den Angreifer.", "a": "H" }
+              ]
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

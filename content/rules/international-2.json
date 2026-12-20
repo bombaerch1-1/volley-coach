@@ -1,0 +1,1815 @@
+{
+  "cards": [
+    {
+      "id": "reg-libero-pritschen-vorderzone",
+      "title": "Libera pritscht aus der Vorderzone",
+      "area": "international",
+      "topic": "libero",
+      "situation": "Team A spielt mit Libera. Nach einer Abwehr steht sie mit beiden Füßen in der Vorderzone und spielt den Ball mit einem klassischen oberen Zuspiel zum Außenangreifer auf Position 4. Er springt ab und schlägt den Ball, der beim Kontakt vollständig über der Netzoberkante ist, ins Feld von Team B.",
+      "question": "Wie entscheidet der Schiedsrichter?",
+      "options": [
+        "Kein Fehler: Punkt für Team A",
+        "Fehler von Team A (Angriff nach oberem Zuspiel des Liberos in der Vorderzone): Punkt für Team B",
+        "Fehler der Libera schon beim Zuspiel, unabhängig vom Angriff",
+        "Nur ein Fehler, wenn die Libera beim Zuspiel gesprungen ist"
+      ],
+      "correct": 1,
+      "explanation": "Ein Spieler darf keinen Angriffsschlag vollenden, wenn der Ball beim Schlag vollständig höher als die Netzoberkante ist und von einem oberen Fingerzuspiel des Liberos in dessen Vorderzone kommt (19.3.1.4, 13.3.6). Der Fehler entsteht erst mit dem vollendeten Angriff (Ball ganz über die Netzebene oder vom Gegner berührt). Das Zuspiel selbst ist kein Fehler. Wäre der Ball beim Schlag nicht vollständig über der Netzkante gewesen, wäre der Angriff erlaubt.",
+      "sources": [
+        {
+          "document": "FIVB/DVV Offizielle Volleyballregeln 2025–2028 (FIVB-Original, sinngemäß übersetzt)",
+          "rule": "19.3.1.4, 13.3.6, 13.1.3",
+          "url": "https://www.fivb.com/wp-content/uploads/2025/01/FIVB-Volleyball_Rules2025_2028-EN-v05.pdf",
+          "asOf": "2025-01-01"
+        },
+        {
+          "document": "FIVB Casebook 2025 (Rules of the Game – Volleyball Casebook)",
+          "rule": "Fall 3.35.1",
+          "url": "https://inside.cev.eu/media/n40ey4ap/casebook-2025.pdf",
+          "asOf": "2025"
+        },
+        {
+          "document": "FIVB Refereeing Guidelines and Instructions 2025",
+          "rule": "Rule 13 Item 1",
+          "url": "https://inside.cev.eu/media/bm4jik3r/new-guidelines-instructions-2025.pdf",
+          "asOf": "2025-05-29"
+        }
+      ],
+      "isNew": false,
+      "frame": {
+        "players": [
+          {
+            "id": "A1",
+            "team": "A",
+            "g": "m",
+            "label": "1",
+            "pos": [
+              3,
+              7
+            ]
+          },
+          {
+            "id": "A2",
+            "team": "A",
+            "g": "f",
+            "label": "2",
+            "pos": [
+              3,
+              1.5
+            ]
+          },
+          {
+            "id": "A3",
+            "team": "A",
+            "g": "m",
+            "label": "3",
+            "pos": [
+              0,
+              1.5
+            ]
+          },
+          {
+            "id": "A4",
+            "team": "A",
+            "g": "m",
+            "label": "4",
+            "pos": [
+              -3.3,
+              0.9
+            ],
+            "highlight": true
+          },
+          {
+            "id": "A6",
+            "team": "A",
+            "g": "f",
+            "label": "6",
+            "pos": [
+              0,
+              7
+            ]
+          },
+          {
+            "id": "AL",
+            "team": "A",
+            "g": "f",
+            "label": "L",
+            "pos": [
+              -0.5,
+              2.0
+            ],
+            "highlight": true
+          },
+          {
+            "id": "B1",
+            "team": "B",
+            "g": "f",
+            "label": "1",
+            "pos": [
+              -3,
+              -7
+            ]
+          },
+          {
+            "id": "B2",
+            "team": "B",
+            "g": "m",
+            "label": "2",
+            "pos": [
+              -3,
+              -1.5
+            ]
+          },
+          {
+            "id": "B3",
+            "team": "B",
+            "g": "f",
+            "label": "3",
+            "pos": [
+              0,
+              -1.5
+            ]
+          },
+          {
+            "id": "B4",
+            "team": "B",
+            "g": "m",
+            "label": "4",
+            "pos": [
+              3,
+              -1.5
+            ]
+          },
+          {
+            "id": "B5",
+            "team": "B",
+            "g": "f",
+            "label": "5",
+            "pos": [
+              3,
+              -7
+            ]
+          },
+          {
+            "id": "B6",
+            "team": "B",
+            "g": "m",
+            "label": "6",
+            "pos": [
+              0,
+              -7
+            ]
+          }
+        ],
+        "ball": [
+          -0.5,
+          2.0
+        ],
+        "arrows": [
+          {
+            "from": [
+              -0.5,
+              2.0
+            ],
+            "to": [
+              -3.1,
+              0.7
+            ],
+            "kind": "ball",
+            "label": "oberes Zuspiel"
+          },
+          {
+            "from": [
+              -3.3,
+              0.9
+            ],
+            "to": [
+              -1,
+              -6
+            ],
+            "kind": "attack"
+          }
+        ],
+        "zones": [
+          {
+            "rect": [
+              -4.5,
+              0,
+              4.5,
+              3
+            ],
+            "color": "yellow",
+            "label": "Vorderzone A"
+          }
+        ]
+      }
+    },
+    {
+      "id": "reg-libero-bagger-vorderzone",
+      "title": "Libera baggert aus der Vorderzone",
+      "area": "international",
+      "topic": "libero",
+      "situation": "Die Libera von Team A steht in der Vorderzone und spielt den zweiten Ball mit einem Bagger hoch zur Mittelblockerin auf Position 3. Diese springt ab und schlägt den Ball über der Netzoberkante ins Feld von Team B.",
+      "question": "Wie entscheidet der Schiedsrichter?",
+      "options": [
+        "Fehler, weil die Libera in der Vorderzone zugespielt hat",
+        "Kein Fehler: Die Einschränkung gilt nur nach einem oberen Fingerzuspiel des Liberos",
+        "Fehler, weil eine Libera nie den zweiten Ball spielen darf",
+        "Kein Fehler, aber nur weil die Mittelblockerin eine Vorderspielerin ist"
+      ],
+      "correct": 1,
+      "explanation": "Regel 19.3.1.4 verbietet den vollendeten Angriff über Netzhöhe nur nach einem oberen Fingerzuspiel des Liberos in der Vorderzone. Ein Bagger des Liberos schränkt den Angriff nicht ein, auch nicht aus der Vorderzone. Ebenso frei angreifbar ist ein oberes Zuspiel des Liberos von hinter der Vorderzone; maßgeblich ist sein letzter Bodenkontakt (Casebook 5.27).",
+      "sources": [
+        {
+          "document": "FIVB/DVV Offizielle Volleyballregeln 2025–2028 (FIVB-Original, sinngemäß übersetzt)",
+          "rule": "19.3.1.4",
+          "url": "https://www.fivb.com/wp-content/uploads/2025/01/FIVB-Volleyball_Rules2025_2028-EN-v05.pdf",
+          "asOf": "2025-01-01"
+        },
+        {
+          "document": "FIVB Casebook 2025 (Rules of the Game – Volleyball Casebook)",
+          "rule": "Fall 5.27",
+          "url": "https://inside.cev.eu/media/n40ey4ap/casebook-2025.pdf",
+          "asOf": "2025"
+        }
+      ],
+      "isNew": false,
+      "frame": {
+        "players": [
+          {
+            "id": "A1",
+            "team": "A",
+            "g": "m",
+            "label": "1",
+            "pos": [
+              3,
+              7
+            ]
+          },
+          {
+            "id": "A2",
+            "team": "A",
+            "g": "f",
+            "label": "2",
+            "pos": [
+              3,
+              1.5
+            ]
+          },
+          {
+            "id": "A3",
+            "team": "A",
+            "g": "f",
+            "label": "3",
+            "pos": [
+              0.3,
+              0.8
+            ],
+            "highlight": true
+          },
+          {
+            "id": "A4",
+            "team": "A",
+            "g": "f",
+            "label": "4",
+            "pos": [
+              -3,
+              1.5
+            ]
+          },
+          {
+            "id": "A5",
+            "team": "A",
+            "g": "m",
+            "label": "5",
+            "pos": [
+              -3,
+              7
+            ]
+          },
+          {
+            "id": "AL",
+            "team": "A",
+            "g": "f",
+            "label": "L",
+            "pos": [
+              1.2,
+              2.2
+            ],
+            "highlight": true
+          },
+          {
+            "id": "B1",
+            "team": "B",
+            "g": "f",
+            "label": "1",
+            "pos": [
+              -3,
+              -7
+            ]
+          },
+          {
+            "id": "B2",
+            "team": "B",
+            "g": "m",
+            "label": "2",
+            "pos": [
+              -3,
+              -1.5
+            ]
+          },
+          {
+            "id": "B3",
+            "team": "B",
+            "g": "f",
+            "label": "3",
+            "pos": [
+              0,
+              -1.5
+            ]
+          },
+          {
+            "id": "B4",
+            "team": "B",
+            "g": "m",
+            "label": "4",
+            "pos": [
+              3,
+              -1.5
+            ]
+          },
+          {
+            "id": "B5",
+            "team": "B",
+            "g": "f",
+            "label": "5",
+            "pos": [
+              3,
+              -7
+            ]
+          },
+          {
+            "id": "B6",
+            "team": "B",
+            "g": "m",
+            "label": "6",
+            "pos": [
+              0,
+              -7
+            ]
+          }
+        ],
+        "ball": [
+          1.2,
+          2.2
+        ],
+        "arrows": [
+          {
+            "from": [
+              1.2,
+              2.2
+            ],
+            "to": [
+              0.4,
+              0.6
+            ],
+            "kind": "ball",
+            "label": "Bagger"
+          },
+          {
+            "from": [
+              0.3,
+              0.8
+            ],
+            "to": [
+              2,
+              -5
+            ],
+            "kind": "attack"
+          }
+        ],
+        "zones": [
+          {
+            "rect": [
+              -4.5,
+              0,
+              4.5,
+              3
+            ],
+            "color": "yellow",
+            "label": "Vorderzone A"
+          }
+        ]
+      }
+    },
+    {
+      "id": "reg-libero-letzter-bodenkontakt",
+      "title": "Libera: ein Fuß schon hinter der Angriffslinie",
+      "area": "international",
+      "topic": "libero",
+      "situation": "Die Libera von Team B spielt den Ball mit einem klassischen oberen Zuspiel. Im Moment des Zuspiels hat sie einen Fuß gerade hinter die Angriffslinie gesetzt, den anderen hat sie in der Luft – zuletzt stand dieser Fuß in der Vorderzone. Der Diagonalangreifer schlägt den Ball über Netzhöhe ins Feld von Team A.",
+      "question": "Wie entscheidet der Schiedsrichter?",
+      "options": [
+        "Kein Fehler, weil ein Fuß bereits hinter der Angriffslinie steht",
+        "Fehler: Das Zuspiel gilt als in der Vorderzone ausgeführt – Punkt für Team A",
+        "Kein Fehler, weil der Diagonalangreifer ein Vorderspieler ist",
+        "Wiederholung, weil die Position nicht eindeutig ist"
+      ],
+      "correct": 1,
+      "explanation": "Für die Position des Liberos zählt der letzte Bodenkontakt. Der Fuß in der Luft hatte seinen letzten Bodenkontakt in der Vorderzone; damit gilt das obere Zuspiel als in der Vorderzone ausgeführt (Casebook 5.27). Der vollendete Angriff über Netzhöhe ist deshalb ein Fehler (19.3.1.4, 13.3.6). Die Angriffslinie selbst gehört zur Vorderzone (1.4.1).",
+      "sources": [
+        {
+          "document": "FIVB/DVV Offizielle Volleyballregeln 2025–2028 (FIVB-Original, sinngemäß übersetzt)",
+          "rule": "19.3.1.4, 13.3.6, 1.4.1",
+          "url": "https://www.fivb.com/wp-content/uploads/2025/01/FIVB-Volleyball_Rules2025_2028-EN-v05.pdf",
+          "asOf": "2025-01-01"
+        },
+        {
+          "document": "FIVB Casebook 2025 (Rules of the Game – Volleyball Casebook)",
+          "rule": "Fall 5.27",
+          "url": "https://inside.cev.eu/media/n40ey4ap/casebook-2025.pdf",
+          "asOf": "2025"
+        }
+      ],
+      "isNew": false,
+      "frame": {
+        "players": [
+          {
+            "id": "A1",
+            "team": "A",
+            "g": "m",
+            "label": "1",
+            "pos": [
+              3,
+              7
+            ]
+          },
+          {
+            "id": "A2",
+            "team": "A",
+            "g": "f",
+            "label": "2",
+            "pos": [
+              3,
+              1.5
+            ]
+          },
+          {
+            "id": "A3",
+            "team": "A",
+            "g": "m",
+            "label": "3",
+            "pos": [
+              0,
+              1.5
+            ]
+          },
+          {
+            "id": "A4",
+            "team": "A",
+            "g": "f",
+            "label": "4",
+            "pos": [
+              -3,
+              1.5
+            ]
+          },
+          {
+            "id": "A5",
+            "team": "A",
+            "g": "m",
+            "label": "5",
+            "pos": [
+              -3,
+              7
+            ]
+          },
+          {
+            "id": "A6",
+            "team": "A",
+            "g": "f",
+            "label": "6",
+            "pos": [
+              0,
+              7
+            ]
+          },
+          {
+            "id": "B1",
+            "team": "B",
+            "g": "f",
+            "label": "1",
+            "pos": [
+              -3,
+              -7
+            ]
+          },
+          {
+            "id": "B2",
+            "team": "B",
+            "g": "m",
+            "label": "2",
+            "pos": [
+              -3.3,
+              -0.9
+            ],
+            "highlight": true
+          },
+          {
+            "id": "B3",
+            "team": "B",
+            "g": "f",
+            "label": "3",
+            "pos": [
+              0,
+              -1.5
+            ]
+          },
+          {
+            "id": "B4",
+            "team": "B",
+            "g": "m",
+            "label": "4",
+            "pos": [
+              3,
+              -1.5
+            ]
+          },
+          {
+            "id": "B5",
+            "team": "B",
+            "g": "f",
+            "label": "5",
+            "pos": [
+              3,
+              -7
+            ]
+          },
+          {
+            "id": "BL",
+            "team": "B",
+            "g": "f",
+            "label": "L",
+            "pos": [
+              0.5,
+              -3.1
+            ],
+            "highlight": true
+          }
+        ],
+        "ball": [
+          0.5,
+          -3.1
+        ],
+        "arrows": [
+          {
+            "from": [
+              0.5,
+              -3.1
+            ],
+            "to": [
+              -3.1,
+              -0.7
+            ],
+            "kind": "ball",
+            "label": "oberes Zuspiel"
+          },
+          {
+            "from": [
+              -3.3,
+              -0.9
+            ],
+            "to": [
+              1,
+              6
+            ],
+            "kind": "attack"
+          }
+        ],
+        "zones": [
+          {
+            "rect": [
+              -4.5,
+              -3,
+              4.5,
+              0
+            ],
+            "color": "yellow",
+            "label": "Vorderzone B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "reg-libero-blockversuch",
+      "title": "Libero springt am Netz mit hoch",
+      "area": "international",
+      "topic": "libero",
+      "situation": "Team B greift über Position 4 an. Der Libero von Team A steht nach einer Abwehraktion zufällig am Netz und springt neben seiner Blockspielerin mit den Händen über der Netzkante hoch. Niemand berührt den Ball; der Angriff landet hinter der Grundlinie von Team A im Aus.",
+      "question": "Wie entscheidet der Schiedsrichter?",
+      "options": [
+        "Punkt für Team A, weil der Angriff im Aus war",
+        "Punkt für Team B: Schon der Blockversuch des Liberos ist ein Fehler",
+        "Doppelfehler: Wiederholung",
+        "Punkt für Team A; der Libero erhält eine Verwarnung"
+      ],
+      "correct": 1,
+      "explanation": "Der Libero darf weder blocken noch einen Block versuchen – auch ein Blockversuch ohne Ballberührung ist ein Fehler (19.3.1.3, 14.6.6). Dieser Fehler geschieht vor dem Aus des Angriffs und wird deshalb geahndet; bei aufeinanderfolgenden Fehlern zählt nur der erste (6.1.2.1). Anders bei einem Hinterspieler: Sein bloßer Blockversuch ohne Ballberührung und ohne Beteiligung an einem vollendeten Block ist kein Fehler (14.6.2).",
+      "sources": [
+        {
+          "document": "FIVB/DVV Offizielle Volleyballregeln 2025–2028 (FIVB-Original, sinngemäß übersetzt)",
+          "rule": "19.3.1.3, 14.6.6, 14.6.2, 6.1.2.1",
+          "url": "https://www.fivb.com/wp-content/uploads/2025/01/FIVB-Volleyball_Rules2025_2028-EN-v05.pdf",
+          "asOf": "2025-01-01"
+        },
+        {
+          "document": "FIVB Casebook 2025 (Rules of the Game – Volleyball Casebook)",
+          "rule": "Fall 3.47",
+          "url": "https://inside.cev.eu/media/n40ey4ap/casebook-2025.pdf",
+          "asOf": "2025"
+        }
+      ],
+      "isNew": false,
+      "frame": {
+        "players": [
+          {
+            "id": "A1",
+            "team": "A",
+            "g": "m",
+            "label": "1",
+            "pos": [
+              3,
+              7
+            ]
+          },
+          {
+            "id": "A2",
+            "team": "A",
+            "g": "f",
+            "label": "2",
+            "pos": [
+              3.3,
+              0.4
+            ]
+          },
+          {
+            "id": "A3",
+            "team": "A",
+            "g": "m",
+            "label": "3",
+            "pos": [
+              0,
+              1.5
+            ]
+          },
+          {
+            "id": "A4",
+            "team": "A",
+            "g": "f",
+            "label": "4",
+            "pos": [
+              -3,
+              1.5
+            ]
+          },
+          {
+            "id": "A5",
+            "team": "A",
+            "g": "m",
+            "label": "5",
+            "pos": [
+              -3,
+              7
+            ]
+          },
+          {
+            "id": "AL",
+            "team": "A",
+            "g": "m",
+            "label": "L",
+            "pos": [
+              2.4,
+              0.4
+            ],
+            "highlight": true
+          },
+          {
+            "id": "B1",
+            "team": "B",
+            "g": "f",
+            "label": "1",
+            "pos": [
+              -3,
+              -7
+            ]
+          },
+          {
+            "id": "B2",
+            "team": "B",
+            "g": "m",
+            "label": "2",
+            "pos": [
+              -3,
+              -1.5
+            ]
+          },
+          {
+            "id": "B3",
+            "team": "B",
+            "g": "f",
+            "label": "3",
+            "pos": [
+              0,
+              -1.5
+            ]
+          },
+          {
+            "id": "B4",
+            "team": "B",
+            "g": "m",
+            "label": "4",
+            "pos": [
+              3.3,
+              -0.9
+            ],
+            "highlight": true
+          },
+          {
+            "id": "B5",
+            "team": "B",
+            "g": "f",
+            "label": "5",
+            "pos": [
+              3,
+              -7
+            ]
+          },
+          {
+            "id": "B6",
+            "team": "B",
+            "g": "m",
+            "label": "6",
+            "pos": [
+              0,
+              -7
+            ]
+          }
+        ],
+        "ball": [
+          2.6,
+          10.3
+        ],
+        "arrows": [
+          {
+            "from": [
+              3.3,
+              -0.9
+            ],
+            "to": [
+              2.6,
+              10.3
+            ],
+            "kind": "attack",
+            "label": "Aus"
+          }
+        ],
+        "zones": []
+      }
+    },
+    {
+      "id": "reg-libero-wechsel-verspaetet",
+      "title": "Libera kommt nach dem Aufschlagpfiff",
+      "area": "international",
+      "topic": "libero",
+      "situation": "Der erste Schiedsrichter hat bereits zum Aufschlag gepfiffen, als die Libera von Team B noch schnell für den Spieler auf Position 5 aufs Feld läuft. Der Aufschlag ist noch nicht ausgeführt. Es ist der erste verspätete Liberowechsel von Team B in diesem Spiel.",
+      "question": "Wie entscheidet der Schiedsrichter?",
+      "options": [
+        "Der Wechsel wird abgelehnt, Verzögerungssanktion für Team B",
+        "Der Wechsel wird zugelassen; nach dem Ballwechsel wird der Kapitän darauf hingewiesen, dass Wiederholungen sanktioniert werden",
+        "Unzulässiger Wechsel: Punkt und Aufschlag für Team A",
+        "Der Schiedsrichter pfeift einfach erneut, ohne Hinweis"
+      ],
+      "correct": 1,
+      "explanation": "Liberowechsel sind nur bei totem Ball vor dem Aufschlagpfiff zulässig (19.3.2.4). Ein Wechsel nach dem Pfiff, aber vor dem Schlag soll nicht abgelehnt werden; nach dem Ballwechsel wird der Spielkapitän informiert, dass dies unzulässig ist und Wiederholungen sanktioniert werden (19.3.2.5). Jeder weitere verspätete Liberowechsel führt zur sofortigen Unterbrechung und einer Verzögerungssanktion (19.3.2.6).",
+      "sources": [
+        {
+          "document": "FIVB/DVV Offizielle Volleyballregeln 2025–2028 (FIVB-Original, sinngemäß übersetzt)",
+          "rule": "19.3.2.4, 19.3.2.5, 19.3.2.6",
+          "url": "https://www.fivb.com/wp-content/uploads/2025/01/FIVB-Volleyball_Rules2025_2028-EN-v05.pdf",
+          "asOf": "2025-01-01"
+        }
+      ],
+      "isNew": false
+    },
+    {
+      "id": "reg-libero-falscher-ruecktausch",
+      "title": "Libera geht für die falsche Spielerin raus",
+      "area": "international",
+      "topic": "libero",
+      "situation": "Die Libera von Team A hat in der Annahme die Spielerin auf Position 5 ersetzt. Als sie nach vorne rotieren müsste, kommt für sie nicht die Spielerin, die sie ersetzt hatte, sondern eine andere Spielerin von der Bank. Der zweite Schiedsrichter bemerkt das, bevor der nächste Ballwechsel beginnt.",
+      "question": "Wie entscheidet der Schiedsrichter?",
+      "options": [
+        "Zulässig, Liberowechsel sind unbegrenzt",
+        "Unzulässiger Liberowechsel: Er wird korrigiert, Team A erhält eine Verzögerungssanktion",
+        "Punkt und Aufschlag für Team B, Punkte von Team A werden gestrichen",
+        "Zulässig, wenn die neue Spielerin ebenfalls eine Hinterspielerin ist"
+      ],
+      "correct": 1,
+      "explanation": "Der Libero darf nur durch den Spieler ersetzt werden, den er ersetzt hat (regulärer Ersatzspieler), oder durch den zweiten Libero (19.3.2.2). Ein unzulässiger Liberowechsel wird wie ein unzulässiger Wechsel behandelt: Vor Beginn des nächsten Ballwechsels bemerkt, korrigieren die Schiedsrichter ihn und die Mannschaft erhält eine Verzögerungssanktion. Wird er erst später bemerkt, gelten die Folgen eines unzulässigen Wechsels (19.3.2.9, 15.9).",
+      "sources": [
+        {
+          "document": "FIVB/DVV Offizielle Volleyballregeln 2025–2028 (FIVB-Original, sinngemäß übersetzt)",
+          "rule": "19.3.2.2, 19.3.2.9, 15.9",
+          "url": "https://www.fivb.com/wp-content/uploads/2025/01/FIVB-Volleyball_Rules2025_2028-EN-v05.pdf",
+          "asOf": "2025-01-01"
+        }
+      ],
+      "isNew": false
+    },
+    {
+      "id": "reg-hinterfeld-absprung-auf-linie",
+      "title": "Hinterfeldangriff: Absprung auf der Linie",
+      "area": "international",
+      "topic": "hinterfeld",
+      "situation": "Der Diagonalangreifer von Team A steht in der Rotation auf Position 1 (Hinterspieler). Er springt zu einem Hinterfeldangriff ab, dabei berührt seine Ferse beim Absprung die Angriffslinie. Er trifft den Ball deutlich über der Netzkante, der Ball landet im Feld von Team B.",
+      "question": "Wie entscheidet der Schiedsrichter?",
+      "options": [
+        "Kein Fehler, weil er im Wesentlichen hinter der Linie stand",
+        "Fehler: Beim Absprung darf der Fuß die Angriffslinie weder berühren noch überschreiten – Punkt für Team B",
+        "Kein Fehler, weil er nach dem Schlag in der Vorderzone landen darf",
+        "Fehler nur, wenn er in der Vorderzone landet"
+      ],
+      "correct": 1,
+      "explanation": "Ein Hinterspieler darf aus jeder Höhe angreifen, wenn er hinter der Vorderzone abspringt; beim Absprung darf sein Fuß die Angriffslinie weder berührt noch überschritten haben (13.2.2, 13.2.2.1). Die Landung in der Vorderzone ist erlaubt (13.2.2.2). Da der Ball beim Schlag vollständig über der Netzkante war und der Angriff vollendet wurde, ist es ein Fehler (13.3.3).",
+      "sources": [
+        {
+          "document": "FIVB/DVV Offizielle Volleyballregeln 2025–2028 (FIVB-Original, sinngemäß übersetzt)",
+          "rule": "13.2.2, 13.2.2.1, 13.2.2.2, 13.3.3",
+          "url": "https://www.fivb.com/wp-content/uploads/2025/01/FIVB-Volleyball_Rules2025_2028-EN-v05.pdf",
+          "asOf": "2025-01-01"
+        }
+      ],
+      "isNew": false,
+      "frame": {
+        "players": [
+          {
+            "id": "A1",
+            "team": "A",
+            "g": "m",
+            "label": "1",
+            "pos": [
+              2.5,
+              3.0
+            ],
+            "highlight": true
+          },
+          {
+            "id": "A2",
+            "team": "A",
+            "g": "f",
+            "label": "Z",
+            "pos": [
+              1.5,
+              0.8
+            ]
+          },
+          {
+            "id": "A3",
+            "team": "A",
+            "g": "m",
+            "label": "3",
+            "pos": [
+              0,
+              1.5
+            ]
+          },
+          {
+            "id": "A4",
+            "team": "A",
+            "g": "f",
+            "label": "4",
+            "pos": [
+              -3,
+              1.5
+            ]
+          },
+          {
+            "id": "A5",
+            "team": "A",
+            "g": "m",
+            "label": "5",
+            "pos": [
+              -3,
+              7
+            ]
+          },
+          {
+            "id": "A6",
+            "team": "A",
+            "g": "f",
+            "label": "6",
+            "pos": [
+              0,
+              7
+            ]
+          },
+          {
+            "id": "B1",
+            "team": "B",
+            "g": "f",
+            "label": "1",
+            "pos": [
+              -3,
+              -7
+            ]
+          },
+          {
+            "id": "B2",
+            "team": "B",
+            "g": "m",
+            "label": "2",
+            "pos": [
+              -3,
+              -1.5
+            ]
+          },
+          {
+            "id": "B3",
+            "team": "B",
+            "g": "f",
+            "label": "3",
+            "pos": [
+              0,
+              -1.5
+            ]
+          },
+          {
+            "id": "B4",
+            "team": "B",
+            "g": "m",
+            "label": "4",
+            "pos": [
+              3,
+              -1.5
+            ]
+          },
+          {
+            "id": "B5",
+            "team": "B",
+            "g": "f",
+            "label": "5",
+            "pos": [
+              3,
+              -7
+            ]
+          },
+          {
+            "id": "B6",
+            "team": "B",
+            "g": "m",
+            "label": "6",
+            "pos": [
+              0,
+              -7
+            ]
+          }
+        ],
+        "ball": [
+          2.5,
+          2.6
+        ],
+        "arrows": [
+          {
+            "from": [
+              3,
+              6
+            ],
+            "to": [
+              2.5,
+              3.1
+            ],
+            "kind": "run",
+            "label": "Anlauf"
+          },
+          {
+            "from": [
+              1.5,
+              0.8
+            ],
+            "to": [
+              2.5,
+              2.6
+            ],
+            "kind": "ball"
+          },
+          {
+            "from": [
+              2.5,
+              3.0
+            ],
+            "to": [
+              -1,
+              -6
+            ],
+            "kind": "attack"
+          }
+        ],
+        "zones": [
+          {
+            "rect": [
+              -4.5,
+              0,
+              4.5,
+              3
+            ],
+            "color": "yellow",
+            "label": "Vorderzone A"
+          },
+          {
+            "rect": [
+              -4.5,
+              2.95,
+              4.5,
+              3.05
+            ],
+            "color": "red",
+            "label": "Angriffslinie"
+          }
+        ]
+      }
+    },
+    {
+      "id": "reg-hinterfeld-zuspielerin-ueber-netzhoehe",
+      "title": "Hinterfeld-Zuspielerin spielt über Netzhöhe rüber",
+      "area": "international",
+      "topic": "hinterfeld",
+      "situation": "Team A spielt ausnahmsweise mit Läuferin: Die Zuspielerin steht auf Position 1. Sie springt in der Vorderzone ab und spielt den zweiten Ball, der vollständig über der Netzkante ist, mit einem oberen Zuspiel Richtung Netz zu ihrem Mittelangreifer. Bevor er den Ball erreicht, überquert der Ball die Netzebene und wird vom Block von Team B berührt.",
+      "question": "Wie entscheidet der Schiedsrichter?",
+      "options": [
+        "Kein Fehler: Es war als Zuspiel gedacht",
+        "Fehler von Team A: unzulässiger Angriffsschlag einer Hinterspielerin – Punkt für Team B",
+        "Fehler von Team B: Blocken eines Zuspiels",
+        "Doppelfehler: Wiederholung"
+      ],
+      "correct": 1,
+      "explanation": "Jede Aktion, die den Ball zum Gegner lenkt (außer Aufschlag und Block), ist ein Angriffsschlag (13.1.1) – auch ein zu weites Zuspiel. Er ist vollendet, sobald der Ball die Netzebene vollständig überquert oder vom Gegner berührt wird (13.1.3). Eine Hinterspielerin, die so aus der Vorderzone einen Ball vollständig über Netzhöhe spielt, begeht einen Fehler (13.3.3, Casebook 3.32); der Ballwechsel geht an die blockende Mannschaft.",
+      "sources": [
+        {
+          "document": "FIVB/DVV Offizielle Volleyballregeln 2025–2028 (FIVB-Original, sinngemäß übersetzt)",
+          "rule": "13.1.1, 13.1.3, 13.3.3",
+          "url": "https://www.fivb.com/wp-content/uploads/2025/01/FIVB-Volleyball_Rules2025_2028-EN-v05.pdf",
+          "asOf": "2025-01-01"
+        },
+        {
+          "document": "FIVB Casebook 2025 (Rules of the Game – Volleyball Casebook)",
+          "rule": "Fall 3.32",
+          "url": "https://inside.cev.eu/media/n40ey4ap/casebook-2025.pdf",
+          "asOf": "2025"
+        }
+      ],
+      "isNew": false,
+      "frame": {
+        "players": [
+          {
+            "id": "A1",
+            "team": "A",
+            "g": "f",
+            "label": "Z",
+            "pos": [
+              1.2,
+              1.2
+            ],
+            "highlight": true
+          },
+          {
+            "id": "A2",
+            "team": "A",
+            "g": "f",
+            "label": "2",
+            "pos": [
+              3,
+              1.5
+            ]
+          },
+          {
+            "id": "A3",
+            "team": "A",
+            "g": "m",
+            "label": "3",
+            "pos": [
+              0.4,
+              1.6
+            ]
+          },
+          {
+            "id": "A4",
+            "team": "A",
+            "g": "f",
+            "label": "4",
+            "pos": [
+              -3,
+              1.5
+            ]
+          },
+          {
+            "id": "A5",
+            "team": "A",
+            "g": "m",
+            "label": "5",
+            "pos": [
+              -3,
+              7
+            ]
+          },
+          {
+            "id": "A6",
+            "team": "A",
+            "g": "f",
+            "label": "6",
+            "pos": [
+              0,
+              7
+            ]
+          },
+          {
+            "id": "B1",
+            "team": "B",
+            "g": "f",
+            "label": "1",
+            "pos": [
+              -3,
+              -7
+            ]
+          },
+          {
+            "id": "B2",
+            "team": "B",
+            "g": "m",
+            "label": "2",
+            "pos": [
+              -3,
+              -1.5
+            ]
+          },
+          {
+            "id": "B3",
+            "team": "B",
+            "g": "f",
+            "label": "3",
+            "pos": [
+              0.3,
+              -0.4
+            ],
+            "highlight": true
+          },
+          {
+            "id": "B4",
+            "team": "B",
+            "g": "m",
+            "label": "4",
+            "pos": [
+              3,
+              -1.5
+            ]
+          },
+          {
+            "id": "B5",
+            "team": "B",
+            "g": "f",
+            "label": "5",
+            "pos": [
+              3,
+              -7
+            ]
+          },
+          {
+            "id": "B6",
+            "team": "B",
+            "g": "m",
+            "label": "6",
+            "pos": [
+              0,
+              -7
+            ]
+          }
+        ],
+        "ball": [
+          0.3,
+          -0.1
+        ],
+        "arrows": [
+          {
+            "from": [
+              3,
+              7
+            ],
+            "to": [
+              1.2,
+              1.3
+            ],
+            "kind": "run",
+            "label": "Läuferin"
+          },
+          {
+            "from": [
+              1.2,
+              1.2
+            ],
+            "to": [
+              0.3,
+              -0.1
+            ],
+            "kind": "ball",
+            "label": "zu weit"
+          }
+        ],
+        "zones": [
+          {
+            "rect": [
+              -4.5,
+              0,
+              4.5,
+              3
+            ],
+            "color": "yellow",
+            "label": "Vorderzone A"
+          }
+        ]
+      }
+    },
+    {
+      "id": "reg-hinterfeld-netzband-zurueck",
+      "title": "Hinterfeldangriff prallt vom Netz zurück",
+      "area": "international",
+      "topic": "hinterfeld",
+      "situation": "Die Hinterspielerin von Team B auf Position 6 springt in der Vorderzone ab und schlägt den zweiten Ball, der vollständig über der Netzkante ist. Der Ball prallt von der Netzkante zurück auf die eigene Seite, ohne dass ein Spieler von Team A ihn berührt. Ein Mitspieler baggert ihn mit dem dritten Kontakt hinüber.",
+      "question": "Wie entscheidet der Schiedsrichter?",
+      "options": [
+        "Fehler: unzulässiger Hinterfeldangriff – Punkt für Team A",
+        "Kein Fehler: Der Angriffsschlag ist nicht vollendet, das Spiel läuft weiter",
+        "Fehler wegen vier Berührungen",
+        "Wiederholung"
+      ],
+      "correct": 1,
+      "explanation": "Ein Angriffsschlag ist erst vollendet, wenn der Ball die Netzebene vollständig überquert oder vom Gegner berührt wird (13.1.3). Prallt er vom Netz zurück, ohne dass das geschieht, ist der Hinterfeldangriff nicht vollendet und damit kein Fehler (Casebook 3.34). Der Angriff war der zweite Kontakt, der Bagger danach der dritte – das ist erlaubt.",
+      "sources": [
+        {
+          "document": "FIVB/DVV Offizielle Volleyballregeln 2025–2028 (FIVB-Original, sinngemäß übersetzt)",
+          "rule": "13.1.3, 13.3.3",
+          "url": "https://www.fivb.com/wp-content/uploads/2025/01/FIVB-Volleyball_Rules2025_2028-EN-v05.pdf",
+          "asOf": "2025-01-01"
+        },
+        {
+          "document": "FIVB Casebook 2025 (Rules of the Game – Volleyball Casebook)",
+          "rule": "Fall 3.34",
+          "url": "https://inside.cev.eu/media/n40ey4ap/casebook-2025.pdf",
+          "asOf": "2025"
+        }
+      ],
+      "isNew": false,
+      "frame": {
+        "players": [
+          {
+            "id": "A1",
+            "team": "A",
+            "g": "m",
+            "label": "1",
+            "pos": [
+              3,
+              7
+            ]
+          },
+          {
+            "id": "A2",
+            "team": "A",
+            "g": "f",
+            "label": "2",
+            "pos": [
+              3,
+              1.5
+            ]
+          },
+          {
+            "id": "A3",
+            "team": "A",
+            "g": "m",
+            "label": "3",
+            "pos": [
+              0,
+              1.5
+            ]
+          },
+          {
+            "id": "A4",
+            "team": "A",
+            "g": "f",
+            "label": "4",
+            "pos": [
+              -3,
+              1.5
+            ]
+          },
+          {
+            "id": "A5",
+            "team": "A",
+            "g": "m",
+            "label": "5",
+            "pos": [
+              -3,
+              7
+            ]
+          },
+          {
+            "id": "A6",
+            "team": "A",
+            "g": "f",
+            "label": "6",
+            "pos": [
+              0,
+              7
+            ]
+          },
+          {
+            "id": "B1",
+            "team": "B",
+            "g": "f",
+            "label": "1",
+            "pos": [
+              -3,
+              -7
+            ]
+          },
+          {
+            "id": "B2",
+            "team": "B",
+            "g": "m",
+            "label": "2",
+            "pos": [
+              -3,
+              -1.5
+            ]
+          },
+          {
+            "id": "B3",
+            "team": "B",
+            "g": "f",
+            "label": "3",
+            "pos": [
+              0,
+              -1.5
+            ]
+          },
+          {
+            "id": "B4",
+            "team": "B",
+            "g": "m",
+            "label": "4",
+            "pos": [
+              3,
+              -1.5
+            ]
+          },
+          {
+            "id": "B5",
+            "team": "B",
+            "g": "f",
+            "label": "5",
+            "pos": [
+              3,
+              -7
+            ]
+          },
+          {
+            "id": "B6",
+            "team": "B",
+            "g": "f",
+            "label": "6",
+            "pos": [
+              0.2,
+              -1.2
+            ],
+            "highlight": true
+          }
+        ],
+        "ball": [
+          0.2,
+          -0.1
+        ],
+        "arrows": [
+          {
+            "from": [
+              0.2,
+              -1.2
+            ],
+            "to": [
+              0.2,
+              -0.1
+            ],
+            "kind": "attack",
+            "label": "Netzkante"
+          },
+          {
+            "from": [
+              0.2,
+              -0.1
+            ],
+            "to": [
+              -1,
+              -3.5
+            ],
+            "kind": "ball",
+            "label": "zurück"
+          }
+        ],
+        "zones": [
+          {
+            "rect": [
+              -4.5,
+              -3,
+              4.5,
+              0
+            ],
+            "color": "yellow",
+            "label": "Vorderzone B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "reg-angriff-auf-aufschlag",
+      "title": "Aufschlag direkt zurückgeschlagen",
+      "area": "international",
+      "topic": "hinterfeld",
+      "situation": "Team A schlägt einen hohen, langsamen Aufschlag. Der Spieler von Team B auf Position 5 springt hinter der Angriffslinie ab und schlägt den Ball, der vollständig über der Netzkante ist, direkt zurück ins Feld von Team A. Der Kontaktpunkt liegt klar hinter der Angriffslinie.",
+      "question": "Wie entscheidet der Schiedsrichter?",
+      "options": [
+        "Fehler: Ein Aufschlag darf nie direkt angegriffen werden",
+        "Kein Fehler: Das Verbot gilt nur, wenn der Ball in der Vorderzone vollständig über der Netzkante ist",
+        "Fehler, weil er Hinterspieler ist",
+        "Fehler nur, wenn der Ball das Netz berührt"
+      ],
+      "correct": 1,
+      "explanation": "Verboten ist ein vollendeter Angriffsschlag auf den gegnerischen Aufschlag, wenn der Ball in der Vorderzone und vollständig über der Netzkante ist (13.2.4, 13.3.4). Hinter der Angriffslinie gilt diese Einschränkung nicht (Casebook 3.35). Als Hinterspieler ist er korrekt hinter der Vorderzone abgesprungen (13.2.2). Derselbe Schlag in der Vorderzone wäre ein Fehler.",
+      "sources": [
+        {
+          "document": "FIVB/DVV Offizielle Volleyballregeln 2025–2028 (FIVB-Original, sinngemäß übersetzt)",
+          "rule": "13.2.4, 13.3.4, 13.2.2",
+          "url": "https://www.fivb.com/wp-content/uploads/2025/01/FIVB-Volleyball_Rules2025_2028-EN-v05.pdf",
+          "asOf": "2025-01-01"
+        },
+        {
+          "document": "FIVB Casebook 2025 (Rules of the Game – Volleyball Casebook)",
+          "rule": "Fall 3.35",
+          "url": "https://inside.cev.eu/media/n40ey4ap/casebook-2025.pdf",
+          "asOf": "2025"
+        }
+      ],
+      "isNew": false,
+      "frame": {
+        "players": [
+          {
+            "id": "A1",
+            "team": "A",
+            "g": "m",
+            "label": "1",
+            "pos": [
+              2.5,
+              9.8
+            ]
+          },
+          {
+            "id": "A2",
+            "team": "A",
+            "g": "f",
+            "label": "2",
+            "pos": [
+              3,
+              1.5
+            ]
+          },
+          {
+            "id": "A3",
+            "team": "A",
+            "g": "m",
+            "label": "3",
+            "pos": [
+              0,
+              1.5
+            ]
+          },
+          {
+            "id": "A4",
+            "team": "A",
+            "g": "f",
+            "label": "4",
+            "pos": [
+              -3,
+              1.5
+            ]
+          },
+          {
+            "id": "A5",
+            "team": "A",
+            "g": "m",
+            "label": "5",
+            "pos": [
+              -3,
+              7
+            ]
+          },
+          {
+            "id": "A6",
+            "team": "A",
+            "g": "f",
+            "label": "6",
+            "pos": [
+              0,
+              7
+            ]
+          },
+          {
+            "id": "B1",
+            "team": "B",
+            "g": "f",
+            "label": "1",
+            "pos": [
+              -3,
+              -7
+            ]
+          },
+          {
+            "id": "B2",
+            "team": "B",
+            "g": "m",
+            "label": "2",
+            "pos": [
+              -3,
+              -1.5
+            ]
+          },
+          {
+            "id": "B3",
+            "team": "B",
+            "g": "f",
+            "label": "3",
+            "pos": [
+              0,
+              -1.5
+            ]
+          },
+          {
+            "id": "B4",
+            "team": "B",
+            "g": "m",
+            "label": "4",
+            "pos": [
+              3,
+              -1.5
+            ]
+          },
+          {
+            "id": "B5",
+            "team": "B",
+            "g": "m",
+            "label": "5",
+            "pos": [
+              2.8,
+              -4.3
+            ],
+            "highlight": true
+          },
+          {
+            "id": "B6",
+            "team": "B",
+            "g": "m",
+            "label": "6",
+            "pos": [
+              0,
+              -7
+            ]
+          }
+        ],
+        "ball": [
+          2.8,
+          -4.0
+        ],
+        "arrows": [
+          {
+            "from": [
+              2.5,
+              9.8
+            ],
+            "to": [
+              2.8,
+              -4.0
+            ],
+            "kind": "serve"
+          },
+          {
+            "from": [
+              2.8,
+              -4.3
+            ],
+            "to": [
+              -1,
+              5
+            ],
+            "kind": "attack"
+          }
+        ],
+        "zones": [
+          {
+            "rect": [
+              -4.5,
+              -3,
+              4.5,
+              0
+            ],
+            "color": "red",
+            "label": "verboten: Vorderzone"
+          }
+        ]
+      }
+    },
+    {
+      "id": "reg-block-aufschlag",
+      "title": "Aufschlag am Netz geblockt",
+      "area": "international",
+      "topic": "block",
+      "situation": "Ein flacher Aufschlag von Team B fliegt knapp über das Netz. Der Mittelblocker von Team A auf Position 3 streckt reflexartig die Arme über die Netzkante und blockt den Ball zurück ins Feld von Team B.",
+      "question": "Wie entscheidet der Schiedsrichter?",
+      "options": [
+        "Punkt für Team A: sauberer Block",
+        "Fehler von Team A: Der Aufschlag darf nicht geblockt werden – Punkt für Team B",
+        "Kein Fehler, weil der Ball das Netz nicht berührt hat",
+        "Wiederholung"
+      ],
+      "correct": 1,
+      "explanation": "Das Blocken des gegnerischen Aufschlags ist verboten (14.5, 14.6.3). Ebenso darf kein Spieler den Aufschlag angreifen, wenn der Ball in der Vorderzone vollständig über der Netzkante ist (13.3.4). Team B erhält Punkt und behält den Aufschlag.",
+      "sources": [
+        {
+          "document": "FIVB/DVV Offizielle Volleyballregeln 2025–2028 (FIVB-Original, sinngemäß übersetzt)",
+          "rule": "14.5, 14.6.3, 13.3.4",
+          "url": "https://www.fivb.com/wp-content/uploads/2025/01/FIVB-Volleyball_Rules2025_2028-EN-v05.pdf",
+          "asOf": "2025-01-01"
+        }
+      ],
+      "isNew": false,
+      "frame": {
+        "players": [
+          {
+            "id": "A1",
+            "team": "A",
+            "g": "m",
+            "label": "1",
+            "pos": [
+              3,
+              7
+            ]
+          },
+          {
+            "id": "A2",
+            "team": "A",
+            "g": "f",
+            "label": "2",
+            "pos": [
+              3,
+              1.5
+            ]
+          },
+          {
+            "id": "A3",
+            "team": "A",
+            "g": "m",
+            "label": "3",
+            "pos": [
+              0,
+              0.4
+            ],
+            "highlight": true
+          },
+          {
+            "id": "A4",
+            "team": "A",
+            "g": "f",
+            "label": "4",
+            "pos": [
+              -3,
+              1.5
+            ]
+          },
+          {
+            "id": "A5",
+            "team": "A",
+            "g": "m",
+            "label": "5",
+            "pos": [
+              -3,
+              7
+            ]
+          },
+          {
+            "id": "A6",
+            "team": "A",
+            "g": "f",
+            "label": "6",
+            "pos": [
+              0,
+              7
+            ]
+          },
+          {
+            "id": "B1",
+            "team": "B",
+            "g": "f",
+            "label": "1",
+            "pos": [
+              -2.5,
+              -9.8
+            ]
+          },
+          {
+            "id": "B2",
+            "team": "B",
+            "g": "m",
+            "label": "2",
+            "pos": [
+              -3,
+              -1.5
+            ]
+          },
+          {
+            "id": "B3",
+            "team": "B",
+            "g": "f",
+            "label": "3",
+            "pos": [
+              0,
+              -1.5
+            ]
+          },
+          {
+            "id": "B4",
+            "team": "B",
+            "g": "m",
+            "label": "4",
+            "pos": [
+              3,
+              -1.5
+            ]
+          },
+          {
+            "id": "B5",
+            "team": "B",
+            "g": "f",
+            "label": "5",
+            "pos": [
+              3,
+              -7
+            ]
+          },
+          {
+            "id": "B6",
+            "team": "B",
+            "g": "m",
+            "label": "6",
+            "pos": [
+              0,
+              -7
+            ]
+          }
+        ],
+        "ball": [
+          0,
+          0.1
+        ],
+        "arrows": [
+          {
+            "from": [
+              -2.5,
+              -9.8
+            ],
+            "to": [
+              0,
+              0.1
+            ],
+            "kind": "serve"
+          },
+          {
+            "from": [
+              0,
+              0.1
+            ],
+            "to": [
+              0.5,
+              -4
+            ],
+            "kind": "ball",
+            "label": "Block"
+          }
+        ],
+        "zones": []
+      }
+    }
+  ]
+}

@@ -1,0 +1,469 @@
+{
+  "exercises": [
+    {
+      "id": "spf-dreierkontakt-kleinfeld",
+      "title": "Dreierkontakt-Kleinfeld 1:1 bis 2:2 mit Pritschpflicht",
+      "summary": "Kleinfeldspiel mit sehr vielen Ballkontakten: 1:1 mit Selbstzuspiel bzw. 2:2 mit Pflicht-Dreierkontakt und Pritschen als zweitem Kontakt. Punkte nach gelungenem Zuspiel zählen doppelt.",
+      "goal": "Den zweiten Ball als oberes Zuspiel hoch und angriffsgerecht spielen – auch aus der Bewegung und nach ungenauem ersten Ball.",
+      "rationale": "Small-Sided Games wie 1:1 und 2:2 vervielfachen die Ballkontakte pro Person im Vergleich zum 6:6 und koppeln jedes Zuspiel an eine echte Spielsituation (Repräsentativität). Die Pritschpflicht und die Doppelpunkt-Regel lenken die Aufmerksamkeit auf das Zuspiel, ohne die Spielidee aufzugeben (Constraints-Led Approach). Durch die kleinen Felder bleibt die Laufbelastung kontrolliert, die Entscheidungsdichte aber hoch.",
+      "category": "spielform",
+      "focus": [
+        { "focus": "zuspiel", "weight": 3 },
+        { "focus": "annahme", "weight": 2 },
+        { "focus": "spielverstaendnis", "weight": 1 }
+      ],
+      "levels": ["einsteiger", "freizeit", "mixedliga"],
+      "durationMin": 15,
+      "players": { "min": 4, "max": 16 },
+      "courts": 2,
+      "material": ["baelle", "netz", "huetchen"],
+      "intensity": 7,
+      "character": "dynamisch",
+      "contactsPerMin": 7,
+      "waitPct": 10,
+      "errors": [
+        { "error": "Das Zuspiel wird gebaggert, weil sich die Zuspielperson nicht rechtzeitig unter den Ball bewegt.", "correction": "Sofort nach dem ersten Kontakt des Partners zum Ball starten und unter dem Ball stehen, bevor er fällt – Stirn zum Ziel." },
+        { "error": "Das Zuspiel fliegt zu nah ans Netz, der Angriff wird zum Netzfehler.", "correction": "Zuspiel etwa 1 m vom Netz entfernt und hoch genug, dass die Partnerin unter den Ball laufen kann." },
+        { "error": "Im 2:2 laufen beide zum ersten Ball, das Feld bleibt leer.", "correction": "Wer nicht annimmt, ruft „Zuspiel“ und läuft sofort zum Netz." }
+      ],
+      "questions": [
+        "Wie hoch muss dein Zuspiel sein, damit dein Partner Zeit für den Anlauf hat?",
+        "Was machst du, wenn der erste Ball weit hinten im Feld bleibt?",
+        "Wohin spielst du den dritten Ball, wenn der Gegner beide vorne steht?"
+      ],
+      "mixedHints": [
+        "Paare leistungsgemischt bilden; wer noch unsicher pritscht, darf in „leicht“ den zweiten Ball fangen und hochwerfen, ohne dass der Punkt verfällt.",
+        "Wer hoch abspringt oder hart schlägt, spielt im 2:2 als dritten Kontakt einen platzierten Schlag statt maximaler Härte – das Feld ist klein."
+      ],
+      "safety": [
+        "Mehrere Kleinfelder nebeneinander: mind. 1 m Abstand und klare Regel „Bälle aus dem Nachbarfeld nicht verfolgen“.",
+        "Feldbegrenzungen mit flachen Markierungen statt hoher Hütchen kennzeichnen."
+      ],
+      "tags": ["Zuspiel", "Pritschen", "1:1", "2:2", "Kleinfeld", "viele Kontakte"],
+      "scoring": {
+        "mode": "bonus",
+        "target": 11,
+        "note": "Rallyzählung bis 11; Punktgewinn nach regelgerechtem Pritsch-Zuspiel zählt doppelt. Nach jedem Satz rotieren die Paare ein Feld weiter (Kaiser-Prinzip möglich)."
+      },
+      "variants": [
+        {
+          "level": "leicht",
+          "name": "1:1 mit Selbstzuspiel",
+          "description": "1:1 auf Kleinfeldern (3 m breit, 4,5 m tief; drei Felder pro Netz). Jede Person spielt zwei Kontakte: erst sich selbst hoch (Bagger oder Pritschen), dann mit oberem Zuspiel über das Netz. Start mit Selbstanwurf. Punkt doppelt, wenn beide Kontakte oberes Zuspiel waren.",
+          "progression": "2:2 auf dem Längsfeld mit Pflicht-Dreierkontakt (Variante mittel).",
+          "regression": "Den ersten Ball fangen erlaubt, danach selbst hochwerfen und pritschen.",
+          "constraints": ["Kleinfeld 3 × 4,5 m", "Zwei Kontakte pro Person", "Zweiter Kontakt oberes Zuspiel"],
+          "coachingPoints": [
+            "Spiel dir den ersten Ball senkrecht über den Kopf – höher als das Netz.",
+            "Komm mit den Füßen unter den Ball, dann zeigt deine Stirn zum Ziel.",
+            "Spiel über das Netz in die Ecke, in der dein Gegenüber nicht steht."
+          ],
+          "animation": {
+            "view": "full",
+            "actors": [
+              { "id": "A1", "team": "A", "g": "f", "label": "1", "pos": [3.0, 2.6] },
+              { "id": "B1", "team": "B", "g": "m", "label": "1", "pos": [3.0, -2.6] }
+            ],
+            "objects": [
+              { "kind": "line", "from": [1.5, -4.5], "to": [1.5, 4.5] },
+              { "kind": "line", "from": [4.5, -4.5], "to": [4.5, 4.5] },
+              { "kind": "line", "from": [1.5, 4.5], "to": [4.5, 4.5] },
+              { "kind": "line", "from": [1.5, -4.5], "to": [4.5, -4.5] }
+            ],
+            "moves": [
+              { "a": "B1", "t": 2.2, "to": [2.4, -3.2], "style": "shuffle" },
+              { "a": "A1", "t": 4.6, "to": [3.6, 3.4], "style": "back" },
+              { "a": "B1", "t": 7.8, "to": [3.4, -2.0], "style": "run" }
+            ],
+            "touches": [
+              { "t": 0.8, "a": "A1", "act": "toss" },
+              { "t": 1.8, "a": "A1", "act": "set" },
+              { "t": 3.3, "a": "B1", "act": "pass" },
+              { "t": 4.7, "a": "B1", "act": "set" },
+              { "t": 6.2, "a": "A1", "act": "pass" },
+              { "t": 7.6, "a": "A1", "act": "set", "to": [2.1, -4.0], "d": 1.4 }
+            ],
+            "cues": [
+              { "t": 3.3, "d": 1.4, "cp": 0, "a": "B1" },
+              { "t": 4.7, "d": 1.4, "cp": 1, "a": "B1" },
+              { "t": 7.6, "d": 1.6, "cp": 2, "a": "A1" }
+            ],
+            "marks": [
+              { "t": 9.0, "label": "Zweimal oben: Punkt doppelt" }
+            ]
+          }
+        },
+        {
+          "level": "mittel",
+          "name": "2:2 Längsfeld mit Pflicht-Dreierkontakt",
+          "description": "2:2 auf einem Längsfeld (4,5 m breit, 6 m tief; zwei Spiele pro Netz). Start mit Aufschlag von unten. Jedes Team muss drei Kontakte spielen; der zweite Kontakt ist immer ein Pritsch-Zuspiel. Der dritte Kontakt ist ein Angriff aus dem Stand oder mit Sprung. Punkt doppelt, wenn er direkt aus einem Pritsch-Zuspiel mit Angriff entsteht.",
+          "progression": "Feld auf 9 m Tiefe; die Zuspielperson muss aus dem Hinterfeld einlaufen (Variante schwer).",
+          "regression": "Zweiter Kontakt darf gebaggert werden, wenn der erste Ball sehr ungenau ist; Feld 4,5 × 4,5 m.",
+          "constraints": ["Längsfeld 4,5 × 6 m", "Pflicht: 3 Kontakte", "2. Kontakt Pritschen"],
+          "coachingPoints": [
+            "Wer nicht annimmt, ist sofort Zuspieler: Lauf zum Netz und ruf „Hier“.",
+            "Stell den Ball hoch auf die Seite, von der dein Partner anläuft.",
+            "Nach dem Zuspiel einen Schritt zurück – du sicherst den Angriff."
+          ],
+          "animation": {
+            "view": "full",
+            "actors": [
+              { "id": "A1", "team": "A", "g": "m", "label": "S", "pos": [2.2, 6.3] },
+              { "id": "A2", "team": "A", "g": "f", "label": "2", "pos": [2.0, 3.2] },
+              { "id": "B1", "team": "B", "g": "f", "label": "1", "pos": [2.8, -4.2] },
+              { "id": "B2", "team": "B", "g": "m", "label": "2", "pos": [1.4, -3.8] }
+            ],
+            "objects": [
+              { "kind": "line", "from": [0, -6], "to": [0, 6] },
+              { "kind": "line", "from": [0, 6], "to": [4.5, 6] },
+              { "kind": "line", "from": [0, -6], "to": [4.5, -6] }
+            ],
+            "moves": [
+              { "a": "B1", "t": 1.2, "to": [3.2, -4.6], "style": "shuffle" },
+              { "a": "B2", "t": 1.3, "to": [1.5, -1.0], "style": "run" },
+              { "a": "B1", "t": 3.0, "to": [3.6, -3.4], "style": "jog" },
+              { "a": "B1", "t": 4.7, "to": [3.3, -1.0], "style": "approach", "d": 0.9 },
+              { "a": "A1", "t": 1.5, "to": [2.4, 4.4], "style": "run" },
+              { "a": "A2", "t": 5.0, "to": [3.2, 4.2], "style": "shuffle" },
+              { "a": "A1", "t": 6.5, "to": [3.0, 1.1], "style": "run" },
+              { "a": "A2", "t": 8.2, "to": [1.6, 1.1], "style": "approach", "d": 0.9 },
+              { "a": "B2", "t": 6.0, "to": [1.6, -3.8], "style": "back" }
+            ],
+            "touches": [
+              { "t": 1.0, "a": "A1", "act": "underserve" },
+              { "t": 2.8, "a": "B1", "act": "pass" },
+              { "t": 4.4, "a": "B2", "act": "set" },
+              { "t": 5.8, "a": "B1", "act": "standattack" },
+              { "t": 6.7, "a": "A2", "act": "dig" },
+              { "t": 8.1, "a": "A1", "act": "set" },
+              { "t": 9.55, "a": "A2", "act": "attack", "to": [3.6, -4.6] }
+            ],
+            "cues": [
+              { "t": 2.9, "d": 1.4, "cp": 0, "a": "B2" },
+              { "t": 6.8, "d": 1.3, "cp": 0, "a": "A1" },
+              { "t": 8.2, "d": 1.4, "cp": 1, "a": "A1" }
+            ],
+            "marks": [
+              { "t": 10.2, "label": "Pritsch-Zuspiel + Angriff: Punkt doppelt" }
+            ]
+          }
+        },
+        {
+          "level": "schwer",
+          "name": "2:2 Längsfeld 9 m, Einlaufen zum Zuspiel",
+          "description": "2:2 auf einem Längsfeld in voller Tiefe (4,5 × 9 m). Aufschlag von oben. Beide stehen beim Aufschlag hinten; wer nicht annimmt, läuft zum Netz und stellt per Pritschen (Sprungpass erlaubt). Angriff mit Anlauf und Sprung. Punkt doppelt nach Pritsch-Zuspiel und direktem Angriffspunkt; ein gebaggertes Zuspiel ist ein Fehler.",
+          "progression": "Zuspiel nur als Sprungpass oder Rückwärtspass; Aufschlag frei (auch Sprungaufschlag).",
+          "regression": "Feldtiefe 6 m; Bagger-Zuspiel erlaubt, zählt aber nicht doppelt.",
+          "constraints": ["Längsfeld 4,5 × 9 m", "Zuspielperson läuft aus dem Hinterfeld ein", "Gebaggertes Zuspiel = Fehler"],
+          "coachingPoints": [
+            "Lauf zum Netz, sobald der Ball die Hand des Aufschlägers verlässt – nicht erst nach der Annahme.",
+            "Stell den Ball so hoch, dass dein Partner nach der Annahme noch anlaufen kann.",
+            "Abwehrball hoch in die Feldmitte: Das gibt deinem Partner Zeit, unter den Ball zu kommen."
+          ],
+          "animation": {
+            "view": "full",
+            "actors": [
+              { "id": "A1", "team": "A", "g": "f", "label": "1", "pos": [1.2, 6.0] },
+              { "id": "A2", "team": "A", "g": "m", "label": "2", "pos": [3.4, 6.0] },
+              { "id": "B1", "team": "B", "g": "m", "label": "S", "pos": [2.5, -9.8] },
+              { "id": "B2", "team": "B", "g": "f", "label": "2", "pos": [2.0, -4.5] }
+            ],
+            "objects": [
+              { "kind": "line", "from": [0, -9], "to": [0, 9] }
+            ],
+            "moves": [
+              { "a": "A2", "t": 0.6, "to": [3.0, 1.0], "style": "run" },
+              { "a": "A1", "t": 2.7, "to": [1.0, 3.6], "style": "jog" },
+              { "a": "A1", "t": 4.7, "to": [1.3, 0.9], "style": "approach", "d": 0.85 },
+              { "a": "B1", "t": 1.5, "to": [2.0, -4.5], "style": "run" },
+              { "a": "B2", "t": 4.5, "to": [1.0, -5.6], "style": "shuffle" },
+              { "a": "B1", "t": 6.3, "to": [1.3, -1.0], "style": "run" },
+              { "a": "B2", "t": 6.5, "to": [3.0, -3.6], "style": "jog" },
+              { "a": "B2", "t": 8.25, "to": [3.2, -0.9], "style": "approach", "d": 0.85 },
+              { "a": "A1", "t": 6.0, "to": [2.0, 4.6], "style": "back" },
+              { "a": "A2", "t": 7.6, "to": [3.4, 5.0], "style": "back" }
+            ],
+            "touches": [
+              { "t": 1.0, "a": "B1", "act": "serve" },
+              { "t": 2.5, "a": "A1", "act": "pass" },
+              { "t": 4.1, "a": "A2", "act": "jumpset" },
+              { "t": 5.6, "a": "A1", "act": "attack" },
+              { "t": 6.2, "a": "B2", "act": "dig" },
+              { "t": 7.7, "a": "B1", "act": "set" },
+              { "t": 9.15, "a": "B2", "act": "attack", "to": [4.0, 7.6] }
+            ],
+            "cues": [
+              { "t": 0.6, "d": 1.4, "cp": 0, "a": "A2" },
+              { "t": 3.0, "d": 1.2, "cp": 1, "a": "A2" },
+              { "t": 6.2, "d": 1.5, "cp": 2, "a": "B2" }
+            ],
+            "marks": [
+              { "t": 0.6, "label": "Einlaufen zum Netz" },
+              { "t": 9.8, "label": "Punkt doppelt für B" }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "spf-verteilerspiel-6-6",
+      "title": "Verteilerspiel 6:6 – Angriffspositionen variieren",
+      "summary": "6:6 im 4-2-System mit Zuspiel von Position 2. Regeln und Bonuspunkte belohnen eine variable Verteilung durch die Zuspielenden: Mitte, Position 4 und Hinterfeld im Wechsel, später Angriffe gegen höchstens einen Blockspieler.",
+      "goal": "Die Zuspielenden verteilen die Angriffe so, dass der gegnerische Block nicht vorhersagen kann, wo angegriffen wird.",
+      "rationale": "In Amateurteams wird der zweite Ball oft reflexhaft hoch auf Position 4 gespielt; Gegner stellen sich schnell darauf ein. Die Zählregeln lenken die Entscheidungen der festen Zuspielenden im echten Spielkontext (Wahrnehmung von Annahmequalität, Block und Angreifenden), statt sie isoliert zu üben. Die Angreifenden lernen gleichzeitig, bei jedem Ball anlaufbereit zu sein.",
+      "category": "spielform",
+      "focus": [
+        { "focus": "zuspiel", "weight": 3 },
+        { "focus": "angriff", "weight": 2 },
+        { "focus": "spielverstaendnis", "weight": 2 },
+        { "focus": "block", "weight": 1 }
+      ],
+      "levels": ["freizeit", "mixedliga", "ambitioniert"],
+      "durationMin": 20,
+      "players": { "min": 12, "max": 16 },
+      "courts": 1,
+      "material": ["baelle", "netz", "leibchen"],
+      "intensity": 6,
+      "character": "dynamisch",
+      "contactsPerMin": 2,
+      "waitPct": 30,
+      "errors": [
+        { "error": "Die Zuspielerin entscheidet sich schon vor der Annahme für ein Ziel.", "correction": "Erst die Annahme lesen: Kommt sie genau, sind Mitte und Hinterfeld möglich; kommt sie ungenau, hoch auf Position 4." },
+        { "error": "Mittelangreifende laufen nur an, wenn sie den Ball erwarten.", "correction": "Bei jeder guten Annahme anlaufen – auch ohne Ball bindet der Anlauf den Mittelblock." },
+        { "error": "Hinterfeldangreifende springen auf oder vor der 3-m-Linie ab.", "correction": "Anlauf so planen, dass der Absprung deutlich hinter der Linie liegt; der Ball wird etwas weiter vom Netz gestellt." }
+      ],
+      "questions": [
+        "Wo stand der gegnerische Mittelblock bei den letzten zwei Angriffen?",
+        "Welche Annahme brauchst du, um über die Mitte stellen zu können?",
+        "Woran erkennen Angreifende, ob sie den Ball bekommen könnten?"
+      ],
+      "mixedHints": [
+        "Mittel- und Hinterfeldangriffe werden von allen Angreifenden gespielt, nicht nur von denen mit der größten Reichhöhe; bei geringerer Reichhöhe den Ball höher und weiter vom Netz stellen.",
+        "Pro Team mind. 3 Frauen auf dem Feld; die beiden festen Zuspielenden stehen sich im 4-2 diagonal gegenüber."
+      ],
+      "safety": [
+        "Beim Hinterfeldangriff landen Angreifende nach vorn: Raum vor der Landung freihalten, Abwehrspielende nicht in die Landezone laufen.",
+        "Mittelblock und Mittelangriff: Landung beidbeinig und senkrecht, Mittellinie beachten (Umknickgefahr bei Fußkontakt unter dem Netz)."
+      ],
+      "tags": ["Zuspiel", "Verteilung", "4-2", "6:6", "Bonuspunkte", "Mittelangriff"],
+      "scoring": {
+        "mode": "bonus",
+        "target": 25,
+        "note": "Rallyzählung; Bonusbedingung je Variante: Mitte doppelt (leicht), Positionswechsel und Hinterfeld doppelt (mittel), Angriffspunkt gegen höchstens einen Blockspieler doppelt (schwer)."
+      },
+      "variants": [
+        {
+          "level": "leicht",
+          "name": "Freeball-Start, Mitte zählt doppelt",
+          "description": "6:6, jeder Ballwechsel beginnt mit einem Freeball der Trainerin über das Netz, abwechselnd zu beiden Teams. Die Zuspielerin auf Position 2 hat zwei Ziele: hoch auf Position 4 oder halbhoch in die Mitte. Ein Punkt nach Angriff über die Mitte zählt doppelt.",
+          "progression": "Start mit Aufschlag; Positionswechsel-Regel (Variante mittel).",
+          "regression": "Mitte wird hoch gestellt (Ball 2 m über der Netzkante); Mittelangriff aus dem Stand erlaubt.",
+          "constraints": ["Start mit Freeball", "Zwei Angriffsziele: Position 4 und Mitte", "Mittelangriff-Punkt doppelt"],
+          "coachingPoints": [
+            "Zuspielerin: Stell den Mittelball so, dass er knapp über dem Kopf der Angreiferin seinen höchsten Punkt hat.",
+            "Mitte: Lauf an, sobald die Annahme Richtung Zuspielerin fliegt.",
+            "Schlag den Ball am Mittelblock vorbei in die Feldmitte des Gegners."
+          ],
+          "animation": {
+            "view": "full",
+            "actors": [
+              { "id": "T", "team": "C", "g": "x", "label": "T", "pos": [0, -5.0] },
+              { "id": "AZ", "team": "A", "g": "f", "label": "Z", "pos": [2.0, 1.0] },
+              { "id": "AM", "team": "A", "g": "f", "label": "M", "pos": [0.4, 3.0] },
+              { "id": "AH", "team": "A", "g": "m", "label": "H", "pos": [-3.8, 3.4] },
+              { "id": "A5", "team": "A", "g": "f", "label": "Z2", "pos": [-2.5, 6.0] },
+              { "id": "A6", "team": "A", "g": "m", "label": "A", "pos": [0, 6.5] },
+              { "id": "A1", "team": "A", "g": "m", "label": "A", "pos": [2.5, 6.0] },
+              { "id": "BZ", "team": "B", "g": "f", "label": "Z", "pos": [-3, -1.5] },
+              { "id": "BM", "team": "B", "g": "m", "label": "M", "pos": [0, -1.5] },
+              { "id": "BH", "team": "B", "g": "f", "label": "H", "pos": [3, -1.5] },
+              { "id": "B1", "team": "B", "g": "m", "label": "A", "pos": [-3, -6.5] },
+              { "id": "B6", "team": "B", "g": "f", "label": "A", "pos": [0, -7] },
+              { "id": "B5", "team": "B", "g": "m", "label": "Z2", "pos": [3, -6.5] }
+            ],
+            "moves": [
+              { "a": "T", "t": 1.3, "to": [5.5, -4.5], "style": "walk" },
+              { "a": "AZ", "t": 1.0, "to": [1.5, 0.8], "style": "walk" },
+              { "a": "AM", "t": 3.9, "to": [0.3, 0.9], "style": "approach", "d": 0.75 },
+              { "a": "BM", "t": 3.6, "to": [0.3, -0.4], "style": "shuffle" },
+              { "a": "B6", "t": 4.0, "to": [-0.5, -5.8], "style": "shuffle" },
+              { "a": "BZ", "t": 4.0, "to": [-1.5, -0.8], "style": "run" },
+              { "a": "BH", "t": 4.0, "to": [4.0, -3.5], "style": "jog" },
+              { "a": "BH", "t": 7.5, "to": [3.3, -0.9], "style": "approach", "d": 0.85 },
+              { "a": "AM", "t": 5.8, "to": [0.6, 3.0], "style": "jog" },
+              { "a": "A1", "t": 7.0, "to": [2.6, 5.4], "style": "shuffle" },
+              { "a": "AM", "t": 10.6, "to": [0.3, 0.9], "style": "approach", "d": 0.75 }
+            ],
+            "touches": [
+              { "t": 1.0, "a": "T", "act": "throw" },
+              { "t": 2.4, "a": "A6", "act": "pass" },
+              { "t": 3.9, "a": "AZ", "act": "set" },
+              { "t": 4.95, "a": "AM", "act": "attack" },
+              { "t": 5.55, "a": "B6", "act": "dig" },
+              { "t": 7.05, "a": "BZ", "act": "set" },
+              { "t": 8.5, "a": "BH", "act": "attack" },
+              { "t": 9.1, "a": "A1", "act": "dig" },
+              { "t": 10.6, "a": "AZ", "act": "set" },
+              { "t": 11.65, "a": "AM", "act": "attack", "to": [-2.5, -6.0] }
+            ],
+            "cues": [
+              { "t": 2.6, "d": 1.3, "cp": 0, "a": "AZ" },
+              { "t": 2.4, "d": 1.4, "cp": 1, "a": "AM" },
+              { "t": 10.0, "d": 1.6, "cp": 2, "a": "AM" }
+            ],
+            "marks": [
+              { "t": 1.0, "label": "Freeball der Trainerin" },
+              { "t": 12.3, "label": "Mittelangriff: Punkt doppelt" }
+            ]
+          }
+        },
+        {
+          "level": "mittel",
+          "name": "Positionswechsel-Pflicht, Hinterfeld doppelt",
+          "description": "6:6 mit Aufschlag. Zwei aufeinanderfolgende Angriffe eines Teams innerhalb eines Ballwechsels dürfen nicht von derselben Position kommen (Position 4, Mitte, Hinterfeld). Verstoß = Punkt für den Gegner. Punkte nach Hinterfeldangriff zählen doppelt.",
+          "progression": "Zuspielende zeigen vor dem Aufschlag per Handzeichen eine Kombination an; Bonus für Angriffe gegen höchstens einen Blockspieler (Variante schwer).",
+          "regression": "Regel nur für den ersten Angriff nach der Annahme; Hinterfeldangriff aus dem Stand erlaubt.",
+          "constraints": ["Kein Angriff zweimal in Folge von derselben Position", "Hinterfeldangriff-Punkt doppelt", "Absprung beim Hinterfeldangriff hinter der 3-m-Linie"],
+          "coachingPoints": [
+            "Zuspielerin: Merk dir den letzten Angriff – der nächste kommt woanders.",
+            "Hinterfeld: Absprung hinter der Linie, Ball vor dem Körper treffen und tief ins Feld schlagen.",
+            "Wer gerade nicht angreift, läuft trotzdem an und bindet den Block."
+          ],
+          "animation": {
+            "view": "full",
+            "actors": [
+              { "id": "AZ", "team": "A", "g": "f", "label": "Z", "pos": [3, 1.5] },
+              { "id": "AM", "team": "A", "g": "f", "label": "M", "pos": [0, 1.5] },
+              { "id": "AH", "team": "A", "g": "m", "label": "H", "pos": [-3, 1.5] },
+              { "id": "A5", "team": "A", "g": "f", "label": "Z2", "pos": [-3, 6.5] },
+              { "id": "A6", "team": "A", "g": "m", "label": "D", "pos": [0, 7] },
+              { "id": "A1", "team": "A", "g": "m", "label": "A", "pos": [3, 6.5] },
+              { "id": "BZ", "team": "B", "g": "f", "label": "Z", "pos": [-3, -1.5] },
+              { "id": "BM", "team": "B", "g": "m", "label": "M", "pos": [0, -1.5] },
+              { "id": "BH", "team": "B", "g": "f", "label": "H", "pos": [3, -1.5] },
+              { "id": "BS", "team": "B", "g": "m", "label": "S", "pos": [-3, -9.8] },
+              { "id": "B6", "team": "B", "g": "f", "label": "A", "pos": [0, -7] },
+              { "id": "B5", "team": "B", "g": "m", "label": "Z2", "pos": [3, -7] }
+            ],
+            "objects": [
+              { "kind": "line", "from": [-4.5, 3], "to": [4.5, 3] }
+            ],
+            "moves": [
+              { "a": "AZ", "t": 0.8, "to": [1.5, 0.8], "style": "run" },
+              { "a": "AH", "t": 0.8, "to": [-4.0, 3.5], "style": "jog" },
+              { "a": "AM", "t": 0.8, "to": [0.6, 3.0], "style": "jog" },
+              { "a": "A1", "t": 1.2, "to": [2.5, 6.2], "style": "shuffle" },
+              { "a": "A6", "t": 2.6, "to": [0, 6.0], "style": "walk" },
+              { "a": "AM", "t": 3.9, "to": [0.3, 0.9], "style": "approach", "d": 0.75 },
+              { "a": "A6", "t": 4.6, "to": [0.2, 3.6], "style": "approach", "d": 0.9 },
+              { "a": "BS", "t": 1.5, "to": [-3, -6.5], "style": "run" },
+              { "a": "B6", "t": 4.6, "to": [-0.8, -6.0], "style": "shuffle" },
+              { "a": "BZ", "t": 3.0, "to": [-1.5, -0.8], "style": "run" },
+              { "a": "BH", "t": 4.6, "to": [4.0, -3.5], "style": "jog" },
+              { "a": "BH", "t": 8.3, "to": [3.3, -0.9], "style": "approach", "d": 0.85 },
+              { "a": "A1", "t": 7.0, "to": [2.6, 5.4], "style": "shuffle" },
+              { "a": "A6", "t": 6.4, "to": [0, 6.4], "style": "back" },
+              { "a": "AH", "t": 11.8, "to": [-3.3, 1.0], "style": "approach", "d": 0.9 }
+            ],
+            "touches": [
+              { "t": 1.0, "a": "BS", "act": "serve" },
+              { "t": 2.5, "a": "A1", "act": "pass" },
+              { "t": 4.1, "a": "AZ", "act": "set" },
+              { "t": 5.6, "a": "A6", "act": "attack" },
+              { "t": 6.3, "a": "B6", "act": "dig" },
+              { "t": 7.8, "a": "BZ", "act": "set" },
+              { "t": 9.25, "a": "BH", "act": "attack" },
+              { "t": 9.85, "a": "A1", "act": "dig" },
+              { "t": 11.35, "a": "AZ", "act": "set" },
+              { "t": 12.8, "a": "AH", "act": "attack", "to": [1.5, -6.5] }
+            ],
+            "cues": [
+              { "t": 9.9, "d": 1.4, "cp": 0, "a": "AZ" },
+              { "t": 4.4, "d": 1.4, "cp": 1, "a": "A6" },
+              { "t": 3.5, "d": 1.2, "cp": 2, "a": "AM" }
+            ],
+            "marks": [
+              { "t": 5.6, "label": "1. Angriff: Hinterfeld" },
+              { "t": 12.8, "label": "2. Angriff: Position 4 – gewechselt" }
+            ]
+          }
+        },
+        {
+          "level": "schwer",
+          "name": "Block ausspielen: Einerblock-Punkt doppelt",
+          "description": "6:6 mit freiem Aufschlag. Angriffspunkte zählen doppelt, wenn höchstens ein Blockspieler am Ball bzw. in der Blockaktion ist. Die Zuspielenden setzen dafür schnelle Mittelangriffe und Hinterfeldangriffe ein, um den Mittelblock zu binden. Die Blockenden lesen das Zuspiel und versuchen, Zweierblocks zu stellen.",
+          "progression": "Bonus nur, wenn der Block komplett ausgespielt wurde (kein Blockspieler in der Luft).",
+          "regression": "Bonus für jeden Angriffspunkt nach schnellem Zuspiel (Mitte flach oder Position 4 halbhoch), unabhängig vom Block.",
+          "constraints": ["Freier Aufschlag", "Angriffspunkt gegen max. einen Blockspieler doppelt", "Schneller Mittelangriff erwünscht"],
+          "coachingPoints": [
+            "Zuspielerin: Ein schneller Ball in die Mitte zieht den Mittelblock – danach ist außen Platz.",
+            "Mitte: Sei in der Luft, wenn der Ball die Hände der Zuspielerin verlässt.",
+            "Schau vor dem Schlag auf den Block: Wo ist die Lücke zwischen den Händen?"
+          ],
+          "animation": {
+            "view": "full",
+            "actors": [
+              { "id": "AZ", "team": "A", "g": "f", "label": "Z", "pos": [3, 1.5] },
+              { "id": "AM", "team": "A", "g": "m", "label": "M", "pos": [0, 1.5] },
+              { "id": "AH", "team": "A", "g": "f", "label": "H", "pos": [-3, 1.5] },
+              { "id": "A5", "team": "A", "g": "f", "label": "Z2", "pos": [-3, 6.5] },
+              { "id": "A6", "team": "A", "g": "m", "label": "A", "pos": [0, 7] },
+              { "id": "A1", "team": "A", "g": "m", "label": "A", "pos": [3, 6.5] },
+              { "id": "BZ", "team": "B", "g": "f", "label": "Z", "pos": [-3, -1.5] },
+              { "id": "BM", "team": "B", "g": "m", "label": "M", "pos": [0, -1.5] },
+              { "id": "BH", "team": "B", "g": "f", "label": "H", "pos": [3, -1.5] },
+              { "id": "BS", "team": "B", "g": "m", "label": "S", "pos": [-3, -9.8] },
+              { "id": "B6", "team": "B", "g": "f", "label": "A", "pos": [0, -7] },
+              { "id": "B5", "team": "B", "g": "m", "label": "Z2", "pos": [3, -7] }
+            ],
+            "moves": [
+              { "a": "AZ", "t": 0.8, "to": [1.5, 0.8], "style": "run" },
+              { "a": "AH", "t": 0.8, "to": [-4.0, 3.5], "style": "jog" },
+              { "a": "AM", "t": 0.8, "to": [0.6, 3.0], "style": "jog" },
+              { "a": "A6", "t": 1.2, "to": [0.4, 6.4], "style": "shuffle" },
+              { "a": "AM", "t": 3.3, "to": [0.3, 0.9], "style": "approach", "d": 0.75 },
+              { "a": "BM", "t": 3.8, "to": [0.6, -0.4], "style": "shuffle" },
+              { "a": "BS", "t": 1.5, "to": [-3, -6.5], "style": "run" },
+              { "a": "B6", "t": 3.6, "to": [0.6, -6.2], "style": "shuffle" },
+              { "a": "BZ", "t": 1.0, "to": [-1.5, -0.8], "style": "run" },
+              { "a": "BH", "t": 4.6, "to": [4.0, -3.5], "style": "jog" },
+              { "a": "BH", "t": 7.3, "to": [3.3, -0.9], "style": "approach", "d": 0.85 },
+              { "a": "A1", "t": 6.0, "to": [2.6, 5.4], "style": "shuffle" },
+              { "a": "AM", "t": 5.2, "to": [0.6, 3.0], "style": "back" },
+              { "a": "AM", "t": 9.9, "to": [0.3, 0.9], "style": "approach", "d": 0.75 },
+              { "a": "AH", "t": 10.8, "to": [-3.3, 1.0], "style": "approach", "d": 0.9 },
+              { "a": "BM", "t": 8.4, "to": [0, -0.6], "style": "shuffle" },
+              { "a": "BZ", "t": 9.6, "to": [-3.3, -0.4], "style": "run" },
+              { "a": "BM", "t": 10.7, "to": [-1.2, -0.4], "style": "shuffle" }
+            ],
+            "touches": [
+              { "t": 1.0, "a": "BS", "act": "serve" },
+              { "t": 2.5, "a": "A6", "act": "pass" },
+              { "t": 4.1, "a": "AZ", "act": "set" },
+              { "t": 4.7, "a": "AM", "act": "attack" },
+              { "t": 5.3, "a": "B6", "act": "dig" },
+              { "t": 6.8, "a": "BZ", "act": "set" },
+              { "t": 8.25, "a": "BH", "act": "attack" },
+              { "t": 8.85, "a": "A1", "act": "dig" },
+              { "t": 10.35, "a": "AZ", "act": "set" },
+              { "t": 11.8, "a": "AH", "act": "attack", "to": [-1.0, -7.0] }
+            ],
+            "poses": [
+              { "t": 11.6, "a": "BZ", "pose": "jump", "d": 0.6 },
+              { "t": 10.1, "a": "BM", "pose": "jump", "d": 0.6 }
+            ],
+            "cues": [
+              { "t": 3.0, "d": 1.3, "cp": 0, "a": "AZ" },
+              { "t": 3.3, "d": 1.2, "cp": 1, "a": "AM" },
+              { "t": 10.6, "d": 1.3, "cp": 2, "a": "AH" }
+            ],
+            "marks": [
+              { "t": 10.1, "label": "Mitte bindet den Mittelblock" },
+              { "t": 11.8, "label": "Nur Einerblock: Punkt doppelt" }
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}

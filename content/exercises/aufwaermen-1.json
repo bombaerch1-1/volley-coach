@@ -1,0 +1,702 @@
+{
+  "exercises": [
+    {
+      "id": "aw-fangspiel-netz",
+      "title": "Ballgewöhnung: Fangspiel über das Netz",
+      "summary": "Werfen und Fangen über das Netz mit kleinen Laufaufgaben – bringt Puls, Körpertemperatur und Ballgefühl gleichzeitig hoch.",
+      "goal": "Kreislauf und Muskeltemperatur steigen in 6–8 Minuten spürbar an, während Flugkurven über das Netz gelesen und Bälle in Pritschhaltung über der Stirn gefangen werden.",
+      "rationale": "Die Raise-Phase nach dem RAMP-Modell (Jeffreys) soll Herzfrequenz, Atmung und Muskeltemperatur anheben; mit Ball und Netz geschieht das volleyballnah statt durch monotones Einlaufen. Das Lesen echter Flugkurven über das Netz koppelt Wahrnehmung und Bewegung schon im Aufwärmen. Fangen statt Spielen hält die Fehlerquote niedrig, sodass auch Einsteiger durchgehend in Bewegung bleiben.",
+      "category": "aufwaermen",
+      "focus": [
+        { "focus": "athletik", "weight": 3 },
+        { "focus": "zuspiel", "weight": 2 },
+        { "focus": "kommunikation", "weight": 1 }
+      ],
+      "levels": ["einsteiger", "freizeit", "mixedliga", "ambitioniert"],
+      "durationMin": 8,
+      "players": { "min": 4, "max": 16 },
+      "courts": 1,
+      "material": ["baelle", "netz", "huetchen"],
+      "intensity": 4,
+      "character": "dynamisch",
+      "contactsPerMin": 8,
+      "waitPct": 15,
+      "errors": [
+        { "error": "Der Ball wird vor der Brust gefangen, die Hände sind unten und kommen zu spät.", "correction": "Hände früh als „Dreieck“ über die Stirn bringen und den Ball dort abfangen – wie beim Pritschen." },
+        { "error": "Fänger bleiben stehen und strecken nur die Arme zum Ball.", "correction": "Erst mit kleinen Schritten unter den Ball laufen, dann fangen; Ziel: Ball über der Stirn, nicht seitlich." },
+        { "error": "Würfe kommen flach und schnell, der Partner hat keine Zeit.", "correction": "Hoher Bogen: Der Ball soll deutlich über der Netzkante fliegen und von oben in die Hände fallen." }
+      ],
+      "questions": [
+        "Wann weißt du, wo der Ball landen wird – schon beim Abwurf oder erst über dem Netz?",
+        "Wie musst du werfen, damit dein Partner den Ball über der Stirn fangen kann?",
+        "Was ändert sich, wenn zwei Bälle gleichzeitig unterwegs sind?"
+      ],
+      "mixedHints": [
+        "Wer wenig Trainingsalter oder Ballerfahrung hat, bekommt hohe, zentrale Würfe; Erfahrene werfen in den freien Raum und erhöhen so die Laufwege des Partners.",
+        "Partner mit großer Reichhöhe fangen bewusst in Pritschhöhe über der Stirn statt mit gestreckten Armen – sonst entsteht kein Bezug zur Technik."
+      ],
+      "safety": [
+        "Mindestens 3 m Abstand zwischen den Paaren entlang des Netzes; niemand läuft unter dem Netz durch.",
+        "Bälle, die nicht gefangen werden, sofort aus der Laufzone rollen – Umknickgefahr bei Landung auf dem Ball."
+      ],
+      "tags": ["RAMP-Raise", "Ballgewöhnung", "Werfen-Fangen", "Aufwärmen mit Ball"],
+      "variants": [
+        {
+          "level": "leicht",
+          "name": "Paarweise werfen, fangen, Sidestep",
+          "description": "Paare stehen sich an den Angriffslinien gegenüber, das Netz dazwischen. Beidhändiger Wurf über Kopf in hohem Bogen, der Partner fängt über der Stirn. Nach jedem eigenen Wurf mit Sidesteps zum seitlichen Hütchen (1,5 m) und zurück. 3–4 Minuten, dann Partnerwechsel.",
+          "progression": "Würfe nicht mehr direkt auf den Partner, sondern 1–2 m daneben – Variante mittel.",
+          "regression": "Ohne Sidestep-Aufgabe; Partner stehen näher am Netz, Würfe besonders hoch.",
+          "constraints": ["Wurf beidhändig über Kopf", "Fangen über der Stirn", "Nach jedem Wurf Sidestep zum Hütchen und zurück"],
+          "coachingPoints": [
+            "Lass den Ball von oben in deine Hände über der Stirn fallen.",
+            "Wirf so hoch, dass der Ball deutlich über der Netzkante fliegt.",
+            "Nach dem Wurf tippst du das Hütchen an, bevor der nächste Ball kommt."
+          ],
+          "animation": {
+            "view": "full",
+            "actors": [
+              { "id": "A1", "team": "A", "g": "f", "pos": [-2, 3] },
+              { "id": "B1", "team": "B", "g": "m", "pos": [-2, -3] },
+              { "id": "A2", "team": "A", "g": "m", "pos": [2, 3] },
+              { "id": "B2", "team": "B", "g": "f", "pos": [2, -3] }
+            ],
+            "objects": [
+              { "kind": "cone", "pos": [-3.5, 3] },
+              { "kind": "cone", "pos": [-3.5, -3] },
+              { "kind": "cone", "pos": [3.5, 3] },
+              { "kind": "cone", "pos": [3.5, -3] }
+            ],
+            "moves": [
+              { "a": "A1", "t": 0.8, "to": [-3.3, 3], "style": "shuffle", "d": 0.7 },
+              { "a": "A1", "t": 1.6, "to": [-2, 3], "style": "shuffle", "d": 0.7 },
+              { "a": "B1", "t": 3.7, "to": [-3.3, -3], "style": "shuffle", "d": 0.7 },
+              { "a": "B1", "t": 4.5, "to": [-2, -3], "style": "shuffle", "d": 0.7 },
+              { "a": "B2", "t": 1.5, "to": [3.3, -3], "style": "shuffle", "d": 0.7 },
+              { "a": "B2", "t": 2.3, "to": [2, -3], "style": "shuffle", "d": 0.7 },
+              { "a": "A2", "t": 4.4, "to": [3.3, 3], "style": "shuffle", "d": 0.7 },
+              { "a": "A2", "t": 5.2, "to": [2, 3], "style": "shuffle", "d": 0.7 },
+              { "a": "A1", "t": 6.6, "to": [-3.3, 3], "style": "shuffle", "d": 0.7 },
+              { "a": "A1", "t": 7.4, "to": [-2, 3], "style": "shuffle", "d": 0.7 },
+              { "a": "B2", "t": 7.3, "to": [3.3, -3], "style": "shuffle", "d": 0.7 },
+              { "a": "B2", "t": 8.1, "to": [2, -3], "style": "shuffle", "d": 0.7 }
+            ],
+            "touches": [
+              { "t": 0.5, "a": "A1", "act": "throw" },
+              { "t": 1.8, "a": "B1", "act": "catch" },
+              { "t": 3.4, "a": "B1", "act": "throw" },
+              { "t": 4.7, "a": "A1", "act": "catch" },
+              { "t": 6.3, "a": "A1", "act": "throw" },
+              { "t": 7.6, "a": "B1", "act": "catch" },
+              { "t": 1.2, "a": "B2", "act": "throw", "b": "b2" },
+              { "t": 2.5, "a": "A2", "act": "catch", "b": "b2" },
+              { "t": 4.1, "a": "A2", "act": "throw", "b": "b2" },
+              { "t": 5.4, "a": "B2", "act": "catch", "b": "b2" },
+              { "t": 7.0, "a": "B2", "act": "throw", "b": "b2" },
+              { "t": 8.3, "a": "A2", "act": "catch", "b": "b2" }
+            ],
+            "cues": [
+              { "t": 1.3, "d": 1.4, "cp": 0, "a": "B1" },
+              { "t": 0.3, "d": 1.2, "cp": 1, "a": "A1" },
+              { "t": 1.6, "d": 1.4, "cp": 2, "a": "B2" }
+            ],
+            "marks": [
+              { "t": 0.5, "label": "Wurf – danach Sidestep" },
+              { "t": 4.7, "label": "Fangen über der Stirn" }
+            ]
+          }
+        },
+        {
+          "level": "mittel",
+          "name": "Würfe in den freien Raum",
+          "description": "Wie leicht, aber der Ball wird 1–2 m neben oder vor bzw. hinter den Partner geworfen. Der Fänger muss sich unter den Ball bewegen und ihn vor dem Bodenkontakt über der Stirn fangen. Gefangen wird dort, wo der Ball ankommt; von dort wird zurückgeworfen.",
+          "progression": "Zweiter Ball pro Gruppe und Zusatzaufgabe nach dem Wurf – Variante schwer.",
+          "regression": "Nur seitliche Würfe (keine Würfe nach hinten); Ball darf einmal aufspringen.",
+          "constraints": ["Ziel 1–2 m neben dem Partner", "Fangen vor dem Bodenkontakt", "Zurückwerfen vom Fangort"],
+          "coachingPoints": [
+            "Lauf so, dass der Ball genau über deiner Stirn ankommt.",
+            "Wirf in eine freie Lücke – fordern, nicht überfordern.",
+            "Bleib nach dem Fangen kurz stabil stehen, dann zurückwerfen."
+          ],
+          "animation": {
+            "view": "full",
+            "actors": [
+              { "id": "A1", "team": "A", "g": "f", "pos": [-2, 3] },
+              { "id": "B1", "team": "B", "g": "m", "pos": [-2, -3] },
+              { "id": "A2", "team": "A", "g": "m", "pos": [2, 3] },
+              { "id": "B2", "team": "B", "g": "f", "pos": [2, -3] }
+            ],
+            "moves": [
+              { "a": "B1", "t": 0.6, "to": [-3.4, -4.2], "style": "shuffle", "d": 0.9 },
+              { "a": "A1", "t": 3.0, "to": [-0.8, 4.4], "style": "run", "d": 0.9 },
+              { "a": "B1", "t": 5.2, "to": [-1.0, -2.6], "style": "run", "d": 0.9 },
+              { "a": "A1", "t": 7.5, "to": [-2.6, 3.2], "style": "run", "d": 0.8 },
+              { "a": "A2", "t": 1.2, "to": [3.4, 4.4], "style": "shuffle", "d": 0.9 },
+              { "a": "B2", "t": 3.5, "to": [0.9, -4.0], "style": "run", "d": 0.9 },
+              { "a": "A2", "t": 5.8, "to": [1.2, 2.6], "style": "run", "d": 0.9 },
+              { "a": "B2", "t": 8.1, "to": [3.0, -3.0], "style": "run", "d": 0.8 }
+            ],
+            "touches": [
+              { "t": 0.5, "a": "A1", "act": "throw" },
+              { "t": 2.0, "a": "B1", "act": "catch" },
+              { "t": 2.8, "a": "B1", "act": "throw" },
+              { "t": 4.3, "a": "A1", "act": "catch" },
+              { "t": 5.1, "a": "A1", "act": "throw" },
+              { "t": 6.6, "a": "B1", "act": "catch" },
+              { "t": 7.4, "a": "B1", "act": "throw" },
+              { "t": 8.9, "a": "A1", "act": "catch" },
+              { "t": 1.1, "a": "B2", "act": "throw", "b": "b2" },
+              { "t": 2.6, "a": "A2", "act": "catch", "b": "b2" },
+              { "t": 3.4, "a": "A2", "act": "throw", "b": "b2" },
+              { "t": 4.9, "a": "B2", "act": "catch", "b": "b2" },
+              { "t": 5.7, "a": "B2", "act": "throw", "b": "b2" },
+              { "t": 7.2, "a": "A2", "act": "catch", "b": "b2" },
+              { "t": 8.0, "a": "A2", "act": "throw", "b": "b2" },
+              { "t": 9.5, "a": "B2", "act": "catch", "b": "b2" }
+            ],
+            "cues": [
+              { "t": 0.8, "d": 1.4, "cp": 0, "a": "B1" },
+              { "t": 2.8, "d": 1.3, "cp": 1, "a": "A2" },
+              { "t": 4.4, "d": 1.2, "cp": 2, "a": "A1" }
+            ],
+            "marks": [
+              { "t": 0.5, "label": "Wurf in die Lücke" },
+              { "t": 2.0, "label": "Unter den Ball laufen" }
+            ]
+          }
+        },
+        {
+          "level": "schwer",
+          "name": "Zwei Bälle diagonal mit Bodenberührung",
+          "description": "Vierergruppe, je zwei Spieler pro Netzseite. Zwei Bälle laufen gleichzeitig über Kreuz (diagonal). Nach jedem eigenen Wurf berührt der Werfer mit beiden Händen den Boden (tiefe Hocke) und verschiebt sich danach 1 m seitlich, sodass sich die Wurfwinkel ständig ändern. Wer fängt, ruft vorher laut den Namen des Werfers.",
+          "progression": "Würfe zusätzlich in den freien Raum; nach dem Fangen eine ganze Drehung, bevor zurückgeworfen wird.",
+          "regression": "Nur ein Ball pro Gruppe; Bodenberührung entfällt.",
+          "constraints": ["Zwei Bälle gleichzeitig", "Nach dem Wurf Bodenberührung mit beiden Händen", "Vor dem Fangen Namen des Werfers rufen"],
+          "coachingPoints": [
+            "Schau nach dem Aufstehen sofort zu dem Ball, der auf dich zukommt.",
+            "Ruf den Namen, sobald der Ball über die Netzkante fliegt.",
+            "Geh tief in die Hocke und federe aus den Beinen wieder hoch."
+          ],
+          "animation": {
+            "view": "full",
+            "actors": [
+              { "id": "A1", "team": "A", "g": "f", "pos": [-1.5, 3] },
+              { "id": "A2", "team": "A", "g": "m", "pos": [1.5, 3] },
+              { "id": "B1", "team": "B", "g": "m", "pos": [-1.5, -3] },
+              { "id": "B2", "team": "B", "g": "f", "pos": [1.5, -3] }
+            ],
+            "moves": [
+              { "a": "A1", "t": 2.8, "to": [-2.6, 3], "style": "shuffle", "d": 0.5 },
+              { "a": "B1", "t": 2.9, "to": [-2.6, -3], "style": "shuffle", "d": 0.5 },
+              { "a": "A1", "t": 6.3, "to": [-1.5, 3], "style": "shuffle", "d": 0.5 },
+              { "a": "B1", "t": 6.4, "to": [-1.5, -3], "style": "shuffle", "d": 0.5 }
+            ],
+            "touches": [
+              { "t": 0.5, "a": "A1", "act": "throw" },
+              { "t": 1.8, "a": "B2", "act": "catch" },
+              { "t": 2.7, "a": "B2", "act": "throw" },
+              { "t": 4.0, "a": "A1", "act": "catch" },
+              { "t": 4.9, "a": "A1", "act": "throw" },
+              { "t": 6.2, "a": "B2", "act": "catch" },
+              { "t": 7.1, "a": "B2", "act": "throw" },
+              { "t": 8.4, "a": "A1", "act": "catch" },
+              { "t": 0.6, "a": "B1", "act": "throw", "b": "b2" },
+              { "t": 1.9, "a": "A2", "act": "catch", "b": "b2" },
+              { "t": 2.8, "a": "A2", "act": "throw", "b": "b2" },
+              { "t": 4.1, "a": "B1", "act": "catch", "b": "b2" },
+              { "t": 5.0, "a": "B1", "act": "throw", "b": "b2" },
+              { "t": 6.3, "a": "A2", "act": "catch", "b": "b2" },
+              { "t": 7.2, "a": "A2", "act": "throw", "b": "b2" },
+              { "t": 8.5, "a": "B1", "act": "catch", "b": "b2" }
+            ],
+            "poses": [
+              { "t": 1.0, "a": "A1", "pose": "squat", "d": 0.8, "reps": 1 },
+              { "t": 1.1, "a": "B1", "pose": "squat", "d": 0.8, "reps": 1 },
+              { "t": 3.1, "a": "B2", "pose": "squat", "d": 0.8, "reps": 1 },
+              { "t": 3.2, "a": "A2", "pose": "squat", "d": 0.8, "reps": 1 },
+              { "t": 5.3, "a": "A1", "pose": "squat", "d": 0.8, "reps": 1 },
+              { "t": 5.4, "a": "B1", "pose": "squat", "d": 0.8, "reps": 1 },
+              { "t": 7.5, "a": "B2", "pose": "squat", "d": 0.8, "reps": 1 },
+              { "t": 7.6, "a": "A2", "pose": "squat", "d": 0.8, "reps": 1 }
+            ],
+            "cues": [
+              { "t": 1.9, "d": 1.4, "cp": 0, "a": "A1" },
+              { "t": 1.0, "d": 1.0, "cp": 1, "a": "B2" },
+              { "t": 5.3, "d": 1.2, "cp": 2, "a": "A1" }
+            ],
+            "marks": [
+              { "t": 0.5, "label": "Zwei Bälle über Kreuz" },
+              { "t": 1.0, "label": "Bodenberührung nach dem Wurf" }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "aw-lauf-abc-netz",
+      "title": "Lauf-ABC am Netz entlang",
+      "summary": "Laufschule auf Bahnen parallel zum Netz: Hopserlauf, Kniehebelauf, Seitgalopp, Überkreuzlauf und Rückwärtslauf – in der schweren Stufe mit Ballwechsel über das Netz.",
+      "goal": "Die Spieler erwärmen sich mit volleyballtypischen Laufformen (seitlich, rückwärts, überkreuzt) und verbessern Fußarbeit und Koordination nah am Netz.",
+      "rationale": "Lauf-ABC hebt Herzfrequenz und Muskeltemperatur (Raise) und mobilisiert dabei Hüfte und Sprunggelenke dynamisch (Mobilise). Seitliche und überkreuzte Laufformen bereiten gezielt auf die Bewegungsmuster von Block- und Abwehrbeinarbeit vor, die beim reinen Vorwärtslaufen kaum vorkommen. Kurze Bahnen mit Wechsel der Laufform halten die Aufmerksamkeit hoch.",
+      "category": "aufwaermen",
+      "focus": [
+        { "focus": "athletik", "weight": 3 },
+        { "focus": "mobilitaet", "weight": 2 },
+        { "focus": "block", "weight": 1 }
+      ],
+      "levels": ["einsteiger", "freizeit", "mixedliga", "ambitioniert"],
+      "durationMin": 7,
+      "players": { "min": 4, "max": 16 },
+      "courts": 1,
+      "material": ["huetchen", "baelle", "netz"],
+      "intensity": 4,
+      "character": "dynamisch",
+      "contactsPerMin": 0,
+      "waitPct": 20,
+      "errors": [
+        { "error": "Beim Seitgalopp kreuzen oder schlagen die Füße zusammen, der Oberkörper dreht weg vom Netz.", "correction": "Brust und Blick bleiben zum Netz; die Füße kommen nah zusammen, berühren sich aber nicht." },
+        { "error": "Beim Rückwärtslauf wird auf den Fersen gelaufen und nach hinten gelehnt.", "correction": "Auf den Fußballen bleiben, Oberkörper leicht nach vorn – als würdest du einen Ball vor dir beobachten." },
+        { "error": "Hopserlauf ohne Armeinsatz, die Sprünge gehen flach nach vorn.", "correction": "Gegenarm kräftig nach oben schwingen und mit jedem Hopser „hoch statt weit“ springen." }
+      ],
+      "questions": [
+        "Welche dieser Laufformen brauchst du im Spiel am häufigsten – und wo?",
+        "Woran merkst du, dass du beim Seitgalopp noch zum Netz schaust?",
+        "Was hilft dir, beim Richtungswechsel nicht wegzurutschen?"
+      ],
+      "mixedHints": [
+        "Unterschiedliches Lauftempo ist kein Problem: Jede Bahn startet einzeln, schnellere Spieler laufen eine zusätzliche Bahn statt zu überholen.",
+        "Wer eingeschränkte Hüftbeweglichkeit hat, verkleinert beim Überkreuzlauf die Schrittweite, statt den Oberkörper mitzudrehen."
+      ],
+      "safety": [
+        "Laufbahnen mindestens 1,5 m vom Netz entfernt; Hütchen markieren das Bahnende vor den Netzpfosten (Pfosten gepolstert).",
+        "Rückwärtslauf nur auf freien Bahnen; die Bahnen werden immer in dieselbe Richtung gestartet, damit niemand entgegenkommt."
+      ],
+      "tags": ["RAMP-Raise", "RAMP-Mobilise", "Lauf-ABC", "Fußarbeit"],
+      "variants": [
+        {
+          "level": "leicht",
+          "name": "Grundformen auf vier Bahnen",
+          "description": "Vier Bahnen parallel zum Netz (je zwei pro Netzseite, 1,5 m und 3 m vom Netz), Länge 8 m zwischen Hütchen. Hinweg mit Laufform 1, Rückweg mit Laufform 2: Hopserlauf/Rückwärtslauf, Kniehebelauf/Seitgalopp. Pro Laufform 2–3 Bahnen, dann wechseln.",
+          "progression": "Überkreuzlauf und Armkreisen dazunehmen, Bahnen in Wellen starten – Variante mittel.",
+          "regression": "Hinweg locker traben, nur der Rückweg mit Laufform; langsames Tempo.",
+          "constraints": ["Bahnlänge 8 m", "Hinweg und Rückweg mit verschiedenen Laufformen", "Brust beim Seitgalopp zum Netz"],
+          "coachingPoints": [
+            "Spring beim Hopserlauf hoch zur Decke, nicht weit nach vorn.",
+            "Beim Seitgalopp zeigt deine Brust die ganze Zeit zum Netz.",
+            "Lauf rückwärts so leise, als dürfte dich niemand hören."
+          ],
+          "animation": {
+            "view": "full",
+            "actors": [
+              { "id": "A1", "team": "A", "g": "f", "pos": [-4, 1.5] },
+              { "id": "A2", "team": "A", "g": "m", "pos": [-4, 3] },
+              { "id": "B1", "team": "B", "g": "m", "pos": [-4, -1.5] },
+              { "id": "B2", "team": "B", "g": "f", "pos": [-4, -3] }
+            ],
+            "objects": [
+              { "kind": "cone", "pos": [-4.4, 1.5] },
+              { "kind": "cone", "pos": [4.4, 1.5] },
+              { "kind": "cone", "pos": [-4.4, 3] },
+              { "kind": "cone", "pos": [4.4, 3] },
+              { "kind": "cone", "pos": [-4.4, -1.5] },
+              { "kind": "cone", "pos": [4.4, -1.5] },
+              { "kind": "cone", "pos": [-4.4, -3] },
+              { "kind": "cone", "pos": [4.4, -3] }
+            ],
+            "moves": [
+              { "a": "A1", "t": 0.3, "to": [4, 1.5], "style": "skip", "d": 3.8 },
+              { "a": "A1", "t": 4.6, "to": [-4, 1.5], "style": "back", "d": 4.2 },
+              { "a": "A2", "t": 0.3, "to": [4, 3], "style": "jog", "d": 3.6 },
+              { "a": "A2", "t": 4.6, "to": [-4, 3], "style": "shuffle", "d": 3.7 },
+              { "a": "B1", "t": 0.6, "to": [4, -1.5], "style": "skip", "d": 3.8 },
+              { "a": "B1", "t": 4.9, "to": [-4, -1.5], "style": "back", "d": 4.2 },
+              { "a": "B2", "t": 0.6, "to": [4, -3], "style": "jog", "d": 3.6 },
+              { "a": "B2", "t": 4.9, "to": [-4, -3], "style": "shuffle", "d": 3.7 }
+            ],
+            "poses": [
+              { "t": 0.3, "a": "A2", "pose": "highknees", "d": 3.6, "reps": 14 },
+              { "t": 0.6, "a": "B2", "pose": "highknees", "d": 3.6, "reps": 14 }
+            ],
+            "cues": [
+              { "t": 1.0, "d": 1.6, "cp": 0, "a": "A1" },
+              { "t": 5.5, "d": 1.6, "cp": 1, "a": "A2" },
+              { "t": 7.0, "d": 1.5, "cp": 2, "a": "B1" }
+            ],
+            "marks": [
+              { "t": 0.3, "label": "Hinweg: Hopser- und Kniehebelauf" },
+              { "t": 4.6, "label": "Rückweg: rückwärts und Seitgalopp" }
+            ]
+          }
+        },
+        {
+          "level": "mittel",
+          "name": "Wellenstart mit Überkreuzlauf",
+          "description": "Drei Spieler pro Netzseite starten im Abstand von 1 s nacheinander auf derselben Bahn (Welle). Hinweg im Überkreuzlauf (Karaoke) mit Blick zum Netz, am Bahnende Richtungswechsel, Rückweg im Seitgalopp mit großem Armkreisen. Danach Bahn wechseln.",
+          "progression": "Partner auf der anderen Netzseite, Ballwechsel über das Netz während des Seitgalopps – Variante schwer.",
+          "regression": "Überkreuzlauf nur im Gehtempo; Armkreisen im Stand am Bahnende.",
+          "constraints": ["Start im Abstand von 1 s", "Hinweg Überkreuzlauf", "Rückweg Seitgalopp mit Armkreisen"],
+          "coachingPoints": [
+            "Dein Bauchnabel zeigt beim Überkreuzlauf zum Netz, nur die Hüfte dreht.",
+            "Bremse am Hütchen mit einem tiefen Schritt, dann zurück.",
+            "Mach die Armkreise so groß, als wolltest du die Decke berühren."
+          ],
+          "animation": {
+            "view": "full",
+            "actors": [
+              { "id": "A1", "team": "A", "g": "m", "pos": [-4, 2] },
+              { "id": "A2", "team": "A", "g": "f", "pos": [-4.6, 2.8] },
+              { "id": "A3", "team": "A", "g": "f", "pos": [-5.2, 3.6] },
+              { "id": "B1", "team": "B", "g": "f", "pos": [-4, -2] },
+              { "id": "B2", "team": "B", "g": "m", "pos": [-4.6, -2.8] },
+              { "id": "B3", "team": "B", "g": "m", "pos": [-5.2, -3.6] }
+            ],
+            "objects": [
+              { "kind": "cone", "pos": [-4.4, 2] },
+              { "kind": "cone", "pos": [4.4, 2] },
+              { "kind": "cone", "pos": [-4.4, -2] },
+              { "kind": "cone", "pos": [4.4, -2] }
+            ],
+            "moves": [
+              { "a": "A1", "t": 0.3, "to": [4, 2], "style": "crossover", "d": 3.4 },
+              { "a": "A1", "t": 4.0, "to": [-4, 2], "style": "shuffle", "d": 3.8 },
+              { "a": "A2", "t": 1.0, "to": [-4, 2], "style": "walk", "d": 0.4 },
+              { "a": "A2", "t": 1.4, "to": [4, 2], "style": "crossover", "d": 3.4 },
+              { "a": "A3", "t": 1.6, "to": [-4.6, 2.8], "style": "walk", "d": 0.8 },
+              { "a": "A3", "t": 2.6, "to": [-4, 2], "style": "walk", "d": 0.6 },
+              { "a": "A3", "t": 3.2, "to": [4, 2], "style": "crossover", "d": 3.4 },
+              { "a": "B1", "t": 0.3, "to": [4, -2], "style": "crossover", "d": 3.4 },
+              { "a": "B1", "t": 4.0, "to": [-4, -2], "style": "shuffle", "d": 3.8 },
+              { "a": "B2", "t": 1.0, "to": [-4, -2], "style": "walk", "d": 0.4 },
+              { "a": "B2", "t": 1.4, "to": [4, -2], "style": "crossover", "d": 3.4 },
+              { "a": "B3", "t": 1.6, "to": [-4.6, -2.8], "style": "walk", "d": 0.8 },
+              { "a": "B3", "t": 2.6, "to": [-4, -2], "style": "walk", "d": 0.6 },
+              { "a": "B3", "t": 3.2, "to": [4, -2], "style": "crossover", "d": 3.4 }
+            ],
+            "poses": [
+              { "t": 4.0, "a": "A1", "pose": "armcircle", "d": 3.8, "reps": 6 },
+              { "t": 4.0, "a": "B1", "pose": "armcircle", "d": 3.8, "reps": 6 }
+            ],
+            "cues": [
+              { "t": 1.0, "d": 1.6, "cp": 0, "a": "A1" },
+              { "t": 3.4, "d": 1.2, "cp": 1, "a": "B1" },
+              { "t": 5.0, "d": 1.6, "cp": 2, "a": "A1" }
+            ],
+            "marks": [
+              { "t": 0.3, "label": "Welle 1 startet" },
+              { "t": 1.4, "label": "Welle 2 startet" },
+              { "t": 4.0, "label": "Rückweg mit Armkreisen" }
+            ]
+          }
+        },
+        {
+          "level": "schwer",
+          "name": "Seitgalopp mit Ballwechsel über das Netz",
+          "description": "Partner laufen auf beiden Netzseiten parallel im Seitgalopp (1,5 m vom Netz) in Etappen von 2 m. Nach jeder Etappe kurz stoppen, der Ballbesitzer wirft beidhändig über das Netz, der Partner fängt über der Stirn; dann die nächste Etappe. Ein zweites Paar läuft auf der hinteren Bahn Überkreuzlauf hin und Hopserlauf zurück und startet versetzt.",
+          "progression": "Würfe ohne Stopp aus dem letzten Seitgalopp-Schritt; Trainer ruft Richtungswechsel.",
+          "regression": "Ball wird nur auf dem Rückweg geworfen; Etappen 3 m statt 2 m.",
+          "constraints": ["Etappen von 2 m", "Wurf erst nach stabilem Stopp", "Hintere Bahn: Überkreuzlauf hin, Hopserlauf zurück"],
+          "coachingPoints": [
+            "Stoppe mit beiden Füßen schulterbreit, bevor der Ball deine Hände verlässt.",
+            "Wirf den Ball dorthin, wo dein Partner nach seiner Etappe steht.",
+            "Bleib mit beiden Augen beim Ball, auch während des Seitgalopps."
+          ],
+          "animation": {
+            "view": "full",
+            "actors": [
+              { "id": "A1", "team": "A", "g": "f", "pos": [-4, 1.5] },
+              { "id": "B1", "team": "B", "g": "m", "pos": [-4, -1.5] },
+              { "id": "A2", "team": "A", "g": "m", "pos": [-4, 3.2] },
+              { "id": "B2", "team": "B", "g": "f", "pos": [-4, -3.2] }
+            ],
+            "objects": [
+              { "kind": "cone", "pos": [-2, 1.9] },
+              { "kind": "cone", "pos": [0, 1.9] },
+              { "kind": "cone", "pos": [2, 1.9] },
+              { "kind": "cone", "pos": [-2, -1.9] },
+              { "kind": "cone", "pos": [0, -1.9] },
+              { "kind": "cone", "pos": [2, -1.9] }
+            ],
+            "moves": [
+              { "a": "A1", "t": 0.2, "to": [-2, 1.5], "style": "shuffle", "d": 1.0 },
+              { "a": "B1", "t": 0.2, "to": [-2, -1.5], "style": "shuffle", "d": 1.0 },
+              { "a": "A1", "t": 2.9, "to": [0, 1.5], "style": "shuffle", "d": 1.0 },
+              { "a": "B1", "t": 2.9, "to": [0, -1.5], "style": "shuffle", "d": 1.0 },
+              { "a": "A1", "t": 5.5, "to": [2, 1.5], "style": "shuffle", "d": 1.0 },
+              { "a": "B1", "t": 5.5, "to": [2, -1.5], "style": "shuffle", "d": 1.0 },
+              { "a": "A1", "t": 8.1, "to": [4, 1.5], "style": "shuffle", "d": 1.0 },
+              { "a": "B1", "t": 8.1, "to": [4, -1.5], "style": "shuffle", "d": 1.0 },
+              { "a": "A2", "t": 1.0, "to": [4, 3.2], "style": "crossover", "d": 3.4 },
+              { "a": "A2", "t": 5.0, "to": [-4, 3.2], "style": "skip", "d": 3.8 },
+              { "a": "B2", "t": 1.6, "to": [4, -3.2], "style": "crossover", "d": 3.4 },
+              { "a": "B2", "t": 5.6, "to": [-4, -3.2], "style": "skip", "d": 3.8 }
+            ],
+            "touches": [
+              { "t": 1.5, "a": "A1", "act": "throw" },
+              { "t": 2.7, "a": "B1", "act": "catch" },
+              { "t": 4.1, "a": "B1", "act": "throw" },
+              { "t": 5.3, "a": "A1", "act": "catch" },
+              { "t": 6.7, "a": "A1", "act": "throw" },
+              { "t": 7.9, "a": "B1", "act": "catch" },
+              { "t": 9.3, "a": "B1", "act": "throw" },
+              { "t": 10.5, "a": "A1", "act": "catch" }
+            ],
+            "cues": [
+              { "t": 1.1, "d": 1.3, "cp": 0, "a": "A1" },
+              { "t": 3.6, "d": 1.3, "cp": 1, "a": "B1" },
+              { "t": 5.6, "d": 1.6, "cp": 2, "a": "A1" }
+            ],
+            "marks": [
+              { "t": 1.2, "label": "Stopp – dann Wurf" },
+              { "t": 2.9, "label": "Nächste Etappe" }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "aw-mobil-huefte",
+      "title": "Dynamische Hüftmobilität im Gehen",
+      "summary": "Ausfallschritte, seitliche Ausfallschritte, Hüfttor und „World's Greatest Stretch“ in der Fortbewegung – macht Hüfte und Leiste für tiefe Abwehr- und Sprungpositionen bereit.",
+      "goal": "Die Spieler erreichen vor den Belastungsspitzen eine aktive, kontrollierte Beweglichkeit in Hüftbeugung, -streckung und -abspreizung.",
+      "rationale": "In der Mobilise-Phase nach RAMP werden die Gelenke durch die Bewegungsumfänge geführt, die im Training gebraucht werden; dynamische Formen sind dafür vor Schnellkraftbelastungen dem langen statischen Dehnen vorzuziehen, da lang gehaltenes statisches Dehnen die Sprungleistung kurzfristig mindern kann. Tiefe Abwehrpositionen und seitliche Ausfallschritte verlangen Hüft- und Leistenbeweglichkeit, die hier aktiv unter Körpergewicht vorbereitet wird. Die Fortbewegung hält zusätzlich die Körpertemperatur aus der Raise-Phase.",
+      "category": "aufwaermen",
+      "focus": [
+        { "focus": "mobilitaet", "weight": 3 },
+        { "focus": "athletik", "weight": 1 },
+        { "focus": "feldabwehr", "weight": 1 }
+      ],
+      "levels": ["einsteiger", "freizeit", "mixedliga", "ambitioniert"],
+      "durationMin": 6,
+      "players": { "min": 3, "max": 16 },
+      "courts": 0,
+      "material": ["huetchen"],
+      "intensity": 3,
+      "character": "dynamisch",
+      "contactsPerMin": 0,
+      "waitPct": 10,
+      "errors": [
+        { "error": "Beim Ausfallschritt setzt das hintere Knie hart auf, der Oberkörper kippt nach vorn.", "correction": "Hinteres Knie stoppt eine Handbreit über dem Boden; Kopf bleibt über der Hüfte, als würde ein Faden nach oben ziehen." },
+        { "error": "Beim seitlichen Ausfallschritt hebt die Ferse des Standbeins ab und das Knie schiebt weit über die Zehen.", "correction": "Gesäß nach hinten unten setzen, als wolltest du dich auf einen Hocker setzen; ganze Fußsohle bleibt am Boden." },
+        { "error": "Die Übungen werden schnell und federnd ausgeführt, die Endposition wird nicht erreicht.", "correction": "Jede Position kurz (1–2 s) halten, dann ruhig in die nächste Wiederholung gehen." }
+      ],
+      "questions": [
+        "In welcher Spielsituation brauchst du am meisten Beweglichkeit in der Hüfte?",
+        "Welche Seite fühlt sich heute steifer an – und was machst du dann?",
+        "Woran merkst du, dass du die Bewegung kontrollierst und nicht nur durchschwingst?"
+      ],
+      "mixedHints": [
+        "Bewegungsumfang individuell wählen: Wer eine gute Grundbeweglichkeit hat, geht tiefer und hält länger; wer steif ist, bleibt im schmerzfreien Bereich und steigert über die Wiederholungen.",
+        "Sehr bewegliche Spieler achten besonders auf Kontrolle in der Endposition statt auf maximale Tiefe."
+      ],
+      "safety": [
+        "Nur im schmerzfreien Bewegungsbereich arbeiten; ziehendes Dehngefühl ist in Ordnung, stechender Schmerz nicht.",
+        "Mindestens 2 m seitlicher Abstand zwischen den Reihen, damit seitliche Ausfallschritte niemanden treffen."
+      ],
+      "tags": ["RAMP-Mobilise", "Hüfte", "Dynamische Mobilität"],
+      "variants": [
+        {
+          "level": "leicht",
+          "name": "Ausfallschritt und Seit-Ausfallschritt",
+          "description": "Zwei Reihen gehen über die Feldbreite (9 m). Reihe 1: Ausfallschritte im Gehen, Hände an der Hüfte. Reihe 2: seitliche Ausfallschritte im Wechsel links/rechts gerichtet. Am Ende tauschen. Je 2 Bahnen, 6–8 Wiederholungen pro Bein.",
+          "progression": "Rotation des Oberkörpers zum vorderen Bein und Armstrecken über Kopf dazu – Variante mittel.",
+          "regression": "Kleinere Schritte; Ausfallschritt am Ort mit Halt an der Wand oder am Partner.",
+          "constraints": ["6–8 Wiederholungen pro Bein", "Jede Endposition 1 s halten", "Feldbreite als Bahn"],
+          "coachingPoints": [
+            "Hinteres Knie stoppt eine Handbreit über dem Hallenboden.",
+            "Setz dich beim Seitschritt nach hinten, als stünde dort ein Hocker.",
+            "Dein Kopf bleibt so hoch, als würde dich ein Faden zur Decke ziehen."
+          ],
+          "animation": {
+            "view": "hall",
+            "noNet": true,
+            "actors": [
+              { "id": "P1", "team": "A", "g": "f", "pos": [-4.5, 2] },
+              { "id": "P2", "team": "A", "g": "m", "pos": [-4.5, 4] },
+              { "id": "P3", "team": "A", "g": "m", "pos": [-4.5, 6] },
+              { "id": "P4", "team": "A", "g": "f", "pos": [-4.5, 8] }
+            ],
+            "objects": [
+              { "kind": "cone", "pos": [-5, 1] },
+              { "kind": "cone", "pos": [5, 1] },
+              { "kind": "cone", "pos": [-5, 9] },
+              { "kind": "cone", "pos": [5, 9] }
+            ],
+            "moves": [
+              { "a": "P1", "t": 0.3, "to": [3, 2], "style": "walk", "d": 9 },
+              { "a": "P2", "t": 0.3, "to": [3, 4], "style": "walk", "d": 9 },
+              { "a": "P3", "t": 0.5, "to": [0, 6], "style": "walk", "d": 9 },
+              { "a": "P4", "t": 0.5, "to": [0, 8], "style": "walk", "d": 9 }
+            ],
+            "poses": [
+              { "t": 0.3, "a": "P1", "pose": "lunge", "d": 9, "reps": 6 },
+              { "t": 0.3, "a": "P2", "pose": "lunge", "d": 9, "reps": 6 },
+              { "t": 0.5, "a": "P3", "pose": "sidelunge", "d": 9, "reps": 5 },
+              { "t": 0.5, "a": "P4", "pose": "sidelunge", "d": 9, "reps": 5 }
+            ],
+            "cues": [
+              { "t": 1.5, "d": 2.5, "cp": 0, "a": "P1" },
+              { "t": 4.5, "d": 2.5, "cp": 1, "a": "P3" },
+              { "t": 7.5, "d": 2, "cp": 2, "a": "P2" }
+            ],
+            "marks": [
+              { "t": 0.3, "label": "Reihe 1: Ausfallschritt" },
+              { "t": 0.5, "label": "Reihe 2: Seit-Ausfallschritt" }
+            ]
+          }
+        },
+        {
+          "level": "mittel",
+          "name": "Ausfallschritt mit Rotation und Kniehub",
+          "description": "Drei Reihen nacheinander. Pro Bahn: Ausfallschritt, Arme über Kopf strecken, Oberkörper zum vorderen Bein drehen; danach 3 Schritte Kniehebegang mit „Hüfttor öffnen“ (Knie anheben und seitlich nach außen kreisen). 5 Wiederholungen pro Seite, 2 Bahnen.",
+          "progression": "„World's Greatest Stretch“ mit Handaufsatz und Rotation, Cossack-Squat – Variante schwer.",
+          "regression": "Rotation ohne Armstrecken; Hüfttor im Stand mit Hand am Partner.",
+          "constraints": ["5 Wiederholungen pro Seite", "Arme bei jeder Rotation über Kopf", "Hüfttor langsam und groß"],
+          "coachingPoints": [
+            "Zeig mit den Fingern bei der Drehung zur Hallenwand neben dir.",
+            "Zeichne mit dem Knie einen großen, langsamen Kreis in die Luft.",
+            "Dein vorderer Fuß bleibt flach am Boden wie festgeklebt."
+          ],
+          "animation": {
+            "view": "hall",
+            "noNet": true,
+            "actors": [
+              { "id": "P1", "team": "A", "g": "m", "pos": [-4.5, 2.5] },
+              { "id": "P2", "team": "A", "g": "f", "pos": [-4.5, 5] },
+              { "id": "P3", "team": "A", "g": "f", "pos": [-4.5, 7.5] },
+              { "id": "P4", "team": "A", "g": "m", "pos": [-6, 2.5] },
+              { "id": "P5", "team": "A", "g": "f", "pos": [-6, 5] },
+              { "id": "P6", "team": "A", "g": "m", "pos": [-6, 7.5] }
+            ],
+            "objects": [
+              { "kind": "cone", "pos": [-5, 1] },
+              { "kind": "cone", "pos": [5, 1] }
+            ],
+            "moves": [
+              { "a": "P1", "t": 0.3, "to": [-3.3, 2.5], "style": "walk", "d": 1.5 },
+              { "a": "P2", "t": 0.3, "to": [-3.3, 5], "style": "walk", "d": 1.5 },
+              { "a": "P3", "t": 0.3, "to": [-3.3, 7.5], "style": "walk", "d": 1.5 },
+              { "a": "P1", "t": 3.6, "to": [-1.2, 2.5], "style": "walk", "d": 2.4 },
+              { "a": "P2", "t": 3.6, "to": [-1.2, 5], "style": "walk", "d": 2.4 },
+              { "a": "P3", "t": 3.6, "to": [-1.2, 7.5], "style": "walk", "d": 2.4 },
+              { "a": "P1", "t": 6.2, "to": [0, 2.5], "style": "walk", "d": 1.5 },
+              { "a": "P2", "t": 6.2, "to": [0, 5], "style": "walk", "d": 1.5 },
+              { "a": "P3", "t": 6.2, "to": [0, 7.5], "style": "walk", "d": 1.5 },
+              { "a": "P4", "t": 6.0, "to": [-4.5, 2.5], "style": "walk", "d": 1.2 },
+              { "a": "P5", "t": 6.0, "to": [-4.5, 5], "style": "walk", "d": 1.2 },
+              { "a": "P6", "t": 6.0, "to": [-4.5, 7.5], "style": "walk", "d": 1.2 },
+              { "a": "P4", "t": 7.4, "to": [-3.3, 2.5], "style": "walk", "d": 1.5 },
+              { "a": "P5", "t": 7.4, "to": [-3.3, 5], "style": "walk", "d": 1.5 },
+              { "a": "P6", "t": 7.4, "to": [-3.3, 7.5], "style": "walk", "d": 1.5 }
+            ],
+            "poses": [
+              { "t": 0.3, "a": "P1", "pose": "lunge", "d": 1.5, "reps": 1 },
+              { "t": 0.3, "a": "P2", "pose": "lunge", "d": 1.5, "reps": 1 },
+              { "t": 0.3, "a": "P3", "pose": "lunge", "d": 1.5, "reps": 1 },
+              { "t": 1.8, "a": "P1", "pose": "stretchup", "d": 0.8 },
+              { "t": 1.8, "a": "P2", "pose": "stretchup", "d": 0.8 },
+              { "t": 1.8, "a": "P3", "pose": "stretchup", "d": 0.8 },
+              { "t": 2.6, "a": "P1", "pose": "sidestretch", "d": 1.0 },
+              { "t": 2.6, "a": "P2", "pose": "sidestretch", "d": 1.0 },
+              { "t": 2.6, "a": "P3", "pose": "sidestretch", "d": 1.0 },
+              { "t": 3.6, "a": "P1", "pose": "highknees", "d": 2.4, "reps": 3 },
+              { "t": 3.6, "a": "P2", "pose": "highknees", "d": 2.4, "reps": 3 },
+              { "t": 3.6, "a": "P3", "pose": "highknees", "d": 2.4, "reps": 3 },
+              { "t": 6.2, "a": "P1", "pose": "lunge", "d": 1.5, "reps": 1 },
+              { "t": 6.2, "a": "P2", "pose": "lunge", "d": 1.5, "reps": 1 },
+              { "t": 6.2, "a": "P3", "pose": "lunge", "d": 1.5, "reps": 1 },
+              { "t": 7.4, "a": "P4", "pose": "lunge", "d": 1.5, "reps": 1 },
+              { "t": 7.4, "a": "P5", "pose": "lunge", "d": 1.5, "reps": 1 },
+              { "t": 7.4, "a": "P6", "pose": "lunge", "d": 1.5, "reps": 1 },
+              { "t": 8.9, "a": "P4", "pose": "stretchup", "d": 0.8 },
+              { "t": 8.9, "a": "P5", "pose": "stretchup", "d": 0.8 },
+              { "t": 8.9, "a": "P6", "pose": "stretchup", "d": 0.8 },
+              { "t": 9.7, "a": "P4", "pose": "sidestretch", "d": 1.0 },
+              { "t": 9.7, "a": "P5", "pose": "sidestretch", "d": 1.0 },
+              { "t": 9.7, "a": "P6", "pose": "sidestretch", "d": 1.0 }
+            ],
+            "cues": [
+              { "t": 2.6, "d": 1.4, "cp": 0, "a": "P2" },
+              { "t": 4.0, "d": 1.8, "cp": 1, "a": "P1" },
+              { "t": 7.4, "d": 1.5, "cp": 2, "a": "P5" }
+            ],
+            "marks": [
+              { "t": 0.3, "label": "Ausfallschritt" },
+              { "t": 2.6, "label": "Rotation zum vorderen Bein" },
+              { "t": 3.6, "label": "Hüfttor öffnen" }
+            ]
+          }
+        },
+        {
+          "level": "schwer",
+          "name": "World's Greatest Stretch und Cossack-Squat",
+          "description": "Paarweise nebeneinander über die Feldbreite. Station 1: „World's Greatest Stretch“ (tiefer Ausfallschritt, gleichseitige Hand neben den Fuß, Ellbogen Richtung Boden, dann Rotation mit Arm zur Decke, zum Schluss vorderes Bein strecken). Station 2: Cossack-Squat (tiefe seitliche Kniebeuge, Gewicht von links nach rechts verlagern). Abschluss: 4 Hopserläufe als Übergang zur Potentiate-Phase. 4 Wiederholungen je Seite.",
+          "progression": "Endpositionen 3 s halten und mit Ausatmung tiefer gehen; Cossack-Squat mit Armen in Abwehrhaltung.",
+          "regression": "Ohne Ellbogen-zum-Boden; Cossack-Squat nur bis zur halben Tiefe.",
+          "constraints": ["4 Wiederholungen je Seite", "Kontrollierte Endposition", "Hopserlauf als Abschluss"],
+          "coachingPoints": [
+            "Schieb beim Cossack-Squat den Boden mit der ganzen Fußsohle weg.",
+            "Deine obere Hand zeigt bei der Rotation senkrecht zur Hallendecke.",
+            "Wechsel die Seite so ruhig, als würdest du ein volles Glas tragen."
+          ],
+          "animation": {
+            "view": "hall",
+            "noNet": true,
+            "actors": [
+              { "id": "P1", "team": "A", "g": "f", "pos": [-4.5, 3] },
+              { "id": "P2", "team": "A", "g": "m", "pos": [-4.5, 5] },
+              { "id": "P3", "team": "A", "g": "m", "pos": [-4.5, 7] },
+              { "id": "P4", "team": "A", "g": "f", "pos": [-4.5, 9] },
+              { "id": "P5", "team": "A", "g": "x", "pos": [-4.5, 11] }
+            ],
+            "objects": [
+              { "kind": "cone", "pos": [-5, 2] },
+              { "kind": "cone", "pos": [5, 2] },
+              { "kind": "cone", "pos": [-5, 12] },
+              { "kind": "cone", "pos": [5, 12] }
+            ],
+            "moves": [
+              { "a": "P1", "t": 0.3, "to": [-3.3, 3], "style": "walk", "d": 1.2 },
+              { "a": "P2", "t": 0.3, "to": [-3.3, 5], "style": "walk", "d": 1.2 },
+              { "a": "P1", "t": 4.6, "to": [-2.3, 3], "style": "walk", "d": 1.0 },
+              { "a": "P2", "t": 4.6, "to": [-2.3, 5], "style": "walk", "d": 1.0 },
+              { "a": "P1", "t": 9.0, "to": [3.5, 3], "style": "skip", "d": 2.8 },
+              { "a": "P2", "t": 9.0, "to": [3.5, 5], "style": "skip", "d": 2.8 },
+              { "a": "P3", "t": 0.3, "to": [-3.0, 7], "style": "walk", "d": 1.2 },
+              { "a": "P4", "t": 0.3, "to": [-3.0, 9], "style": "walk", "d": 1.2 },
+              { "a": "P5", "t": 0.3, "to": [-3.0, 11], "style": "walk", "d": 1.2 },
+              { "a": "P3", "t": 9.0, "to": [3.5, 7], "style": "skip", "d": 3.0 },
+              { "a": "P4", "t": 9.0, "to": [3.5, 9], "style": "skip", "d": 3.0 },
+              { "a": "P5", "t": 9.0, "to": [3.5, 11], "style": "skip", "d": 3.0 }
+            ],
+            "poses": [
+              { "t": 1.5, "a": "P1", "pose": "lunge", "d": 1.2, "reps": 1 },
+              { "t": 1.5, "a": "P2", "pose": "lunge", "d": 1.2, "reps": 1 },
+              { "t": 2.7, "a": "P1", "pose": "point", "d": 1.0 },
+              { "t": 2.7, "a": "P2", "pose": "point", "d": 1.0 },
+              { "t": 3.7, "a": "P1", "pose": "hamstring", "d": 0.9 },
+              { "t": 3.7, "a": "P2", "pose": "hamstring", "d": 0.9 },
+              { "t": 5.6, "a": "P1", "pose": "lunge", "d": 1.2, "reps": 1 },
+              { "t": 5.6, "a": "P2", "pose": "lunge", "d": 1.2, "reps": 1 },
+              { "t": 6.8, "a": "P1", "pose": "point", "d": 1.0 },
+              { "t": 6.8, "a": "P2", "pose": "point", "d": 1.0 },
+              { "t": 7.8, "a": "P1", "pose": "hamstring", "d": 0.9 },
+              { "t": 7.8, "a": "P2", "pose": "hamstring", "d": 0.9 },
+              { "t": 1.5, "a": "P3", "pose": "sidelunge", "d": 7.2, "reps": 4 },
+              { "t": 1.5, "a": "P4", "pose": "sidelunge", "d": 7.2, "reps": 4 },
+              { "t": 1.5, "a": "P5", "pose": "sidelunge", "d": 7.2, "reps": 4 }
+            ],
+            "cues": [
+              { "t": 2.0, "d": 2.0, "cp": 0, "a": "P4" },
+              { "t": 2.7, "d": 1.2, "cp": 1, "a": "P1" },
+              { "t": 5.6, "d": 2.0, "cp": 2, "a": "P3" }
+            ],
+            "marks": [
+              { "t": 1.5, "label": "World's Greatest Stretch / Cossack-Squat" },
+              { "t": 9.0, "label": "Übergang: Hopserlauf" }
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}

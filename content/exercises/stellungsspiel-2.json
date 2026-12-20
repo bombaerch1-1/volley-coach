@@ -1,0 +1,626 @@
+{
+  "exercises": [
+    {
+      "id": "ste-ruf-naht",
+      "title": "Ich – Du – Aus: Rufregeln für Naht-Bälle",
+      "summary": "Bälle zwischen zwei Spielern werden mit klaren Rufen und vereinbarten Zuständigkeiten gelöst: „Ich“ für den eigenen Ball, „Du“ als Freigabe, „Aus“ für Bälle, die man fallen lässt.",
+      "goal": "Jeder Ball in der Naht wird vor dem Kontakt eindeutig gerufen; kein Ball fällt unberührt zwischen zwei Spielern, und Ausbälle werden nicht mehr angenommen.",
+      "rationale": "Naht-Bälle sind im Amateurbereich eine der häufigsten Fehlerquellen, weil zwei Spieler zögern oder beide gehen. Rufen hilft nur, wenn es unter Zeitdruck selbstverständlich ist – deshalb kommen die Bälle gezielt in die Naht und der Ruf ist feste Aufgabe (Constraint). Eine vorher vereinbarte Vorrangregel entlastet die Entscheidung; die Varianten steigern das Tempo vom Wurf über den Aufschlag bis zum Abwehrschlag.",
+      "category": "technik",
+      "focus": [
+        { "focus": "kommunikation", "weight": 3 },
+        { "focus": "stellungsspiel", "weight": 2 },
+        { "focus": "annahme", "weight": 2 },
+        { "focus": "feldabwehr", "weight": 1 }
+      ],
+      "levels": ["einsteiger", "freizeit", "mixedliga"],
+      "durationMin": 12,
+      "players": { "min": 4, "max": 12 },
+      "courts": 1,
+      "material": ["baelle", "netz", "kasten"],
+      "intensity": 4,
+      "character": "statisch",
+      "contactsPerMin": 3,
+      "waitPct": 40,
+      "errors": [
+        { "error": "Beide Spieler zögern, der Ball fällt zwischen ihnen auf den Boden.", "correction": "Wer den Ball spielen kann, ruft früh und laut „Ich“; ohne Ruf gilt die vereinbarte Vorrangregel (z. B. der Hintere vor dem Vorderen, rechts vor links)." },
+        { "error": "Beide rufen und laufen zum Ball, es kommt fast zum Zusammenstoß.", "correction": "Wer zuerst ruft, spielt. Der Partner antwortet „Du“ und öffnet zur Seite." },
+        { "error": "Der Ruf kommt erst im Moment des Ballkontakts.", "correction": "Rufen, solange der Ball noch über dem Netz bzw. im Steigen ist – nicht erst beim Spielen." },
+        { "error": "Ausbälle werden angenommen.", "correction": "Nicht beteiligte Spieler beobachten die Linie und rufen „Aus“ oder „Gut“; die Annehmenden ziehen die Arme dann weg." }
+      ],
+      "questions": [
+        "Woran erkennst du schon beim Aufschlag, dass der Ball in eure Naht kommt?",
+        "Welche Regel gilt bei euch, wenn niemand ruft – und kennt sie wirklich jeder?",
+        "Wer im Team sieht am besten, ob ein Ball ins Aus geht?"
+      ],
+      "mixedHints": [
+        "Zuständigkeiten nach Leistungsprofil vereinbaren: Wer stabiler annimmt, bekommt die größere Zone und im Zweifel die Naht – das wird offen abgesprochen, damit niemand ungefragt „überlaufen“ wird.",
+        "Laut rufen ist Aufgabe aller: Wer eine leisere Stimme hat, ruft kurz und früh, der Partner bestätigt mit „Du“."
+      ],
+      "safety": [
+        "Zusammenstöße in der Naht vermeiden: Wer „Du“ ruft, dreht sich zum Ball und macht einen Schritt zur Seite, nicht zum Ball.",
+        "Abwehrbälle vom Kasten nur in kontrolliertem Tempo; Kasten standsicher, genug Abstand zu Wänden."
+      ],
+      "tags": ["Kommunikation", "Rufen", "Naht", "Zuständigkeit", "Annahme"],
+      "variants": [
+        {
+          "level": "leicht",
+          "name": "Trainerwurf in die Naht zu zweit",
+          "description": "Zwei Spieler stehen 3 m nebeneinander in der Annahmezone. Der Trainer wirft von der Netzseite hohe Bälle genau zwischen beide oder leicht zu einer Seite. Wer spielt, ruft „Ich“, der Partner antwortet „Du“ und zeigt auf den Ball. Annahme hoch zurück zum Trainer. Nach 8 Bällen wechselt das Paar.",
+          "progression": "Würfe flacher und schneller; das Paar steht 4 m auseinander.",
+          "regression": "Ball fangen statt baggern; Würfe nur genau in die Mitte mit langer Flugzeit.",
+          "constraints": ["Jeder Ball wird vor dem Kontakt gerufen", "Partner antwortet mit „Du“", "8 Bälle pro Paar"],
+          "coachingPoints": [
+            "Ruf „Ich“, solange der Ball noch steigt.",
+            "Partner: „Du“ rufen und mit dem Finger auf den Ball zeigen.",
+            "Spiel den Ball hoch zurück in die Hände des Trainers."
+          ],
+          "animation": {
+            "view": "half",
+            "actors": [
+              { "id": "T", "team": "C", "g": "m", "label": "T", "pos": [0, 1.0], "face": 180 },
+              { "id": "L", "team": "A", "g": "f", "label": "A", "pos": [-1.5, 5.5] },
+              { "id": "R", "team": "A", "g": "m", "label": "A", "pos": [1.5, 5.5] }
+            ],
+            "objects": [
+              { "kind": "zone", "rect": [-0.6, 4.8, 0.6, 6.8], "label": "Naht", "color": "yellow" }
+            ],
+            "moves": [
+              { "a": "R", "t": 1.3, "to": [0.3, 6.0], "style": "shuffle" },
+              { "a": "R", "t": 2.8, "to": [1.5, 5.5], "style": "walk" }
+            ],
+            "touches": [
+              { "t": 1.0, "a": "T", "act": "toss" },
+              { "t": 2.2, "a": "R", "act": "pass" },
+              { "t": 3.6, "a": "T", "act": "catch" }
+            ],
+            "poses": [
+              { "t": 1.4, "a": "L", "pose": "point", "d": 1.0 }
+            ],
+            "cues": [
+              { "t": 1.0, "d": 1.1, "cp": 0, "a": "R" },
+              { "t": 1.4, "d": 1.2, "cp": 1, "a": "L" },
+              { "t": 2.3, "d": 1.2, "cp": 2 }
+            ],
+            "marks": [{ "t": 1.0, "label": "Wurf in die Naht: Ruf" }]
+          }
+        },
+        {
+          "level": "mittel",
+          "name": "Aufschlag in die Naht mit „Aus“-Ruf",
+          "description": "Drei Annehmende (Positionen 5, 6, 1) gegen Aufschläge von der Gegenseite, die gezielt auf die Nähte gehen; die Zuspielerin fängt auf der Zuspielposition. Etwa jeder dritte Aufschlag geht bewusst lang: Wer nicht beteiligt ist, ruft „Aus“, der Ball wird nicht gespielt. Punkt für das Annahmeteam bei gerufener Annahme in die Zone oder korrekt freigegebenem Ausball.",
+          "progression": "Aufschläger entscheiden frei zwischen Naht, lang und kurz; ein Ruf erst beim Kontakt zählt als Fehler.",
+          "regression": "Aufschlag von unten aus 6 m, nur zwei Annehmende.",
+          "constraints": ["Aufschläge auf die Nähte", "Etwa jeder dritte Aufschlag lang", "„Aus“ ruft ein nicht beteiligter Spieler"],
+          "coachingPoints": [
+            "Ruf „Ich“, sobald du die Flugbahn des Aufschlags erkennst.",
+            "Wer nicht annimmt, schaut auf die Grundlinie und ruft „Aus“ oder „Gut“.",
+            "Annahme in die Zone über der Zuspielerin."
+          ],
+          "animation": {
+            "view": "full",
+            "actors": [
+              { "id": "S", "team": "B", "g": "m", "label": "S", "pos": [0, -9.8] },
+              { "id": "R5", "team": "A", "g": "f", "label": "A", "pos": [-2.6, 6.2] },
+              { "id": "R6", "team": "A", "g": "m", "label": "A", "pos": [0, 6.8] },
+              { "id": "R1", "team": "A", "g": "f", "label": "A", "pos": [2.6, 6.2] },
+              { "id": "Z", "team": "A", "g": "f", "label": "Z", "pos": [1.5, 0.8] }
+            ],
+            "objects": [
+              { "kind": "zone", "rect": [0.5, 0.2, 2.5, 2.2], "label": "Zielzone", "color": "green" }
+            ],
+            "moves": [
+              { "a": "R1", "t": 1.3, "to": [1.4, 6.6], "style": "shuffle" },
+              { "a": "R1", "t": 4.0, "to": [2.6, 6.2], "style": "walk" }
+            ],
+            "touches": [
+              { "t": 1.0, "a": "S", "act": "serve" },
+              { "t": 2.5, "a": "R1", "act": "pass" },
+              { "t": 4.0, "a": "Z", "act": "catch" },
+              { "t": 5.5, "a": "S", "act": "serve", "b": "b2", "to": [1.0, 10.0], "d": 1.5 }
+            ],
+            "poses": [
+              { "t": 6.0, "a": "R6", "pose": "point", "d": 1.2 }
+            ],
+            "cues": [
+              { "t": 1.0, "d": 1.3, "cp": 0, "a": "R1" },
+              { "t": 5.9, "d": 1.6, "cp": 1, "a": "R6" },
+              { "t": 2.5, "d": 1.4, "cp": 2 }
+            ],
+            "marks": [
+              { "t": 1.0, "label": "Aufschlag in die Naht" },
+              { "t": 5.5, "label": "Aufschlag lang: „Aus“" }
+            ],
+            "wrong": {
+              "label": "Niemand ruft – beide warten, der Ball fällt in die Naht",
+              "moves": [
+                { "a": "R1", "t": 1.6, "to": [2.2, 6.3], "style": "shuffle", "d": 0.4 }
+              ],
+              "touches": [
+                { "t": 1.0, "a": "S", "act": "serve", "to": [1.3, 6.6], "d": 1.5 }
+              ],
+              "poses": [],
+              "cues": [
+                { "t": 1.6, "d": 2.0, "text": "Beide zögern – ohne Ruf fällt der Ball genau zwischen beide.", "a": "R6" }
+              ]
+            }
+          }
+        },
+        {
+          "level": "schwer",
+          "name": "Abwehr vom Kasten: Naht, Lob und Aus",
+          "description": "Der Trainer schlägt vom Kasten auf der Gegenseite in die Nähte der Feldabwehr (Positionen 5, 6, 1), mischt Lobs hinter den Block und Bälle knapp hinter die Grundlinie. Abwehr hoch zur Zuspielposition. Vor jedem Schlag sagen die Abwehrspieler ihre Zone an („Linie“, „Diagonal“), beim Ball wird „Ich“ bzw. „Aus“ gerufen.",
+          "progression": "Ein Blockspieler kommt dazu und verdeckt Teile des Feldes; der Trainer schlägt härter.",
+          "regression": "Trainer wirft statt zu schlagen; nur Bälle in die Naht zwischen Position 6 und 1.",
+          "constraints": ["Abwehrbälle vom Kasten", "Vor jedem Schlag Zone ansagen", "Ausbälle laut freigeben"],
+          "coachingPoints": [
+            "Sag deine Zone an, bevor der Trainer schlägt.",
+            "Ball zwischen dir und dem Partner: Wer ihn vor dem Körper hat, ruft „Ich“.",
+            "Abwehr hoch in die Mitte des Feldes, nicht zurück über das Netz."
+          ],
+          "animation": {
+            "view": "full",
+            "actors": [
+              { "id": "T", "team": "C", "g": "m", "label": "T", "pos": [0, -1.5] },
+              { "id": "A5", "team": "A", "g": "f", "label": "A", "pos": [-2.8, 6.0] },
+              { "id": "A6", "team": "A", "g": "m", "label": "A", "pos": [0, 7.2] },
+              { "id": "A1", "team": "A", "g": "f", "label": "A", "pos": [2.8, 6.0] },
+              { "id": "Z", "team": "A", "g": "f", "label": "Z", "pos": [2.5, 0.8] }
+            ],
+            "objects": [
+              { "kind": "box", "pos": [0, -1.5] }
+            ],
+            "moves": [
+              { "a": "A1", "t": 1.1, "to": [1.6, 6.5], "style": "shuffle" },
+              { "a": "A1", "t": 3.2, "to": [2.8, 6.0], "style": "walk" }
+            ],
+            "touches": [
+              { "t": 1.0, "a": "T", "act": "standattack" },
+              { "t": 1.9, "a": "A1", "act": "dig" },
+              { "t": 3.3, "a": "Z", "act": "catch" },
+              { "t": 4.5, "a": "T", "act": "standattack", "b": "b2", "to": [-3.8, 10.0], "d": 1.0 }
+            ],
+            "poses": [
+              { "t": 4.8, "a": "A5", "pose": "point", "d": 1.2 }
+            ],
+            "cues": [
+              { "t": 0.1, "d": 0.9, "cp": 0, "a": "A6" },
+              { "t": 1.0, "d": 1.0, "cp": 1, "a": "A1" },
+              { "t": 2.0, "d": 1.3, "cp": 2 }
+            ],
+            "marks": [
+              { "t": 1.0, "label": "Schlag in die Naht 6/1" },
+              { "t": 4.5, "label": "Ball lang: „Aus“" }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "ste-freeball-formation",
+      "title": "Freeball! Umschalten von Abwehr- in Angriffsformation",
+      "summary": "Sobald klar ist, dass der Gegner den Ball nur rüberspielen kann, ruft das Team „Free“: Vorderspieler setzen sich vom Netz ab, der Zuspieler geht auf Position, die Hinterspieler formieren die Annahme.",
+      "goal": "Das Team erkennt einen Freeball, bevor der Ball das Netz überquert, nimmt in unter zwei Sekunden die Angriffsformation ein und schließt mit einem vorbereiteten Angriff ab.",
+      "rationale": "Freebälle sind die beste Chance auf einen eigenen Punkt, werden im Amateurbereich aber oft vergeben, weil die Vorderspieler am Netz stehen bleiben. Der Formationswechsel wird an einen klaren Wahrnehmungsreiz (Gegner kann nicht angreifen) und an einen Ruf gekoppelt. Die Varianten steigern vom angekündigten Trainerball über die volle Formation bis zum Lesen einer echten Notsituation des Gegners.",
+      "category": "komplex",
+      "focus": [
+        { "focus": "stellungsspiel", "weight": 3 },
+        { "focus": "kommunikation", "weight": 2 },
+        { "focus": "angriff", "weight": 1 },
+        { "focus": "annahme", "weight": 1 }
+      ],
+      "levels": ["einsteiger", "freizeit", "mixedliga"],
+      "durationMin": 15,
+      "players": { "min": 6, "max": 12 },
+      "courts": 1,
+      "material": ["baelle", "netz"],
+      "intensity": 5,
+      "character": "dynamisch",
+      "contactsPerMin": 1.5,
+      "waitPct": 45,
+      "errors": [
+        { "error": "Vorderspieler bleiben am Netz stehen und müssen ohne Anlauf angreifen.", "correction": "Mit dem Ruf „Free“ zügig bis an die Angriffslinie absetzen, der Blick bleibt beim Ball." },
+        { "error": "Der Freeball wird zu spät erkannt; das Team steht noch in Blockstellung, wenn der Ball kommt.", "correction": "Den Gegner am Ball beobachten: Spielt er tief im Feld, aus der Not oder mit dem Rücken zum Netz, ist es ein Freeball – sofort rufen." },
+        { "error": "Der Zuspieler nimmt den Freeball selbst an.", "correction": "Zuspieler bleibt netznah auf seiner Position; die Hinterspieler übernehmen den ersten Ball." },
+        { "error": "Hinterspieler bleiben tief an der Grundlinie in Abwehrstellung.", "correction": "Einen Schritt nach vorn in die Annahmeformation – Freebälle kommen meist hoch und mittellang." }
+      ],
+      "questions": [
+        "Woran erkennt ihr, dass der Gegner nicht angreifen kann?",
+        "Wer ruft bei euch „Free“ – und reicht es, wenn nur einer ruft?",
+        "Wie weit musst du dich vom Netz absetzen, damit du einen vollen Anlauf hast?"
+      ],
+      "mixedHints": [
+        "Angreifer mit langem Anlauf setzen sich weiter ab, Angreifer mit kürzerem Anlauf bleiben 2,5–3 m vom Netz – der Abstand richtet sich nach dem eigenen Anlauf.",
+        "Freebälle eignen sich für geplante Angriffe: Verteilt sie bewusst auf alle Angreifer, auch auf weniger erfahrene, um im Spiel Sicherheit aufzubauen."
+      ],
+      "safety": [
+        "Absetzen rückwärts mit kurzen Schritten und Blick zum Ball; feste Laufwege je Position, damit niemand in Mitspieler läuft.",
+        "Bälle des vorherigen Durchgangs aus dem Feld räumen, bevor der nächste Freeball kommt."
+      ],
+      "tags": ["Freeball", "Übergang", "Formation", "Absetzen", "Kommunikation"],
+      "variants": [
+        {
+          "level": "leicht",
+          "name": "Freeball vom Trainer, Vorderreihe setzt sich ab",
+          "description": "Drei Vorderspieler stehen in Blockstellung am Netz, zwei Hinterspieler in Abwehrposition. Der Trainer hebt auf der Gegenseite den Ball an und wirft einen hohen Freeball. Alle rufen „Free“, die Vorderspieler setzen sich ab, der Zuspieler bleibt netznah auf Position 2. Annahme – Zuspiel – Angriff über Position 4. Nach 4 Bällen rotieren.",
+          "progression": "Trainer wirft flacher und schneller; Angriff wahlweise über Position 4 oder Mitte.",
+          "regression": "Trainer kündigt den Wurf mit „Free“ an und wartet, bis alle stehen; Angriff aus dem Stand.",
+          "constraints": ["Alle rufen „Free“", "Vorderspieler setzen sich bis an die Angriffslinie ab", "Abschluss über Position 4"],
+          "coachingPoints": [
+            "Ruf „Free“, sobald der Trainer den Ball anhebt.",
+            "Setz dich rückwärts bis an die Angriffslinie ab, der Blick bleibt beim Ball.",
+            "Annahme hoch in die Zone zwischen Position 2 und 3."
+          ],
+          "animation": {
+            "view": "full",
+            "actors": [
+              { "id": "H", "team": "A", "g": "m", "label": "H", "pos": [-3, 0.6] },
+              { "id": "M", "team": "A", "g": "f", "label": "M", "pos": [0, 0.6] },
+              { "id": "Z", "team": "A", "g": "f", "label": "Z", "pos": [2.8, 0.6] },
+              { "id": "A5", "team": "A", "g": "f", "label": "A", "pos": [-3, 6.5] },
+              { "id": "A6", "team": "A", "g": "m", "label": "A", "pos": [0, 7.5] },
+              { "id": "T", "team": "C", "g": "m", "label": "T", "pos": [0, -3] }
+            ],
+            "objects": [
+              { "kind": "line", "from": [-4.5, 3.4], "to": [4.5, 3.4], "label": "Absetzen bis hier" }
+            ],
+            "moves": [
+              { "a": "H", "t": 1.1, "to": [-4, 3.5], "style": "back" },
+              { "a": "M", "t": 1.1, "to": [0.6, 3.0], "style": "back" },
+              { "a": "Z", "t": 1.1, "to": [2.2, 0.9], "style": "walk" },
+              { "a": "A6", "t": 1.1, "to": [0, 6.5], "style": "jog" },
+              { "a": "A5", "t": 1.1, "to": [-2.6, 5.6], "style": "jog" },
+              { "a": "H", "t": 4.45, "to": [-3.3, 0.9], "style": "approach", "d": 0.9 }
+            ],
+            "touches": [
+              { "t": 1.0, "a": "T", "act": "throw" },
+              { "t": 2.4, "a": "A6", "act": "pass" },
+              { "t": 3.9, "a": "Z", "act": "set" },
+              { "t": 5.45, "a": "H", "act": "attack", "to": [1, -6] }
+            ],
+            "cues": [
+              { "t": 0.4, "d": 1.2, "cp": 0, "a": "M" },
+              { "t": 1.3, "d": 1.4, "cp": 1, "a": "H" },
+              { "t": 1.8, "d": 1.2, "cp": 2, "a": "A6" }
+            ],
+            "marks": [{ "t": 1.0, "label": "„Free!“ – Absetzen" }]
+          }
+        },
+        {
+          "level": "mittel",
+          "name": "Volle Formation mit Täuschung über die Mitte",
+          "description": "Sechs Spieler in Abwehrgrundstellung (drei am Netz, drei hinten). Der Trainer wirft Freebälle in unterschiedliche Zonen. Mit dem Ruf wechseln alle in die Angriffsformation: Vorderspieler setzen sich ab, Hinterspieler rücken in die Annahme, Zuspieler auf Position 2. Die Mitte läuft immer schnell an, der Zuspieler wählt Position 4 oder Mitte.",
+          "progression": "Nach dem Angriff wirft der Trainer sofort den nächsten Freeball (3 in Folge), Sicherung inklusive.",
+          "regression": "Freebälle nur in die Feldmitte; Angriff immer über Position 4.",
+          "constraints": ["Abwehrgrundstellung vor jedem Ball", "Mitte läuft immer an", "Zuspieler wählt Position 4 oder Mitte"],
+          "coachingPoints": [
+            "Beim Ruf „Free“ wechselt jeder sofort auf seinen Angriffsplatz.",
+            "Die Mitte läuft schnell an und bindet den Block – auch wenn sie nicht angespielt wird.",
+            "Hinterspieler: ein Schritt nach vorn, Annahme hoch zur Zuspielposition."
+          ],
+          "animation": {
+            "view": "full",
+            "actors": [
+              { "id": "H", "team": "A", "g": "m", "label": "H", "pos": [-3, 0.6] },
+              { "id": "M", "team": "A", "g": "f", "label": "M", "pos": [0, 0.6] },
+              { "id": "Z", "team": "A", "g": "f", "label": "Z", "pos": [2.8, 0.6] },
+              { "id": "A5", "team": "A", "g": "f", "label": "A", "pos": [-3, 6.5] },
+              { "id": "A6", "team": "A", "g": "m", "label": "A", "pos": [0, 7.5] },
+              { "id": "A1", "team": "A", "g": "m", "label": "A", "pos": [3, 6.5] },
+              { "id": "T", "team": "C", "g": "m", "label": "T", "pos": [0, -3] }
+            ],
+            "objects": [],
+            "moves": [
+              { "a": "H", "t": 1.1, "to": [-4, 3.5], "style": "back" },
+              { "a": "M", "t": 1.1, "to": [0.6, 3.0], "style": "back" },
+              { "a": "Z", "t": 1.1, "to": [2.2, 0.9], "style": "walk" },
+              { "a": "A5", "t": 1.1, "to": [-2.5, 5.4], "style": "jog" },
+              { "a": "A1", "t": 1.1, "to": [2.5, 5.6], "style": "jog" },
+              { "a": "A6", "t": 1.1, "to": [0, 6.6], "style": "jog" },
+              { "a": "M", "t": 3.4, "to": [0.3, 0.8], "style": "approach", "d": 0.8 },
+              { "a": "H", "t": 4.4, "to": [-3.3, 0.9], "style": "approach", "d": 0.9 }
+            ],
+            "touches": [
+              { "t": 1.0, "a": "T", "act": "throw" },
+              { "t": 2.5, "a": "A5", "act": "pass" },
+              { "t": 4.0, "a": "Z", "act": "set" },
+              { "t": 5.45, "a": "H", "act": "attack", "to": [1.5, -6.5] }
+            ],
+            "cues": [
+              { "t": 0.6, "d": 1.4, "cp": 0, "a": "H" },
+              { "t": 3.2, "d": 1.3, "cp": 1, "a": "M" },
+              { "t": 1.6, "d": 1.2, "cp": 2, "a": "A5" }
+            ],
+            "marks": [
+              { "t": 1.0, "label": "„Free!“" },
+              { "t": 4.0, "label": "Zuspiel" }
+            ],
+            "wrong": {
+              "label": "Vorderspieler bleiben am Netz – nur noch ein Lob ohne Anlauf möglich",
+              "moves": [
+                { "a": "Z", "t": 1.1, "to": [2.2, 0.9], "style": "walk" },
+                { "a": "A5", "t": 1.1, "to": [-2.5, 5.4], "style": "jog" }
+              ],
+              "touches": [
+                { "t": 1.0, "a": "T", "act": "throw" },
+                { "t": 2.5, "a": "A5", "act": "pass" },
+                { "t": 4.0, "a": "Z", "act": "set" },
+                { "t": 5.45, "a": "H", "act": "tip", "to": [1, -3] }
+              ],
+              "cues": [
+                { "t": 4.0, "d": 2.2, "text": "Kein Anlauf möglich: Der Angreifer kann nur noch legen.", "a": "H" }
+              ]
+            }
+          }
+        },
+        {
+          "level": "schwer",
+          "name": "Notsituation des Gegners lesen",
+          "description": "Team A schlägt auf, der Gegner (2–6 Spieler) spielt normal weiter. Gelingt ihm kein Angriff (schlechte Annahme, Notzuspiel tief im Feld), ruft Team A „Free“, bevor der Ball das Netz überquert, und wechselt in die Angriffsformation. Kann der Gegner angreifen, bleibt Team A in Block- und Abwehrstellung. Punkt nur, wenn die richtige Formation stand.",
+          "progression": "Gegner darf auch einen „Fake-Freeball“ spielen (hoch, aber mit Angriffsdrohung über einen Hinterfeldspieler).",
+          "regression": "Der Gegner spielt nach der Annahme immer bewusst einen Freeball zurück.",
+          "constraints": ["Team A schlägt auf", "„Free“ muss vor der Netzüberquerung gerufen sein", "Punkt nur mit passender Formation"],
+          "coachingPoints": [
+            "Schau auf den Gegner am Ball: Spielt er aus der Not, ruf „Free“, bevor der Ball über dem Netz ist.",
+            "Vorderspieler: mit dem Ruf absetzen, der Blick bleibt beim Ball.",
+            "Hinterspieler: Freeball hoch in die Zone – die Angreifer brauchen Zeit für den Anlauf."
+          ],
+          "animation": {
+            "view": "full",
+            "actors": [
+              { "id": "S", "team": "A", "g": "m", "label": "S", "pos": [3, 9.8] },
+              { "id": "A5", "team": "A", "g": "f", "label": "A", "pos": [-3, 6.5] },
+              { "id": "A6", "team": "A", "g": "m", "label": "A", "pos": [0, 7.5] },
+              { "id": "H", "team": "A", "g": "f", "label": "H", "pos": [-3, 0.6] },
+              { "id": "M", "team": "A", "g": "m", "label": "M", "pos": [0, 0.6] },
+              { "id": "Z", "team": "A", "g": "f", "label": "Z", "pos": [2.8, 0.6] },
+              { "id": "BR", "team": "B", "g": "m", "label": "A", "pos": [1.5, -6.5] },
+              { "id": "BX", "team": "B", "g": "f", "label": "A", "pos": [-1.0, -5.0] }
+            ],
+            "objects": [],
+            "moves": [
+              { "a": "S", "t": 1.3, "to": [3, 6.8], "style": "jog" },
+              { "a": "H", "t": 4.1, "to": [-4, 3.5], "style": "back" },
+              { "a": "M", "t": 4.1, "to": [0.6, 3.0], "style": "back" },
+              { "a": "Z", "t": 4.1, "to": [2.2, 0.9], "style": "walk" },
+              { "a": "A5", "t": 4.1, "to": [-2.5, 5.6], "style": "jog" },
+              { "a": "S", "t": 4.1, "to": [2.5, 5.6], "style": "jog" },
+              { "a": "A6", "t": 4.1, "to": [0, 6.9], "style": "walk" },
+              { "a": "M", "t": 6.6, "to": [0.3, 0.8], "style": "approach", "d": 0.8 },
+              { "a": "H", "t": 7.5, "to": [-3.3, 0.9], "style": "approach", "d": 0.9 }
+            ],
+            "touches": [
+              { "t": 1.0, "a": "S", "act": "serve" },
+              { "t": 2.5, "a": "BR", "act": "pass" },
+              { "t": 4.0, "a": "BX", "act": "pass" },
+              { "t": 5.6, "a": "A6", "act": "pass" },
+              { "t": 7.1, "a": "Z", "act": "set" },
+              { "t": 8.55, "a": "H", "act": "attack", "to": [-1, -6.5] }
+            ],
+            "cues": [
+              { "t": 3.0, "d": 1.4, "cp": 0, "a": "M" },
+              { "t": 4.3, "d": 1.4, "cp": 1, "a": "H" },
+              { "t": 5.0, "d": 1.2, "cp": 2, "a": "A6" }
+            ],
+            "marks": [
+              { "t": 4.0, "label": "Gegner in Not: „Free!“" },
+              { "t": 7.1, "label": "Zuspiel" }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "ste-uebergang-block-angriff",
+      "title": "Vom Block zum Angriff: Absetzen und Anlauf",
+      "summary": "Nach der Blockaktion landen, zur Feldseite öffnen und bis an die Angriffslinie absetzen, um aus der eigenen Abwehr heraus mit vollem Anlauf anzugreifen.",
+      "goal": "Der Blockspieler steht spätestens beim Zuspiel des eigenen Teams an seinem Anlaufpunkt und greift mit vollem Anlauf an; der Zuspieler ist nach dem Block rechtzeitig auf der Zuspielposition.",
+      "rationale": "Der Konter nach Abwehr entscheidet viele Ballwechsel: Wer nach dem Block am Netz stehen bleibt, kann nur noch legen. Die Übung koppelt Block, Landung und Absetzen an den echten Ballflug der eigenen Abwehr, damit das Timing realistisch bleibt. Steigerung vom Blocksprung ohne Ball über Abwehr nach Trainerangriff bis zum Doppelblock mit zwei Angriffsoptionen.",
+      "category": "komplex",
+      "focus": [
+        { "focus": "stellungsspiel", "weight": 3 },
+        { "focus": "angriff", "weight": 2 },
+        { "focus": "block", "weight": 1 },
+        { "focus": "feldabwehr", "weight": 1 }
+      ],
+      "levels": ["freizeit", "mixedliga", "ambitioniert"],
+      "durationMin": 15,
+      "players": { "min": 6, "max": 12 },
+      "courts": 1,
+      "material": ["baelle", "netz", "kasten"],
+      "intensity": 6,
+      "character": "dynamisch",
+      "contactsPerMin": 1.5,
+      "waitPct": 45,
+      "errors": [
+        { "error": "Nach der Landung bleibt der Blockspieler mit dem Rücken zum Feld am Netz stehen.", "correction": "Mit der Landung zur Feldseite öffnen, den Abwehrball suchen und sofort absetzen." },
+        { "error": "Absetzen zu kurz – der Anlauf beginnt mitten im Vorderfeld.", "correction": "Bis zur Angriffslinie bzw. zum eigenen Anlaufpunkt zurück, erst dann anlaufen." },
+        { "error": "Der Angreifer läuft an, bevor klar ist, wohin die Abwehr geht.", "correction": "Erst den Abwehrball sehen, mit dem Zuspiel anlaufen." },
+        { "error": "Der Zuspieler bleibt nach dem Block am Netz und muss rückwärts zum Ball laufen.", "correction": "Nach der Landung sofort zur Zuspielposition orientieren, Blick zur Abwehr." }
+      ],
+      "questions": [
+        "Ab wann weißt du, dass du nicht mehr blocken musst und dich absetzen kannst?",
+        "Wie viele Schritte brauchst du für deinen Anlauf – und wo musst du dafür stehen?",
+        "Was machst du, wenn die Abwehr so schnell kommt, dass du nicht mehr absetzen kannst?"
+      ],
+      "mixedHints": [
+        "Spieler mit großer Reichhöhe blocken häufiger und laufen den weitesten Übergang – sie bekommen mehr Wiederholungen; wer einen kürzeren Anlauf hat, setzt sich weniger weit ab.",
+        "Der Trainer passt Tempo und Härte seiner Angriffe an die Abwehrspieler an: härter für Erfahrene, kontrollierter für neue Spieler – so bleibt der Konter für alle möglich."
+      ],
+      "safety": [
+        "Blocklandung auf beiden Füßen, Knie über den Fußspitzen – erst stabil landen, dann drehen und laufen.",
+        "Mittellinie beachten: nicht unter dem Netz landen; Bälle unter dem Netz sofort entfernen."
+      ],
+      "tags": ["Übergang", "Konter", "Absetzen", "Block", "Transition"],
+      "variants": [
+        {
+          "level": "leicht",
+          "name": "Absetzen nach Blocksprung ohne Ball",
+          "description": "Angreifer steht in Blockstellung auf Position 4, Zuspieler auf Position 2. Auf Signal springen beide zum Block, landen, öffnen zur Feldseite und setzen sich ab (Zuspieler zur Zuspielposition). Der Trainer wirft aus dem Feld einen Ball zum Zuspieler, Zuspiel auf Position 4, Angriff. 6 Wiederholungen, dann Wechsel.",
+          "progression": "Trainer wirft früher, sodass weniger Zeit zum Absetzen bleibt; danach Abwehrball statt Wurf.",
+          "regression": "Ohne Blocksprung, nur aus der Blockstellung absetzen; Angriff aus dem Stand.",
+          "constraints": ["Blocksprung vor jedem Angriff", "Absetzen bis an die Angriffslinie", "Trainer wirft erst nach der Landung"],
+          "coachingPoints": [
+            "Mit der Landung zum Ball drehen – das Feld liegt vor dir, nicht das Netz.",
+            "Lauf zurück, bis du die Angriffslinie neben dir siehst.",
+            "Lauf erst an, wenn der Ball die Hände des Zuspielers verlässt."
+          ],
+          "animation": {
+            "view": "half",
+            "actors": [
+              { "id": "H", "team": "A", "g": "m", "label": "H", "pos": [-3, 0.6] },
+              { "id": "Z", "team": "A", "g": "f", "label": "Z", "pos": [2.8, 0.6] },
+              { "id": "T", "team": "C", "g": "m", "label": "T", "pos": [0.5, 4.5] }
+            ],
+            "objects": [
+              { "kind": "cone", "pos": [-4.0, 3.6] }
+            ],
+            "moves": [
+              { "a": "H", "t": 1.6, "to": [-4, 3.5], "style": "run" },
+              { "a": "Z", "t": 1.6, "to": [2.3, 0.9], "style": "walk" },
+              { "a": "H", "t": 3.7, "to": [-3.3, 0.9], "style": "approach", "d": 0.9 }
+            ],
+            "touches": [
+              { "t": 2.2, "a": "T", "act": "toss" },
+              { "t": 3.3, "a": "Z", "act": "set" },
+              { "t": 4.75, "a": "H", "act": "attack", "to": [1, -6] }
+            ],
+            "poses": [
+              { "t": 0.8, "a": "H", "pose": "jump", "d": 0.7 },
+              { "t": 0.8, "a": "Z", "pose": "jump", "d": 0.7 }
+            ],
+            "cues": [
+              { "t": 1.3, "d": 1.2, "cp": 0, "a": "H" },
+              { "t": 2.1, "d": 1.2, "cp": 1, "a": "H" },
+              { "t": 3.3, "d": 1.2, "cp": 2, "a": "H" }
+            ],
+            "marks": [
+              { "t": 0.8, "label": "Blocksprung" },
+              { "t": 2.2, "label": "Wurf zum Zuspieler" }
+            ]
+          }
+        },
+        {
+          "level": "mittel",
+          "name": "Block – Abwehr – Konter gegen Trainerangriff",
+          "description": "Der Trainer greift vom Kasten auf der Gegenseite an. Der Angreifer auf Position 4 springt zum Block, der Ball geht am Block vorbei in die Feldabwehr. Position 6 spielt die Abwehr hoch zur Zuspielposition, der Blockspieler setzt sich ab und greift im Konter über Position 4 an.",
+          "progression": "Trainer variiert Richtung und Tempo, auch Lobs hinter den Block – der Blockspieler entscheidet: sichern oder absetzen.",
+          "regression": "Trainer wirft statt zu schlagen; die Abwehr fängt und wirft zum Zuspieler.",
+          "constraints": ["Blocksprung beim Trainerangriff", "Abwehr hoch zur Zuspielposition", "Konter mit vollem Anlauf"],
+          "coachingPoints": [
+            "Nach der Landung sofort zum Abwehrspieler schauen.",
+            "Setz dich ab, solange die Abwehr in der Luft ist.",
+            "Abwehr hoch in die Mitte zwischen Position 2 und 3."
+          ],
+          "animation": {
+            "view": "full",
+            "actors": [
+              { "id": "T", "team": "C", "g": "m", "label": "T", "pos": [-0.5, -2.0] },
+              { "id": "H", "team": "A", "g": "m", "label": "H", "pos": [-3, 0.6] },
+              { "id": "Z", "team": "A", "g": "f", "label": "Z", "pos": [2.8, 0.6] },
+              { "id": "A6", "team": "A", "g": "f", "label": "A", "pos": [0, 7] },
+              { "id": "A5", "team": "A", "g": "m", "label": "A", "pos": [-3, 7] }
+            ],
+            "objects": [
+              { "kind": "box", "pos": [-0.5, -2.0] }
+            ],
+            "moves": [
+              { "a": "H", "t": 1.55, "to": [-4, 3.5], "style": "run" },
+              { "a": "Z", "t": 1.5, "to": [2.3, 0.9], "style": "walk" },
+              { "a": "H", "t": 3.65, "to": [-3.3, 0.9], "style": "approach", "d": 0.9 }
+            ],
+            "touches": [
+              { "t": 1.0, "a": "T", "act": "standattack" },
+              { "t": 1.8, "a": "A6", "act": "dig" },
+              { "t": 3.2, "a": "Z", "act": "set" },
+              { "t": 4.65, "a": "H", "act": "attack", "to": [1.5, -6.5] }
+            ],
+            "poses": [
+              { "t": 0.75, "a": "H", "pose": "jump", "d": 0.7 }
+            ],
+            "cues": [
+              { "t": 1.4, "d": 1.0, "cp": 0, "a": "H" },
+              { "t": 2.0, "d": 1.2, "cp": 1, "a": "H" },
+              { "t": 1.6, "d": 1.2, "cp": 2, "a": "A6" }
+            ],
+            "marks": [
+              { "t": 1.0, "label": "Trainerangriff" },
+              { "t": 1.8, "label": "Abwehr: Absetzen" }
+            ]
+          }
+        },
+        {
+          "level": "schwer",
+          "name": "Doppelblock, Konter mit zwei Optionen",
+          "description": "Trainer greift vom Kasten gegenüber Position 4 an. Außenangreifer und Mitte stellen einen Doppelblock, der Ball geht diagonal in die Feldabwehr. Beide Blockspieler setzen sich ab und laufen an, der Zuspieler wählt zwischen Position 4 und Mitte. Ein Punkt nur, wenn beide Angreifer anlaufbereit waren.",
+          "progression": "Der Trainer spielt nach dem Konter sofort den nächsten Angriff (zwei Aktionen in Folge); Gegner-Block gegen den Konter.",
+          "regression": "Einerblock auf Position 4; die Mitte setzt sich ohne Block ab.",
+          "constraints": ["Doppelblock auf Position 4", "Beide Blockspieler laufen an", "Zuspieler entscheidet frei"],
+          "coachingPoints": [
+            "Beide Blockspieler landen, öffnen zur Abwehr und setzen sich auf ihre Anlaufpunkte ab.",
+            "Die Mitte läuft immer an – auch als Täuschung bindet sie den gegnerischen Block.",
+            "Zuspieler: Wer ist zuerst anlaufbereit? Dorthin geht der Ball."
+          ],
+          "animation": {
+            "view": "full",
+            "actors": [
+              { "id": "T", "team": "C", "g": "m", "label": "T", "pos": [-2.5, -2.0] },
+              { "id": "H", "team": "A", "g": "f", "label": "H", "pos": [-3, 0.6] },
+              { "id": "M", "team": "A", "g": "m", "label": "M", "pos": [0, 0.6] },
+              { "id": "Z", "team": "A", "g": "f", "label": "Z", "pos": [2.8, 0.6] },
+              { "id": "A5", "team": "A", "g": "m", "label": "A", "pos": [-3, 7] },
+              { "id": "A6", "team": "A", "g": "m", "label": "A", "pos": [0, 7] },
+              { "id": "A1", "team": "A", "g": "f", "label": "A", "pos": [3, 7] }
+            ],
+            "objects": [
+              { "kind": "box", "pos": [-2.5, -2.0] }
+            ],
+            "moves": [
+              { "a": "M", "t": 0.3, "to": [-2.2, 0.6], "style": "shuffle" },
+              { "a": "Z", "t": 1.8, "to": [2.2, 0.9], "style": "walk" },
+              { "a": "H", "t": 2.2, "to": [-4, 3.5], "style": "run" },
+              { "a": "M", "t": 2.2, "to": [0.6, 3.0], "style": "run" },
+              { "a": "M", "t": 3.75, "to": [0.3, 0.8], "style": "approach", "d": 0.8 },
+              { "a": "H", "t": 4.25, "to": [-3.3, 0.9], "style": "approach", "d": 0.9 }
+            ],
+            "touches": [
+              { "t": 1.6, "a": "T", "act": "standattack" },
+              { "t": 2.4, "a": "A1", "act": "dig" },
+              { "t": 3.85, "a": "Z", "act": "set" },
+              { "t": 5.3, "a": "H", "act": "attack", "to": [1.5, -6.5] }
+            ],
+            "poses": [
+              { "t": 1.4, "a": "H", "pose": "jump", "d": 0.7 },
+              { "t": 1.4, "a": "M", "pose": "jump", "d": 0.7 }
+            ],
+            "cues": [
+              { "t": 2.1, "d": 1.3, "cp": 0, "a": "H" },
+              { "t": 3.6, "d": 1.3, "cp": 1, "a": "M" },
+              { "t": 3.0, "d": 1.2, "cp": 2, "a": "Z" }
+            ],
+            "marks": [
+              { "t": 1.6, "label": "Angriff gegen Doppelblock" },
+              { "t": 2.4, "label": "Abwehr: Absetzen" }
+            ],
+            "wrong": {
+              "label": "Blockspieler bleiben am Netz – der Konter wird zum Lob",
+              "moves": [
+                { "a": "M", "t": 0.3, "to": [-2.2, 0.6], "style": "shuffle" },
+                { "a": "Z", "t": 1.8, "to": [2.2, 0.9], "style": "walk" }
+              ],
+              "touches": [
+                { "t": 1.6, "a": "T", "act": "standattack" },
+                { "t": 2.4, "a": "A1", "act": "dig" },
+                { "t": 3.85, "a": "Z", "act": "set" },
+                { "t": 5.3, "a": "H", "act": "tip", "to": [0, -3.5] }
+              ],
+              "cues": [
+                { "t": 3.0, "d": 2.4, "text": "Ohne Absetzen kein Anlauf: Beide stehen am Netz, der Angreifer kann nur noch legen.", "a": "H" }
+              ]
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

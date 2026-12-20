@@ -1,0 +1,639 @@
+{
+  "exercises": [
+    {
+      "id": "ath-rumpf-stuetz",
+      "title": "Rumpfstabilität: Stütz-Varianten mit Störung",
+      "summary": "Stützübungen in drei Stufen – vom kurzen Unterarmstütz über den Stützwechsel bis zum seitlichen Stütz-Krabbeln mit Partner-Störung. Kurze Haltephasen, hohe Qualität.",
+      "goal": "Der Rumpf bleibt bei Stütz, Gewichtsverlagerung und äußerer Störung stabil, damit Kraft aus den Beinen beim Angriff und Aufschlag verlustarm auf den Arm übertragen wird.",
+      "rationale": "Ein stabiler Rumpf überträgt Kraft zwischen Beinen und Schlagarm und schützt die Lendenwirbelsäule bei Sprüngen und Schlägen. Anti-Extensions- und Anti-Rotationsübungen mit kurzen, wiederholten Haltephasen (ca. 10–30 s) trainieren die Rumpfmuskulatur ausdauernd, ohne die Wirbelsäule zu überlasten – minutenlanges Halten bringt kaum Zusatznutzen. Die Partner-Störung macht die Übung reaktiv, wie Landungen im Spiel, die nie perfekt symmetrisch sind.",
+      "category": "athletik",
+      "focus": [
+        { "focus": "athletik", "weight": 3 },
+        { "focus": "angriff", "weight": 1 }
+      ],
+      "levels": ["einsteiger", "freizeit", "mixedliga", "ambitioniert"],
+      "durationMin": 8,
+      "players": { "min": 2, "max": 16 },
+      "courts": 0,
+      "material": ["matten"],
+      "intensity": 6,
+      "character": "dynamisch",
+      "contactsPerMin": 0,
+      "waitPct": 30,
+      "interval": { "work": 30, "rest": 30, "rounds": 4 },
+      "errors": [
+        { "error": "Hohlkreuz im Stütz, das Becken hängt durch.", "correction": "Haltezeit verkürzen oder auf die Knie gehen; die Linie Kopf–Becken–Ferse bleibt gerade wie ein Brett." },
+        { "error": "Becken kippt bei jedem Arm- oder Stützwechsel zur Seite.", "correction": "Füße weiter auseinander stellen und den Wechsel langsamer ausführen – ein Glas Wasser auf dem Rücken darf nicht umfallen." },
+        { "error": "Luft anhalten während der gesamten Haltephase.", "correction": "Ruhig weiteratmen; wer nicht mehr atmen kann, wählt die leichtere Stufe." }
+      ],
+      "questions": [
+        "Wo verlierst du zuerst die Spannung, wenn du müde wirst?",
+        "Was passiert mit deinem Schlag, wenn der Rumpf beim Absprung „wackelt“?",
+        "Wie lange kannst du sauber halten – und lohnt es sich, länger unsauber zu halten?"
+      ],
+      "mixedHints": [
+        "Stützkraft hängt stark von Körpergewicht und Armkraft ab: Wer im hohen Stütz die Linie nicht halten kann, stützt auf den Knien – gleiche Übungszeit, gleiche Aufgabe.",
+        "Bei der Partner-Störung dosiert der Partner nach dem Leistungsstand des Stützenden, nicht nach dem eigenen Kraftniveau: lieber leicht und unerwartet als stark."
+      ],
+      "safety": [
+        "Auf Matten oder weicher Unterlage, Hände unter den Schultern; bei Handgelenksbeschwerden auf Unterarmstütz wechseln.",
+        "Partner-Störung nur als leichte, kurze Tipper an Schulter oder Becken – kein Stoßen, kein Draufsetzen.",
+        "Bei Rückenschmerzen im Stütz sofort beenden und auf Knie-Stütz oder Rückenlage-Übung ausweichen."
+      ],
+      "tags": ["Rumpf", "Core", "Stütz", "Prävention"],
+      "variants": [
+        {
+          "level": "leicht",
+          "name": "Unterarmstütz in kurzen Intervallen",
+          "description": "Alle auf Matten. 10 s Unterarmstütz – 5 s Knien – 10 s Unterarmstütz – 5 s Knien (= 30 s Belastung). 4 Durchgänge, dazwischen 30 s Pause. Wer sicher ist, hält 15 s am Stück.",
+          "progression": "Haltephasen auf 15–20 s verlängern, dann im Stütz abwechselnd einen Fuß 5 cm anheben.",
+          "regression": "Stütz auf den Knien (Knie, Becken und Schultern in einer Linie).",
+          "constraints": ["10 s Halten, 5 s Pause", "Gerade Linie wie ein Brett", "Normal weiteratmen"],
+          "coachingPoints": [
+            "Mach dich lang und flach wie ein Brett.",
+            "Schieb den Boden mit den Unterarmen leicht von dir weg.",
+            "Halte nur so lange, wie das Brett gerade bleibt."
+          ],
+          "intensity": 5,
+          "animation": {
+            "view": "hall",
+            "noNet": true,
+            "actors": [
+              { "id": "P1", "team": "A", "g": "f", "label": "1", "pos": [-3, 4], "face": 90 },
+              { "id": "P2", "team": "A", "g": "m", "label": "2", "pos": [-3, 6], "face": 90 },
+              { "id": "P3", "team": "A", "g": "f", "label": "3", "pos": [1, 4], "face": 90 },
+              { "id": "P4", "team": "A", "g": "m", "label": "4", "pos": [1, 6], "face": 90 }
+            ],
+            "objects": [
+              { "kind": "mat", "rect": [-4, 3.5, -1.5, 4.5] },
+              { "kind": "mat", "rect": [-4, 5.5, -1.5, 6.5] },
+              { "kind": "mat", "rect": [0, 3.5, 2.5, 4.5] },
+              { "kind": "mat", "rect": [0, 5.5, 2.5, 6.5] }
+            ],
+            "poses": [
+              { "t": 0.5, "a": "P1", "pose": "plank", "d": 4 },
+              { "t": 4.5, "a": "P1", "pose": "kneel", "d": 2 },
+              { "t": 6.5, "a": "P1", "pose": "plank", "d": 4 },
+              { "t": 0.5, "a": "P2", "pose": "plank", "d": 4 },
+              { "t": 4.5, "a": "P2", "pose": "kneel", "d": 2 },
+              { "t": 6.5, "a": "P2", "pose": "plank", "d": 4 },
+              { "t": 0.5, "a": "P3", "pose": "plank", "d": 4 },
+              { "t": 4.5, "a": "P3", "pose": "kneel", "d": 2 },
+              { "t": 6.5, "a": "P3", "pose": "plank", "d": 4 },
+              { "t": 0.5, "a": "P4", "pose": "kneel", "d": 1 },
+              { "t": 1.5, "a": "P4", "pose": "plank", "d": 3 },
+              { "t": 4.5, "a": "P4", "pose": "kneel", "d": 2 },
+              { "t": 6.5, "a": "P4", "pose": "plank", "d": 4 }
+            ],
+            "cues": [
+              { "t": 1.0, "d": 2.0, "cp": 0, "a": "P1" },
+              { "t": 3.0, "d": 1.4, "cp": 1, "a": "P3" },
+              { "t": 7.5, "d": 2.0, "cp": 2, "a": "P2" }
+            ],
+            "marks": [
+              { "t": 0.5, "label": "10 s halten" },
+              { "t": 4.5, "label": "5 s knien" },
+              { "t": 6.5, "label": "10 s halten" }
+            ]
+          }
+        },
+        {
+          "level": "mittel",
+          "name": "Stützwechsel: Unterarm – hoher Stütz",
+          "description": "Aus dem Unterarmstütz nacheinander auf die Hände hochdrücken und wieder ablassen, ohne dass das Becken schaukelt. 30 s Belastung, 30 s Pause, 4 Durchgänge. Paare: einer übt, der Partner beobachtet das Becken und gibt ein Zeichen, wenn es kippt.",
+          "progression": "Im hohen Stütz zusätzlich abwechselnd die gegenüberliegende Schulter antippen.",
+          "regression": "Stützwechsel auf den Knien; nur 20 s Belastung.",
+          "constraints": ["Becken bleibt ruhig", "Füße hüftbreit", "Partner gibt Rückmeldung per Handzeichen"],
+          "coachingPoints": [
+            "Ein Glas Wasser auf deinem Rücken darf nicht umfallen.",
+            "Drück den Boden weg, wenn du nach oben kommst.",
+            "Lieber langsam und ruhig als schnell und wackelig."
+          ],
+          "intensity": 6,
+          "animation": {
+            "view": "hall",
+            "noNet": true,
+            "actors": [
+              { "id": "P1", "team": "A", "g": "m", "label": "1", "pos": [-3, 4.5], "face": 90 },
+              { "id": "B1", "team": "A", "g": "f", "label": "B", "pos": [-3, 3.2], "face": 180 },
+              { "id": "P2", "team": "A", "g": "f", "label": "2", "pos": [1, 4.5], "face": 90 },
+              { "id": "B2", "team": "A", "g": "m", "label": "B", "pos": [1, 3.2], "face": 180 },
+              { "id": "P3", "team": "A", "g": "f", "label": "3", "pos": [-1, 7], "face": 90 }
+            ],
+            "objects": [
+              { "kind": "mat", "rect": [-4, 4, -1.5, 5] },
+              { "kind": "mat", "rect": [0, 4, 2.5, 5] },
+              { "kind": "mat", "rect": [-2, 6.5, 0.5, 7.5] }
+            ],
+            "poses": [
+              { "t": 0.5, "a": "P1", "pose": "plank", "d": 1.5 },
+              { "t": 2.0, "a": "P1", "pose": "pushup", "d": 1.6 },
+              { "t": 3.6, "a": "P1", "pose": "plank", "d": 1.5 },
+              { "t": 5.1, "a": "P1", "pose": "pushup", "d": 1.6 },
+              { "t": 6.7, "a": "P1", "pose": "plank", "d": 1.5 },
+              { "t": 0.8, "a": "P2", "pose": "plank", "d": 1.5 },
+              { "t": 2.3, "a": "P2", "pose": "pushup", "d": 1.6 },
+              { "t": 3.9, "a": "P2", "pose": "plank", "d": 1.5 },
+              { "t": 5.4, "a": "P2", "pose": "pushup", "d": 1.6 },
+              { "t": 7.0, "a": "P2", "pose": "plank", "d": 1.5 },
+              { "t": 0.5, "a": "P3", "pose": "kneel", "d": 1.0 },
+              { "t": 1.5, "a": "P3", "pose": "plank", "d": 7 },
+              { "t": 0.5, "a": "B1", "pose": "kneel", "d": 4.5 },
+              { "t": 5.0, "a": "B1", "pose": "point", "d": 1.0 },
+              { "t": 6.0, "a": "B1", "pose": "kneel", "d": 2.5 },
+              { "t": 0.5, "a": "B2", "pose": "kneel", "d": 8 }
+            ],
+            "cues": [
+              { "t": 2.0, "d": 1.6, "cp": 0, "a": "P1" },
+              { "t": 5.4, "d": 1.4, "cp": 1, "a": "P2" },
+              { "t": 7.0, "d": 1.4, "cp": 2, "a": "P1" }
+            ],
+            "marks": [
+              { "t": 2.0, "label": "Hochdrücken" },
+              { "t": 5.0, "label": "Partner: Becken kippt!" }
+            ]
+          }
+        },
+        {
+          "level": "schwer",
+          "name": "Seitliches Stütz-Krabbeln mit Partner-Störung",
+          "description": "Im hohen Stütz seitlich 3 m entlang der Matte „krabbeln“ und zurück, dabei gibt der Partner unvorhersehbar leichte Tipper an Schulter oder Becken, die ausgeglichen werden müssen. 30 s Belastung, 30 s Rollentausch, 4 Durchgänge.",
+          "progression": "Längere Strecke, Partner tippt häufiger; am Ende 3 Liegestütze mit sauberer Linie.",
+          "regression": "Am Platz im hohen Stütz mit Störung, ohne Fortbewegung.",
+          "constraints": ["Hände und Füße bewegen sich gleichzeitig", "Störung nur leicht und kurz", "Rumpf bleibt in Linie"],
+          "coachingPoints": [
+            "Bleib flach wie ein Tisch, auch wenn jemand dagegen tippt.",
+            "Krabbel so leise, dass man deine Hände nicht hört.",
+            "Spür den Tipper und lass ihn an dir abprallen."
+          ],
+          "intensity": 7,
+          "animation": {
+            "view": "hall",
+            "noNet": true,
+            "actors": [
+              { "id": "P1", "team": "A", "g": "f", "label": "1", "pos": [-3.5, 4], "face": 0 },
+              { "id": "S1", "team": "A", "g": "m", "label": "S", "pos": [-3.5, 5.2], "face": 180 },
+              { "id": "P2", "team": "A", "g": "m", "label": "2", "pos": [0.5, 4], "face": 0 },
+              { "id": "S2", "team": "A", "g": "f", "label": "S", "pos": [0.5, 5.2], "face": 180 }
+            ],
+            "objects": [
+              { "kind": "mat", "rect": [-4.2, 3.5, -0.3, 4.5] },
+              { "kind": "mat", "rect": [-0.2, 3.5, 3.7, 4.5] }
+            ],
+            "moves": [
+              { "a": "P1", "t": 0.5, "to": [-0.8, 4], "style": "walk", "d": 4.5 },
+              { "a": "P1", "t": 5.5, "to": [-3.5, 4], "style": "walk", "d": 4.5 },
+              { "a": "S1", "t": 0.5, "to": [-0.8, 5.2], "style": "walk", "d": 4.5 },
+              { "a": "S1", "t": 5.5, "to": [-3.5, 5.2], "style": "walk", "d": 4.5 },
+              { "a": "P2", "t": 0.5, "to": [3.2, 4], "style": "walk", "d": 4.5 },
+              { "a": "P2", "t": 5.5, "to": [0.5, 4], "style": "walk", "d": 4.5 },
+              { "a": "S2", "t": 0.5, "to": [3.2, 5.2], "style": "walk", "d": 4.5 },
+              { "a": "S2", "t": 5.5, "to": [0.5, 5.2], "style": "walk", "d": 4.5 }
+            ],
+            "poses": [
+              { "t": 0.5, "a": "P1", "pose": "pushup", "d": 9.5 },
+              { "t": 0.5, "a": "P2", "pose": "pushup", "d": 9.5 },
+              { "t": 1.8, "a": "S1", "pose": "point", "d": 0.6 },
+              { "t": 4.2, "a": "S1", "pose": "point", "d": 0.6 },
+              { "t": 7.4, "a": "S1", "pose": "point", "d": 0.6 },
+              { "t": 2.6, "a": "S2", "pose": "point", "d": 0.6 },
+              { "t": 6.3, "a": "S2", "pose": "point", "d": 0.6 },
+              { "t": 8.8, "a": "S2", "pose": "point", "d": 0.6 },
+              { "t": 10.0, "a": "P1", "pose": "plank", "d": 1.5 },
+              { "t": 10.0, "a": "P2", "pose": "plank", "d": 1.5 }
+            ],
+            "cues": [
+              { "t": 1.8, "d": 1.4, "cp": 0, "a": "P1" },
+              { "t": 3.5, "d": 1.4, "cp": 1, "a": "P2" },
+              { "t": 6.3, "d": 1.6, "cp": 2, "a": "P2" }
+            ],
+            "marks": [
+              { "t": 1.8, "label": "Tipper Schulter" },
+              { "t": 5.5, "label": "Richtungswechsel" }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "ath-schulter-theraband",
+      "title": "Schulterkräftigung mit Theraband für Angreifer",
+      "summary": "Kräftigung der Außenrotatoren und Schulterblattmuskulatur mit dem Theraband – vom Außenrotieren am Körper bis zur exzentrischen Arbeit in Schlagposition.",
+      "goal": "Die Schulter des Schlagarms wird belastbarer: kräftige Außenrotatoren bremsen den Arm nach Schlag und Aufschlag, stabile Schulterblätter führen den Arm sauber über Kopf.",
+      "rationale": "Angriff und Aufschlag erzeugen hohe Innenrotationsgeschwindigkeiten; die Außenrotatoren müssen den Arm danach exzentrisch abbremsen. Ein Kraftdefizit der Außenrotatoren und eine schwache Schulterblattkontrolle gelten als Risikofaktoren für Schulterbeschwerden bei Überkopfsportlern. Präventionsprogramme mit Außenrotations- und Schulterblattübungen haben in Überkopfsportarten Schulterprobleme nachweislich verringert; sie wirken nur bei regelmäßiger Durchführung (2–3× pro Woche).",
+      "category": "athletik",
+      "focus": [
+        { "focus": "athletik", "weight": 3 },
+        { "focus": "angriff", "weight": 1 },
+        { "focus": "aufschlag", "weight": 1 }
+      ],
+      "levels": ["einsteiger", "freizeit", "mixedliga", "ambitioniert"],
+      "durationMin": 8,
+      "players": { "min": 2, "max": 16 },
+      "courts": 0,
+      "material": ["theraband"],
+      "intensity": 6,
+      "character": "dynamisch",
+      "contactsPerMin": 0,
+      "waitPct": 30,
+      "interval": { "work": 45, "rest": 30, "rounds": 4 },
+      "errors": [
+        { "error": "Schultern werden zu den Ohren hochgezogen.", "correction": "Bandspannung reduzieren; die Schultern bleiben „in den Hosentaschen“, der Hals bleibt lang." },
+        { "error": "Der Ellbogen löst sich bei der Außenrotation vom Körper, die Bewegung kommt aus dem Oberkörper.", "correction": "Ein zusammengerolltes Handtuch zwischen Ellbogen und Körper klemmen – es darf nicht herunterfallen." },
+        { "error": "Das Band schnalzt unkontrolliert zurück.", "correction": "Rückweg doppelt so langsam wie der Hinweg (2–3 s) – gerade dieser Teil trainiert das Abbremsen des Schlagarms." }
+      ],
+      "questions": [
+        "Welche Muskeln bremsen deinen Arm nach einem harten Schlag?",
+        "Warum ist der langsame Rückweg des Bandes wichtiger als der schnelle Zug?",
+        "Wie oft müsstest du das machen, damit deine Schulter davon profitiert?"
+      ],
+      "mixedHints": [
+        "Bandstärke nach Kraftniveau wählen, nicht nach Gruppe: Ziel sind 12–15 saubere Wiederholungen mit leichtem Brennen am Ende.",
+        "Wer viel und hart angreift oder aufschlägt, macht die schwere Variante als festes Programm; wer selten über Kopf schlägt, profitiert trotzdem von Stufe leicht."
+      ],
+      "safety": [
+        "Band vor Gebrauch auf Risse prüfen; fest an Sprossenwand oder beim Partner fixieren, nie am Netzpfosten-Spannseil.",
+        "Bei stechendem Schmerz in der Schulter abbrechen – leichtes Muskelbrennen ist erwünscht, Gelenkschmerz nicht.",
+        "Abstand zwischen den Paaren mindestens 2 m, damit ein zurückschnellendes Band niemanden trifft."
+      ],
+      "tags": ["Schulter", "Prävention", "Theraband", "Außenrotation"],
+      "variants": [
+        {
+          "level": "leicht",
+          "name": "Außenrotation und Rudern am Körper",
+          "description": "Paarweise: Der Partner hält das Band auf Ellbogenhöhe. Außenrotation mit Ellbogen am Körper (15 Wiederholungen je Arm), danach beidarmiges Rudern mit Zusammenführen der Schulterblätter (15 Wiederholungen). Danach Wechsel.",
+          "progression": "Stärkeres Band oder Außenrotation mit 45° abgespreiztem Arm.",
+          "regression": "Leichtestes Band, 10 Wiederholungen, Bewegungsumfang kleiner.",
+          "constraints": ["Ellbogen bleibt am Körper", "Rückweg langsam (2–3 s)", "12–15 saubere Wiederholungen"],
+          "coachingPoints": [
+            "Öffne das Band wie eine schwere Tür nach außen.",
+            "Das Handtuch unter dem Ellbogen darf nicht fallen.",
+            "Lass das Band langsam zurück, als wäre es aus Glas."
+          ],
+          "intensity": 5,
+          "animation": {
+            "view": "hall",
+            "noNet": true,
+            "actors": [
+              { "id": "P1", "team": "A", "g": "f", "label": "1", "pos": [-3, 5], "face": 90 },
+              { "id": "H1", "team": "A", "g": "m", "label": "H", "pos": [-1.5, 5], "face": 270 },
+              { "id": "P2", "team": "A", "g": "m", "label": "2", "pos": [1, 5], "face": 90 },
+              { "id": "H2", "team": "A", "g": "f", "label": "H", "pos": [2.5, 5], "face": 270 }
+            ],
+            "objects": [
+              { "kind": "band", "from": [-2.8, 5], "to": [-1.7, 5] },
+              { "kind": "band", "from": [1.2, 5], "to": [2.3, 5] }
+            ],
+            "poses": [
+              { "t": 0.5, "a": "P1", "pose": "armcircle", "d": 5, "reps": 5 },
+              { "t": 5.5, "a": "P1", "pose": "sidestretch", "d": 4, "reps": 4 },
+              { "t": 0.5, "a": "P2", "pose": "armcircle", "d": 5, "reps": 5 },
+              { "t": 5.5, "a": "P2", "pose": "sidestretch", "d": 4, "reps": 4 },
+              { "t": 0.5, "a": "H1", "pose": "stand", "d": 9 },
+              { "t": 0.5, "a": "H2", "pose": "stand", "d": 9 }
+            ],
+            "cues": [
+              { "t": 1.0, "d": 1.8, "cp": 0, "a": "P1" },
+              { "t": 3.0, "d": 1.6, "cp": 1, "a": "P2" },
+              { "t": 6.0, "d": 1.8, "cp": 2, "a": "P1" }
+            ],
+            "marks": [
+              { "t": 0.5, "label": "Außenrotation" },
+              { "t": 5.5, "label": "Rudern" }
+            ]
+          }
+        },
+        {
+          "level": "mittel",
+          "name": "Y-T-W mit Band und 90/90-Außenrotation",
+          "description": "Band mit beiden Händen gefasst. Y: Arme schräg über Kopf auseinanderziehen; T: auf Schulterhöhe auseinanderziehen; W: Ellbogen gebeugt nach hinten unten ziehen – je 8 Wiederholungen. Danach 90/90-Außenrotation (Oberarm waagerecht, Unterarm nach oben drehen) 10× je Arm gegen Partnerzug.",
+          "progression": "Y-T-W leicht vorgebeugt (Rücken gerade) ausführen; 90/90 mit 3 s Rückweg.",
+          "regression": "Nur T und W, schwächeres Band.",
+          "constraints": ["Je 8 Wiederholungen Y, T, W", "90/90 mit Oberarm auf Schulterhöhe", "Schultern bleiben tief"],
+          "coachingPoints": [
+            "Zieh das Band auseinander, als würdest du einen Bogen spannen.",
+            "Mal mit den Händen ein großes Y an die Hallenwand.",
+            "Bring das Band in 3 Sekunden zurück wie in Zeitlupe."
+          ],
+          "intensity": 6,
+          "animation": {
+            "view": "hall",
+            "noNet": true,
+            "actors": [
+              { "id": "P1", "team": "A", "g": "m", "label": "1", "pos": [-3, 4], "face": 0 },
+              { "id": "P2", "team": "A", "g": "f", "label": "2", "pos": [-1, 4], "face": 0 },
+              { "id": "P3", "team": "A", "g": "m", "label": "3", "pos": [1, 4], "face": 0 },
+              { "id": "P4", "team": "A", "g": "f", "label": "4", "pos": [3, 4], "face": 0 },
+              { "id": "H", "team": "A", "g": "f", "label": "H", "pos": [1, 6], "face": 0 }
+            ],
+            "objects": [
+              { "kind": "band", "from": [-3.4, 4], "to": [-2.6, 4] },
+              { "kind": "band", "from": [-1.4, 4], "to": [-0.6, 4] },
+              { "kind": "band", "from": [0.6, 4], "to": [1.4, 4] },
+              { "kind": "band", "from": [2.6, 4], "to": [3.4, 4] }
+            ],
+            "poses": [
+              { "t": 0.5, "a": "P1", "pose": "stretchup", "d": 3, "reps": 3 },
+              { "t": 3.5, "a": "P1", "pose": "sidestretch", "d": 3, "reps": 3 },
+              { "t": 6.5, "a": "P1", "pose": "armcircle", "d": 3, "reps": 3 },
+              { "t": 0.5, "a": "P2", "pose": "stretchup", "d": 3, "reps": 3 },
+              { "t": 3.5, "a": "P2", "pose": "sidestretch", "d": 3, "reps": 3 },
+              { "t": 6.5, "a": "P2", "pose": "armcircle", "d": 3, "reps": 3 },
+              { "t": 0.5, "a": "P3", "pose": "armcircle", "d": 9, "reps": 6 },
+              { "t": 0.5, "a": "H", "pose": "stand", "d": 9 },
+              { "t": 0.5, "a": "P4", "pose": "stretchup", "d": 3, "reps": 3 },
+              { "t": 3.5, "a": "P4", "pose": "sidestretch", "d": 3, "reps": 3 },
+              { "t": 6.5, "a": "P4", "pose": "armcircle", "d": 3, "reps": 3 }
+            ],
+            "cues": [
+              { "t": 0.8, "d": 1.8, "cp": 1, "a": "P2" },
+              { "t": 3.8, "d": 1.8, "cp": 0, "a": "P4" },
+              { "t": 6.8, "d": 1.8, "cp": 2, "a": "P3" }
+            ],
+            "marks": [
+              { "t": 0.5, "label": "Y" },
+              { "t": 3.5, "label": "T" },
+              { "t": 6.5, "label": "W" }
+            ]
+          }
+        },
+        {
+          "level": "schwer",
+          "name": "Exzentrik in Schlagposition und Liegestütz-Plus",
+          "description": "Station 1 (Paare): Partner zieht das Band aus der Schlagposition nach vorne, der Übende bremst den Arm 3 s lang ab (exzentrische Außenrotation, 8× je Arm). Station 2: Liegestütz-Plus – im hohen Stütz die Schulterblätter auseinanderschieben und wieder zusammenführen (10×), danach 3 Liegestütze. Wechsel nach 45 s.",
+          "progression": "Schnelles Abbremsen aus einer kurzen Wurfbewegung mit Band (schlagnah), stärkeres Band.",
+          "regression": "Exzentrik mit Arm unterhalb der Schulterhöhe; Liegestütz-Plus an der Wand.",
+          "constraints": ["Rückweg mindestens 3 s", "Partner zieht gleichmäßig, nicht ruckartig", "Liegestütz-Plus mit gestreckten Armen"],
+          "coachingPoints": [
+            "Brems das Band wie einen Fallschirm, der dich nach vorne zieht.",
+            "Schieb den Boden beim Liegestütz-Plus noch ein Stück weiter weg.",
+            "Deine Hand bleibt am Ende genau dort stehen, wo du sie haben willst."
+          ],
+          "intensity": 7,
+          "animation": {
+            "view": "hall",
+            "noNet": true,
+            "actors": [
+              { "id": "P1", "team": "A", "g": "m", "label": "1", "pos": [-3, 4], "face": 0 },
+              { "id": "Z1", "team": "A", "g": "f", "label": "Z", "pos": [-3, 2.8], "face": 180 },
+              { "id": "P2", "team": "A", "g": "f", "label": "2", "pos": [0, 4], "face": 0 },
+              { "id": "Z2", "team": "A", "g": "m", "label": "Z", "pos": [0, 2.8], "face": 180 },
+              { "id": "L1", "team": "A", "g": "f", "label": "3", "pos": [-2, 7], "face": 90 },
+              { "id": "L2", "team": "A", "g": "m", "label": "4", "pos": [1.5, 7], "face": 90 }
+            ],
+            "objects": [
+              { "kind": "band", "from": [-3, 3.8], "to": [-3, 3.0] },
+              { "kind": "band", "from": [0, 3.8], "to": [0, 3.0] },
+              { "kind": "mat", "rect": [-3, 6.5, -0.8, 7.5] },
+              { "kind": "mat", "rect": [0.5, 6.5, 2.7, 7.5] }
+            ],
+            "poses": [
+              { "t": 0.5, "a": "P1", "pose": "armcircle", "d": 9, "reps": 3 },
+              { "t": 0.5, "a": "P2", "pose": "armcircle", "d": 9, "reps": 3 },
+              { "t": 0.5, "a": "Z1", "pose": "stand", "d": 9 },
+              { "t": 0.5, "a": "Z2", "pose": "stand", "d": 9 },
+              { "t": 0.5, "a": "L1", "pose": "plank", "d": 5 },
+              { "t": 5.5, "a": "L1", "pose": "pushup", "d": 4, "reps": 3 },
+              { "t": 0.5, "a": "L2", "pose": "plank", "d": 5 },
+              { "t": 5.5, "a": "L2", "pose": "pushup", "d": 4, "reps": 3 }
+            ],
+            "cues": [
+              { "t": 1.0, "d": 2.5, "cp": 0, "a": "P1" },
+              { "t": 5.6, "d": 1.8, "cp": 1, "a": "L2" },
+              { "t": 7.5, "d": 1.8, "cp": 2, "a": "P2" }
+            ],
+            "marks": [
+              { "t": 0.5, "label": "3 s abbremsen" },
+              { "t": 5.5, "label": "3 Liegestütze" }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "ath-beinachse-kniebeuge",
+      "title": "Beinachse stabil: Kniebeuge und Ausfallschritte",
+      "summary": "Kniebeugen- und Ausfallschritt-Varianten in Abwehrrichtungen – von der Bank-Kniebeuge bis zur einbeinigen Kniebeuge mit Bank. Ziel: Knie bleibt über dem Fuß, auch unter Last.",
+      "goal": "Die Spieler halten bei beidbeinigen und einbeinigen Beugebewegungen eine stabile Beinachse (Knie über dem Fuß) und bauen Kraft für Abwehrstellung, Absprung und Landung auf.",
+      "rationale": "Ein nach innen fallendes Knie (dynamischer Valgus) bei Landung und Richtungswechsel ist ein Hauptrisikofaktor für Knieverletzungen. Kraft in Hüftstreckern und -abduktoren sowie das Bewegungsmuster einer stabilen Beinachse lassen sich mit Kniebeuge- und Ausfallschrittvarianten gezielt trainieren. Einbeinige Übungen sind besonders volleyballnah, weil Anlauf, Bremsschritt und Abwehr häufig einbeinig belasten.",
+      "category": "athletik",
+      "focus": [
+        { "focus": "athletik", "weight": 3 },
+        { "focus": "feldabwehr", "weight": 1 }
+      ],
+      "levels": ["einsteiger", "freizeit", "mixedliga", "ambitioniert"],
+      "durationMin": 10,
+      "players": { "min": 2, "max": 16 },
+      "courts": 0,
+      "material": ["bank", "huetchen"],
+      "intensity": 6,
+      "character": "dynamisch",
+      "contactsPerMin": 0,
+      "waitPct": 30,
+      "interval": { "work": 40, "rest": 20, "rounds": 4 },
+      "errors": [
+        { "error": "Knie fällt beim Beugen nach innen.", "correction": "Bewegungstiefe verringern und das Knie bewusst in Richtung des zweiten bzw. dritten Zehs schieben; Hütchen vor dem Fuß als Zielpunkt." },
+        { "error": "Ferse hebt bei der Kniebeuge ab, das Gewicht liegt nur auf den Zehen.", "correction": "Gewicht über den ganzen Fuß verteilen, Hüfte zuerst nach hinten schieben wie beim Hinsetzen auf die Bank." },
+        { "error": "Oberkörper kippt beim Ausfallschritt weit nach vorne oder zur Seite.", "correction": "Schrittlänge anpassen und aufrecht bleiben – das hintere Knie sinkt senkrecht nach unten." }
+      ],
+      "questions": [
+        "Wohin zeigt dein Knie, wenn du in die Abwehrstellung gehst?",
+        "In welcher Spielsituation stehst du auf einem Bein und musst bremsen?",
+        "Was ist für dich schwerer: rechtes oder linkes Bein – und was heißt das für dein Training?"
+      ],
+      "mixedHints": [
+        "Kraft im Verhältnis zum Körpergewicht ist entscheidend: Wer die einbeinige Variante nicht sauber schafft, bleibt bei der Bank-Kniebeuge – alle üben gleichzeitig an derselben Bank.",
+        "Unterschiedliche Beinlängen und Beweglichkeit verändern die optimale Schrittlänge: Jeder sucht sich die Länge, bei der das vordere Knie über dem Fuß bleibt."
+      ],
+      "safety": [
+        "Bänke stabil aufstellen (nicht kippbar), bei einbeinigen Übungen Bank an der Wand oder durch Partner sichern.",
+        "Langsames Tempo (2–3 s nach unten), keine Schwungbewegungen; bei Knieschmerz Tiefe reduzieren.",
+        "Zwischen den Übenden mindestens 1,5 m Abstand für seitliche Ausfallschritte."
+      ],
+      "tags": ["Beinachse", "Kniebeuge", "Ausfallschritt", "Prävention", "Knie"],
+      "variants": [
+        {
+          "level": "leicht",
+          "name": "Bank-Kniebeuge und Ausfallschritt vorwärts",
+          "description": "Vor einer Bank stehend: Kniebeuge bis zum leichten Antippen der Bank mit dem Gesäß und wieder hoch (8×). Danach Ausfallschritt vorwärts im Wechsel (je Bein 5×). 40 s Belastung, 20 s Pause, 4 Runden.",
+          "progression": "Ohne Bank-Kontakt tiefer beugen; Ausfallschritt mit 2 s Halt unten.",
+          "regression": "Auf die Bank setzen und wieder aufstehen; Ausfallschritt mit Hand an der Wand.",
+          "constraints": ["Bank nur antippen, nicht absetzen", "Knie über dem Fuß", "Langsam nach unten"],
+          "coachingPoints": [
+            "Setz dich nach hinten auf einen unsichtbaren Stuhl.",
+            "Schieb dein Knie Richtung Hütchen vor deinem Fuß.",
+            "Drück den Boden weg, wenn du hochkommst."
+          ],
+          "intensity": 5,
+          "animation": {
+            "view": "hall",
+            "noNet": true,
+            "actors": [
+              { "id": "P1", "team": "A", "g": "f", "label": "1", "pos": [-3, 4.6], "face": 0 },
+              { "id": "P2", "team": "A", "g": "m", "label": "2", "pos": [-1, 4.6], "face": 0 },
+              { "id": "P3", "team": "A", "g": "m", "label": "3", "pos": [1, 4.6], "face": 0 },
+              { "id": "P4", "team": "A", "g": "f", "label": "4", "pos": [3, 4.6], "face": 0 }
+            ],
+            "objects": [
+              { "kind": "bench", "rect": [-4, 5.1, 4, 5.5] },
+              { "kind": "cone", "pos": [-3, 3.9] },
+              { "kind": "cone", "pos": [-1, 3.9] },
+              { "kind": "cone", "pos": [1, 3.9] },
+              { "kind": "cone", "pos": [3, 3.9] }
+            ],
+            "poses": [
+              { "t": 0.5, "a": "P1", "pose": "squat", "d": 5, "reps": 3 },
+              { "t": 5.5, "a": "P1", "pose": "lunge", "d": 5, "reps": 3 },
+              { "t": 0.5, "a": "P2", "pose": "squat", "d": 5, "reps": 3 },
+              { "t": 5.5, "a": "P2", "pose": "lunge", "d": 5, "reps": 3 },
+              { "t": 0.5, "a": "P3", "pose": "lunge", "d": 5, "reps": 3 },
+              { "t": 5.5, "a": "P3", "pose": "squat", "d": 5, "reps": 3 },
+              { "t": 0.5, "a": "P4", "pose": "lunge", "d": 5, "reps": 3 },
+              { "t": 5.5, "a": "P4", "pose": "squat", "d": 5, "reps": 3 }
+            ],
+            "cues": [
+              { "t": 1.0, "d": 2.0, "cp": 0, "a": "P1" },
+              { "t": 3.2, "d": 1.8, "cp": 1, "a": "P3" },
+              { "t": 6.0, "d": 1.8, "cp": 2, "a": "P2" }
+            ],
+            "marks": [
+              { "t": 0.5, "label": "Gruppe A Kniebeuge, B Ausfall" },
+              { "t": 5.5, "label": "Wechsel" }
+            ]
+          }
+        },
+        {
+          "level": "mittel",
+          "name": "Ausfallschritt-Uhr in Abwehrrichtungen",
+          "description": "Jeder steht in der Mitte von drei Hütchen (vorne, seitlich, diagonal hinten – 1 m entfernt). Ausfallschritt zum vorderen Hütchen, zurück, seitlicher Ausfallschritt, zurück, Ausfallschritt diagonal rückwärts, zurück. Erst rechtes, dann linkes Bein. 40 s Belastung, 20 s Pause.",
+          "progression": "Partner ruft die Richtung; mit Medizinball vor der Brust (1–2 kg).",
+          "regression": "Nur vorne und seitlich, kürzere Schritte.",
+          "constraints": ["Drei Richtungen pro Bein", "Knie zeigt zum Hütchen", "Zurück in den aufrechten Stand"],
+          "coachingPoints": [
+            "Stell deinen Fuß direkt neben das Hütchen, leise wie auf Glas.",
+            "Dein Knie zeigt immer auf das Hütchen, zu dem du gehst.",
+            "Stoß dich vom Boden ab zurück in die Mitte."
+          ],
+          "intensity": 6,
+          "animation": {
+            "view": "hall",
+            "noNet": true,
+            "actors": [
+              { "id": "P1", "team": "A", "g": "m", "label": "1", "pos": [-2.5, 5], "face": 0 },
+              { "id": "P2", "team": "A", "g": "f", "label": "2", "pos": [1, 5], "face": 0 },
+              { "id": "P3", "team": "A", "g": "f", "label": "3", "pos": [-2.5, 8], "face": 0 },
+              { "id": "P4", "team": "A", "g": "m", "label": "4", "pos": [1, 8], "face": 0 }
+            ],
+            "objects": [
+              { "kind": "cone", "pos": [-2.5, 4] },
+              { "kind": "cone", "pos": [-1.5, 5] },
+              { "kind": "cone", "pos": [-1.8, 5.7] },
+              { "kind": "cone", "pos": [1, 4] },
+              { "kind": "cone", "pos": [2, 5] },
+              { "kind": "cone", "pos": [1.7, 5.7] },
+              { "kind": "cone", "pos": [-2.5, 7] },
+              { "kind": "cone", "pos": [-1.5, 8] },
+              { "kind": "cone", "pos": [1, 7] },
+              { "kind": "cone", "pos": [2, 8] }
+            ],
+            "moves": [
+              { "a": "P1", "t": 0.5, "to": [-2.5, 4.5], "style": "walk", "d": 0.6 },
+              { "a": "P1", "t": 1.6, "to": [-2.5, 5], "style": "walk", "d": 0.6 },
+              { "a": "P1", "t": 2.7, "to": [-2, 5], "style": "walk", "d": 0.6 },
+              { "a": "P1", "t": 3.8, "to": [-2.5, 5], "style": "walk", "d": 0.6 },
+              { "a": "P1", "t": 4.9, "to": [-2.1, 5.4], "style": "walk", "d": 0.6 },
+              { "a": "P1", "t": 6.0, "to": [-2.5, 5], "style": "walk", "d": 0.6 },
+              { "a": "P2", "t": 0.5, "to": [1, 4.5], "style": "walk", "d": 0.6 },
+              { "a": "P2", "t": 1.6, "to": [1, 5], "style": "walk", "d": 0.6 },
+              { "a": "P2", "t": 2.7, "to": [1.5, 5], "style": "walk", "d": 0.6 },
+              { "a": "P2", "t": 3.8, "to": [1, 5], "style": "walk", "d": 0.6 },
+              { "a": "P2", "t": 4.9, "to": [1.4, 5.4], "style": "walk", "d": 0.6 },
+              { "a": "P2", "t": 6.0, "to": [1, 5], "style": "walk", "d": 0.6 },
+              { "a": "P3", "t": 0.5, "to": [-2.5, 7.5], "style": "walk", "d": 0.6 },
+              { "a": "P3", "t": 1.6, "to": [-2.5, 8], "style": "walk", "d": 0.6 },
+              { "a": "P3", "t": 2.7, "to": [-2, 8], "style": "walk", "d": 0.6 },
+              { "a": "P3", "t": 3.8, "to": [-2.5, 8], "style": "walk", "d": 0.6 },
+              { "a": "P4", "t": 0.5, "to": [1, 7.5], "style": "walk", "d": 0.6 },
+              { "a": "P4", "t": 1.6, "to": [1, 8], "style": "walk", "d": 0.6 },
+              { "a": "P4", "t": 2.7, "to": [1.5, 8], "style": "walk", "d": 0.6 },
+              { "a": "P4", "t": 3.8, "to": [1, 8], "style": "walk", "d": 0.6 }
+            ],
+            "poses": [
+              { "t": 0.5, "a": "P1", "pose": "lunge", "d": 1.1 },
+              { "t": 2.7, "a": "P1", "pose": "sidelunge", "d": 1.1 },
+              { "t": 4.9, "a": "P1", "pose": "lunge", "d": 1.1 },
+              { "t": 0.5, "a": "P2", "pose": "lunge", "d": 1.1 },
+              { "t": 2.7, "a": "P2", "pose": "sidelunge", "d": 1.1 },
+              { "t": 4.9, "a": "P2", "pose": "lunge", "d": 1.1 },
+              { "t": 0.5, "a": "P3", "pose": "lunge", "d": 1.1 },
+              { "t": 2.7, "a": "P3", "pose": "sidelunge", "d": 1.1 },
+              { "t": 4.9, "a": "P3", "pose": "squat", "d": 2.5, "reps": 2 },
+              { "t": 0.5, "a": "P4", "pose": "lunge", "d": 1.1 },
+              { "t": 2.7, "a": "P4", "pose": "sidelunge", "d": 1.1 },
+              { "t": 4.9, "a": "P4", "pose": "squat", "d": 2.5, "reps": 2 }
+            ],
+            "cues": [
+              { "t": 0.8, "d": 1.4, "cp": 0, "a": "P1" },
+              { "t": 2.8, "d": 1.6, "cp": 1, "a": "P2" },
+              { "t": 6.0, "d": 1.4, "cp": 2, "a": "P1" }
+            ],
+            "marks": [
+              { "t": 0.5, "label": "Vorne" },
+              { "t": 2.7, "label": "Seitlich" },
+              { "t": 4.9, "label": "Diagonal hinten" }
+            ]
+          }
+        },
+        {
+          "level": "schwer",
+          "name": "Bulgarische Kniebeuge und einbeinige Bank-Kniebeuge",
+          "description": "Station 1: Bulgarische Kniebeuge – hinterer Fuß auf der Bank, vorderes Bein beugt langsam (6× je Bein). Station 2: Einbeinig vor der Bank stehend kontrolliert absenken, bis das Gesäß die Bank berührt, und einbeinig aufstehen (5× je Bein). Wechsel nach 40 s.",
+          "progression": "Medizinball (2–3 kg) vor der Brust; 3 s Absenken, explosiv hoch.",
+          "regression": "Bulgarische Kniebeuge mit Händen am Partner; einbeinige Kniebeuge auf höherer Unterlage (Kasten).",
+          "constraints": ["Absenken 3 s", "Knie über dem Fuß", "Becken bleibt waagerecht"],
+          "coachingPoints": [
+            "Lass dich langsam ab, als würdest du dich in eiskaltes Wasser setzen.",
+            "Dein Knie zielt auf das Hütchen vor deinem Fuß.",
+            "Drück den Boden mit dem Standbein nach unten weg."
+          ],
+          "intensity": 7,
+          "animation": {
+            "view": "hall",
+            "noNet": true,
+            "actors": [
+              { "id": "P1", "team": "A", "g": "f", "label": "1", "pos": [-3, 4.4], "face": 0 },
+              { "id": "P2", "team": "A", "g": "m", "label": "2", "pos": [-1, 4.4], "face": 0 },
+              { "id": "P3", "team": "A", "g": "m", "label": "3", "pos": [1.5, 4.4], "face": 0 },
+              { "id": "P4", "team": "A", "g": "f", "label": "4", "pos": [3.5, 4.4], "face": 0 },
+              { "id": "S", "team": "A", "g": "f", "label": "S", "pos": [2.5, 5.8], "face": 0 }
+            ],
+            "objects": [
+              { "kind": "bench", "rect": [-4, 5.1, 0, 5.5] },
+              { "kind": "bench", "rect": [0.5, 5.0, 4.5, 5.4] },
+              { "kind": "cone", "pos": [-3, 3.6] },
+              { "kind": "cone", "pos": [-1, 3.6] },
+              { "kind": "cone", "pos": [1.5, 3.6] },
+              { "kind": "cone", "pos": [3.5, 3.6] }
+            ],
+            "poses": [
+              { "t": 0.5, "a": "P1", "pose": "lunge", "d": 9, "reps": 3 },
+              { "t": 0.5, "a": "P2", "pose": "lunge", "d": 9, "reps": 3 },
+              { "t": 0.5, "a": "P3", "pose": "squat", "d": 9, "reps": 3 },
+              { "t": 0.5, "a": "P4", "pose": "squat", "d": 9, "reps": 3 },
+              { "t": 0.5, "a": "S", "pose": "ready", "d": 9 }
+            ],
+            "cues": [
+              { "t": 1.0, "d": 2.2, "cp": 0, "a": "P1" },
+              { "t": 4.0, "d": 1.8, "cp": 1, "a": "P3" },
+              { "t": 7.0, "d": 1.8, "cp": 2, "a": "P4" }
+            ],
+            "marks": [
+              { "t": 0.5, "label": "Station 1 / Station 2" },
+              { "t": 6.5, "label": "Partner sichert die Bank" }
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}

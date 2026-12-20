@@ -1,0 +1,718 @@
+{
+  "exercises": [
+    {
+      "id": "ath-block-serien",
+      "title": "Sprung-Lande-Ausdauer: Blockserien am Netz",
+      "summary": "Blocksprünge in Serien entlang des Netzes mit Sidestep und Kreuzschritt – dosiert, mit langen Pausen und Abbruch bei nachlassender Landequalität.",
+      "goal": "Die Spieler können mehrere Blocksprünge nacheinander mit sauberem Verschieben, senkrechtem Absprung und kontrollierter Landung ausführen, ohne dass die Qualität einbricht.",
+      "rationale": "Im Spiel folgen Blocksprünge oft in kurzen Abständen; Sprunghöhe und Landekontrolle fallen mit der Ermüdung ab. Die meisten akuten Volleyballverletzungen sind Sprunggelenksverletzungen bei der Landung am Netz – häufig nach seitlichem Abdriften oder auf dem Fuß eines anderen. Kurze Serien (3–6 Sprünge) mit 1:2-Pausen trainieren die spezifische Sprung-Lande-Ausdauer, halten die Gesamtzahl der Kontakte für Amateure niedrig und schulen das senkrechte Springen nach dem Verschieben.",
+      "category": "athletik",
+      "focus": [
+        { "focus": "athletik", "weight": 3 },
+        { "focus": "block", "weight": 2 }
+      ],
+      "levels": ["freizeit", "mixedliga", "ambitioniert"],
+      "durationMin": 8,
+      "players": { "min": 2, "max": 12 },
+      "courts": 1,
+      "material": ["netz", "huetchen"],
+      "intensity": 8,
+      "character": "dynamisch",
+      "contactsPerMin": 0,
+      "waitPct": 60,
+      "interval": { "work": 20, "rest": 40, "rounds": 5 },
+      "errors": [
+        { "error": "Der Spieler springt aus dem Verschieben seitlich ab und driftet in den Nachbarn oder ins Netz.", "correction": "Letzten Schritt als Stoppschritt setzen, Füße parallel zum Netz – erst stehen, dann senkrecht springen." },
+        { "error": "Landung auf einem Bein oder mit gekreuzten Füßen.", "correction": "Immer beidbeinig und schulterbreit landen; lieber einen Sprung weniger als einen unsauberen." },
+        { "error": "Hände gehen erst nach dem Absprung hoch, der Block kommt zu spät.", "correction": "Hände bleiben beim Verschieben vor der Brust auf Schulterhöhe und schieben beim Absprung direkt über die Netzkante." }
+      ],
+      "questions": [
+        "Wann merkst du, dass deine Blocksprünge müde werden?",
+        "Warum ist es gefährlich, seitlich in den Block zu springen?",
+        "Wie viele Blocksprünge machst du in einem engen Satz ungefähr hintereinander?"
+      ],
+      "mixedHints": [
+        "Sprungkraft und Reichhöhe unterscheiden sich stark: Die Aufgabe ist für alle „Hände über die Netzkante“, nicht „gleich hoch springen“. Wer die Netzkante nicht erreicht, springt trotzdem senkrecht mit voller Armstreckung.",
+        "Die Serienlänge richtet sich nach der Landequalität: Wer nach 3 Sprüngen unsauber landet, beendet die Serie, während andere gleichzeitig 5–6 springen."
+      ],
+      "safety": [
+        "Mittellinie nicht übertreten und nicht unter dem Netz landen – Landung auf dem Fuß eines anderen ist der häufigste Verletzungsmechanismus im Volleyball.",
+        "Pfosten- und Spannseil-Polster müssen angebracht sein; mindestens 3 m Abstand zwischen zwei Blockern derselben Seite.",
+        "Höchstens ca. 30 Blocksprünge pro Einheit für Amateure, nur nach vollständigem Aufwärmen; Abbruch bei Schmerz an Patellasehne oder Sprunggelenk."
+      ],
+      "tags": ["Block", "Sprungausdauer", "Landung", "Plyometrie"],
+      "variants": [
+        {
+          "level": "leicht",
+          "name": "Block – Sidestep – Block (3 Sprünge)",
+          "description": "Start auf Position 3 (Mitte) am Netz. Blocksprung, Sidestep zu Position 2 bzw. 4 (2,5 m), Blocksprung, Sidestep zurück, Blocksprung. Dann 40 s Pause. Auf beiden Netzseiten gleichzeitig, Partner gegenüber leicht versetzt.",
+          "progression": "4 Sprünge pro Serie; Sprung mit maximaler Armstreckung über die Netzkante.",
+          "regression": "Ohne Netz an einer Linie, nur halbe Sprunghöhe oder 2 Sprünge pro Serie.",
+          "constraints": ["3 Sprünge pro Serie", "Sidestep, Füße kreuzen nicht", "Erst stehen, dann springen"],
+          "coachingPoints": [
+            "Schieb deine Hände über die Netzkante auf die andere Seite.",
+            "Stopp, steh, spring – wie eine Rakete senkrecht nach oben.",
+            "Lande leise auf derselben Stelle."
+          ],
+          "intensity": 7,
+          "animation": {
+            "view": "full",
+            "actors": [
+              { "id": "A1", "team": "A", "g": "f", "label": "B", "pos": [-1.5, 0.5], "face": 0 },
+              { "id": "A2", "team": "A", "g": "m", "label": "B", "pos": [1.5, 0.5], "face": 0 },
+              { "id": "B1", "team": "B", "g": "m", "label": "B", "pos": [-1.5, -0.5], "face": 180 },
+              { "id": "B2", "team": "B", "g": "f", "label": "B", "pos": [1.5, -0.5], "face": 180 }
+            ],
+            "objects": [
+              { "kind": "cone", "pos": [-4, 1.2] },
+              { "kind": "cone", "pos": [4, 1.2] },
+              { "kind": "cone", "pos": [-4, -1.2] },
+              { "kind": "cone", "pos": [4, -1.2] }
+            ],
+            "moves": [
+              { "a": "A1", "t": 1.7, "to": [-4, 0.5], "style": "shuffle", "d": 1.2 },
+              { "a": "A1", "t": 3.8, "to": [-1.5, 0.5], "style": "shuffle", "d": 1.2 },
+              { "a": "A2", "t": 1.7, "to": [4, 0.5], "style": "shuffle", "d": 1.2 },
+              { "a": "A2", "t": 3.8, "to": [1.5, 0.5], "style": "shuffle", "d": 1.2 },
+              { "a": "B1", "t": 2.2, "to": [-4, -0.5], "style": "shuffle", "d": 1.2 },
+              { "a": "B1", "t": 4.3, "to": [-1.5, -0.5], "style": "shuffle", "d": 1.2 },
+              { "a": "B2", "t": 2.2, "to": [4, -0.5], "style": "shuffle", "d": 1.2 },
+              { "a": "B2", "t": 4.3, "to": [1.5, -0.5], "style": "shuffle", "d": 1.2 }
+            ],
+            "poses": [
+              { "t": 0.3, "a": "A1", "pose": "ready", "d": 0.6 },
+              { "t": 0.9, "a": "A1", "pose": "jump", "d": 0.8 },
+              { "t": 2.9, "a": "A1", "pose": "jump", "d": 0.8 },
+              { "t": 5.0, "a": "A1", "pose": "jump", "d": 0.8 },
+              { "t": 5.8, "a": "A1", "pose": "squat", "d": 0.8 },
+              { "t": 0.3, "a": "A2", "pose": "ready", "d": 0.6 },
+              { "t": 0.9, "a": "A2", "pose": "jump", "d": 0.8 },
+              { "t": 2.9, "a": "A2", "pose": "jump", "d": 0.8 },
+              { "t": 5.0, "a": "A2", "pose": "jump", "d": 0.8 },
+              { "t": 5.8, "a": "A2", "pose": "squat", "d": 0.8 },
+              { "t": 0.3, "a": "B1", "pose": "ready", "d": 1.1 },
+              { "t": 1.4, "a": "B1", "pose": "jump", "d": 0.8 },
+              { "t": 3.4, "a": "B1", "pose": "jump", "d": 0.8 },
+              { "t": 5.5, "a": "B1", "pose": "jump", "d": 0.8 },
+              { "t": 6.3, "a": "B1", "pose": "squat", "d": 0.8 },
+              { "t": 0.3, "a": "B2", "pose": "ready", "d": 1.1 },
+              { "t": 1.4, "a": "B2", "pose": "jump", "d": 0.8 },
+              { "t": 3.4, "a": "B2", "pose": "jump", "d": 0.8 },
+              { "t": 5.5, "a": "B2", "pose": "jump", "d": 0.8 },
+              { "t": 6.3, "a": "B2", "pose": "squat", "d": 0.8 }
+            ],
+            "cues": [
+              { "t": 0.9, "d": 1.4, "cp": 0, "a": "A1" },
+              { "t": 2.5, "d": 1.4, "cp": 1, "a": "A2" },
+              { "t": 5.6, "d": 1.4, "cp": 2, "a": "A1" }
+            ],
+            "marks": [
+              { "t": 0.9, "label": "Block Mitte" },
+              { "t": 2.9, "label": "Block außen" },
+              { "t": 5.0, "label": "Block Mitte" }
+            ]
+          }
+        },
+        {
+          "level": "mittel",
+          "name": "Blockweg 4 – 3 – 2 mit Kreuzschritt",
+          "description": "Start auf Position 3. Kreuzschritt nach Position 4 (3 m), Blocksprung, Kreuzschritt zurück zur Mitte, Blocksprung, Kreuzschritt nach Position 2, Blocksprung, zurück zur Mitte, Blocksprung. 4 Sprünge in ca. 20 s, Pause 40 s, 5 Serien.",
+          "progression": "Partner gegenüber zeigt die Richtung erst kurz vor dem Start; 5 Sprünge pro Serie.",
+          "regression": "Sidestep statt Kreuzschritt, nur 3 Sprünge.",
+          "constraints": ["Kreuzschritt mit Stoppschritt", "4 Sprünge pro Serie", "Landung beidbeinig"],
+          "coachingPoints": [
+            "Lauf zum Block, steh, dann flieg senkrecht hoch.",
+            "Deine Hände zeigen beim Laufen schon zur Netzkante.",
+            "Lande so, dass du sofort zum nächsten Block weiterkannst."
+          ],
+          "intensity": 8,
+          "animation": {
+            "view": "half",
+            "actors": [
+              { "id": "M", "team": "A", "g": "m", "label": "M", "pos": [0, 0.5], "face": 0 },
+              { "id": "W1", "team": "A", "g": "f", "label": "2", "pos": [-2, 4.5], "face": 0 },
+              { "id": "W2", "team": "A", "g": "m", "label": "3", "pos": [2, 4.5], "face": 0 },
+              { "id": "G", "team": "B", "g": "f", "label": "Z", "pos": [0, -2.5], "face": 180 }
+            ],
+            "objects": [
+              { "kind": "cone", "pos": [-3, 1.2] },
+              { "kind": "cone", "pos": [0, 1.2] },
+              { "kind": "cone", "pos": [3, 1.2] },
+              { "kind": "zone", "rect": [-4.5, 0.1, 4.5, 1.0], "label": "Blockweg", "color": "green" }
+            ],
+            "moves": [
+              { "a": "M", "t": 0.5, "to": [-3, 0.5], "style": "crossover", "d": 1.0 },
+              { "a": "M", "t": 2.4, "to": [0, 0.5], "style": "crossover", "d": 1.0 },
+              { "a": "M", "t": 4.3, "to": [3, 0.5], "style": "crossover", "d": 1.0 },
+              { "a": "M", "t": 6.2, "to": [0, 0.5], "style": "crossover", "d": 1.0 }
+            ],
+            "poses": [
+              { "t": 1.55, "a": "M", "pose": "jump", "d": 0.8 },
+              { "t": 3.45, "a": "M", "pose": "jump", "d": 0.8 },
+              { "t": 5.35, "a": "M", "pose": "jump", "d": 0.8 },
+              { "t": 7.25, "a": "M", "pose": "jump", "d": 0.8 },
+              { "t": 8.05, "a": "M", "pose": "squat", "d": 0.8 },
+              { "t": 0.3, "a": "W1", "pose": "calfraise", "d": 8, "reps": 8 },
+              { "t": 0.3, "a": "W2", "pose": "calfraise", "d": 8, "reps": 8 },
+              { "t": 0.3, "a": "G", "pose": "point", "d": 0.6 },
+              { "t": 4.0, "a": "G", "pose": "point", "d": 0.6 }
+            ],
+            "cues": [
+              { "t": 0.6, "d": 1.2, "cp": 1, "a": "M" },
+              { "t": 1.5, "d": 1.3, "cp": 0, "a": "M" },
+              { "t": 8.0, "d": 1.2, "cp": 2, "a": "M" }
+            ],
+            "marks": [
+              { "t": 1.55, "label": "Position 4" },
+              { "t": 3.45, "label": "Mitte" },
+              { "t": 5.35, "label": "Position 2" },
+              { "t": 7.25, "label": "Mitte" }
+            ],
+            "wrong": {
+              "label": "Aus dem Lauf in den Sprung: Der Spieler driftet seitlich und landet unkontrolliert",
+              "moves": [
+                { "a": "M", "t": 0.5, "to": [-3.9, 0.3], "style": "crossover", "d": 1.85 },
+                { "a": "M", "t": 2.4, "to": [0.6, 0.3], "style": "crossover", "d": 1.85 },
+                { "a": "M", "t": 4.3, "to": [3.9, 0.3], "style": "crossover", "d": 1.85 },
+                { "a": "M", "t": 6.2, "to": [0, 0.5], "style": "crossover", "d": 1.85 }
+              ],
+              "cues": [{ "t": 1.4, "d": 2.2, "text": "Kein Stoppschritt: Der Sprung geht schräg, die Landung trifft Netz oder Nachbarn." }]
+            }
+          }
+        },
+        {
+          "level": "schwer",
+          "name": "Spiegelblock gegen Führungsspieler",
+          "description": "Auf der Gegenseite bewegt sich ein Führungsspieler frei entlang des Netzes (Sidestep oder Kreuzschritt) und springt zum Angriff-Imitieren. Zwei Blocker auf der eigenen Seite folgen und springen gleichzeitig mit ihm. 25–30 s, höchstens 6 Sprünge pro Serie, Pause 40 s, danach Rollentausch.",
+          "progression": "Führungsspieler täuscht Sprünge an; Blocker bilden einen Doppelblock und müssen dicht zusammenschließen.",
+          "regression": "Führungsspieler kündigt Richtung an, nur Sidesteps.",
+          "constraints": ["Höchstens 6 Sprünge pro Serie", "Springen erst, wenn der Führungsspieler springt", "Beide Blocker landen auf eigener Seite"],
+          "coachingPoints": [
+            "Klebe am Führungsspieler wie sein Spiegelbild.",
+            "Spring mit ihm, nicht vor ihm.",
+            "Lande leise und schließ zum Nachbarn auf."
+          ],
+          "intensity": 9,
+          "animation": {
+            "view": "full",
+            "actors": [
+              { "id": "F", "team": "B", "g": "m", "label": "F", "pos": [0, -0.9], "face": 180 },
+              { "id": "B1", "team": "A", "g": "f", "label": "B", "pos": [-0.5, 0.5], "face": 0 },
+              { "id": "B2", "team": "A", "g": "m", "label": "B", "pos": [0.5, 0.5], "face": 0 },
+              { "id": "W", "team": "A", "g": "f", "label": "W", "pos": [0, 5], "face": 0 }
+            ],
+            "objects": [
+              { "kind": "zone", "rect": [-4.5, 0.1, 4.5, 1.0], "label": "Blockweg", "color": "green" }
+            ],
+            "moves": [
+              { "a": "F", "t": 0.5, "to": [-3, -0.9], "style": "shuffle", "d": 1.3 },
+              { "a": "F", "t": 2.8, "to": [2.5, -0.9], "style": "crossover", "d": 1.7 },
+              { "a": "F", "t": 5.4, "to": [0, -0.9], "style": "shuffle", "d": 1.2 },
+              { "a": "B1", "t": 0.7, "to": [-3.5, 0.5], "style": "shuffle", "d": 1.3 },
+              { "a": "B1", "t": 3.0, "to": [2.0, 0.5], "style": "crossover", "d": 1.7 },
+              { "a": "B1", "t": 5.6, "to": [-0.5, 0.5], "style": "shuffle", "d": 1.2 },
+              { "a": "B2", "t": 0.7, "to": [-2.5, 0.5], "style": "shuffle", "d": 1.3 },
+              { "a": "B2", "t": 3.0, "to": [3.0, 0.5], "style": "crossover", "d": 1.7 },
+              { "a": "B2", "t": 5.6, "to": [0.5, 0.5], "style": "shuffle", "d": 1.2 }
+            ],
+            "poses": [
+              { "t": 1.9, "a": "F", "pose": "jump", "d": 0.8 },
+              { "t": 4.6, "a": "F", "pose": "jump", "d": 0.8 },
+              { "t": 6.7, "a": "F", "pose": "jump", "d": 0.8 },
+              { "t": 2.05, "a": "B1", "pose": "jump", "d": 0.8 },
+              { "t": 4.75, "a": "B1", "pose": "jump", "d": 0.8 },
+              { "t": 6.85, "a": "B1", "pose": "jump", "d": 0.8 },
+              { "t": 2.05, "a": "B2", "pose": "jump", "d": 0.8 },
+              { "t": 4.75, "a": "B2", "pose": "jump", "d": 0.8 },
+              { "t": 6.85, "a": "B2", "pose": "jump", "d": 0.8 },
+              { "t": 7.65, "a": "B1", "pose": "squat", "d": 0.8 },
+              { "t": 7.65, "a": "B2", "pose": "squat", "d": 0.8 },
+              { "t": 0.3, "a": "W", "pose": "highknees", "d": 8, "reps": 10 }
+            ],
+            "cues": [
+              { "t": 0.9, "d": 1.3, "cp": 0, "a": "B1" },
+              { "t": 4.5, "d": 1.2, "cp": 1, "a": "B2" },
+              { "t": 7.6, "d": 1.3, "cp": 2, "a": "B1" }
+            ],
+            "marks": [
+              { "t": 1.9, "label": "Führungsspieler springt" },
+              { "t": 4.6, "label": "Doppelblock außen" },
+              { "t": 6.7, "label": "Doppelblock Mitte" }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "ath-abwehr-sprint-ball",
+      "title": "Agilität mit Ball: Abwehr-Sprint und Ballkontakt",
+      "summary": "Kurze Abwehrsprints über 2–5 m zu geworfenen Bällen mit kontrolliertem Bagger- oder Abwehrkontakt zum Ziel – Schnelligkeit wird direkt an die Ballaktion gekoppelt.",
+      "goal": "Die Spieler erreichen Bälle im Abwehrraum durch explosive erste Schritte, stoppen rechtzeitig und spielen den Ball kontrolliert zum Ziel.",
+      "rationale": "Schnelligkeit im Volleyball ist an Wahrnehmung und Ballaktion gekoppelt: Ein Sprint ohne Ball trainiert nur einen Teil der Abwehrleistung. Wer Antritt, Abbremsen und Ballkontakt verbindet, lernt das Timing des „Ankommen, Stehen, Spielen“. Kurze Belastungsphasen (ca. 20 s) mit doppelt so langen Pausen halten die Sprintqualität hoch und geben trotzdem viele Ballkontakte.",
+      "category": "athletik",
+      "focus": [
+        { "focus": "athletik", "weight": 3 },
+        { "focus": "feldabwehr", "weight": 2 },
+        { "focus": "annahme", "weight": 1 }
+      ],
+      "levels": ["freizeit", "mixedliga", "ambitioniert"],
+      "durationMin": 10,
+      "players": { "min": 2, "max": 12 },
+      "courts": 0,
+      "material": ["baelle", "huetchen"],
+      "intensity": 8,
+      "character": "dynamisch",
+      "contactsPerMin": 4,
+      "waitPct": 50,
+      "interval": { "work": 20, "rest": 40, "rounds": 6 },
+      "errors": [
+        { "error": "Der Ball wird aus dem Laufen gespielt, die Plattform zeigt nicht zum Ziel.", "correction": "Früher starten und vor dem Kontakt kurz stehen – mit dem letzten Schritt bremsen und die Plattform zum Ziel ausrichten." },
+        { "error": "Spieler wartet aufrecht und startet erst, wenn der Ball schon fliegt.", "correction": "Bereitschaftsstellung vor dem Wurf, Startsignal ist die Armbewegung des Werfers." },
+        { "error": "Nach dem Kontakt bleibt der Spieler stehen und schaut dem Ball nach.", "correction": "Direkt nach dem Kontakt zurück zur Ausgangsposition – der nächste Ball kommt sofort." }
+      ],
+      "questions": [
+        "Woran erkennst du beim Werfer, wohin der Ball fliegt?",
+        "Was ist wichtiger: schnell beim Ball sein oder beim Ball stehen?",
+        "Wie spielst du den Ball, wenn du nicht mehr hinter ihn kommst?"
+      ],
+      "mixedHints": [
+        "Differenzierung über die Wurfweite: Der Werfer passt die Distanz an Antritt und Abwehrerfahrung des Spielers an (2 m bis 5 m), alle Paare arbeiten gleichzeitig.",
+        "Wer Abwehraktionen in Bodennähe noch nicht sicher beherrscht, spielt in der schweren Variante Bälle in Hüfthöhe; Erfahrene nehmen flache Bälle tief."
+      ],
+      "safety": [
+        "Mindestens 4 m Abstand zwischen den Paaren; nicht genutzte Bälle in einem Ballwagen oder Korb, nie lose im Laufweg.",
+        "Abwehraktionen in Bodennähe nur mit Knieschonern und nach Aufwärmen; kein Hechten auf hartem Boden ohne Technik.",
+        "Pausen einhalten: Wenn Antritte langsamer werden, Serie beenden."
+      ],
+      "tags": ["Agilität", "Feldabwehr", "Antritt", "Ballkontakt"],
+      "variants": [
+        {
+          "level": "leicht",
+          "name": "Partnerwurf vor den Körper",
+          "description": "Partner wirft aus 4 m den Ball 2 m vor oder seitlich neben den Spieler. Der Spieler startet beim Wurf, kommt hinter den Ball und baggert ihn hoch zum Werfer zurück. Danach rückwärts zur Startmarke. 4 Bälle pro Serie (ca. 20 s), dann Wechsel.",
+          "progression": "Wurfweite auf 3 m erhöhen, Würfe abwechselnd links und rechts.",
+          "regression": "Ball springt einmal auf, bevor er gespielt wird; nur nach vorne.",
+          "constraints": ["Start beim Wurf", "Ball zum Werfer zurück", "Zurück zur Startmarke nach jedem Ball"],
+          "coachingPoints": [
+            "Starte, sobald der Ball die Hand des Werfers verlässt.",
+            "Komm vor dem Ball an und steh, bevor du spielst.",
+            "Spiel den Ball so hoch, dass dein Partner ihn bequem fängt."
+          ],
+          "intensity": 7,
+          "animation": {
+            "view": "half",
+            "noNet": true,
+            "actors": [
+              { "id": "P1", "team": "A", "g": "f", "label": "A", "pos": [-2.5, 7] },
+              { "id": "W1", "team": "A", "g": "m", "label": "W", "pos": [-2.5, 3], "face": 180 },
+              { "id": "P2", "team": "A", "g": "m", "label": "A", "pos": [2.5, 7] },
+              { "id": "W2", "team": "A", "g": "f", "label": "W", "pos": [2.5, 3], "face": 180 }
+            ],
+            "objects": [
+              { "kind": "cone", "pos": [-2.5, 7.6] },
+              { "kind": "cone", "pos": [2.5, 7.6] }
+            ],
+            "moves": [
+              { "a": "P1", "t": 1.0, "to": [-2.0, 5.2], "style": "sprint", "d": 0.7 },
+              { "a": "P1", "t": 2.3, "to": [-2.5, 7], "style": "back", "d": 1.1 },
+              { "a": "P1", "t": 4.6, "to": [-3.7, 5.6], "style": "sprint", "d": 0.7 },
+              { "a": "P1", "t": 5.9, "to": [-2.5, 7], "style": "back", "d": 1.1 },
+              { "a": "P2", "t": 1.6, "to": [3.0, 5.2], "style": "sprint", "d": 0.7 },
+              { "a": "P2", "t": 2.9, "to": [2.5, 7], "style": "back", "d": 1.1 },
+              { "a": "P2", "t": 5.2, "to": [1.3, 5.6], "style": "sprint", "d": 0.7 },
+              { "a": "P2", "t": 6.5, "to": [2.5, 7], "style": "back", "d": 1.1 }
+            ],
+            "touches": [
+              { "t": 1.0, "a": "W1", "act": "toss" },
+              { "t": 2.0, "a": "P1", "act": "pass" },
+              { "t": 3.4, "a": "W1", "act": "catch" },
+              { "t": 4.6, "a": "W1", "act": "toss" },
+              { "t": 5.6, "a": "P1", "act": "pass" },
+              { "t": 7.0, "a": "W1", "act": "catch" },
+              { "t": 1.6, "a": "W2", "act": "toss", "b": "b2" },
+              { "t": 2.6, "a": "P2", "act": "pass", "b": "b2" },
+              { "t": 4.0, "a": "W2", "act": "catch", "b": "b2" },
+              { "t": 5.2, "a": "W2", "act": "toss", "b": "b2" },
+              { "t": 6.2, "a": "P2", "act": "pass", "b": "b2" },
+              { "t": 7.6, "a": "W2", "act": "catch", "b": "b2" }
+            ],
+            "poses": [
+              { "t": 0.3, "a": "P1", "pose": "ready", "d": 0.6 },
+              { "t": 0.3, "a": "P2", "pose": "ready", "d": 1.2 },
+              { "t": 3.5, "a": "P1", "pose": "ready", "d": 1.0 },
+              { "t": 4.1, "a": "P2", "pose": "ready", "d": 1.0 }
+            ],
+            "cues": [
+              { "t": 0.9, "d": 1.0, "cp": 0, "a": "P1" },
+              { "t": 1.8, "d": 1.2, "cp": 1, "a": "P2" },
+              { "t": 5.6, "d": 1.4, "cp": 2, "a": "P1" }
+            ],
+            "marks": [
+              { "t": 1.0, "label": "Wurf = Startsignal" },
+              { "t": 2.3, "label": "Zurück zur Marke" }
+            ],
+            "wrong": {
+              "label": "Zu später Start: Ball wird aus dem Lauf seitlich gespielt und verspringt",
+              "moves": [
+                { "a": "P1", "t": 1.5, "to": [-2.3, 5.6], "style": "run", "d": 0.6 },
+                { "a": "P1", "t": 2.4, "to": [-2.5, 7], "style": "walk", "d": 1.2 },
+                { "a": "P2", "t": 2.1, "to": [2.7, 5.6], "style": "run", "d": 0.6 },
+                { "a": "P2", "t": 3.0, "to": [2.5, 7], "style": "walk", "d": 1.2 }
+              ],
+              "touches": [
+                { "t": 1.0, "a": "W1", "act": "toss" },
+                { "t": 2.0, "a": "P1", "act": "pass", "to": [-5.5, 6.5], "d": 1.2 },
+                { "t": 1.6, "a": "W2", "act": "toss", "b": "b2" },
+                { "t": 2.6, "a": "P2", "act": "pass", "b": "b2", "to": [5.5, 6.5], "d": 1.2 }
+              ],
+              "cues": [{ "t": 1.6, "d": 2.0, "text": "Start erst nach dem Wurf: Kontakt aus dem Laufen, der Ball fliegt seitlich weg." }]
+            }
+          }
+        },
+        {
+          "level": "mittel",
+          "name": "Drei Richtungen mit Zielspieler",
+          "description": "Trainer wirft aus 4 m abwechselnd nach links, rechts und kurz vor den Spieler (3–4 m Laufweg). Der Spieler sprintet bzw. läuft im Kreuzschritt hin, baggert zum Zielspieler am Netz (Position zwischen 2 und 3) und kehrt in die Mitte zurück. 3 Bälle pro Serie, dann Wechsel.",
+          "progression": "Kürzere Abstände zwischen den Würfen; Reihenfolge zufällig.",
+          "regression": "Reihenfolge ansagen, Laufweg 2 m.",
+          "constraints": ["Zurück in die Mitte vor dem nächsten Wurf", "Ball zum Zielspieler", "Kreuzschritt nach außen"],
+          "coachingPoints": [
+            "Lies den Arm des Werfers und starte sofort in die Richtung.",
+            "Dreh die Plattform zum Zielspieler, bevor der Ball kommt.",
+            "Zurück in die Mitte, als käme sofort der nächste Angriff."
+          ],
+          "intensity": 8,
+          "animation": {
+            "view": "half",
+            "noNet": true,
+            "actors": [
+              { "id": "P", "team": "A", "g": "m", "label": "A", "pos": [0, 6.5] },
+              { "id": "T", "team": "C", "g": "x", "label": "T", "pos": [0, 2.5], "face": 180 },
+              { "id": "Z", "team": "A", "g": "f", "label": "Z", "pos": [2, 1.0] },
+              { "id": "W", "team": "A", "g": "f", "label": "W", "pos": [-3.5, 8.5] }
+            ],
+            "objects": [
+              { "kind": "cone", "pos": [-2.5, 6.0] },
+              { "kind": "cone", "pos": [2.5, 6.0] },
+              { "kind": "cone", "pos": [0, 4.3] },
+              { "kind": "zone", "rect": [1.0, 0.2, 3.0, 2.0], "label": "Ziel", "color": "green" }
+            ],
+            "moves": [
+              { "a": "P", "t": 1.0, "to": [-2.5, 6.0], "style": "crossover", "d": 0.8 },
+              { "a": "P", "t": 2.2, "to": [0, 6.5], "style": "shuffle", "d": 1.1 },
+              { "a": "P", "t": 3.6, "to": [2.5, 6.0], "style": "crossover", "d": 0.8 },
+              { "a": "P", "t": 4.8, "to": [0, 6.5], "style": "shuffle", "d": 1.1 },
+              { "a": "P", "t": 6.2, "to": [0, 4.3], "style": "sprint", "d": 0.55 },
+              { "a": "P", "t": 7.5, "to": [0, 6.5], "style": "back", "d": 1.1 }
+            ],
+            "touches": [
+              { "t": 1.0, "a": "T", "act": "toss" },
+              { "t": 2.0, "a": "P", "act": "pass" },
+              { "t": 3.5, "a": "Z", "act": "catch" },
+              { "t": 3.6, "a": "T", "act": "toss", "b": "b2" },
+              { "t": 4.6, "a": "P", "act": "pass", "b": "b2" },
+              { "t": 6.0, "a": "Z", "act": "catch", "b": "b2" },
+              { "t": 6.2, "a": "T", "act": "toss", "b": "b3" },
+              { "t": 7.2, "a": "P", "act": "pass", "b": "b3" },
+              { "t": 8.4, "a": "Z", "act": "catch", "b": "b3" }
+            ],
+            "poses": [
+              { "t": 0.3, "a": "P", "pose": "ready", "d": 0.6 },
+              { "t": 0.3, "a": "W", "pose": "calfraise", "d": 8, "reps": 8 }
+            ],
+            "cues": [
+              { "t": 0.6, "d": 1.2, "cp": 0, "a": "P" },
+              { "t": 4.0, "d": 1.2, "cp": 1, "a": "P" },
+              { "t": 7.5, "d": 1.2, "cp": 2, "a": "P" }
+            ],
+            "marks": [
+              { "t": 1.0, "label": "Links" },
+              { "t": 3.6, "label": "Rechts" },
+              { "t": 6.2, "label": "Kurz" }
+            ]
+          }
+        },
+        {
+          "level": "schwer",
+          "name": "Weite Abwehrsprints zum Zuspieler",
+          "description": "Trainer wirft flach und weit (4–5 m Laufweg) diagonal nach vorne links und rechts. Der Spieler sprintet, spielt den Ball tief in der Abwehrhaltung hoch zur Zuspielerin auf Position 2/3 und läuft sofort zurück zur Ausgangsposition. 2 Bälle pro Serie direkt hintereinander, 4 Serien pro Spieler.",
+          "progression": "Würfe ohne Vorankündigung mit kürzerer Flugzeit; dritter Ball als Lob nach vorne.",
+          "regression": "Laufweg 3 m, höhere Flugbahn.",
+          "constraints": ["Zwei Bälle direkt hintereinander", "Abwehr zur Zuspielerin", "Zurück zur Mitte vor dem zweiten Ball"],
+          "coachingPoints": [
+            "Die ersten zwei Schritte entscheiden – explodiere aus der Abwehrstellung.",
+            "Bleib beim Kontakt so tief, dass der Ball über deiner Plattform liegt.",
+            "Spiel den Ball hoch in die Mitte des Feldes zur Zuspielerin."
+          ],
+          "intensity": 9,
+          "animation": {
+            "view": "half",
+            "noNet": true,
+            "actors": [
+              { "id": "P", "team": "A", "g": "f", "label": "A", "pos": [0, 6] },
+              { "id": "T", "team": "C", "g": "x", "label": "T", "pos": [0, 1.5], "face": 180 },
+              { "id": "Z", "team": "A", "g": "m", "label": "Z", "pos": [1.5, 0.8] },
+              { "id": "W1", "team": "A", "g": "m", "label": "W", "pos": [-1.5, 8.5] },
+              { "id": "W2", "team": "A", "g": "f", "label": "W", "pos": [1.5, 8.5] }
+            ],
+            "objects": [
+              { "kind": "cone", "pos": [-3.5, 4.5] },
+              { "kind": "cone", "pos": [3.5, 5.5] },
+              { "kind": "zone", "rect": [0.5, 0.2, 2.5, 2.0], "label": "Zuspiel", "color": "green" }
+            ],
+            "moves": [
+              { "a": "P", "t": 1.0, "to": [-3.5, 4.5], "style": "sprint", "d": 0.95 },
+              { "a": "P", "t": 2.6, "to": [0, 6], "style": "run", "d": 1.15 },
+              { "a": "P", "t": 3.9, "to": [3.5, 5.5], "style": "sprint", "d": 0.9 },
+              { "a": "P", "t": 5.5, "to": [0, 6], "style": "run", "d": 1.1 }
+            ],
+            "touches": [
+              { "t": 1.0, "a": "T", "act": "toss" },
+              { "t": 2.3, "a": "P", "act": "dig" },
+              { "t": 3.8, "a": "Z", "act": "catch" },
+              { "t": 3.9, "a": "T", "act": "toss", "b": "b2" },
+              { "t": 5.2, "a": "P", "act": "dig", "b": "b2" },
+              { "t": 6.6, "a": "Z", "act": "catch", "b": "b2" }
+            ],
+            "poses": [
+              { "t": 0.3, "a": "P", "pose": "ready", "d": 0.6 },
+              { "t": 3.75, "a": "P", "pose": "ready", "d": 0.15 },
+              { "t": 0.3, "a": "W1", "pose": "ready", "d": 7 },
+              { "t": 0.3, "a": "W2", "pose": "ready", "d": 7 }
+            ],
+            "cues": [
+              { "t": 0.6, "d": 1.2, "cp": 0, "a": "P" },
+              { "t": 2.0, "d": 1.2, "cp": 1, "a": "P" },
+              { "t": 5.2, "d": 1.4, "cp": 2, "a": "P" }
+            ],
+            "marks": [
+              { "t": 1.0, "label": "Ball 1 links" },
+              { "t": 3.9, "label": "Ball 2 rechts" }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "ath-medizinball-partner",
+      "title": "Medizinball-Partnerformen: Wurfkraft aus den Beinen",
+      "summary": "Partnerwürfe mit leichtem Medizinball (1–3 kg): Druckwurf aus der Kniebeuge, Rotationswurf seitlich und Überkopfwurf mit Strecksprung – Kraft wird von den Beinen über den Rumpf auf die Arme übertragen.",
+      "goal": "Die Spieler erzeugen Wurfkraft aus Beinen und Rumpf (kinetische Kette), statt nur aus den Armen, und übertragen dieses Muster auf Angriff und Aufschlag.",
+      "rationale": "Beim Angriffsschlag entsteht die Ballgeschwindigkeit durch eine Kette von Beinen über Hüft- und Rumpfrotation zum Arm. Leichte Medizinbälle erlauben hohe Bewegungsgeschwindigkeiten und trainieren so Schnellkraft statt langsamer Maximalkraft; gleichzeitig wird der Rumpf unter Rotation stabilisiert. Partnerformen sorgen für ständige Aktivität ohne Wartezeit und brauchen kaum Organisation.",
+      "category": "athletik",
+      "focus": [
+        { "focus": "athletik", "weight": 3 },
+        { "focus": "angriff", "weight": 1 },
+        { "focus": "aufschlag", "weight": 1 }
+      ],
+      "levels": ["einsteiger", "freizeit", "mixedliga", "ambitioniert"],
+      "durationMin": 10,
+      "players": { "min": 2, "max": 16 },
+      "courts": 0,
+      "material": ["medizinball"],
+      "intensity": 7,
+      "character": "dynamisch",
+      "contactsPerMin": 0,
+      "waitPct": 25,
+      "interval": { "work": 30, "rest": 30, "rounds": 4 },
+      "errors": [
+        { "error": "Der Ball wird nur aus den Armen gestoßen, die Beine bleiben gestreckt.", "correction": "Erst in die Kniebeuge, dann Beine strecken und den Ball „mitnehmen“ – die Arme kommen zuletzt." },
+        { "error": "Beim Rotationswurf dreht nur der Oberkörper, die Füße bleiben starr.", "correction": "Hinterer Fuß dreht mit auf, die Hüfte zeigt am Ende zum Partner." },
+        { "error": "Rundrücken beim Aufnehmen und Fangen des Balls.", "correction": "Ball nah am Körper fangen und mit leichter Kniebeuge abfedern, Rücken lang." }
+      ],
+      "questions": [
+        "Woher kommt die Kraft für einen weiten Wurf – und für einen harten Schlag?",
+        "Wie fühlt sich ein Wurf an, bei dem die Beine mitarbeiten?",
+        "Was ändert sich, wenn der Ball schwerer wird: Tempo oder Technik?"
+      ],
+      "mixedHints": [
+        "Ballgewicht nach Leistungsstand wählen (1, 2 oder 3 kg), nicht nach Gruppe: Der Wurf muss schnell bleiben – wird er langsam, ist der Ball zu schwer.",
+        "Partner mit ähnlicher Wurfkraft zusammen; bei unterschiedlicher Kraft passt der Stärkere die Distanz an, damit der Partner sicher fangen kann."
+      ],
+      "safety": [
+        "Nur leichte Medizinbälle (1–3 kg), keine Würfe auf Kopfhöhe des Partners; Fangen vor der Brust.",
+        "Mindestens 3 m seitlicher Abstand zwischen den Paaren, alle werfen in dieselbe Richtung.",
+        "Bei Schulter- oder Rückenbeschwerden nur Druckwurf vor der Brust, keine Überkopf- und Rotationswürfe."
+      ],
+      "tags": ["Medizinball", "Schnellkraft", "Rumpfrotation", "Partnerübung"],
+      "variants": [
+        {
+          "level": "leicht",
+          "name": "Druckwurf aus der Kniebeuge",
+          "description": "Partner stehen sich in 3 m Abstand gegenüber. Ball vor der Brust, in die Kniebeuge gehen, explosiv strecken und den Ball beidhändig zum Partner stoßen. Partner fängt, federt in die Kniebeuge ab und wirft zurück. 30 s Belastung, 30 s Pause, 4 Runden.",
+          "progression": "Abstand auf 4 m, schwererer Ball (2–3 kg), Wurf mit Schritt nach vorne.",
+          "regression": "Leichter Ball oder Volleyball, Abstand 2 m, Wurf aus dem Stand.",
+          "constraints": ["Abstand 3 m", "Ball 1–2 kg", "Jeder Wurf aus der Kniebeuge"],
+          "coachingPoints": [
+            "Drück den Boden weg und schieb den Ball mit.",
+            "Der Ball fliegt in einer geraden Linie zur Brust deines Partners.",
+            "Fang den Ball weich wie ein rohes Ei."
+          ],
+          "intensity": 6,
+          "animation": {
+            "view": "hall",
+            "noNet": true,
+            "actors": [
+              { "id": "A1", "team": "A", "g": "f", "label": "1", "pos": [-2.5, 6.5] },
+              { "id": "B1", "team": "A", "g": "m", "label": "2", "pos": [-2.5, 3.5] },
+              { "id": "A2", "team": "A", "g": "m", "label": "3", "pos": [2.5, 6.5] },
+              { "id": "B2", "team": "A", "g": "f", "label": "4", "pos": [2.5, 3.5] }
+            ],
+            "poses": [
+              { "t": 0.4, "a": "A1", "pose": "squat", "d": 0.8 },
+              { "t": 2.7, "a": "B1", "pose": "squat", "d": 0.8 },
+              { "t": 5.0, "a": "A1", "pose": "squat", "d": 0.8 },
+              { "t": 0.8, "a": "A2", "pose": "squat", "d": 0.8 },
+              { "t": 3.1, "a": "B2", "pose": "squat", "d": 0.8 },
+              { "t": 5.4, "a": "A2", "pose": "squat", "d": 0.8 }
+            ],
+            "touches": [
+              { "t": 1.6, "a": "A1", "act": "throw" },
+              { "t": 2.4, "a": "B1", "act": "catch" },
+              { "t": 3.9, "a": "B1", "act": "throw" },
+              { "t": 4.7, "a": "A1", "act": "catch" },
+              { "t": 6.2, "a": "A1", "act": "throw" },
+              { "t": 7.0, "a": "B1", "act": "catch" },
+              { "t": 2.0, "a": "A2", "act": "throw", "b": "b2" },
+              { "t": 2.8, "a": "B2", "act": "catch", "b": "b2" },
+              { "t": 4.3, "a": "B2", "act": "throw", "b": "b2" },
+              { "t": 5.1, "a": "A2", "act": "catch", "b": "b2" },
+              { "t": 6.6, "a": "A2", "act": "throw", "b": "b2" },
+              { "t": 7.4, "a": "B2", "act": "catch", "b": "b2" }
+            ],
+            "cues": [
+              { "t": 0.5, "d": 1.4, "cp": 0, "a": "A1" },
+              { "t": 1.8, "d": 1.2, "cp": 1, "a": "A2" },
+              { "t": 2.4, "d": 1.4, "cp": 2, "a": "B1" }
+            ],
+            "marks": [
+              { "t": 0.4, "label": "Kniebeuge" },
+              { "t": 1.6, "label": "Strecken + Stoßen" }
+            ],
+            "wrong": {
+              "label": "Wurf nur aus den Armen: Beine gestreckt, Ball fliegt kurz und flach",
+              "poses": [],
+              "touches": [
+                { "t": 1.6, "a": "A1", "act": "throw", "to": [-2.5, 4.6], "d": 0.7 },
+                { "t": 2.0, "a": "A2", "act": "throw", "b": "b2", "to": [2.5, 4.6], "d": 0.7 }
+              ],
+              "cues": [{ "t": 1.2, "d": 2.0, "text": "Ohne Beinarbeit fehlt die Kraft: Der Ball erreicht den Partner nicht." }]
+            }
+          }
+        },
+        {
+          "level": "mittel",
+          "name": "Rotationswurf seitlich und Überkopfwurf",
+          "description": "Partner stehen in 4 m Abstand. Runde 1: Seitstand zum Partner, Ball an der hinteren Hüfte, Rotation aus Beinen und Hüfte, Wurf seitlich (je Seite 6×). Runde 2: Überkopf-Einwurf aus dem Ausfallschritt (Bogenspannung wie beim Schlag), 8×. 30 s Belastung, 30 s Pause.",
+          "progression": "Schwererer Ball (2–3 kg) oder Rotationswurf mit Gegenbewegung (erst ausholen, dann sofort werfen).",
+          "regression": "Rotation ohne Loslassen (Ball zum Partner übergeben), Abstand 3 m.",
+          "constraints": ["Beide Seiten gleich oft", "Hüfte zeigt am Ende zum Partner", "Überkopfwurf aus dem Ausfallschritt"],
+          "coachingPoints": [
+            "Dreh die Hüfte zum Partner, als wolltest du eine Tür zuschlagen.",
+            "Spann dich wie ein Bogen, bevor der Ball fliegt.",
+            "Der Ball landet genau in den Händen deines Partners."
+          ],
+          "intensity": 7,
+          "animation": {
+            "view": "hall",
+            "noNet": true,
+            "actors": [
+              { "id": "A1", "team": "A", "g": "m", "label": "1", "pos": [-4, 4] },
+              { "id": "B1", "team": "A", "g": "f", "label": "2", "pos": [0, 4] },
+              { "id": "A2", "team": "A", "g": "f", "label": "3", "pos": [-4, 7.5] },
+              { "id": "B2", "team": "A", "g": "m", "label": "4", "pos": [0, 7.5] }
+            ],
+            "poses": [
+              { "t": 0.3, "a": "A1", "pose": "sidelunge", "d": 0.8 },
+              { "t": 2.4, "a": "B1", "pose": "sidelunge", "d": 0.8 },
+              { "t": 4.5, "a": "A1", "pose": "sidelunge", "d": 0.8 },
+              { "t": 0.5, "a": "A2", "pose": "lunge", "d": 0.8 },
+              { "t": 2.8, "a": "B2", "pose": "lunge", "d": 0.8 },
+              { "t": 5.1, "a": "A2", "pose": "lunge", "d": 0.8 }
+            ],
+            "touches": [
+              { "t": 1.4, "a": "A1", "act": "throw" },
+              { "t": 2.3, "a": "B1", "act": "catch" },
+              { "t": 3.5, "a": "B1", "act": "throw" },
+              { "t": 4.4, "a": "A1", "act": "catch" },
+              { "t": 5.6, "a": "A1", "act": "throw" },
+              { "t": 6.5, "a": "B1", "act": "catch" },
+              { "t": 1.6, "a": "A2", "act": "throw", "b": "b2" },
+              { "t": 2.7, "a": "B2", "act": "catch", "b": "b2" },
+              { "t": 3.9, "a": "B2", "act": "throw", "b": "b2" },
+              { "t": 5.0, "a": "A2", "act": "catch", "b": "b2" },
+              { "t": 6.2, "a": "A2", "act": "throw", "b": "b2" },
+              { "t": 7.3, "a": "B2", "act": "catch", "b": "b2" }
+            ],
+            "cues": [
+              { "t": 0.4, "d": 1.4, "cp": 0, "a": "A1" },
+              { "t": 0.6, "d": 1.3, "cp": 1, "a": "A2" },
+              { "t": 2.3, "d": 1.4, "cp": 2, "a": "B1" }
+            ],
+            "marks": [
+              { "t": 1.4, "label": "Rotationswurf" },
+              { "t": 1.6, "label": "Überkopfwurf" }
+            ]
+          }
+        },
+        {
+          "level": "schwer",
+          "name": "Strecksprung-Wurf mit Sprint-Nachlaufen",
+          "description": "Dreiergruppen. Werfer geht in die Kniebeuge und wirft den Ball mit maximaler Streckung (bis in den kleinen Strecksprung) hoch und weit nach vorne (ca. 5 m). Partner fängt nach Aufsprung oder direkt, Werfer sprintet hinterher, übernimmt die Fängerposition. Der dritte Spieler wartet auf der Startmarke. 6 Würfe pro Spieler, 30 s Belastung, 30 s Pause.",
+          "progression": "Würfe rückwärts über Kopf (Ball aus der Kniebeuge nach hinten), dann Sprint um 180° wenden.",
+          "regression": "Wurf ohne Strecksprung, kein Nachsprint.",
+          "constraints": ["Wurf aus der Kniebeuge mit voller Streckung", "Nach jedem Wurf Sprint zur Fängerposition", "Höchstens 6 Würfe pro Spieler"],
+          "coachingPoints": [
+            "Wirf den Ball so, als wolltest du ihn auf die Tribüne bringen.",
+            "Drück den Boden so stark weg, dass du kurz abhebst.",
+            "Lande leise und sprinte sofort los."
+          ],
+          "intensity": 8,
+          "animation": {
+            "view": "hall",
+            "noNet": true,
+            "actors": [
+              { "id": "W", "team": "A", "g": "f", "label": "W", "pos": [-1, 8] },
+              { "id": "F", "team": "A", "g": "m", "label": "F", "pos": [-1, 3] },
+              { "id": "N", "team": "A", "g": "m", "label": "3", "pos": [-2.5, 8.8] },
+              { "id": "W2", "team": "A", "g": "m", "label": "W", "pos": [3, 8] },
+              { "id": "F2", "team": "A", "g": "f", "label": "F", "pos": [3, 3] }
+            ],
+            "objects": [
+              { "kind": "cone", "pos": [-1, 8.6] },
+              { "kind": "cone", "pos": [3, 8.6] }
+            ],
+            "moves": [
+              { "a": "W", "t": 2.6, "to": [-1, 3.6], "style": "sprint", "d": 1.0 },
+              { "a": "F", "t": 3.4, "to": [-1, 8], "style": "jog", "d": 2.0 },
+              { "a": "N", "t": 3.4, "to": [-1.6, 8.6], "style": "walk", "d": 0.8 },
+              { "a": "W2", "t": 3.4, "to": [3, 3.6], "style": "sprint", "d": 1.0 }
+            ],
+            "poses": [
+              { "t": 0.4, "a": "W", "pose": "squat", "d": 0.8 },
+              { "t": 1.7, "a": "W", "pose": "jump", "d": 0.7 },
+              { "t": 1.2, "a": "W2", "pose": "squat", "d": 0.8 },
+              { "t": 2.5, "a": "W2", "pose": "jump", "d": 0.7 },
+              { "t": 0.4, "a": "N", "pose": "calfraise", "d": 2.8, "reps": 3 }
+            ],
+            "touches": [
+              { "t": 1.5, "a": "W", "act": "throw" },
+              { "t": 2.9, "a": "F", "act": "catch" },
+              { "t": 2.3, "a": "W2", "act": "throw", "b": "b2" },
+              { "t": 3.7, "a": "F2", "act": "catch", "b": "b2" }
+            ],
+            "cues": [
+              { "t": 1.4, "d": 1.4, "cp": 0, "a": "W" },
+              { "t": 0.5, "d": 1.0, "cp": 1, "a": "W" },
+              { "t": 2.6, "d": 1.4, "cp": 2, "a": "W" }
+            ],
+            "marks": [
+              { "t": 1.5, "label": "Wurf mit Strecksprung" },
+              { "t": 2.6, "label": "Sprint zur Fängerposition" }
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}

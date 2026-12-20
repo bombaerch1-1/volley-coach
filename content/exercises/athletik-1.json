@@ -1,0 +1,1070 @@
+{
+  "exercises": [
+    {
+      "id": "ath-sprung-lande-schule",
+      "title": "Sprung-Lande-Schule: Landen vor Höhe",
+      "summary": "Dosierte Sprungserien, bei denen jede Landung leise, stabil und gehalten sein muss – erst danach zählt die Höhe. Drei Stufen vom Hocksprung bis zum Anlaufsprung mit Übergang in die Abwehr.",
+      "goal": "Alle Spielerinnen und Spieler landen nach Sprüngen beidbeinig, leise und mit stabiler Beinachse und können diese Landung auch nach einem Angriffsanlauf kontrollieren.",
+      "rationale": "Volleyball ist eine Sprungsportart: Knie- und Sprunggelenksverletzungen entstehen überwiegend bei der Landung. Neuromuskuläre Programme mit Landeschulung senken nachweislich das Risiko von Knieverletzungen; entscheidend ist eine geringe, gut kontrollierte Kontaktzahl statt Ermüdungssprüngen. Das Halten der Landung (2 s „einfrieren“) macht die Qualität für Spieler und Trainer sofort sichtbar und schult die exzentrische Bremskraft.",
+      "category": "athletik",
+      "focus": [
+        { "focus": "athletik", "weight": 3 },
+        { "focus": "block", "weight": 1 },
+        { "focus": "angriff", "weight": 1 }
+      ],
+      "levels": ["einsteiger", "freizeit", "mixedliga", "ambitioniert"],
+      "durationMin": 10,
+      "players": { "min": 4, "max": 16 },
+      "courts": 0,
+      "material": ["huetchen"],
+      "intensity": 6,
+      "character": "dynamisch",
+      "contactsPerMin": 0,
+      "waitPct": 35,
+      "interval": { "work": 30, "rest": 60, "rounds": 4 },
+      "errors": [
+        { "error": "Laute, steife Landung mit gestreckten Knien – der Körper „knallt“ in den Boden.", "correction": "Auf dem Vorfuß aufsetzen und über Sprung-, Knie- und Hüftgelenk abfedern; Ziel ist eine Landung, die man kaum hört." },
+        { "error": "Knie fallen bei der Landung nach innen (X-Bein-Stellung).", "correction": "Weniger hoch springen und Landung bewusst halten; Hütchen vor den Fußspitzen als Ausrichtungshilfe: Knie zeigen in Richtung der Hütchen." },
+        { "error": "Mit zunehmender Ermüdung werden die Landungen schlampiger, es wird trotzdem weitergesprungen.", "correction": "Serie beenden, sobald zwei Landungen nicht mehr gehalten werden können – Qualität vor Wiederholungszahl." }
+      ],
+      "questions": [
+        "Woran hörst und spürst du, dass deine Landung gut war?",
+        "Was passiert mit deiner Landung, wenn du müde wirst – und wann solltest du aufhören?",
+        "Warum ist eine stabile Landung nach dem Angriff auch für den nächsten Ballwechsel wichtig?"
+      ],
+      "mixedHints": [
+        "Landekräfte steigen mit Körpergewicht und Sprunghöhe: Wer schwerer ist oder wenig Trainingsalter hat, springt in der Serie niedriger und wählt weniger Kontakte – die Gruppe übt trotzdem gleichzeitig.",
+        "Die Stufe richtet sich nach der Landequalität, nicht nach der Sprunghöhe: Wer hoch springt, aber unruhig landet, bleibt in der leichten Variante."
+      ],
+      "safety": [
+        "Nur nach vollständigem Aufwärmen (RAMP) und in Hallenschuhen auf festem Hallenboden – nicht auf Weichbodenmatten landen.",
+        "Bodenkontakte dosieren: Einsteiger ca. 30–40, Geübte bis ca. 80 Sprünge pro Einheit (alle Sprungübungen zusammengerechnet).",
+        "Mindestens 2 m Abstand zwischen den Spielern; bei Schmerzen an Patellasehne oder Achillessehne aussetzen."
+      ],
+      "tags": ["Plyometrie", "Landung", "Prävention", "Knie"],
+      "variants": [
+        {
+          "level": "leicht",
+          "name": "Hocksprung mit 2-Sekunden-Halt",
+          "description": "Alle stehen in einer Reihe mit 2 m Abstand. Aus der halben Hocke senkrecht abspringen, beidbeinig landen und die Landung 2 s „einfrieren“. Danach aufrichten und neu ansetzen. 5 Sprünge pro Serie, 3–4 Serien, dazwischen 60 s Pause im Gehen.",
+          "progression": "Sprunghöhe steigern, Halt auf 1 s verkürzen, dann Variante mittel mit Richtungswechsel.",
+          "regression": "Nur kleine Hüpfer aus dem Stand oder Landung aus dem Zehenstand üben (Fallenlassen in die Halbhocke).",
+          "constraints": ["5 Sprünge pro Serie", "Jede Landung 2 s halten", "Mittlere Sprunghöhe, nicht maximal"],
+          "coachingPoints": [
+            "Lande leise wie eine Katze.",
+            "Friere die Landung ein wie auf einem Foto.",
+            "Drück den Boden beim Absprung kraftvoll weg."
+          ],
+          "intensity": 5,
+          "animation": {
+            "view": "hall",
+            "noNet": true,
+            "actors": [
+              { "id": "P1", "team": "A", "g": "f", "label": "1", "pos": [-3, 4], "face": 0 },
+              { "id": "P2", "team": "A", "g": "m", "label": "2", "pos": [-1, 4], "face": 0 },
+              { "id": "P3", "team": "A", "g": "f", "label": "3", "pos": [1, 4], "face": 0 },
+              { "id": "P4", "team": "A", "g": "m", "label": "4", "pos": [3, 4], "face": 0 }
+            ],
+            "objects": [
+              { "kind": "cone", "pos": [-3, 3.3] },
+              { "kind": "cone", "pos": [-1, 3.3] },
+              { "kind": "cone", "pos": [1, 3.3] },
+              { "kind": "cone", "pos": [3, 3.3] }
+            ],
+            "poses": [
+              { "t": 0.5, "a": "P1", "pose": "squat", "d": 0.8 },
+              { "t": 1.3, "a": "P1", "pose": "jump", "d": 0.8 },
+              { "t": 2.1, "a": "P1", "pose": "squat", "d": 1.8 },
+              { "t": 3.9, "a": "P1", "pose": "stand", "d": 0.6 },
+              { "t": 4.5, "a": "P1", "pose": "squat", "d": 0.8 },
+              { "t": 5.3, "a": "P1", "pose": "jump", "d": 0.8 },
+              { "t": 6.1, "a": "P1", "pose": "squat", "d": 1.8 },
+              { "t": 0.9, "a": "P2", "pose": "squat", "d": 0.8 },
+              { "t": 1.7, "a": "P2", "pose": "jump", "d": 0.8 },
+              { "t": 2.5, "a": "P2", "pose": "squat", "d": 1.8 },
+              { "t": 4.3, "a": "P2", "pose": "stand", "d": 0.6 },
+              { "t": 4.9, "a": "P2", "pose": "squat", "d": 0.8 },
+              { "t": 5.7, "a": "P2", "pose": "jump", "d": 0.8 },
+              { "t": 6.5, "a": "P2", "pose": "squat", "d": 1.8 },
+              { "t": 0.5, "a": "P3", "pose": "squat", "d": 0.8 },
+              { "t": 1.3, "a": "P3", "pose": "jump", "d": 0.8 },
+              { "t": 2.1, "a": "P3", "pose": "squat", "d": 1.8 },
+              { "t": 3.9, "a": "P3", "pose": "stand", "d": 0.6 },
+              { "t": 4.5, "a": "P3", "pose": "squat", "d": 0.8 },
+              { "t": 5.3, "a": "P3", "pose": "jump", "d": 0.8 },
+              { "t": 6.1, "a": "P3", "pose": "squat", "d": 1.8 },
+              { "t": 0.9, "a": "P4", "pose": "squat", "d": 0.8 },
+              { "t": 1.7, "a": "P4", "pose": "jump", "d": 0.8 },
+              { "t": 2.5, "a": "P4", "pose": "squat", "d": 1.8 },
+              { "t": 4.3, "a": "P4", "pose": "stand", "d": 0.6 },
+              { "t": 4.9, "a": "P4", "pose": "squat", "d": 0.8 },
+              { "t": 5.7, "a": "P4", "pose": "jump", "d": 0.8 },
+              { "t": 6.5, "a": "P4", "pose": "squat", "d": 1.8 }
+            ],
+            "cues": [
+              { "t": 1.9, "d": 1.4, "cp": 0, "a": "P1" },
+              { "t": 2.6, "d": 1.6, "cp": 1, "a": "P4" },
+              { "t": 4.9, "d": 1.2, "cp": 2, "a": "P3" }
+            ],
+            "marks": [
+              { "t": 2.1, "label": "Landung: 2 s einfrieren" },
+              { "t": 5.3, "label": "Zweiter Sprung" }
+            ],
+            "wrong": {
+              "label": "Steife Landung ohne Halt: sofort aufrecht, hohe Belastung für Knie und Sehnen",
+              "poses": [
+                { "t": 0.5, "a": "P1", "pose": "squat", "d": 0.8 },
+                { "t": 1.3, "a": "P1", "pose": "jump", "d": 0.8 },
+                { "t": 2.1, "a": "P1", "pose": "stand", "d": 0.6 },
+                { "t": 2.7, "a": "P1", "pose": "jump", "d": 0.8 },
+                { "t": 3.5, "a": "P1", "pose": "stand", "d": 0.6 },
+                { "t": 4.1, "a": "P1", "pose": "jump", "d": 0.8 },
+                { "t": 0.9, "a": "P2", "pose": "squat", "d": 0.8 },
+                { "t": 1.7, "a": "P2", "pose": "jump", "d": 0.8 },
+                { "t": 2.5, "a": "P2", "pose": "stand", "d": 0.6 },
+                { "t": 3.1, "a": "P2", "pose": "jump", "d": 0.8 },
+                { "t": 3.9, "a": "P2", "pose": "stand", "d": 0.6 },
+                { "t": 0.5, "a": "P3", "pose": "squat", "d": 0.8 },
+                { "t": 1.3, "a": "P3", "pose": "jump", "d": 0.8 },
+                { "t": 2.1, "a": "P3", "pose": "stand", "d": 0.6 },
+                { "t": 2.7, "a": "P3", "pose": "jump", "d": 0.8 },
+                { "t": 0.9, "a": "P4", "pose": "squat", "d": 0.8 },
+                { "t": 1.7, "a": "P4", "pose": "jump", "d": 0.8 },
+                { "t": 2.5, "a": "P4", "pose": "stand", "d": 0.6 },
+                { "t": 3.1, "a": "P4", "pose": "jump", "d": 0.8 }
+              ],
+              "cues": [{ "t": 2.1, "d": 2.2, "text": "Kein Abfedern, kein Halt: Die Landung ist laut und die Beinachse unkontrolliert." }]
+            }
+          }
+        },
+        {
+          "level": "mittel",
+          "name": "Linien-Sprünge mit Richtungswechsel",
+          "description": "Jeder steht hinter einer Linie (Feldlinie oder Hütchenreihe). Sprung vorwärts über die Linie – Halt –, Sprung seitlich – Halt –, Sprung diagonal zurück – Halt. Eine Runde = 3 Sprünge, 2 Runden pro Serie, 3–4 Serien.",
+          "progression": "Halt auf 1 s verkürzen, Sprungweite steigern, Vierteldrehung im Sprung einbauen.",
+          "regression": "Nur vorwärts und rückwärts springen, Sprungweite auf eine Fußlänge begrenzen.",
+          "constraints": ["Jede Landung 1–2 s halten", "Sprungweite höchstens 80 cm", "6 Sprünge pro Serie"],
+          "coachingPoints": [
+            "Lande leise und so, dass die Linie hinter dir bleibt.",
+            "Stoppe auf der Landung, als würdest du auf einer Eisfläche stehen bleiben.",
+            "Der nächste Sprung startet erst, wenn du ruhig stehst."
+          ],
+          "intensity": 6,
+          "animation": {
+            "view": "hall",
+            "noNet": true,
+            "actors": [
+              { "id": "P1", "team": "A", "g": "f", "label": "1", "pos": [-3.6, 4], "face": 0 },
+              { "id": "P2", "team": "A", "g": "m", "label": "2", "pos": [-1.8, 4], "face": 0 },
+              { "id": "P3", "team": "A", "g": "f", "label": "3", "pos": [0, 4], "face": 0 },
+              { "id": "P4", "team": "A", "g": "m", "label": "4", "pos": [1.8, 4], "face": 0 },
+              { "id": "P5", "team": "A", "g": "f", "label": "5", "pos": [3.6, 4], "face": 0 }
+            ],
+            "objects": [{ "kind": "line", "from": [-4.5, 3.5], "to": [4.5, 3.5] }],
+            "moves": [
+              { "a": "P1", "t": 1.1, "to": [-3.6, 3.1], "style": "walk", "d": 0.8 },
+              { "a": "P1", "t": 3.4, "to": [-2.9, 3.1], "style": "walk", "d": 0.8 },
+              { "a": "P1", "t": 5.7, "to": [-3.6, 4], "style": "walk", "d": 0.8 },
+              { "a": "P2", "t": 1.5, "to": [-1.8, 3.1], "style": "walk", "d": 0.8 },
+              { "a": "P2", "t": 3.8, "to": [-1.1, 3.1], "style": "walk", "d": 0.8 },
+              { "a": "P2", "t": 6.1, "to": [-1.8, 4], "style": "walk", "d": 0.8 },
+              { "a": "P3", "t": 1.1, "to": [0, 3.1], "style": "walk", "d": 0.8 },
+              { "a": "P3", "t": 3.4, "to": [0.7, 3.1], "style": "walk", "d": 0.8 },
+              { "a": "P3", "t": 5.7, "to": [0, 4], "style": "walk", "d": 0.8 },
+              { "a": "P4", "t": 1.5, "to": [1.8, 3.1], "style": "walk", "d": 0.8 },
+              { "a": "P4", "t": 3.8, "to": [2.5, 3.1], "style": "walk", "d": 0.8 },
+              { "a": "P4", "t": 6.1, "to": [1.8, 4], "style": "walk", "d": 0.8 },
+              { "a": "P5", "t": 1.1, "to": [3.6, 3.1], "style": "walk", "d": 0.8 },
+              { "a": "P5", "t": 3.4, "to": [2.9, 3.1], "style": "walk", "d": 0.8 },
+              { "a": "P5", "t": 5.7, "to": [3.6, 4], "style": "walk", "d": 0.8 }
+            ],
+            "poses": [
+              { "t": 0.5, "a": "P1", "pose": "squat", "d": 0.6 },
+              { "t": 1.1, "a": "P1", "pose": "jump", "d": 0.8 },
+              { "t": 1.9, "a": "P1", "pose": "squat", "d": 1.5 },
+              { "t": 3.4, "a": "P1", "pose": "jump", "d": 0.8 },
+              { "t": 4.2, "a": "P1", "pose": "squat", "d": 1.5 },
+              { "t": 5.7, "a": "P1", "pose": "jump", "d": 0.8 },
+              { "t": 6.5, "a": "P1", "pose": "squat", "d": 1.5 },
+              { "t": 0.9, "a": "P2", "pose": "squat", "d": 0.6 },
+              { "t": 1.5, "a": "P2", "pose": "jump", "d": 0.8 },
+              { "t": 2.3, "a": "P2", "pose": "squat", "d": 1.5 },
+              { "t": 3.8, "a": "P2", "pose": "jump", "d": 0.8 },
+              { "t": 4.6, "a": "P2", "pose": "squat", "d": 1.5 },
+              { "t": 6.1, "a": "P2", "pose": "jump", "d": 0.8 },
+              { "t": 6.9, "a": "P2", "pose": "squat", "d": 1.5 },
+              { "t": 0.5, "a": "P3", "pose": "squat", "d": 0.6 },
+              { "t": 1.1, "a": "P3", "pose": "jump", "d": 0.8 },
+              { "t": 1.9, "a": "P3", "pose": "squat", "d": 1.5 },
+              { "t": 3.4, "a": "P3", "pose": "jump", "d": 0.8 },
+              { "t": 4.2, "a": "P3", "pose": "squat", "d": 1.5 },
+              { "t": 5.7, "a": "P3", "pose": "jump", "d": 0.8 },
+              { "t": 6.5, "a": "P3", "pose": "squat", "d": 1.5 },
+              { "t": 0.9, "a": "P4", "pose": "squat", "d": 0.6 },
+              { "t": 1.5, "a": "P4", "pose": "jump", "d": 0.8 },
+              { "t": 2.3, "a": "P4", "pose": "squat", "d": 1.5 },
+              { "t": 3.8, "a": "P4", "pose": "jump", "d": 0.8 },
+              { "t": 4.6, "a": "P4", "pose": "squat", "d": 1.5 },
+              { "t": 6.1, "a": "P4", "pose": "jump", "d": 0.8 },
+              { "t": 6.9, "a": "P4", "pose": "squat", "d": 1.5 },
+              { "t": 0.5, "a": "P5", "pose": "squat", "d": 0.6 },
+              { "t": 1.1, "a": "P5", "pose": "jump", "d": 0.8 },
+              { "t": 1.9, "a": "P5", "pose": "squat", "d": 1.5 },
+              { "t": 3.4, "a": "P5", "pose": "jump", "d": 0.8 },
+              { "t": 4.2, "a": "P5", "pose": "squat", "d": 1.5 },
+              { "t": 5.7, "a": "P5", "pose": "jump", "d": 0.8 },
+              { "t": 6.5, "a": "P5", "pose": "squat", "d": 1.5 }
+            ],
+            "cues": [
+              { "t": 1.9, "d": 1.4, "cp": 0, "a": "P3" },
+              { "t": 4.2, "d": 1.4, "cp": 1, "a": "P1" },
+              { "t": 6.6, "d": 1.4, "cp": 2, "a": "P4" }
+            ],
+            "marks": [
+              { "t": 1.1, "label": "Vorwärts über die Linie" },
+              { "t": 3.4, "label": "Seitwärts" },
+              { "t": 5.7, "label": "Diagonal zurück" }
+            ]
+          }
+        },
+        {
+          "level": "schwer",
+          "name": "Anlaufsprung mit Landung und Abwehr-Übergang",
+          "description": "Zwei- bis Drei-Schritt-Angriffsanlauf zur Hütchenmarke, maximaler Absprung mit Armschwung, beidbeinige Landung, 1 s halten, danach sofort rückwärts in die Abwehrposition. 4 Anläufe pro Serie, 3 Serien. Paarweise im Wechsel, damit die Pause automatisch entsteht.",
+          "progression": "Nach der Landung Trainersignal für die Richtung des Rückzugs (links/rechts); später ohne Halt direkt in den Rückzug.",
+          "regression": "Nur zwei Anlaufschritte und halbe Sprunghöhe; Rückweg gehend.",
+          "constraints": ["Höchstens 12 Anlaufsprünge pro Einheit", "Landung immer beidbeinig", "Rückzug erst nach stabiler Landung"],
+          "coachingPoints": [
+            "Drück den Boden beim Absprung weg, als wolltest du die Decke berühren.",
+            "Lande auf derselben Stelle, an der du abgesprungen bist.",
+            "Nach der Landung zurück zum Hütchen, als käme schon der nächste Ball."
+          ],
+          "intensity": 7,
+          "animation": {
+            "view": "hall",
+            "noNet": true,
+            "actors": [
+              { "id": "P1", "team": "A", "g": "m", "label": "H", "pos": [-3, 7.5] },
+              { "id": "P2", "team": "A", "g": "f", "label": "H", "pos": [0, 7.5] },
+              { "id": "P3", "team": "A", "g": "m", "label": "H", "pos": [3, 7.5] },
+              { "id": "T", "team": "C", "g": "x", "label": "T", "pos": [0, 2.5], "face": 180 }
+            ],
+            "objects": [
+              { "kind": "cone", "pos": [-3, 5] },
+              { "kind": "cone", "pos": [0, 5] },
+              { "kind": "cone", "pos": [3, 5] },
+              { "kind": "cone", "pos": [-3, 8] },
+              { "kind": "cone", "pos": [0, 8] },
+              { "kind": "cone", "pos": [3, 8] }
+            ],
+            "moves": [
+              { "a": "P1", "t": 0.6, "to": [-3, 5], "style": "approach", "d": 0.9 },
+              { "a": "P1", "t": 3.4, "to": [-3, 7.5], "style": "back", "d": 1.3 },
+              { "a": "P2", "t": 1.6, "to": [0, 5], "style": "approach", "d": 0.9 },
+              { "a": "P2", "t": 4.4, "to": [0, 7.5], "style": "back", "d": 1.3 },
+              { "a": "P3", "t": 2.6, "to": [3, 5], "style": "approach", "d": 0.9 },
+              { "a": "P3", "t": 5.4, "to": [3, 7.5], "style": "back", "d": 1.3 }
+            ],
+            "poses": [
+              { "t": 1.5, "a": "P1", "pose": "jump", "d": 0.8 },
+              { "t": 2.3, "a": "P1", "pose": "squat", "d": 1.1 },
+              { "t": 4.7, "a": "P1", "pose": "ready", "d": 1.0 },
+              { "t": 2.5, "a": "P2", "pose": "jump", "d": 0.8 },
+              { "t": 3.3, "a": "P2", "pose": "squat", "d": 1.1 },
+              { "t": 5.7, "a": "P2", "pose": "ready", "d": 1.0 },
+              { "t": 3.5, "a": "P3", "pose": "jump", "d": 0.8 },
+              { "t": 4.3, "a": "P3", "pose": "squat", "d": 1.1 },
+              { "t": 6.7, "a": "P3", "pose": "ready", "d": 1.0 },
+              { "t": 3.3, "a": "T", "pose": "point", "d": 1.2 }
+            ],
+            "cues": [
+              { "t": 1.0, "d": 1.4, "cp": 0, "a": "P1" },
+              { "t": 3.3, "d": 1.3, "cp": 1, "a": "P2" },
+              { "t": 5.4, "d": 1.4, "cp": 2, "a": "P3" }
+            ],
+            "marks": [
+              { "t": 1.5, "label": "Absprung" },
+              { "t": 2.3, "label": "Landung halten" },
+              { "t": 3.4, "label": "Rückzug in die Abwehr" }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "ath-reaktiv-fussgelenk",
+      "title": "Reaktivkraft: Fußgelenk-Hops und Hütchen-Serien",
+      "summary": "Kurze, federnde Sprungserien aus dem Fußgelenk mit minimaler Bodenkontaktzeit – vom Pogo-Hüpfer am Platz bis zur Hütchen-Serie mit abschließendem Blocksprung.",
+      "goal": "Die Spieler nutzen den Dehnungs-Verkürzungs-Zyklus von Wade und Achillessehne effizient: kurze, steife Bodenkontakte für schnelle Anschlussbewegungen und Sprünge.",
+      "rationale": "Viele Volleyballaktionen (Blockverschieben, Nachsetzen, Anschlussblock) verlangen schnelle Sprünge mit kurzen Bodenkontakten (unter ca. 250 ms). Diese Reaktivkraft lässt sich mit niedrigen, fußgelenksbetonten Sprüngen trainieren, die vergleichsweise geringe Landebelastung erzeugen. Kurze Serien (10 s) mit langen Pausen sichern die Qualität, denn bei Ermüdung verlängert sich die Bodenkontaktzeit und der Trainingsreiz geht verloren.",
+      "category": "athletik",
+      "focus": [
+        { "focus": "athletik", "weight": 3 },
+        { "focus": "block", "weight": 1 }
+      ],
+      "levels": ["freizeit", "mixedliga", "ambitioniert"],
+      "durationMin": 8,
+      "players": { "min": 4, "max": 16 },
+      "courts": 0,
+      "material": ["huetchen"],
+      "intensity": 7,
+      "character": "dynamisch",
+      "contactsPerMin": 0,
+      "waitPct": 50,
+      "interval": { "work": 10, "rest": 50, "rounds": 5 },
+      "errors": [
+        { "error": "Lange, weiche Bodenkontakte mit tiefem Einknicken in den Knien.", "correction": "Kniewinkel fast gestreckt lassen und nur aus dem Fußgelenk federn – kleinere Sprunghöhe wählen." },
+        { "error": "Landung auf der ganzen Sohle oder der Ferse, es „klatscht“.", "correction": "Nur der Vorfuß berührt den Boden; die Ferse schwebt knapp über dem Boden." },
+        { "error": "Serien werden zu lang gemacht, die Sprünge werden langsam und flach.", "correction": "Serie nach 10 s oder spätestens beim ersten langsamen Kontakt beenden, volle Pause nehmen." }
+      ],
+      "questions": [
+        "Fühlt sich der Boden heiß oder kalt an – wie kurz kannst du ihn berühren?",
+        "Wann werden deine Hops langsamer und was bedeutet das für die Serienlänge?",
+        "In welcher Spielsituation brauchst du einen schnellen zweiten Sprung?"
+      ],
+      "mixedHints": [
+        "Wer wenig Trainingsalter oder Probleme an Achillessehne/Wade hat, startet mit Fersenheben (Regression) und Pogo-Hüpfern ohne Fortbewegung, während die anderen gleichzeitig die Hütchen-Serie springen.",
+        "Spieler mit hoher Sprungkraft sollen nicht höher, sondern schneller springen – die Aufgabe ist für alle Leistungsprofile dieselbe: kürzester Bodenkontakt."
+      ],
+      "safety": [
+        "Nur nach Aufwärmen mit Fußgelenks-Mobilisation und Fersenheben; nie aus dem Kaltstart.",
+        "Hütchen höchstens 15–20 cm hoch, keine festen Hürden – bei Hängenbleiben darf nichts kippen.",
+        "Pro Einheit insgesamt höchstens ca. 60–80 Bodenkontakte für Amateure; bei Wadenkrampf oder Achillessehnen-Reizung sofort aufhören."
+      ],
+      "tags": ["Reaktivkraft", "Plyometrie", "Sprunggelenk", "Dehnungs-Verkürzungs-Zyklus"],
+      "variants": [
+        {
+          "level": "leicht",
+          "name": "Pogo-Hüpfer am Platz",
+          "description": "Kleine, schnelle Hüpfer beidbeinig am Platz, nur aus dem Fußgelenk, 10 s pro Serie, 4–5 Serien. Wer noch nicht sicher ist, macht in derselben Zeit rhythmisches Fersenheben und steigt später ein.",
+          "progression": "Hüpfer vorwärts-rückwärts über eine Linie, dann Variante mittel.",
+          "regression": "Fersenheben schnell im Stand oder Hüpfer mit Händen an der Wand.",
+          "constraints": ["10 s pro Serie", "Knie fast gestreckt", "Kleine Sprunghöhe"],
+          "coachingPoints": [
+            "Der Boden ist eine heiße Herdplatte – berühre ihn nur ganz kurz.",
+            "Hüpf so leise wie ein Tischtennisball.",
+            "Bleib auf der Stelle, als stündest du in einem kleinen Reifen."
+          ],
+          "intensity": 6,
+          "animation": {
+            "view": "hall",
+            "noNet": true,
+            "actors": [
+              { "id": "P1", "team": "A", "g": "f", "label": "1", "pos": [-3, 4.5], "face": 0 },
+              { "id": "P2", "team": "A", "g": "m", "label": "2", "pos": [-1, 4.5], "face": 0 },
+              { "id": "P3", "team": "A", "g": "m", "label": "3", "pos": [1, 4.5], "face": 0 },
+              { "id": "P4", "team": "A", "g": "f", "label": "4", "pos": [3, 4.5], "face": 0 }
+            ],
+            "objects": [
+              { "kind": "hoop", "pos": [-3, 4.5] },
+              { "kind": "hoop", "pos": [-1, 4.5] },
+              { "kind": "hoop", "pos": [1, 4.5] },
+              { "kind": "hoop", "pos": [3, 4.5] }
+            ],
+            "poses": [
+              { "t": 0.5, "a": "P1", "pose": "jump", "d": 4, "reps": 10 },
+              { "t": 4.5, "a": "P1", "pose": "stand", "d": 1.5 },
+              { "t": 6.0, "a": "P1", "pose": "jump", "d": 3, "reps": 8 },
+              { "t": 0.5, "a": "P2", "pose": "jump", "d": 4, "reps": 10 },
+              { "t": 4.5, "a": "P2", "pose": "stand", "d": 1.5 },
+              { "t": 6.0, "a": "P2", "pose": "jump", "d": 3, "reps": 8 },
+              { "t": 0.5, "a": "P3", "pose": "calfraise", "d": 4, "reps": 8 },
+              { "t": 4.5, "a": "P3", "pose": "stand", "d": 1.5 },
+              { "t": 6.0, "a": "P3", "pose": "calfraise", "d": 3, "reps": 6 },
+              { "t": 0.5, "a": "P4", "pose": "jump", "d": 4, "reps": 10 },
+              { "t": 4.5, "a": "P4", "pose": "stand", "d": 1.5 },
+              { "t": 6.0, "a": "P4", "pose": "jump", "d": 3, "reps": 8 }
+            ],
+            "cues": [
+              { "t": 1.0, "d": 2.0, "cp": 0, "a": "P1" },
+              { "t": 3.2, "d": 1.4, "cp": 1, "a": "P4" },
+              { "t": 6.4, "d": 1.8, "text": "Regression: schnelles Fersenheben, gleiche Zeit", "a": "P3" }
+            ],
+            "marks": [
+              { "t": 0.5, "label": "Serie 10 s" },
+              { "t": 4.5, "label": "Pause" }
+            ]
+          }
+        },
+        {
+          "level": "mittel",
+          "name": "Linien-Hops in vier Richtungen",
+          "description": "Schnelle Hops über eine Linie: vor – zurück – seitlich rechts – seitlich links, ohne Pause dazwischen, nur aus dem Fußgelenk. 10 s pro Serie, 5 Serien, Pause 50 s.",
+          "progression": "Einbeinige Hops im Wechsel (je 5 s pro Bein) oder Muster auf Zuruf ändern.",
+          "regression": "Nur vor-zurück, Linie durch zwei Hütchen breiter markieren.",
+          "constraints": ["Kontakt so kurz wie möglich", "Abstand zur Linie höchstens eine Fußlänge", "10 s pro Serie"],
+          "coachingPoints": [
+            "Spring über die Linie, ohne sie je zu berühren.",
+            "Der Boden ist heiß – raus, sobald du ihn spürst.",
+            "Halte den Blick auf dem Hütchen vor dir, nicht auf den Füßen."
+          ],
+          "intensity": 7,
+          "animation": {
+            "view": "hall",
+            "noNet": true,
+            "actors": [
+              { "id": "P1", "team": "A", "g": "m", "label": "1", "pos": [-3, 4.3], "face": 0 },
+              { "id": "P2", "team": "A", "g": "f", "label": "2", "pos": [0, 4.3], "face": 0 },
+              { "id": "P3", "team": "A", "g": "m", "label": "3", "pos": [3, 4.3], "face": 0 },
+              { "id": "P4", "team": "A", "g": "f", "label": "4", "pos": [-1.5, 6.8], "face": 0 },
+              { "id": "P5", "team": "A", "g": "f", "label": "5", "pos": [1.5, 6.8], "face": 0 }
+            ],
+            "objects": [
+              { "kind": "line", "from": [-4.5, 4.0], "to": [4.5, 4.0] },
+              { "kind": "line", "from": [-4.5, 6.5], "to": [4.5, 6.5] },
+              { "kind": "cone", "pos": [-3, 2.5] },
+              { "kind": "cone", "pos": [0, 2.5] },
+              { "kind": "cone", "pos": [3, 2.5] }
+            ],
+            "moves": [
+              { "a": "P1", "t": 0.5, "to": [-3, 3.7], "style": "walk", "d": 0.45 },
+              { "a": "P1", "t": 0.95, "to": [-3, 4.3], "style": "walk", "d": 0.45 },
+              { "a": "P1", "t": 1.4, "to": [-3, 3.7], "style": "walk", "d": 0.45 },
+              { "a": "P1", "t": 1.85, "to": [-3, 4.3], "style": "walk", "d": 0.45 },
+              { "a": "P1", "t": 2.3, "to": [-3, 3.7], "style": "walk", "d": 0.45 },
+              { "a": "P1", "t": 2.75, "to": [-3, 4.3], "style": "walk", "d": 0.45 },
+              { "a": "P2", "t": 0.5, "to": [0, 3.7], "style": "walk", "d": 0.45 },
+              { "a": "P2", "t": 0.95, "to": [0, 4.3], "style": "walk", "d": 0.45 },
+              { "a": "P2", "t": 1.4, "to": [0, 3.7], "style": "walk", "d": 0.45 },
+              { "a": "P2", "t": 1.85, "to": [0, 4.3], "style": "walk", "d": 0.45 },
+              { "a": "P2", "t": 2.3, "to": [0, 3.7], "style": "walk", "d": 0.45 },
+              { "a": "P2", "t": 2.75, "to": [0, 4.3], "style": "walk", "d": 0.45 },
+              { "a": "P3", "t": 0.5, "to": [3, 3.7], "style": "walk", "d": 0.45 },
+              { "a": "P3", "t": 0.95, "to": [3, 4.3], "style": "walk", "d": 0.45 },
+              { "a": "P3", "t": 1.4, "to": [3, 3.7], "style": "walk", "d": 0.45 },
+              { "a": "P3", "t": 1.85, "to": [3, 4.3], "style": "walk", "d": 0.45 },
+              { "a": "P3", "t": 2.3, "to": [3, 3.7], "style": "walk", "d": 0.45 },
+              { "a": "P3", "t": 2.75, "to": [3, 4.3], "style": "walk", "d": 0.45 },
+              { "a": "P4", "t": 4.0, "to": [-1.1, 6.8], "style": "walk", "d": 0.45 },
+              { "a": "P4", "t": 4.45, "to": [-1.5, 6.8], "style": "walk", "d": 0.45 },
+              { "a": "P4", "t": 4.9, "to": [-1.1, 6.8], "style": "walk", "d": 0.45 },
+              { "a": "P4", "t": 5.35, "to": [-1.5, 6.8], "style": "walk", "d": 0.45 },
+              { "a": "P4", "t": 5.8, "to": [-1.1, 6.8], "style": "walk", "d": 0.45 },
+              { "a": "P4", "t": 6.25, "to": [-1.5, 6.8], "style": "walk", "d": 0.45 },
+              { "a": "P5", "t": 4.0, "to": [1.9, 6.8], "style": "walk", "d": 0.45 },
+              { "a": "P5", "t": 4.45, "to": [1.5, 6.8], "style": "walk", "d": 0.45 },
+              { "a": "P5", "t": 4.9, "to": [1.9, 6.8], "style": "walk", "d": 0.45 },
+              { "a": "P5", "t": 5.35, "to": [1.5, 6.8], "style": "walk", "d": 0.45 },
+              { "a": "P5", "t": 5.8, "to": [1.9, 6.8], "style": "walk", "d": 0.45 },
+              { "a": "P5", "t": 6.25, "to": [1.5, 6.8], "style": "walk", "d": 0.45 }
+            ],
+            "poses": [
+              { "t": 0.5, "a": "P1", "pose": "jump", "d": 2.7, "reps": 6 },
+              { "t": 0.5, "a": "P2", "pose": "jump", "d": 2.7, "reps": 6 },
+              { "t": 0.5, "a": "P3", "pose": "jump", "d": 2.7, "reps": 6 },
+              { "t": 0.5, "a": "P4", "pose": "ready", "d": 3.3 },
+              { "t": 0.5, "a": "P5", "pose": "ready", "d": 3.3 },
+              { "t": 4.0, "a": "P4", "pose": "jump", "d": 2.7, "reps": 6 },
+              { "t": 4.0, "a": "P5", "pose": "jump", "d": 2.7, "reps": 6 },
+              { "t": 3.4, "a": "P1", "pose": "stand", "d": 3.5 },
+              { "t": 3.4, "a": "P2", "pose": "stand", "d": 3.5 },
+              { "t": 3.4, "a": "P3", "pose": "stand", "d": 3.5 }
+            ],
+            "cues": [
+              { "t": 0.8, "d": 1.6, "cp": 0, "a": "P2" },
+              { "t": 4.3, "d": 1.6, "cp": 1, "a": "P5" },
+              { "t": 5.9, "d": 1.2, "cp": 2, "a": "P4" }
+            ],
+            "marks": [
+              { "t": 0.5, "label": "Gruppe 1: vor-zurück" },
+              { "t": 4.0, "label": "Gruppe 2: seitlich" }
+            ]
+          }
+        },
+        {
+          "level": "schwer",
+          "name": "Hütchen-Serie mit Anschluss-Blocksprung",
+          "description": "Vier niedrige Hütchen im Abstand von 70 cm. Beidbeinige, schnelle Hops über alle Hütchen, nach dem letzten Kontakt sofort ein maximaler Blocksprung mit Armen nach oben, Landung halten. Zurückgehen ist Pause. 4–5 Durchgänge pro Serie, insgesamt höchstens 30 Kontakte.",
+          "progression": "Seitliche Hops über die Hütchen; Blocksprung auf Signal nach links oder rechts versetzt.",
+          "regression": "Nur zwei Hütchen, Zwischenhüpfer erlaubt, Blocksprung halbhoch.",
+          "constraints": ["Kein Zwischenhüpfer zwischen den Hütchen", "Blocksprung direkt aus dem letzten Kontakt", "Höchstens 30 Bodenkontakte"],
+          "coachingPoints": [
+            "Fliege über die Hütchen, ohne den Boden zu „kleben“.",
+            "Der letzte Kontakt katapultiert dich nach oben.",
+            "Lande nach dem Blocksprung leise und bleib stehen."
+          ],
+          "intensity": 8,
+          "animation": {
+            "view": "hall",
+            "noNet": true,
+            "actors": [
+              { "id": "P1", "team": "A", "g": "m", "label": "1", "pos": [-3, 8], "face": 0 },
+              { "id": "P2", "team": "A", "g": "f", "label": "2", "pos": [0, 8], "face": 0 },
+              { "id": "P3", "team": "A", "g": "f", "label": "3", "pos": [3, 8], "face": 0 },
+              { "id": "P4", "team": "A", "g": "m", "label": "4", "pos": [3, 9.2], "face": 0 }
+            ],
+            "objects": [
+              { "kind": "cone", "pos": [-3, 7.3] },
+              { "kind": "cone", "pos": [-3, 6.6] },
+              { "kind": "cone", "pos": [-3, 5.9] },
+              { "kind": "cone", "pos": [-3, 5.2] },
+              { "kind": "cone", "pos": [0, 7.3] },
+              { "kind": "cone", "pos": [0, 6.6] },
+              { "kind": "cone", "pos": [0, 5.9] },
+              { "kind": "cone", "pos": [0, 5.2] },
+              { "kind": "cone", "pos": [3, 7.3] },
+              { "kind": "cone", "pos": [3, 6.6] },
+              { "kind": "cone", "pos": [3, 5.9] },
+              { "kind": "cone", "pos": [3, 5.2] }
+            ],
+            "moves": [
+              { "a": "P1", "t": 0.5, "to": [-3, 7.0], "style": "walk", "d": 0.45 },
+              { "a": "P1", "t": 0.95, "to": [-3, 6.3], "style": "walk", "d": 0.45 },
+              { "a": "P1", "t": 1.4, "to": [-3, 5.6], "style": "walk", "d": 0.45 },
+              { "a": "P1", "t": 1.85, "to": [-3, 4.8], "style": "walk", "d": 0.45 },
+              { "a": "P1", "t": 4.4, "to": [-3, 8], "style": "walk", "d": 2.4 },
+              { "a": "P2", "t": 1.5, "to": [0, 7.0], "style": "walk", "d": 0.45 },
+              { "a": "P2", "t": 1.95, "to": [0, 6.3], "style": "walk", "d": 0.45 },
+              { "a": "P2", "t": 2.4, "to": [0, 5.6], "style": "walk", "d": 0.45 },
+              { "a": "P2", "t": 2.85, "to": [0, 4.8], "style": "walk", "d": 0.45 },
+              { "a": "P2", "t": 5.4, "to": [0, 8], "style": "walk", "d": 2.4 },
+              { "a": "P3", "t": 2.5, "to": [3, 7.0], "style": "walk", "d": 0.45 },
+              { "a": "P3", "t": 2.95, "to": [3, 6.3], "style": "walk", "d": 0.45 },
+              { "a": "P3", "t": 3.4, "to": [3, 5.6], "style": "walk", "d": 0.45 },
+              { "a": "P3", "t": 3.85, "to": [3, 4.8], "style": "walk", "d": 0.45 },
+              { "a": "P3", "t": 6.4, "to": [3.6, 6.5], "style": "walk", "d": 1.4 },
+              { "a": "P4", "t": 6.4, "to": [3, 8], "style": "walk", "d": 0.8 },
+              { "a": "P4", "t": 8.2, "to": [3, 7.0], "style": "walk", "d": 0.45 },
+              { "a": "P4", "t": 8.65, "to": [3, 6.3], "style": "walk", "d": 0.45 },
+              { "a": "P4", "t": 9.1, "to": [3, 5.6], "style": "walk", "d": 0.45 },
+              { "a": "P4", "t": 9.55, "to": [3, 4.8], "style": "walk", "d": 0.45 }
+            ],
+            "poses": [
+              { "t": 0.5, "a": "P1", "pose": "jump", "d": 1.8, "reps": 4 },
+              { "t": 2.4, "a": "P1", "pose": "jump", "d": 0.9 },
+              { "t": 3.3, "a": "P1", "pose": "squat", "d": 1.1 },
+              { "t": 1.5, "a": "P2", "pose": "jump", "d": 1.8, "reps": 4 },
+              { "t": 3.4, "a": "P2", "pose": "jump", "d": 0.9 },
+              { "t": 4.3, "a": "P2", "pose": "squat", "d": 1.1 },
+              { "t": 2.5, "a": "P3", "pose": "jump", "d": 1.8, "reps": 4 },
+              { "t": 4.4, "a": "P3", "pose": "jump", "d": 0.9 },
+              { "t": 5.3, "a": "P3", "pose": "squat", "d": 1.1 },
+              { "t": 8.2, "a": "P4", "pose": "jump", "d": 1.8, "reps": 4 },
+              { "t": 10.1, "a": "P4", "pose": "jump", "d": 0.9 },
+              { "t": 11.0, "a": "P4", "pose": "squat", "d": 1.1 }
+            ],
+            "cues": [
+              { "t": 0.6, "d": 1.6, "cp": 0, "a": "P1" },
+              { "t": 3.3, "d": 1.3, "cp": 1, "a": "P2" },
+              { "t": 5.3, "d": 1.4, "cp": 2, "a": "P3" }
+            ],
+            "marks": [
+              { "t": 0.5, "label": "4 Hops" },
+              { "t": 2.4, "label": "Anschluss-Blocksprung" },
+              { "t": 4.4, "label": "Zurückgehen = Pause" }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "ath-abwehr-antritt",
+      "title": "Abwehr-Antritt auf Signal (3–6 m)",
+      "summary": "Reaktionsstarts aus der Abwehrstellung über volleyballtypische Distanzen von 3–6 m, mit vollständigen Pausen für maximale Qualität jedes Antritts.",
+      "goal": "Die Spieler reagieren schnell auf ein Signal, starten ohne Ausholschritt aus der Abwehrstellung und beschleunigen explosiv über 3–6 m mit kontrolliertem Abbremsen.",
+      "rationale": "In der Feldabwehr entscheiden die ersten zwei bis drei Schritte; Sprints über 3–6 m sind im Volleyball typisch, lange Sprints kommen praktisch nicht vor. Beschleunigungsfähigkeit wird über kurze, maximal schnelle Antritte mit vollständiger Erholung (Belastung zu Pause etwa 1:5 bis 1:10) entwickelt – müde Sprints trainieren nur Ausdauer. Die Kopplung an ein externes Signal trainiert Wahrnehmung und Startreaktion zusammen.",
+      "category": "athletik",
+      "focus": [
+        { "focus": "athletik", "weight": 3 },
+        { "focus": "feldabwehr", "weight": 2 }
+      ],
+      "levels": ["einsteiger", "freizeit", "mixedliga", "ambitioniert"],
+      "durationMin": 8,
+      "players": { "min": 4, "max": 16 },
+      "courts": 0,
+      "material": ["huetchen"],
+      "intensity": 7,
+      "character": "dynamisch",
+      "contactsPerMin": 0,
+      "waitPct": 60,
+      "interval": { "work": 10, "rest": 50, "rounds": 6 },
+      "errors": [
+        { "error": "Ausholschritt rückwärts vor dem Start (Fehlschritt), der Antritt kommt zu spät.", "correction": "Gewicht schon in der Bereitschaftsstellung auf den Vorfüßen; der erste Schritt geht direkt in die Laufrichtung." },
+        { "error": "Aufrechter Oberkörper beim Start, die Beine „rudern“.", "correction": "Mit leicht vorgeneigtem Körper starten und kurze, kräftige Schritte machen – drück den Boden nach hinten weg." },
+        { "error": "Ungebremstes Auslaufen über das Ziel hinaus.", "correction": "Die letzten zwei Schritte werden kürzer und tiefer; am Hütchen in der Abwehrstellung stoppen." }
+      ],
+      "questions": [
+        "Welcher Schritt entscheidet, ob du den Ball in der Abwehr noch erreichst?",
+        "Warum bringt dir ein müder Sprint für die Abwehr wenig?",
+        "Wie musst du stehen, damit du in jede Richtung gleich schnell starten kannst?"
+      ],
+      "mixedHints": [
+        "Unterschiedliche Sprintfähigkeit lässt sich über die Distanz ausgleichen: Langsamere Starter laufen 3 m, schnellere 5–6 m – alle starten auf dasselbe Signal.",
+        "Bei Partnerduellen nach Leistungsprofil paaren (ähnliche Antrittsschnelligkeit), nicht nach Geschlecht – so bleibt der Wettkampf eng und motivierend."
+      ],
+      "safety": [
+        "Maximale Antritte erst nach vollständigem Aufwärmen mit Steigerungsläufen.",
+        "Auslaufzone von mindestens 3 m hinter den Zielhütchen, keine Wand und keine Bälle im Laufweg.",
+        "Pausen vollständig einhalten; bei Ziehen in der hinteren Oberschenkelmuskulatur sofort abbrechen."
+      ],
+      "tags": ["Antritt", "Reaktion", "Sprint", "Feldabwehr"],
+      "variants": [
+        {
+          "level": "leicht",
+          "name": "Startreaktion geradeaus auf Zuruf",
+          "description": "Spieler stehen nebeneinander in Abwehrstellung, Zielhütchen 3 m vor jedem. Auf Zuruf des Trainers Antritt zum Hütchen, dort in Abwehrstellung abstoppen, gehend zurück. 2 Starts pro Serie, 6 Serien.",
+          "progression": "Distanz auf 5 m erhöhen, Start auf optisches Signal (Handzeichen) statt Zuruf.",
+          "regression": "Start im Gehen aus dem Stand, Tempo etwa 80 %.",
+          "constraints": ["Distanz 3 m", "Start auf Zuruf", "Gehend zurück"],
+          "coachingPoints": [
+            "Drück den Boden beim ersten Schritt nach hinten weg.",
+            "Stopp am Hütchen, als käme dort der Ball.",
+            "Starte auf den ersten Laut, nicht auf das ganze Wort."
+          ],
+          "intensity": 6,
+          "animation": {
+            "view": "hall",
+            "noNet": true,
+            "actors": [
+              { "id": "P1", "team": "A", "g": "f", "label": "1", "pos": [-3, 7] },
+              { "id": "P2", "team": "A", "g": "m", "label": "2", "pos": [-1, 7] },
+              { "id": "P3", "team": "A", "g": "f", "label": "3", "pos": [1, 7] },
+              { "id": "P4", "team": "A", "g": "m", "label": "4", "pos": [3, 7] },
+              { "id": "T", "team": "C", "g": "x", "label": "T", "pos": [0, 2], "face": 180 }
+            ],
+            "objects": [
+              { "kind": "cone", "pos": [-3, 4] },
+              { "kind": "cone", "pos": [-1, 4] },
+              { "kind": "cone", "pos": [1, 4] },
+              { "kind": "cone", "pos": [3, 4] }
+            ],
+            "moves": [
+              { "a": "P1", "t": 1.6, "to": [-3, 4.2], "style": "sprint", "d": 0.8 },
+              { "a": "P1", "t": 3.6, "to": [-3, 7], "style": "walk", "d": 2.0 },
+              { "a": "P2", "t": 1.6, "to": [-1, 4.2], "style": "sprint", "d": 0.8 },
+              { "a": "P2", "t": 3.6, "to": [-1, 7], "style": "walk", "d": 2.0 },
+              { "a": "P3", "t": 1.6, "to": [1, 4.2], "style": "sprint", "d": 0.8 },
+              { "a": "P3", "t": 3.6, "to": [1, 7], "style": "walk", "d": 2.0 },
+              { "a": "P4", "t": 1.6, "to": [3, 4.2], "style": "sprint", "d": 0.8 },
+              { "a": "P4", "t": 3.6, "to": [3, 7], "style": "walk", "d": 2.0 }
+            ],
+            "poses": [
+              { "t": 0.3, "a": "P1", "pose": "ready", "d": 1.3 },
+              { "t": 0.3, "a": "P2", "pose": "ready", "d": 1.3 },
+              { "t": 0.3, "a": "P3", "pose": "ready", "d": 1.3 },
+              { "t": 0.3, "a": "P4", "pose": "ready", "d": 1.3 },
+              { "t": 2.4, "a": "P1", "pose": "ready", "d": 1.2 },
+              { "t": 2.4, "a": "P2", "pose": "ready", "d": 1.2 },
+              { "t": 2.4, "a": "P3", "pose": "ready", "d": 1.2 },
+              { "t": 2.4, "a": "P4", "pose": "ready", "d": 1.2 },
+              { "t": 1.4, "a": "T", "pose": "point", "d": 0.8 }
+            ],
+            "cues": [
+              { "t": 1.5, "d": 1.2, "cp": 0, "a": "P2" },
+              { "t": 2.5, "d": 1.3, "cp": 1, "a": "P3" },
+              { "t": 0.4, "d": 1.1, "cp": 2, "a": "T" }
+            ],
+            "marks": [
+              { "t": 1.5, "label": "Zuruf" },
+              { "t": 2.4, "label": "Abstoppen in Abwehrstellung" }
+            ],
+            "wrong": {
+              "label": "Fehlschritt: erst zurück ausholen, dann laufen – der Antritt kommt spät",
+              "moves": [
+                { "a": "P1", "t": 1.6, "to": [-3, 7.3], "style": "walk", "d": 0.4 },
+                { "a": "P1", "t": 2.0, "to": [-3, 4.2], "style": "run", "d": 1.1 },
+                { "a": "P1", "t": 3.8, "to": [-3, 7], "style": "walk", "d": 2.0 },
+                { "a": "P2", "t": 1.6, "to": [-1, 7.3], "style": "walk", "d": 0.4 },
+                { "a": "P2", "t": 2.0, "to": [-1, 4.2], "style": "run", "d": 1.1 },
+                { "a": "P2", "t": 3.8, "to": [-1, 7], "style": "walk", "d": 2.0 },
+                { "a": "P3", "t": 1.6, "to": [1, 7.3], "style": "walk", "d": 0.4 },
+                { "a": "P3", "t": 2.0, "to": [1, 4.2], "style": "run", "d": 1.1 },
+                { "a": "P3", "t": 3.8, "to": [1, 7], "style": "walk", "d": 2.0 },
+                { "a": "P4", "t": 1.6, "to": [3, 7.3], "style": "walk", "d": 0.4 },
+                { "a": "P4", "t": 2.0, "to": [3, 4.2], "style": "run", "d": 1.1 },
+                { "a": "P4", "t": 3.8, "to": [3, 7], "style": "walk", "d": 2.0 }
+              ],
+              "poses": [
+                { "t": 0.3, "a": "P1", "pose": "stand", "d": 1.3 },
+                { "t": 0.3, "a": "P2", "pose": "stand", "d": 1.3 },
+                { "t": 0.3, "a": "P3", "pose": "stand", "d": 1.3 },
+                { "t": 0.3, "a": "P4", "pose": "stand", "d": 1.3 },
+                { "t": 1.4, "a": "T", "pose": "point", "d": 0.8 }
+              ],
+              "cues": [{ "t": 1.6, "d": 2.0, "text": "Aufrecht und mit Ausholschritt: rund 0,3 s Zeitverlust – in der Abwehr oft der ganze Ball." }]
+            }
+          }
+        },
+        {
+          "level": "mittel",
+          "name": "Richtungsstart auf Handzeichen",
+          "description": "Spieler in Abwehrstellung in der Mitte eines Hütchen-Dreiecks (vorne 4 m, links und rechts je 3 m). Der Trainer zeigt die Richtung, die Spieler starten sofort: nach vorne Sprint, seitlich Kreuzschritt-Start. Am Hütchen abstoppen, zurück in die Mitte traben. 2 Starts pro Serie.",
+          "progression": "Trainer täuscht (Arm angedeutet, dann andere Richtung); Distanzen auf 5–6 m.",
+          "regression": "Richtung ansagen und zeigen; seitlich mit Sidesteps statt Kreuzschritt.",
+          "constraints": ["Start nur auf Handzeichen", "Seitlich mit Kreuzschritt starten", "Abstoppen in Abwehrstellung"],
+          "coachingPoints": [
+            "Lies die Hand des Trainers wie den Arm eines Angreifers.",
+            "Der erste Schritt zeigt schon zum Hütchen.",
+            "Bremse so, dass du am Hütchen sofort wieder spielen könntest."
+          ],
+          "intensity": 7,
+          "animation": {
+            "view": "hall",
+            "noNet": true,
+            "actors": [
+              { "id": "P1", "team": "A", "g": "m", "label": "1", "pos": [-2.5, 6.5] },
+              { "id": "P2", "team": "A", "g": "f", "label": "2", "pos": [2.5, 6.5] },
+              { "id": "W1", "team": "A", "g": "f", "label": "3", "pos": [-2.5, 9.5] },
+              { "id": "W2", "team": "A", "g": "m", "label": "4", "pos": [2.5, 9.5] },
+              { "id": "T", "team": "C", "g": "x", "label": "T", "pos": [0, 1.5], "face": 180 }
+            ],
+            "objects": [
+              { "kind": "cone", "pos": [-2.5, 2.5] },
+              { "kind": "cone", "pos": [-5.5, 6.5] },
+              { "kind": "cone", "pos": [0.5, 6.5] },
+              { "kind": "cone", "pos": [2.5, 2.5] },
+              { "kind": "cone", "pos": [-0.5, 6.5] },
+              { "kind": "cone", "pos": [5.5, 6.5] }
+            ],
+            "moves": [
+              { "a": "P1", "t": 1.5, "to": [-5.2, 6.5], "style": "crossover", "d": 0.95 },
+              { "a": "P1", "t": 3.2, "to": [-2.5, 6.5], "style": "jog", "d": 1.1 },
+              { "a": "P1", "t": 5.4, "to": [-2.5, 2.8], "style": "sprint", "d": 0.9 },
+              { "a": "P1", "t": 7.2, "to": [-2.5, 6.5], "style": "jog", "d": 1.5 },
+              { "a": "P2", "t": 1.5, "to": [5.2, 6.5], "style": "crossover", "d": 0.95 },
+              { "a": "P2", "t": 3.2, "to": [2.5, 6.5], "style": "jog", "d": 1.1 },
+              { "a": "P2", "t": 5.4, "to": [2.5, 2.8], "style": "sprint", "d": 0.9 },
+              { "a": "P2", "t": 7.2, "to": [2.5, 6.5], "style": "jog", "d": 1.5 }
+            ],
+            "poses": [
+              { "t": 0.3, "a": "P1", "pose": "ready", "d": 1.2 },
+              { "t": 0.3, "a": "P2", "pose": "ready", "d": 1.2 },
+              { "t": 2.45, "a": "P1", "pose": "ready", "d": 0.75 },
+              { "t": 2.45, "a": "P2", "pose": "ready", "d": 0.75 },
+              { "t": 4.3, "a": "P1", "pose": "ready", "d": 1.1 },
+              { "t": 4.3, "a": "P2", "pose": "ready", "d": 1.1 },
+              { "t": 6.3, "a": "P1", "pose": "ready", "d": 0.9 },
+              { "t": 6.3, "a": "P2", "pose": "ready", "d": 0.9 },
+              { "t": 1.3, "a": "T", "pose": "point", "d": 0.8 },
+              { "t": 5.2, "a": "T", "pose": "point", "d": 0.8 },
+              { "t": 0.3, "a": "W1", "pose": "calfraise", "d": 8, "reps": 8 },
+              { "t": 0.3, "a": "W2", "pose": "calfraise", "d": 8, "reps": 8 }
+            ],
+            "cues": [
+              { "t": 0.6, "d": 1.0, "cp": 0, "a": "P1" },
+              { "t": 1.5, "d": 1.2, "cp": 1, "a": "P2" },
+              { "t": 6.2, "d": 1.3, "cp": 2, "a": "P1" }
+            ],
+            "marks": [
+              { "t": 1.3, "label": "Handzeichen: seitlich" },
+              { "t": 5.2, "label": "Handzeichen: vorne" }
+            ]
+          }
+        },
+        {
+          "level": "schwer",
+          "name": "Start aus dem Stütz mit Partnerduell",
+          "description": "Zwei Partner liegen nebeneinander im Liegestütz, Blick zum Trainer. Auf Signal aufspringen und diagonal 5–6 m zu dem Hütchen sprinten, das der Trainer zeigt. Wer zuerst in Abwehrstellung steht, gewinnt. Gehend zurück, 2 Duelle pro Serie, 5–6 Serien.",
+          "progression": "Trainer zeigt erst nach dem Aufspringen die Richtung; Startposition Bauchlage.",
+          "regression": "Start aus dem Kniestand, feste Richtung, Distanz 4 m.",
+          "constraints": ["Start aus dem Liegestütz", "Richtung erst auf Zeichen", "Ziel: zuerst in Abwehrstellung"],
+          "coachingPoints": [
+            "Komm vom Boden hoch wie eine gespannte Feder.",
+            "Der erste Blick geht zur Hand des Trainers.",
+            "Gewonnen hat, wer am Hütchen spielbereit steht, nicht wer vorbeirennt."
+          ],
+          "intensity": 8,
+          "animation": {
+            "view": "hall",
+            "noNet": true,
+            "actors": [
+              { "id": "P1", "team": "A", "g": "f", "label": "1", "pos": [-0.8, 7.5], "face": 0 },
+              { "id": "P2", "team": "A", "g": "m", "label": "2", "pos": [0.8, 7.5], "face": 0 },
+              { "id": "W1", "team": "A", "g": "m", "label": "3", "pos": [-3.5, 10.5] },
+              { "id": "W2", "team": "A", "g": "f", "label": "4", "pos": [3.5, 10.5] },
+              { "id": "T", "team": "C", "g": "x", "label": "T", "pos": [0, 1.5], "face": 180 }
+            ],
+            "objects": [
+              { "kind": "cone", "pos": [-4, 3] },
+              { "kind": "cone", "pos": [4, 3] },
+              { "kind": "cone", "pos": [-4.5, 7.5] },
+              { "kind": "cone", "pos": [4.5, 7.5] }
+            ],
+            "moves": [
+              { "a": "P1", "t": 2.0, "to": [-3.7, 3.3], "style": "sprint", "d": 1.1 },
+              { "a": "P1", "t": 4.4, "to": [-0.8, 7.5], "style": "walk", "d": 3.5 },
+              { "a": "P2", "t": 2.05, "to": [-3.1, 3.5], "style": "sprint", "d": 1.2 },
+              { "a": "P2", "t": 4.4, "to": [0.8, 7.5], "style": "walk", "d": 3.5 }
+            ],
+            "poses": [
+              { "t": 0.2, "a": "P1", "pose": "pushup", "d": 1.5 },
+              { "t": 0.2, "a": "P2", "pose": "pushup", "d": 1.5 },
+              { "t": 1.7, "a": "P1", "pose": "squat", "d": 0.3 },
+              { "t": 1.7, "a": "P2", "pose": "squat", "d": 0.35 },
+              { "t": 3.1, "a": "P1", "pose": "ready", "d": 0.5 },
+              { "t": 3.25, "a": "P2", "pose": "ready", "d": 1.1 },
+              { "t": 1.6, "a": "T", "pose": "point", "d": 1.0 },
+              { "t": 3.6, "a": "P1", "pose": "celebrate", "d": 0.8 },
+              { "t": 0.2, "a": "W1", "pose": "highknees", "d": 6, "reps": 10 },
+              { "t": 0.2, "a": "W2", "pose": "highknees", "d": 6, "reps": 10 }
+            ],
+            "cues": [
+              { "t": 1.6, "d": 1.0, "cp": 0, "a": "P2" },
+              { "t": 1.0, "d": 0.9, "cp": 1, "a": "P1" },
+              { "t": 3.2, "d": 1.4, "cp": 2, "a": "P1" }
+            ],
+            "marks": [
+              { "t": 1.6, "label": "Signal + Richtung" },
+              { "t": 3.1, "label": "Zuerst spielbereit" }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "ath-bremsen-wenden-box",
+      "title": "Bremsen und Wenden: Abwehr-Box 3 × 3 m",
+      "summary": "Richtungswechsel-Parcours im 3 × 3-m-Quadrat mit allen Abwehr-Laufformen (Sprint, Sidestep, Rückwärts, Kreuzschritt) und betontem Abbremsen an jedem Hütchen.",
+      "goal": "Die Spieler bremsen aus dem Lauf kontrolliert ab, wechseln die Laufrichtung ohne Umweg und halten dabei eine stabile Beinachse.",
+      "rationale": "Richtungswechsel sind zuerst Bremsaufgaben: Die exzentrische Kraft beim Abbremsen bestimmt, wie schnell die nächste Bewegung beginnt, und ein unkontrolliertes Abbremsen ist ein bekannter Mechanismus für Knieverletzungen. Das 3 × 3-m-Quadrat entspricht dem Raum, den eine Abwehrspielerin abdecken muss, und kombiniert alle Laufformen des Spiels. Kurze Belastungen mit langen Pausen halten das Tempo hoch.",
+      "category": "athletik",
+      "focus": [
+        { "focus": "athletik", "weight": 3 },
+        { "focus": "feldabwehr", "weight": 1 },
+        { "focus": "stellungsspiel", "weight": 1 }
+      ],
+      "levels": ["freizeit", "mixedliga", "ambitioniert"],
+      "durationMin": 10,
+      "players": { "min": 4, "max": 16 },
+      "courts": 0,
+      "material": ["huetchen"],
+      "intensity": 7,
+      "character": "dynamisch",
+      "contactsPerMin": 0,
+      "waitPct": 55,
+      "interval": { "work": 12, "rest": 48, "rounds": 6 },
+      "errors": [
+        { "error": "Abbremsen mit einem großen, gestreckten Schritt – das Knie wird geblockt.", "correction": "Mit mehreren kurzen Schritten abbremsen und den Körperschwerpunkt tief bringen." },
+        { "error": "Beim Sidestep kreuzen die Füße oder schlagen aneinander.", "correction": "Füße bleiben schulterbreit auseinander; der führende Fuß zieht, der andere schiebt." },
+        { "error": "Rückwärtslauf aufrecht und mit Blick nach hinten.", "correction": "Tief bleiben, Gewicht auf den Vorfüßen und Blick nach vorne, dorthin wo der Ball herkäme." }
+      ],
+      "questions": [
+        "Wie viele Schritte brauchst du, um am Hütchen sicher zu stehen?",
+        "Welche Laufform ist für dich am langsamsten – und wann kommt sie im Spiel vor?",
+        "Warum bremst du besser tief als hoch?"
+      ],
+      "mixedHints": [
+        "Wer mehr Körpergewicht bremsen muss, braucht mehr Bremsschritte: Box-Größe für diese Spieler auf 2,5 m verkleinern oder Tempo auf 80 % reduzieren, gleichzeitig mit den anderen.",
+        "Bei der Reaktionsvariante Paare mit ähnlichem Trainingsstand bilden; erfahrene Abwehrspieler bekommen Täuschungen, Einsteiger klare Ansagen."
+      ],
+      "safety": [
+        "Hütchen flach (keine Stangen), damit niemand darauf tritt und umknickt; mindestens 2 m Abstand zwischen den Boxen.",
+        "Nur in Hallenschuhen mit gutem Grip, Boden trocken; feuchte Stellen vorher abwischen.",
+        "Maximales Tempo erst nach zwei Durchgängen bei ca. 70–80 %."
+      ],
+      "tags": ["Richtungswechsel", "Abbremsen", "Agilität", "Laufformen"],
+      "variants": [
+        {
+          "level": "leicht",
+          "name": "Box mit Stopp an jedem Hütchen",
+          "description": "Sprint vorwärts zum vorderen Hütchen, Stopp in Abwehrstellung (1 s), Sidestep nach rechts, Stopp, Rückwärtslauf, Stopp, Sidestep nach links zurück zum Start. Tempo 70–80 %. Zwei Boxen nebeneinander, Partner warten und zählen die sauberen Stopps.",
+          "progression": "Stoppzeit verkürzen, Tempo steigern, dann Variante mittel.",
+          "regression": "Box auf 2 m verkleinern, alle Wege gehend-schnell statt laufend.",
+          "constraints": ["An jedem Hütchen 1 s Abwehrstellung", "Tempo 70–80 %", "Füße kreuzen nicht beim Sidestep"],
+          "coachingPoints": [
+            "Komm am Hütchen an, als würdest du gleich einen Ball baggern.",
+            "Bremse mit vielen kleinen Schritten.",
+            "Halte deinen Blick immer dorthin, wo das Netz wäre."
+          ],
+          "intensity": 6,
+          "animation": {
+            "view": "hall",
+            "noNet": true,
+            "actors": [
+              { "id": "P1", "team": "A", "g": "f", "label": "1", "pos": [-3.5, 7], "face": 0 },
+              { "id": "P2", "team": "A", "g": "m", "label": "2", "pos": [1.5, 7], "face": 0 },
+              { "id": "W1", "team": "A", "g": "m", "label": "3", "pos": [-4.5, 8.5], "face": 0 },
+              { "id": "W2", "team": "A", "g": "f", "label": "4", "pos": [0.5, 8.5], "face": 0 }
+            ],
+            "objects": [
+              { "kind": "cone", "pos": [-3.5, 7] },
+              { "kind": "cone", "pos": [-3.5, 4] },
+              { "kind": "cone", "pos": [-0.5, 4] },
+              { "kind": "cone", "pos": [-0.5, 7] },
+              { "kind": "cone", "pos": [1.5, 7] },
+              { "kind": "cone", "pos": [1.5, 4] },
+              { "kind": "cone", "pos": [4.5, 4] },
+              { "kind": "cone", "pos": [4.5, 7] }
+            ],
+            "moves": [
+              { "a": "P1", "t": 0.5, "to": [-3.5, 4.2], "style": "run", "d": 1.1 },
+              { "a": "P1", "t": 2.6, "to": [-0.7, 4.2], "style": "shuffle", "d": 1.3 },
+              { "a": "P1", "t": 4.9, "to": [-0.7, 6.8], "style": "back", "d": 1.4 },
+              { "a": "P1", "t": 7.3, "to": [-3.5, 7], "style": "shuffle", "d": 1.3 },
+              { "a": "P2", "t": 1.0, "to": [1.5, 4.2], "style": "run", "d": 1.1 },
+              { "a": "P2", "t": 3.1, "to": [4.3, 4.2], "style": "shuffle", "d": 1.3 },
+              { "a": "P2", "t": 5.4, "to": [4.3, 6.8], "style": "back", "d": 1.4 },
+              { "a": "P2", "t": 7.8, "to": [1.5, 7], "style": "shuffle", "d": 1.3 }
+            ],
+            "poses": [
+              { "t": 1.6, "a": "P1", "pose": "ready", "d": 1.0 },
+              { "t": 3.9, "a": "P1", "pose": "ready", "d": 1.0 },
+              { "t": 6.3, "a": "P1", "pose": "ready", "d": 1.0 },
+              { "t": 2.1, "a": "P2", "pose": "ready", "d": 1.0 },
+              { "t": 4.4, "a": "P2", "pose": "ready", "d": 1.0 },
+              { "t": 6.8, "a": "P2", "pose": "ready", "d": 1.0 },
+              { "t": 0.5, "a": "W1", "pose": "point", "d": 1.0 },
+              { "t": 6.0, "a": "W2", "pose": "point", "d": 1.0 }
+            ],
+            "cues": [
+              { "t": 1.6, "d": 1.2, "cp": 0, "a": "P1" },
+              { "t": 2.8, "d": 1.3, "cp": 1, "a": "P2" },
+              { "t": 5.0, "d": 1.4, "cp": 2, "a": "P1" }
+            ],
+            "marks": [
+              { "t": 1.6, "label": "Stopp in Abwehrstellung" },
+              { "t": 4.9, "label": "Rückwärts tief bleiben" }
+            ]
+          }
+        },
+        {
+          "level": "mittel",
+          "name": "Box im Volltempo mit Kreuzschritt",
+          "description": "Gleiche Box ohne Stopps im Volltempo: Sprint vor, Sidestep rechts, Rückwärtslauf, Kreuzschritt-Lauf links zurück. Pro Serie zwei Runden in entgegengesetzter Richtung (ca. 10–12 s), danach 45–50 s Pause.",
+          "progression": "Am vorderen Hütchen zusätzlich Bodenberührung mit der Hand, Box auf 4 × 4 m vergrößern.",
+          "regression": "Nur eine Runde pro Serie, Kreuzschritt durch Sidestep ersetzen.",
+          "constraints": ["Volltempo", "Zwei Runden, Richtung wechseln", "Kurven eng um die Hütchen"],
+          "coachingPoints": [
+            "Schneide die Hütchen so eng, als wären sie Gegenspieler.",
+            "Bleib beim Richtungswechsel so tief wie ein Tischtennisspieler.",
+            "Zieh nach jedem Hütchen sofort in die neue Richtung."
+          ],
+          "intensity": 8,
+          "animation": {
+            "view": "hall",
+            "noNet": true,
+            "actors": [
+              { "id": "P1", "team": "A", "g": "m", "label": "1", "pos": [-3.5, 7], "face": 0 },
+              { "id": "P2", "team": "A", "g": "f", "label": "2", "pos": [1.5, 7], "face": 0 },
+              { "id": "W1", "team": "A", "g": "f", "label": "3", "pos": [-4.5, 8.5], "face": 0 },
+              { "id": "W2", "team": "A", "g": "m", "label": "4", "pos": [0.5, 8.5], "face": 0 }
+            ],
+            "objects": [
+              { "kind": "cone", "pos": [-3.5, 7] },
+              { "kind": "cone", "pos": [-3.5, 4] },
+              { "kind": "cone", "pos": [-0.5, 4] },
+              { "kind": "cone", "pos": [-0.5, 7] },
+              { "kind": "cone", "pos": [1.5, 7] },
+              { "kind": "cone", "pos": [1.5, 4] },
+              { "kind": "cone", "pos": [4.5, 4] },
+              { "kind": "cone", "pos": [4.5, 7] }
+            ],
+            "moves": [
+              { "a": "P1", "t": 0.5, "to": [-3.5, 4], "style": "sprint", "d": 0.75 },
+              { "a": "P1", "t": 1.25, "to": [-0.5, 4], "style": "shuffle", "d": 1.2 },
+              { "a": "P1", "t": 2.45, "to": [-0.5, 7], "style": "back", "d": 1.35 },
+              { "a": "P1", "t": 3.8, "to": [-3.5, 7], "style": "crossover", "d": 0.95 },
+              { "a": "P1", "t": 4.75, "to": [-3.5, 4], "style": "sprint", "d": 0.75 },
+              { "a": "P1", "t": 5.5, "to": [-0.5, 4], "style": "shuffle", "d": 1.2 },
+              { "a": "P1", "t": 6.7, "to": [-0.5, 7], "style": "back", "d": 1.35 },
+              { "a": "P1", "t": 8.05, "to": [-3.5, 7], "style": "crossover", "d": 0.95 },
+              { "a": "P2", "t": 0.5, "to": [1.5, 4], "style": "sprint", "d": 0.75 },
+              { "a": "P2", "t": 1.25, "to": [4.5, 4], "style": "shuffle", "d": 1.2 },
+              { "a": "P2", "t": 2.45, "to": [4.5, 7], "style": "back", "d": 1.35 },
+              { "a": "P2", "t": 3.8, "to": [1.5, 7], "style": "crossover", "d": 0.95 },
+              { "a": "P2", "t": 4.75, "to": [1.5, 4], "style": "sprint", "d": 0.75 },
+              { "a": "P2", "t": 5.5, "to": [4.5, 4], "style": "shuffle", "d": 1.2 },
+              { "a": "P2", "t": 6.7, "to": [4.5, 7], "style": "back", "d": 1.35 },
+              { "a": "P2", "t": 8.05, "to": [1.5, 7], "style": "crossover", "d": 0.95 }
+            ],
+            "poses": [
+              { "t": 0.3, "a": "W1", "pose": "calfraise", "d": 9, "reps": 9 },
+              { "t": 0.3, "a": "W2", "pose": "calfraise", "d": 9, "reps": 9 },
+              { "t": 9.0, "a": "P1", "pose": "ready", "d": 0.8 },
+              { "t": 9.0, "a": "P2", "pose": "ready", "d": 0.8 }
+            ],
+            "cues": [
+              { "t": 1.0, "d": 1.3, "cp": 0, "a": "P1" },
+              { "t": 2.5, "d": 1.3, "cp": 1, "a": "P2" },
+              { "t": 3.8, "d": 1.2, "cp": 2, "a": "P1" }
+            ],
+            "marks": [
+              { "t": 0.5, "label": "Runde 1" },
+              { "t": 4.75, "label": "Runde 2" }
+            ]
+          }
+        },
+        {
+          "level": "schwer",
+          "name": "Reaktive Box: Hütchen auf Zuruf",
+          "description": "Spieler steht in Abwehrstellung in der Mitte der Box. Der Partner ruft eine Hütchennummer (1–4), der Spieler läuft mit der passenden Laufform hin (vorne Sprint, seitlich Sidestep, hinten Rückwärtslauf), berührt den Boden neben dem Hütchen und kehrt in die Mitte zurück. 5 Rufe pro Serie, dann Rollentausch.",
+          "progression": "Zwei Nummern direkt hintereinander rufen; der Partner zeigt statt zu rufen.",
+          "regression": "Feste Reihenfolge, nur 3 Rufe pro Serie.",
+          "constraints": ["Laufform passend zur Richtung", "Bodenberührung am Hütchen", "Nach jedem Hütchen zurück in die Mitte"],
+          "coachingPoints": [
+            "Starte schon beim ersten Laut der Nummer.",
+            "Berühre den Boden, als würdest du einen flachen Ball retten.",
+            "Komm in die Mitte zurück, bevor der nächste Ruf kommt."
+          ],
+          "intensity": 8,
+          "animation": {
+            "view": "hall",
+            "noNet": true,
+            "actors": [
+              { "id": "P1", "team": "A", "g": "f", "label": "1", "pos": [-2, 5.5], "face": 0 },
+              { "id": "R1", "team": "A", "g": "m", "label": "R", "pos": [-2, 8.8], "face": 180 },
+              { "id": "P2", "team": "A", "g": "m", "label": "2", "pos": [3, 5.5], "face": 0 },
+              { "id": "R2", "team": "A", "g": "f", "label": "R", "pos": [3, 8.8], "face": 180 }
+            ],
+            "objects": [
+              { "kind": "cone", "pos": [-3.5, 4], "label": "1" },
+              { "kind": "cone", "pos": [-0.5, 4], "label": "2" },
+              { "kind": "cone", "pos": [-0.5, 7], "label": "3" },
+              { "kind": "cone", "pos": [-3.5, 7], "label": "4" },
+              { "kind": "cone", "pos": [1.5, 4], "label": "1" },
+              { "kind": "cone", "pos": [4.5, 4], "label": "2" },
+              { "kind": "cone", "pos": [4.5, 7], "label": "3" },
+              { "kind": "cone", "pos": [1.5, 7], "label": "4" }
+            ],
+            "moves": [
+              { "a": "P1", "t": 1.0, "to": [-3.2, 4.3], "style": "sprint", "d": 0.6 },
+              { "a": "P1", "t": 2.1, "to": [-2, 5.5], "style": "back", "d": 0.9 },
+              { "a": "P1", "t": 3.5, "to": [-0.8, 6.7], "style": "back", "d": 0.9 },
+              { "a": "P1", "t": 4.9, "to": [-2, 5.5], "style": "sprint", "d": 0.6 },
+              { "a": "P1", "t": 6.1, "to": [-3.2, 6.7], "style": "back", "d": 0.9 },
+              { "a": "P1", "t": 7.5, "to": [-2, 5.5], "style": "sprint", "d": 0.6 },
+              { "a": "P2", "t": 1.6, "to": [4.2, 4.3], "style": "sprint", "d": 0.6 },
+              { "a": "P2", "t": 2.7, "to": [3, 5.5], "style": "back", "d": 0.9 },
+              { "a": "P2", "t": 4.1, "to": [1.8, 6.7], "style": "back", "d": 0.9 },
+              { "a": "P2", "t": 5.5, "to": [3, 5.5], "style": "sprint", "d": 0.6 },
+              { "a": "P2", "t": 6.7, "to": [1.8, 4.3], "style": "sprint", "d": 0.6 },
+              { "a": "P2", "t": 7.8, "to": [3, 5.5], "style": "back", "d": 0.9 }
+            ],
+            "poses": [
+              { "t": 0.2, "a": "P1", "pose": "ready", "d": 0.8 },
+              { "t": 1.6, "a": "P1", "pose": "squat", "d": 0.5 },
+              { "t": 3.0, "a": "P1", "pose": "ready", "d": 0.5 },
+              { "t": 4.4, "a": "P1", "pose": "squat", "d": 0.5 },
+              { "t": 5.5, "a": "P1", "pose": "ready", "d": 0.6 },
+              { "t": 7.0, "a": "P1", "pose": "squat", "d": 0.5 },
+              { "t": 8.1, "a": "P1", "pose": "ready", "d": 0.8 },
+              { "t": 0.2, "a": "P2", "pose": "ready", "d": 1.4 },
+              { "t": 2.2, "a": "P2", "pose": "squat", "d": 0.5 },
+              { "t": 3.6, "a": "P2", "pose": "ready", "d": 0.5 },
+              { "t": 5.0, "a": "P2", "pose": "squat", "d": 0.5 },
+              { "t": 6.1, "a": "P2", "pose": "ready", "d": 0.6 },
+              { "t": 7.3, "a": "P2", "pose": "squat", "d": 0.5 },
+              { "t": 8.7, "a": "P2", "pose": "ready", "d": 0.8 },
+              { "t": 0.8, "a": "R1", "pose": "point", "d": 0.6 },
+              { "t": 3.3, "a": "R1", "pose": "point", "d": 0.6 },
+              { "t": 5.9, "a": "R1", "pose": "point", "d": 0.6 },
+              { "t": 1.4, "a": "R2", "pose": "point", "d": 0.6 },
+              { "t": 3.9, "a": "R2", "pose": "point", "d": 0.6 },
+              { "t": 6.5, "a": "R2", "pose": "point", "d": 0.6 }
+            ],
+            "cues": [
+              { "t": 0.8, "d": 1.0, "cp": 0, "a": "P1" },
+              { "t": 1.6, "d": 1.2, "cp": 1, "a": "P1" },
+              { "t": 2.7, "d": 1.3, "cp": 2, "a": "P2" }
+            ],
+            "marks": [
+              { "t": 0.8, "label": "Ruf „1“" },
+              { "t": 3.3, "label": "Ruf „3“" },
+              { "t": 5.9, "label": "Ruf „4“" }
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}

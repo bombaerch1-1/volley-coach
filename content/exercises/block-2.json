@@ -1,0 +1,657 @@
+{
+  "exercises": [
+    {
+      "id": "blo-doppelblock-schliessen",
+      "title": "Doppelblock schließen: Mitte läuft zu Außen",
+      "summary": "Der Mittelblocker schließt an den Außenblock an – erst gegen den Trainer vom Kasten, dann gegen echte Angreifer auf beiden Seiten. Im 4-2 ist der Zuspieler auf Position 2 der Außenblocker rechts.",
+      "goal": "Der Außenblock steht vor der Schlaghand, die Mitte schließt die Lücke, und beide springen gleichzeitig ab, sodass kein Ball zwischen den Händen durchgeht.",
+      "rationale": "Ein Doppelblock ist eine Koordinationsaufgabe zwischen zwei Spielern: Der Außenblock gibt die Position vor, die Mitte richtet sich nach ihm. Deshalb wird die Abstimmung zunächst gegen einen kontrollierbaren Trainerschlag und erst danach gegen echte Angreifer geübt, deren Anlauf als Auslöser dient (repräsentatives Lerndesign). Die schwere Variante mit Angriffen auf beiden Seiten erzeugt den spieltypischen Zeitdruck des Rückwegs zur Mitte.",
+      "category": "technik",
+      "focus": [
+        { "focus": "block", "weight": 3 },
+        { "focus": "kommunikation", "weight": 2 },
+        { "focus": "stellungsspiel", "weight": 1 }
+      ],
+      "levels": ["freizeit", "mixedliga", "ambitioniert"],
+      "durationMin": 15,
+      "players": { "min": 5, "max": 12 },
+      "courts": 1,
+      "material": ["baelle", "netz", "kasten", "huetchen"],
+      "intensity": 6,
+      "character": "dynamisch",
+      "contactsPerMin": 1.5,
+      "waitPct": 45,
+      "errors": [
+        { "error": "Die Mitte kommt zu spät und springt seitlich in den Außenblocker hinein – Lücke und Zusammenstoß.", "correction": "Früher starten (mit dem Zuspiel), letzter Schritt bremst; die Mitte springt senkrecht neben dem Außenblock ab, nicht in ihn hinein." },
+        { "error": "Außenblocker richtet sich nach der Mitte statt nach dem Angreifer und steht zu weit innen.", "correction": "Außenblock stellt sich vor die Schlagschulter des Angreifers; die Mitte schließt an – nie umgekehrt." },
+        { "error": "Beide springen zu unterschiedlichen Zeitpunkten, der Block hat für einen Moment nur eine Hand oben.", "correction": "Der Außenblocker gibt das Signal („Hoch!“), beide springen gemeinsam." }
+      ],
+      "questions": [
+        "Wer bestimmt beim Doppelblock die Position – und warum?",
+        "Woran erkennst du als Mitte, wann du losläufst?",
+        "Was macht ihr, wenn die Mitte nicht mehr rechtzeitig ankommt?"
+      ],
+      "mixedHints": [
+        "Haben die beiden Blocker unterschiedliche Reichhöhen, übernimmt der Spieler mit der größeren Reichhöhe den Ball über die Kante; der andere sorgt mit gut ausgerichteten Händen für die geschlossene Fläche.",
+        "Im 4-2 ist der Zuspieler auf Position 2 oft Außenblocker: Mitte und Zuspieler vereinbaren vorher, wer bei knappen Bällen Platz macht, damit der Zuspieler schnell zum Stellen kommt."
+      ],
+      "safety": [
+        "Kollisionen vermeiden: Die Mitte springt senkrecht ab und landet auf ihrem Absprungpunkt; beide landen beidbeinig vor der Mittellinie.",
+        "Kein Landen unter dem Netz – Angreifer und Blocker achten auf die Mittellinie, vor allem nach langen Laufwegen.",
+        "Trainer auf dem Kasten schlägt erst, wenn beide Blocker stehen; Schlaghärte an das Niveau anpassen."
+      ],
+      "tags": ["Doppelblock", "Mittelblock", "4-2", "Kommunikation"],
+      "variants": [
+        {
+          "level": "leicht",
+          "name": "Mitte schließt zum stehenden Außenblock",
+          "description": "Außenblocker stehen auf Position 4 und 2 (rechts der Zuspieler) vor je einem Kasten. Die Mitte startet in der Mitte und läuft mit Sidesteps zu Position 4, schließt an, beide blocken den Schlag vom Kasten. Danach zurück zur Mitte und zum Zuspieler auf Position 2. 6 Doppelblocks, dann Wechsel der Mitte.",
+          "progression": "Trainer zeigt die Seite erst kurz vor dem Schlag; Kreuzschritt statt Sidestep.",
+          "regression": "Nur eine Seite; Trainer wirft beidhändig; Mitte läuft ohne Sprung an und streckt nur die Arme.",
+          "constraints": ["Außenblock steht vor dem Kasten", "Mitte startet auf Höhe der Antenne der Mitte", "Gemeinsamer Absprung auf Ruf „Hoch!“"],
+          "coachingPoints": [
+            "Lauf, bis zwischen deinen Händen und denen des Außenblocks kein Ball mehr durchpasst.",
+            "Der Außenblock steht vor der Schlaghand – richte dich nach ihm.",
+            "Springt gemeinsam auf den Ruf „Hoch!“."
+          ],
+          "intensity": 5,
+          "animation": {
+            "view": "full",
+            "actors": [
+              { "id": "A4", "team": "A", "g": "f", "label": "B", "pos": [-3.0, 0.5] },
+              { "id": "M", "team": "A", "g": "m", "label": "M", "pos": [0, 0.5] },
+              { "id": "Z", "team": "A", "g": "m", "label": "Z", "pos": [3.0, 0.5] },
+              { "id": "T1", "team": "C", "g": "m", "label": "T", "pos": [-2.6, -1.6] },
+              { "id": "T2", "team": "C", "g": "f", "label": "H", "pos": [2.6, -1.6] }
+            ],
+            "objects": [
+              { "kind": "box", "pos": [-2.6, -1.6] },
+              { "kind": "box", "pos": [2.6, -1.6] },
+              { "kind": "cone", "pos": [0, 1.2] }
+            ],
+            "moves": [
+              { "a": "M", "t": 0.6, "to": [-2.1, 0.5], "style": "shuffle", "d": 1.0 },
+              { "a": "M", "t": 3.4, "to": [0, 0.5], "style": "shuffle", "d": 1.0 },
+              { "a": "M", "t": 4.5, "to": [2.1, 0.5], "style": "shuffle", "d": 1.0 }
+            ],
+            "touches": [
+              { "t": 1.5, "a": "T1", "act": "toss", "b": "b1" },
+              { "t": 2.3, "a": "T1", "act": "hit", "b": "b1" },
+              { "t": 2.65, "a": "A4", "act": "block", "b": "b1", "to": [-2.6, -2.8], "d": 0.5 },
+              { "t": 5.3, "a": "T2", "act": "toss", "b": "b2" },
+              { "t": 6.1, "a": "T2", "act": "hit", "b": "b2" },
+              { "t": 6.45, "a": "Z", "act": "block", "b": "b2", "to": [2.5, -2.8], "d": 0.5 }
+            ],
+            "poses": [
+              { "t": 2.3, "a": "M", "pose": "jump", "d": 0.7 },
+              { "t": 6.1, "a": "M", "pose": "jump", "d": 0.7 }
+            ],
+            "cues": [
+              { "t": 0.7, "d": 1.3, "cp": 0, "a": "M" },
+              { "t": 1.6, "d": 1.0, "cp": 1, "a": "A4" },
+              { "t": 5.8, "d": 1.2, "cp": 2, "a": "Z" }
+            ],
+            "marks": [
+              { "t": 2.3, "label": "Gemeinsamer Absprung" },
+              { "t": 3.4, "label": "Zurück zur Mitte" }
+            ],
+            "wrong": {
+              "label": "Mitte startet zu spät: Lücke im Block, Ball geht durch",
+              "moves": [
+                { "a": "M", "t": 1.4, "to": [-2.1, 0.5], "style": "shuffle", "d": 1.2 },
+                { "a": "M", "t": 3.4, "to": [0, 0.5], "style": "shuffle", "d": 1.0 },
+                { "a": "M", "t": 4.5, "to": [2.1, 0.5], "style": "shuffle", "d": 1.0 }
+              ],
+              "touches": [
+                { "t": 1.5, "a": "T1", "act": "toss", "b": "b1" },
+                { "t": 2.3, "a": "T1", "act": "hit", "b": "b1", "to": [-2.2, 3.8], "d": 1.05 },
+                { "t": 5.3, "a": "T2", "act": "toss", "b": "b2" },
+                { "t": 6.1, "a": "T2", "act": "hit", "b": "b2" },
+                { "t": 6.45, "a": "Z", "act": "block", "b": "b2", "to": [2.5, -2.8], "d": 0.5 }
+              ],
+              "poses": [{ "t": 6.1, "a": "M", "pose": "jump", "d": 0.7 }],
+              "cues": [
+                { "t": 2.0, "d": 1.8, "text": "Mitte ist beim Schlag noch unterwegs – zwischen den Blockern bleibt eine Lücke." }
+              ]
+            }
+          }
+        },
+        {
+          "level": "mittel",
+          "name": "Doppelblock gegen echten Angreifer auf Position 4",
+          "description": "Gegenüber wirft der Trainer einem Angreifer auf dessen Position 4 hoch an. Auf unserer Seite blockt der Zuspieler (Position 2) außen, die Mitte schließt mit dem Anlauf des Angreifers an. Danach wechselt der Angriff auf die andere Seite: Die Mitte läuft zurück und schließt an den Blocker auf Position 4 an. 8 Angriffe, dann rotieren Angreifer und Blocker.",
+          "progression": "Zuspiel etwas schneller; Angreifer darf Linie oder Diagonale wählen.",
+          "regression": "Angreifer schlägt aus dem Stand; Mitte steht schon auf halbem Weg.",
+          "constraints": ["Mitte startet mit dem Anwurf", "Außenblock stellt sich vor die Schlagschulter", "Nach jedem Block zurück zur Grundposition"],
+          "coachingPoints": [
+            "Starte, sobald der Ball die Hand des Zuspielers verlässt.",
+            "Bleib neben deinem Außenblocker stehen, Schulter an Schulter.",
+            "Spring, wenn der Angreifer abspringt – nicht vorher."
+          ],
+          "animation": {
+            "view": "full",
+            "actors": [
+              { "id": "A4", "team": "A", "g": "f", "label": "B", "pos": [-3.0, 0.5] },
+              { "id": "M", "team": "A", "g": "m", "label": "M", "pos": [0, 0.5] },
+              { "id": "Z", "team": "A", "g": "f", "label": "Z", "pos": [3.0, 0.5] },
+              { "id": "T", "team": "C", "g": "m", "label": "T", "pos": [-1.0, -0.8] },
+              { "id": "H", "team": "B", "g": "m", "label": "H", "pos": [4.0, -3.5] },
+              { "id": "H2", "team": "B", "g": "f", "label": "D", "pos": [-4.0, -3.5] }
+            ],
+            "objects": [],
+            "moves": [
+              { "a": "M", "t": 1.4, "to": [2.1, 0.5], "style": "shuffle", "d": 1.0 },
+              { "a": "H", "t": 1.6, "to": [3.3, -1.0], "style": "approach", "d": 0.9 },
+              { "a": "M", "t": 3.8, "to": [0, 0.5], "style": "shuffle", "d": 1.0 },
+              { "a": "M", "t": 4.9, "to": [-2.2, 0.5], "style": "shuffle", "d": 1.0 },
+              { "a": "H2", "t": 5.0, "to": [-3.3, -1.0], "style": "approach", "d": 0.9 }
+            ],
+            "touches": [
+              { "t": 1.3, "a": "T", "act": "toss", "b": "b1" },
+              { "t": 2.8, "a": "H", "act": "attack", "b": "b1" },
+              { "t": 3.1, "a": "Z", "act": "block", "b": "b1", "to": [2.5, -3.0], "d": 0.5 },
+              { "t": 4.4, "a": "T", "act": "toss", "b": "b2" },
+              { "t": 6.0, "a": "H2", "act": "attack", "b": "b2" },
+              { "t": 6.3, "a": "A4", "act": "block", "b": "b2", "to": [-2.6, -3.0], "d": 0.5 }
+            ],
+            "poses": [
+              { "t": 2.75, "a": "M", "pose": "jump", "d": 0.7 },
+              { "t": 5.95, "a": "M", "pose": "jump", "d": 0.7 }
+            ],
+            "cues": [
+              { "t": 1.3, "d": 1.2, "cp": 0, "a": "M" },
+              { "t": 2.5, "d": 1.2, "cp": 2, "a": "Z" },
+              { "t": 5.0, "d": 1.4, "cp": 1, "a": "M" }
+            ],
+            "marks": [
+              { "t": 1.3, "label": "Anwurf: Mitte startet" },
+              { "t": 2.8, "label": "Angriff in den Doppelblock" }
+            ]
+          }
+        },
+        {
+          "level": "schwer",
+          "name": "Doppelblock im Wechsel unter Zeitdruck",
+          "description": "Zwei Angreifer gegenüber (Position 4 und 2), der Trainer spielt schnell nacheinander zu. Die Mitte muss nach dem ersten Doppelblock landen, zur Mitte zurück und sofort auf die andere Seite schließen. Hinter dem Block steht eine Abwehrspielerin auf Position 5, die Bälle durch eine Lücke abwehrt. 3 Serien à 4 Angriffe.",
+          "progression": "Angreifer schlägt bei offenem Block gezielt durch die Lücke; Abstand zwischen den Zuspielen verkürzen.",
+          "regression": "Pause zwischen den Angriffen; nur ein Angreifer im Wechsel der Seiten.",
+          "constraints": ["Zwei Angriffe in Folge", "Mitte landet und läuft sofort um", "Ball durch die Lücke = Punkt Angreifer"],
+          "coachingPoints": [
+            "Lande, schau zum Zuspieler und lauf schon wieder.",
+            "Mit Kreuzschritt zur anderen Seite, letzter Schritt bremst dich.",
+            "Deine Außenhand schließt an die Innenhand des Außenblocks an."
+          ],
+          "intensity": 7,
+          "animation": {
+            "view": "full",
+            "actors": [
+              { "id": "A4", "team": "A", "g": "m", "label": "B", "pos": [-3.0, 0.5] },
+              { "id": "M", "team": "A", "g": "f", "label": "M", "pos": [0, 0.5] },
+              { "id": "Z", "team": "A", "g": "m", "label": "Z", "pos": [3.0, 0.5] },
+              { "id": "D5", "team": "A", "g": "f", "label": "D", "pos": [-3.0, 6.5] },
+              { "id": "T", "team": "C", "g": "m", "label": "T", "pos": [-1.0, -0.8] },
+              { "id": "H", "team": "B", "g": "f", "label": "H", "pos": [4.0, -3.5] },
+              { "id": "H2", "team": "B", "g": "m", "label": "D", "pos": [-4.0, -3.5] }
+            ],
+            "objects": [],
+            "moves": [
+              { "a": "M", "t": 0.9, "to": [2.1, 0.5], "style": "crossover", "d": 0.8 },
+              { "a": "H", "t": 1.2, "to": [3.3, -1.0], "style": "approach", "d": 0.9 },
+              { "a": "M", "t": 2.9, "to": [-2.2, 0.5], "style": "crossover", "d": 1.4 },
+              { "a": "H2", "t": 3.6, "to": [-3.3, -1.0], "style": "approach", "d": 0.9 }
+            ],
+            "touches": [
+              { "t": 0.8, "a": "T", "act": "toss", "b": "b1" },
+              { "t": 2.2, "a": "H", "act": "attack", "b": "b1" },
+              { "t": 2.5, "a": "M", "act": "block", "b": "b1", "to": [1.6, -2.8], "d": 0.5 },
+              { "t": 3.1, "a": "T", "act": "toss", "b": "b2" },
+              { "t": 4.6, "a": "H2", "act": "attack", "b": "b2" },
+              { "t": 4.9, "a": "A4", "act": "block", "b": "b2", "to": [-2.6, -3.0], "d": 0.5 }
+            ],
+            "poses": [
+              { "t": 2.15, "a": "Z", "pose": "jump", "d": 0.7 },
+              { "t": 4.55, "a": "M", "pose": "jump", "d": 0.7 }
+            ],
+            "cues": [
+              { "t": 2.7, "d": 1.2, "cp": 0, "a": "M" },
+              { "t": 3.3, "d": 1.2, "cp": 1, "a": "M" },
+              { "t": 4.5, "d": 1.2, "cp": 2, "a": "M" }
+            ],
+            "marks": [
+              { "t": 2.5, "label": "Erster Doppelblock" },
+              { "t": 4.9, "label": "Zweiter Doppelblock nach 2,4 s" }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "blo-mixed-reichhoehe",
+      "title": "Blocken gegen Angreifer mit unterschiedlicher Reichhöhe",
+      "summary": "Echte Angriffe von der Gegenseite durch Angreifer mit verschiedenen Leistungsprofilen: Die Blocker passen Absprungzeitpunkt und Handhaltung an Treffhöhe und Schlagart an.",
+      "goal": "Die Blocker orientieren ihren Absprung am Absprung und der Treffhöhe des jeweiligen Angreifers und wählen die passende Handhaltung (steil und weit übergreifend oder früh und flach).",
+      "rationale": "In Mixed-Teams schwanken Treffhöhe, Schlaghärte und Schlagwahl der Angreifer stark – ein einziger, eingeschliffener Blockrhythmus passt deshalb nie für alle. Die Übung bietet bewusst wechselnde Angreiferprofile an, damit die Blocker Informationen aus Anlauf, Absprung und Armzug nutzen lernen (Variabilität, repräsentatives Lerndesign). Die schwere Variante koppelt den Block an die Abwehr dahinter, weil Platzierungsschläge und Lobs im Mixed-Spiel häufig sind.",
+      "category": "komplex",
+      "focus": [
+        { "focus": "block", "weight": 3 },
+        { "focus": "angriff", "weight": 2 },
+        { "focus": "spielverstaendnis", "weight": 1 }
+      ],
+      "levels": ["freizeit", "mixedliga", "ambitioniert"],
+      "durationMin": 15,
+      "players": { "min": 6, "max": 12 },
+      "courts": 1,
+      "material": ["baelle", "netz", "ballwagen"],
+      "intensity": 6,
+      "character": "dynamisch",
+      "contactsPerMin": 1.5,
+      "waitPct": 45,
+      "errors": [
+        { "error": "Blocker springt gegen alle Angreifer im gleichen Rhythmus und ist bei hoch treffenden Angreifern schon wieder auf dem Weg nach unten.", "correction": "Absprung an den Angreifer koppeln: erst springt der Angreifer, dann der Blocker – je höher der Treffpunkt, desto größer der Abstand." },
+        { "error": "Gegen Angreifer, die knapp über der Netzkante treffen, greifen die Hände zu spät über die Kante; der Ball wird flach durchgeschlagen.", "correction": "Früher springen und die Hände sofort flach über die Kante schieben, statt erst nach oben zu strecken." },
+        { "error": "Blocker reagiert auf jeden Lob mit Hinterherschauen, die Abwehr dahinter steht ungeordnet.", "correction": "Block bleibt hoch bis zur Landung; der Sicherer im Feld übernimmt Lobs und ruft." }
+      ],
+      "questions": [
+        "Woran erkennst du, wie hoch ein Angreifer den Ball treffen wird?",
+        "Was änderst du gegen einen Angreifer, der sehr hart schlägt, im Vergleich zu einem, der platziert spielt?",
+        "Wann lohnt sich ein Block gar nicht und die Abwehr ist wichtiger?"
+      ],
+      "mixedHints": [
+        "Angreifer und Blocker über ihr Leistungsprofil einteilen, nicht über das Geschlecht: Treffhöhe, Schlaghärte und bevorzugte Schlagart (hart, platziert, Lob) entscheiden über das Blockverhalten.",
+        "Wer eine geringere Reichhöhe hat, blockt gegen sehr hoch treffende Angreifer eher „soft“ (Hände nach hinten gekippt, Ball nach oben abfälschen) – das ist eine taktische Entscheidung, kein Defizit.",
+        "Wer sehr hart schlägt, dosiert in den leichten Varianten, bis die Blocker die Landung sicher beherrschen."
+      ],
+      "safety": [
+        "Angreifer und Blocker landen beidbeinig vor der Mittellinie; Angreifer mit langem Anlauf achten besonders auf das Netz und die Mittellinie.",
+        "Bälle nach jedem Angriff sofort aus dem Landebereich beider Seiten rollen.",
+        "Abwehrspieler hinter dem Block stehen außerhalb der direkten Schlaglinie in die Blockhände, um abgefälschte Bälle nicht ins Gesicht zu bekommen."
+      ],
+      "tags": ["Block", "Mixed", "Reichhöhe", "Angriff", "Timing"],
+      "variants": [
+        {
+          "level": "leicht",
+          "name": "Ein Blocker, zwei Angreiferprofile im Wechsel",
+          "description": "Gegenüber stehen zwei bis drei Angreifer mit unterschiedlicher Treffhöhe hintereinander auf deren Position 4. Der Trainer wirft hoch an. Auf unserer Seite blockt ein Spieler auf Position 2 (im 4-2 der Zuspieler) im Einerblock. Die Reihenfolge der Angreifer ist angesagt. 10 Angriffe, dann Wechsel des Blockers.",
+          "progression": "Reihenfolge der Angreifer unangekündigt; Angreifer dürfen zwischen Schlag und Shot wählen.",
+          "regression": "Angreifer schlagen aus dem Stand vom Kasten bzw. mit halbem Anlauf; Blocker nur mit kleinem Sprung.",
+          "constraints": ["Hohes Zuspiel", "Reihenfolge der Angreifer angesagt", "Einerblock auf Position 2"],
+          "coachingPoints": [
+            "Spring nach dem Angreifer ab – je höher er trifft, desto später.",
+            "Stell dich vor die Schlaghand des jeweiligen Angreifers.",
+            "Lenk den Ball nach unten vor die Füße des Angreifers."
+          ],
+          "intensity": 5,
+          "animation": {
+            "view": "full",
+            "actors": [
+              { "id": "Z", "team": "A", "g": "f", "label": "Z", "pos": [3.0, 0.5] },
+              { "id": "T", "team": "C", "g": "m", "label": "T", "pos": [-1.0, -0.8] },
+              { "id": "H1", "team": "B", "g": "m", "label": "H", "pos": [4.2, -3.6] },
+              { "id": "H2", "team": "B", "g": "f", "label": "H", "pos": [4.6, -4.6] }
+            ],
+            "objects": [
+              { "kind": "ballcart", "pos": [-2.0, -2.5] }
+            ],
+            "moves": [
+              { "a": "H1", "t": 1.4, "to": [3.3, -1.0], "style": "approach", "d": 0.9 },
+              { "a": "H1", "t": 3.0, "to": [5.0, -5.2], "style": "walk", "d": 2.0 },
+              { "a": "H2", "t": 3.0, "to": [4.2, -3.6], "style": "jog", "d": 0.6 },
+              { "a": "H2", "t": 4.3, "to": [3.3, -1.0], "style": "approach", "d": 0.9 }
+            ],
+            "touches": [
+              { "t": 0.8, "a": "T", "act": "toss", "b": "b1" },
+              { "t": 2.4, "a": "H1", "act": "attack", "b": "b1" },
+              { "t": 2.7, "a": "Z", "act": "block", "b": "b1", "to": [2.6, -3.0], "d": 0.5 },
+              { "t": 3.8, "a": "T", "act": "toss", "b": "b2" },
+              { "t": 5.3, "a": "H2", "act": "attack", "b": "b2" },
+              { "t": 5.6, "a": "Z", "act": "block", "b": "b2", "to": [2.4, -2.8], "d": 0.5 }
+            ],
+            "cues": [
+              { "t": 1.6, "d": 1.2, "cp": 0, "a": "Z" },
+              { "t": 4.4, "d": 1.2, "cp": 1, "a": "Z" },
+              { "t": 5.6, "d": 1.2, "cp": 2 }
+            ],
+            "marks": [
+              { "t": 2.4, "label": "Hoher Treffpunkt: später springen" },
+              { "t": 5.3, "label": "Tieferer Treffpunkt: früher hoch" }
+            ]
+          }
+        },
+        {
+          "level": "mittel",
+          "name": "Doppelblock gegen wechselnde Angreifer und Zuspielhöhen",
+          "description": "Wie leicht, aber mit Doppelblock (Position 2 und Mitte). Der Trainer variiert die Zuspielhöhe (halbhoch oder hoch) und wählt unangekündigt den Angreifer. Die Blocker passen Laufweg und Absprung an. 12 Angriffe, Rotation nach jeweils 4.",
+          "progression": "Angreifer wählen frei Schlag, Shot an den Blockrand oder Lob; Punkte für Blockberührungen, die ins Feld zurückgehen.",
+          "regression": "Nur hohe Zuspiele; Mitte steht bereits neben dem Außenblock.",
+          "constraints": ["Zuspielhöhe variiert", "Angreifer unangekündigt", "Mitte schließt mit dem Anlauf"],
+          "coachingPoints": [
+            "Richte deinen Absprung am Absprung des Angreifers aus, nicht am Zuspiel.",
+            "Schließ die Lücke so, dass kein Ball zwischen euren Händen durchpasst.",
+            "Gegen tief treffende Angreifer: Hände früh flach über die Kante."
+          ],
+          "animation": {
+            "view": "full",
+            "actors": [
+              { "id": "Z", "team": "A", "g": "m", "label": "Z", "pos": [3.0, 0.5] },
+              { "id": "M", "team": "A", "g": "f", "label": "M", "pos": [0, 0.5] },
+              { "id": "T", "team": "C", "g": "m", "label": "T", "pos": [-1.0, -0.8] },
+              { "id": "H1", "team": "B", "g": "f", "label": "H", "pos": [4.2, -3.6] },
+              { "id": "H2", "team": "B", "g": "m", "label": "H", "pos": [4.6, -4.2] }
+            ],
+            "objects": [],
+            "moves": [
+              { "a": "M", "t": 0.8, "to": [2.2, 0.5], "style": "shuffle", "d": 0.95 },
+              { "a": "H1", "t": 1.0, "to": [3.3, -1.0], "style": "approach", "d": 0.9 },
+              { "a": "H1", "t": 2.7, "to": [5.0, -5.4], "style": "walk", "d": 2.2 },
+              { "a": "M", "t": 2.9, "to": [0, 0.5], "style": "shuffle", "d": 0.95 },
+              { "a": "M", "t": 4.0, "to": [2.2, 0.5], "style": "shuffle", "d": 0.95 },
+              { "a": "H2", "t": 4.2, "to": [3.3, -1.0], "style": "approach", "d": 1.0 }
+            ],
+            "touches": [
+              { "t": 0.6, "a": "T", "act": "toss", "b": "b1" },
+              { "t": 2.0, "a": "H1", "act": "attack", "b": "b1" },
+              { "t": 2.3, "a": "M", "act": "block", "b": "b1", "to": [1.8, -2.8], "d": 0.5 },
+              { "t": 3.6, "a": "T", "act": "toss", "b": "b2" },
+              { "t": 5.3, "a": "H2", "act": "attack", "b": "b2" },
+              { "t": 5.6, "a": "Z", "act": "block", "b": "b2", "to": [2.6, -3.0], "d": 0.5 }
+            ],
+            "poses": [
+              { "t": 1.95, "a": "Z", "pose": "jump", "d": 0.7 },
+              { "t": 5.25, "a": "M", "pose": "jump", "d": 0.7 }
+            ],
+            "cues": [
+              { "t": 1.0, "d": 1.2, "cp": 0, "a": "M" },
+              { "t": 1.9, "d": 1.2, "cp": 2, "a": "M" },
+              { "t": 4.2, "d": 1.2, "cp": 1, "a": "M" }
+            ],
+            "marks": [
+              { "t": 0.6, "label": "Halbhohes Zuspiel" },
+              { "t": 3.6, "label": "Hohes Zuspiel" }
+            ]
+          }
+        },
+        {
+          "level": "schwer",
+          "name": "Schlag oder Lob: Block und Sicherer gemeinsam",
+          "description": "Gegenüber greifen zwei Angreifer im Wechsel an und entscheiden frei zwischen hartem Schlag und Lob über den Block. Auf unserer Seite blockt Position 2 im Einerblock, ein Sicherer steht hinter dem Block auf etwa 4 m und spielt Lobs hoch zur Zuspielposition. Punkt für die Blockseite bei Blockpunkt oder gesichertem Lob. 3 Durchgänge à 6 Angriffe.",
+          "progression": "Zweiter Blocker (Mitte) kommt hinzu; Angreifer dürfen den Block anschlagen („Block-out“).",
+          "regression": "Angreifer kündigen Lob mit Handzeichen an; Lob nur in eine Zone.",
+          "constraints": ["Angreifer wählen frei", "Sicherer nur hinter dem Block", "Block bleibt bis zur Landung hoch"],
+          "coachingPoints": [
+            "Bleib mit dem Block hoch, auch wenn der Ball über dich geht.",
+            "Sicherer: Lauf los, sobald die Hand des Angreifers langsamer wird.",
+            "Spiel den Lob hoch zur Zuspielposition."
+          ],
+          "intensity": 6,
+          "animation": {
+            "view": "full",
+            "actors": [
+              { "id": "Z", "team": "A", "g": "m", "label": "Z", "pos": [3.0, 0.5] },
+              { "id": "D6", "team": "A", "g": "f", "label": "S", "pos": [0.5, 4.5] },
+              { "id": "T", "team": "C", "g": "m", "label": "T", "pos": [-1.0, -0.8] },
+              { "id": "H1", "team": "B", "g": "m", "label": "H", "pos": [4.2, -3.6] },
+              { "id": "H2", "team": "B", "g": "f", "label": "H", "pos": [4.6, -4.2] }
+            ],
+            "objects": [
+              { "kind": "zone", "rect": [0.5, 0.2, 2.5, 2.2], "label": "Zuspielzone", "color": "yellow" }
+            ],
+            "moves": [
+              { "a": "H1", "t": 1.1, "to": [3.3, -1.0], "style": "approach", "d": 0.9 },
+              { "a": "H1", "t": 2.8, "to": [5.0, -5.4], "style": "walk", "d": 2.2 },
+              { "a": "H2", "t": 4.0, "to": [3.3, -1.0], "style": "approach", "d": 1.0 },
+              { "a": "D6", "t": 5.15, "to": [2.0, 2.6], "style": "run", "d": 0.75 }
+            ],
+            "touches": [
+              { "t": 0.6, "a": "T", "act": "toss", "b": "b1" },
+              { "t": 2.1, "a": "H1", "act": "attack", "b": "b1" },
+              { "t": 2.4, "a": "Z", "act": "block", "b": "b1", "to": [2.5, -3.0], "d": 0.5 },
+              { "t": 3.6, "a": "T", "act": "toss", "b": "b2" },
+              { "t": 5.1, "a": "H2", "act": "tip", "b": "b2" },
+              { "t": 6.1, "a": "D6", "act": "pass", "b": "b2", "to": [1.5, 1.0], "d": 1.4 }
+            ],
+            "poses": [
+              { "t": 4.85, "a": "Z", "pose": "jump", "d": 0.7 }
+            ],
+            "cues": [
+              { "t": 4.8, "d": 1.2, "cp": 0, "a": "Z" },
+              { "t": 5.0, "d": 1.2, "cp": 1, "a": "D6" },
+              { "t": 6.1, "d": 1.3, "cp": 2, "a": "D6" }
+            ],
+            "marks": [
+              { "t": 2.1, "label": "Harter Schlag in den Block" },
+              { "t": 5.1, "label": "Lob über den Block" }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "blo-read-block",
+      "title": "Read-Block: Den gegnerischen Zuspieler lesen",
+      "summary": "Die Mitte bleibt bis zum Zuspiel neutral, liest Ballposition und Körperausrichtung des gegnerischen Zuspielers und startet erst dann – vom Fangen ohne Angriff bis zum Dreier-Angriff mit Schnellangriff-Finte.",
+      "goal": "Der Mittelblocker entscheidet anhand der Zuspielinformation, wohin er läuft, und kommt rechtzeitig zum Einer- oder Doppelblock, ohne auf Schnellangriffs-Finten hereinzufallen.",
+      "rationale": "Read-Blocking ist reine Wahrnehmungsarbeit: Je früher der Blocker relevante Hinweise (Ball über der Stirn, Rücklage, Schulterstellung des Zuspielers) erkennt, desto mehr Zeit bleibt für den Laufweg. Deshalb wird zuerst ohne Angriffsdruck gelesen und erst danach mit echten Angreifern und Täuschungen gearbeitet. Weil der Gegner im Mixed-Spiel häufig ebenfalls im 4-2 von Position 2/3 stellt, ist die Zuspielerposition in der Übung realistisch nachgebildet.",
+      "category": "komplex",
+      "focus": [
+        { "focus": "block", "weight": 3 },
+        { "focus": "spielverstaendnis", "weight": 2 },
+        { "focus": "kommunikation", "weight": 1 }
+      ],
+      "levels": ["mixedliga", "ambitioniert"],
+      "durationMin": 15,
+      "players": { "min": 7, "max": 12 },
+      "courts": 1,
+      "material": ["baelle", "netz", "ballwagen"],
+      "intensity": 6,
+      "character": "dynamisch",
+      "contactsPerMin": 1.2,
+      "waitPct": 45,
+      "errors": [
+        { "error": "Mitte läuft schon beim Anlauf eines Angreifers los (Ratespiel) und steht beim Zuspiel auf der falschen Seite.", "correction": "Neutral bleiben, bis der Ball die Hände des Zuspielers verlässt; die Grundstellung ist mittig zwischen den möglichen Angriffspunkten." },
+        { "error": "Mitte schaut auf den Ball statt auf den Zuspieler und erkennt die Richtung zu spät.", "correction": "Blickfolge: Annahme – Zuspieler (Ballposition, Schulter) – Zuspiel – Angreifer." },
+        { "error": "Mitte springt mit dem Schnellangreifer, obwohl das Zuspiel nach außen geht.", "correction": "Gegen den Schnellangriff nur springen, wenn der Ball wirklich zu ihm geht; sonst die Finte abwarten und nach außen schließen." }
+      ],
+      "questions": [
+        "Welche Hinweise beim Zuspieler verraten dir ein Zuspiel nach hinten?",
+        "Warum ist es besser, eine halbe Sekunde zu warten, als zu raten?",
+        "Wie sprichst du dich mit den Außenblockern ab, wenn der Schnellangreifer im Spiel ist?"
+      ],
+      "mixedHints": [
+        "Gegnerische Zuspieler haben unterschiedliche Vorlieben (z. B. bevorzugtes Zuspiel zum Angreifer mit der höchsten Schlaghärte) – Blocker sammeln diese Muster im Spiel und tauschen sie in der Auszeit aus.",
+        "Mitten mit geringerer Lauf- oder Sprunggeschwindigkeit dürfen in der Grundstellung leicht zur Seite des stärksten gegnerischen Angreifers versetzt stehen („Bunch“-Tendenz) – das ist eine legitime taktische Anpassung."
+      ],
+      "safety": [
+        "Kreuzschritt-Laufwege der Mitte führen dicht an die Außenblocker – senkrecht abspringen und auf dem eigenen Absprungpunkt landen.",
+        "Angreifer der Gegenseite landen vor der Mittellinie; der Zuspieler bleibt nach dem Zuspiel aus dem Landebereich der Angreifer.",
+        "Bälle der Fänger und abgewehrte Bälle sofort aus dem Feld rollen."
+      ],
+      "tags": ["Read-Block", "Mittelblock", "Zuspieler lesen", "Spielverständnis"],
+      "variants": [
+        {
+          "level": "leicht",
+          "name": "Lesen ohne Angriff: Fänger statt Angreifer",
+          "description": "Gegenüber stellt ein Zuspieler (Position 2/3) nach Trainerzuwurf entweder nach vorne zu einem Fänger auf deren Position 4 oder nach hinten zu einem Fänger auf deren Position 2. Die Mitte startet erst mit dem Zuspiel und muss vor dem Fänger stehen, bevor dieser den Ball fängt. Kein Sprung. 10 Zuspiele, dann Wechsel.",
+          "progression": "Zuspieler variiert Tempo (hoch/halbhoch); Mitte muss zusätzlich abspringen und blocken, wenn der Fänger den Ball aus dem Stand über das Netz wirft.",
+          "regression": "Zuspieler kündigt die Richtung durch deutliche Körperdrehung an; nur zwei Optionen in festem Wechsel.",
+          "constraints": ["Start erst mit dem Zuspiel", "Kein Sprung", "Mitte muss vor dem Fang stehen"],
+          "coachingPoints": [
+            "Schau auf den Ball über dem Kopf des Zuspielers: vor der Stirn = nach vorne, über dem Kopf = nach hinten.",
+            "Lauf erst, wenn der Ball die Hände verlässt.",
+            "Steh vor dem Fänger, bevor der Ball bei ihm ist."
+          ],
+          "intensity": 4,
+          "animation": {
+            "view": "full",
+            "actors": [
+              { "id": "M", "team": "A", "g": "m", "label": "M", "pos": [0, 0.5] },
+              { "id": "T", "team": "C", "g": "m", "label": "T", "pos": [-2.5, -5.5] },
+              { "id": "BS", "team": "B", "g": "f", "label": "Z", "pos": [-1.5, -0.8] },
+              { "id": "F1", "team": "B", "g": "m", "label": "F", "pos": [3.3, -1.2] },
+              { "id": "F2", "team": "B", "g": "f", "label": "F", "pos": [-3.6, -1.2] }
+            ],
+            "objects": [
+              { "kind": "cone", "pos": [0, 1.2] }
+            ],
+            "moves": [
+              { "a": "M", "t": 1.75, "to": [2.6, 0.5], "style": "crossover", "d": 0.9 },
+              { "a": "M", "t": 3.3, "to": [0, 0.5], "style": "shuffle", "d": 1.0 },
+              { "a": "M", "t": 5.25, "to": [-2.9, 0.5], "style": "crossover", "d": 0.95 }
+            ],
+            "touches": [
+              { "t": 0.5, "a": "T", "act": "toss", "b": "b1" },
+              { "t": 1.6, "a": "BS", "act": "set", "b": "b1" },
+              { "t": 3.0, "a": "F1", "act": "catch", "b": "b1" },
+              { "t": 4.0, "a": "T", "act": "toss", "b": "b2" },
+              { "t": 5.1, "a": "BS", "act": "set", "b": "b2" },
+              { "t": 6.4, "a": "F2", "act": "catch", "b": "b2" }
+            ],
+            "cues": [
+              { "t": 0.8, "d": 1.0, "cp": 0, "a": "M" },
+              { "t": 1.6, "d": 1.0, "cp": 1, "a": "M" },
+              { "t": 5.4, "d": 1.2, "cp": 2, "a": "M" }
+            ],
+            "marks": [
+              { "t": 1.6, "label": "Zuspiel nach vorne: Start" },
+              { "t": 5.1, "label": "Zuspiel nach hinten: Start" }
+            ]
+          }
+        },
+        {
+          "level": "mittel",
+          "name": "Mitte gegen Schnellangriff oder Außen",
+          "description": "Gegenüber: Zuspieler, ein Schnellangreifer in der Mitte und ein Außenangreifer auf deren Position 4. Der Zuspieler wählt frei. Geht der Ball zum Schnellangriff, blockt die Mitte allein; geht er nach außen, schließt die Mitte an den Zuspieler auf unserer Position 2 an. 12 Angriffe, Rotation nach 4.",
+          "progression": "Schnellangreifer springt bei jedem Zuspiel an (Finte); Außenangreifer bekommt schnellere Zuspiele.",
+          "regression": "Schnellangriff als halbhohes Zuspiel; Mitte darf mit dem Anlauf des Schnellangreifers einen Schritt nach vorne machen.",
+          "constraints": ["Zuspieler wählt frei", "Mitte bleibt bis zum Zuspiel neutral", "Außenblock stellt die Position"],
+          "coachingPoints": [
+            "Bleib neutral, bis der Ball die Hände des Zuspielers verlässt.",
+            "Ball zum Schnellangreifer: Spring mit ihm und deck seine Schlaghand.",
+            "Ball nach außen: Mit Kreuzschritt zum Außenblock und Schulter an Schulter springen."
+          ],
+          "animation": {
+            "view": "full",
+            "actors": [
+              { "id": "M", "team": "A", "g": "f", "label": "M", "pos": [0, 0.5] },
+              { "id": "Z", "team": "A", "g": "m", "label": "Z", "pos": [3.0, 0.5] },
+              { "id": "T", "team": "C", "g": "m", "label": "T", "pos": [-2.5, -5.5] },
+              { "id": "BS", "team": "B", "g": "f", "label": "Z", "pos": [-1.2, -0.7] },
+              { "id": "MB", "team": "B", "g": "m", "label": "M", "pos": [0.2, -3.0] },
+              { "id": "H4", "team": "B", "g": "f", "label": "H", "pos": [4.2, -3.6] }
+            ],
+            "objects": [],
+            "moves": [
+              { "a": "M", "t": 1.0, "to": [-0.4, 0.5], "style": "shuffle", "d": 0.4 },
+              { "a": "MB", "t": 1.3, "to": [-0.4, -0.9], "style": "approach", "d": 0.9 },
+              { "a": "H4", "t": 1.3, "to": [3.3, -1.0], "style": "approach", "d": 0.9 },
+              { "a": "MB", "t": 2.9, "to": [0.2, -3.0], "style": "jog", "d": 1.0 },
+              { "a": "H4", "t": 3.0, "to": [4.2, -3.6], "style": "jog", "d": 1.4 },
+              { "a": "M", "t": 3.2, "to": [0, 0.5], "style": "shuffle", "d": 0.5 },
+              { "a": "MB", "t": 4.3, "to": [-0.4, -0.9], "style": "approach", "d": 0.9 },
+              { "a": "M", "t": 5.2, "to": [2.2, 0.5], "style": "crossover", "d": 0.85 },
+              { "a": "H4", "t": 5.6, "to": [3.3, -1.0], "style": "approach", "d": 0.9 }
+            ],
+            "touches": [
+              { "t": 0.5, "a": "T", "act": "toss", "b": "b1" },
+              { "t": 1.8, "a": "BS", "act": "set", "b": "b1" },
+              { "t": 2.4, "a": "MB", "act": "attack", "b": "b1" },
+              { "t": 2.7, "a": "M", "act": "block", "b": "b1", "to": [-0.6, -2.5], "d": 0.5 },
+              { "t": 3.8, "a": "T", "act": "toss", "b": "b2" },
+              { "t": 5.1, "a": "BS", "act": "set", "b": "b2" },
+              { "t": 6.6, "a": "H4", "act": "attack", "b": "b2" },
+              { "t": 6.9, "a": "Z", "act": "block", "b": "b2", "to": [2.6, -3.0], "d": 0.5 }
+            ],
+            "poses": [
+              { "t": 5.05, "a": "MB", "pose": "jump", "d": 0.6 },
+              { "t": 6.55, "a": "M", "pose": "jump", "d": 0.7 }
+            ],
+            "cues": [
+              { "t": 1.0, "d": 1.0, "cp": 0, "a": "M" },
+              { "t": 2.0, "d": 1.0, "cp": 1, "a": "M" },
+              { "t": 5.2, "d": 1.4, "cp": 2, "a": "M" }
+            ],
+            "marks": [
+              { "t": 1.8, "label": "Zuspiel Schnellangriff" },
+              { "t": 5.1, "label": "Zuspiel nach außen" }
+            ]
+          }
+        },
+        {
+          "level": "schwer",
+          "name": "Drei Optionen: Rückwärtszuspiel lesen",
+          "description": "Gegenüber drei Angriffsoptionen: Schnellangriff Mitte, Außen auf deren Position 4 und Diagonal auf deren Position 2 (Rückwärtszuspiel). Auf unserer Seite drei Blocker. Der Schnellangreifer springt immer an. Die Mitte liest das Rückwärtszuspiel und schließt an den Blocker auf Position 4 an, der Zuspieler auf Position 2 rückt nach innen. Punkte für Blockberührung; Wechsel nach 6 Angriffen.",
+          "progression": "Gegnerischer Zuspieler darf auch den zweiten Ball selbst legen (Zuspielerfinte); der Block auf Position 2 muss sie abfangen.",
+          "regression": "Nur zwei Optionen (Schnellangriff oder Diagonal); höheres Rückwärtszuspiel.",
+          "constraints": ["Schnellangreifer springt immer an", "Drei Blocker", "Mitte startet erst mit dem Zuspiel"],
+          "coachingPoints": [
+            "Lehnt sich der Zuspieler zurück, geht der Ball nach hinten – lauf zur Antenne auf Position 4.",
+            "Lass den springenden Schnellangreifer fliegen, wenn der Ball nicht zu ihm geht.",
+            "Ruf „Zwei!“, sobald du neben dem Außenblock stehst."
+          ],
+          "intensity": 7,
+          "animation": {
+            "view": "full",
+            "actors": [
+              { "id": "A4", "team": "A", "g": "f", "label": "B", "pos": [-3.0, 0.5] },
+              { "id": "M", "team": "A", "g": "m", "label": "M", "pos": [0, 0.5] },
+              { "id": "Z", "team": "A", "g": "m", "label": "Z", "pos": [3.0, 0.5] },
+              { "id": "T", "team": "C", "g": "m", "label": "T", "pos": [-2.5, -5.5] },
+              { "id": "BS", "team": "B", "g": "f", "label": "Z", "pos": [-1.2, -0.7] },
+              { "id": "MB", "team": "B", "g": "m", "label": "M", "pos": [0.2, -3.0] },
+              { "id": "H4", "team": "B", "g": "f", "label": "H", "pos": [4.2, -3.6] },
+              { "id": "H2", "team": "B", "g": "m", "label": "D", "pos": [-4.2, -3.6] }
+            ],
+            "objects": [],
+            "moves": [
+              { "a": "MB", "t": 1.0, "to": [-0.4, -0.9], "style": "approach", "d": 0.9 },
+              { "a": "H4", "t": 1.0, "to": [3.3, -1.0], "style": "approach", "d": 0.9 },
+              { "a": "M", "t": 1.9, "to": [-2.2, 0.5], "style": "crossover", "d": 0.85 },
+              { "a": "Z", "t": 2.0, "to": [1.5, 0.5], "style": "shuffle", "d": 0.8 },
+              { "a": "H2", "t": 2.2, "to": [-3.3, -1.0], "style": "approach", "d": 0.9 }
+            ],
+            "touches": [
+              { "t": 0.5, "a": "T", "act": "toss" },
+              { "t": 1.8, "a": "BS", "act": "set" },
+              { "t": 3.2, "a": "H2", "act": "attack" },
+              { "t": 3.5, "a": "A4", "act": "block", "to": [-2.8, -3.0], "d": 0.5 }
+            ],
+            "poses": [
+              { "t": 1.75, "a": "MB", "pose": "jump", "d": 0.6 },
+              { "t": 3.15, "a": "M", "pose": "jump", "d": 0.7 }
+            ],
+            "cues": [
+              { "t": 1.2, "d": 1.0, "cp": 0, "a": "M" },
+              { "t": 1.8, "d": 1.0, "cp": 1, "a": "M" },
+              { "t": 2.9, "d": 1.2, "cp": 2, "a": "M" }
+            ],
+            "marks": [
+              { "t": 1.8, "label": "Rückwärtszuspiel erkannt" },
+              { "t": 3.5, "label": "Doppelblock auf Position 4" }
+            ],
+            "wrong": {
+              "label": "Mitte springt mit dem Schnellangreifer: Einerblock außen, Ball geht vorbei",
+              "moves": [
+                { "a": "MB", "t": 1.0, "to": [-0.4, -0.9], "style": "approach", "d": 0.9 },
+                { "a": "H4", "t": 1.0, "to": [3.3, -1.0], "style": "approach", "d": 0.9 },
+                { "a": "M", "t": 2.6, "to": [-1.6, 0.5], "style": "crossover", "d": 0.8 },
+                { "a": "Z", "t": 2.0, "to": [1.5, 0.5], "style": "shuffle", "d": 0.8 },
+                { "a": "H2", "t": 2.2, "to": [-3.3, -1.0], "style": "approach", "d": 0.9 }
+              ],
+              "touches": [
+                { "t": 0.5, "a": "T", "act": "toss" },
+                { "t": 1.8, "a": "BS", "act": "set" },
+                { "t": 3.2, "a": "H2", "act": "attack", "to": [-1.2, 5.0], "d": 0.6 }
+              ],
+              "poses": [
+                { "t": 1.75, "a": "MB", "pose": "jump", "d": 0.6 },
+                { "t": 1.8, "a": "M", "pose": "jump", "d": 0.7 }
+              ],
+              "cues": [
+                { "t": 2.0, "d": 1.8, "text": "Mitte hat geraten und ist mit dem Schnellangreifer gesprungen – zu spät außen, der Ball geht zwischen den Blockern durch." }
+              ]
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

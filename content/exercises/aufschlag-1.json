@@ -1,0 +1,556 @@
+{
+  "exercises": [
+    {
+      "id": "auf-distanzleiter-unten-oben",
+      "title": "Aufschlag-Distanzleiter: von unten nach oben",
+      "summary": "Paarweise über das Netz: Aufschlag von unten aus kurzer Distanz, dann Linie für Linie nach hinten und zum Aufschlag von oben – jede Person steuert ihre Distanz selbst.",
+      "goal": "Einen sicheren Aufschlag ins gegnerische Feld aufbauen – von unten oder von oben – und die Distanz bis zur Grundlinie erarbeiten.",
+      "rationale": "Die Distanzleiter hält jede Person nahe am passenden Schwierigkeitsgrad (Challenge-Point-Prinzip nach Guadagnoli & Lee): Erfolg bringt den Schritt zurück, Fehler halten die Distanz. Selbst gesteuertes Üben steigert Motivation und Behaltensleistung. Geschlagen wird immer über das echte Netz auf ein Ziel, damit Flugbahn und Zielbezug wie im Spiel wahrgenommen werden; der Partner fängt und schlägt zurück, so entstehen viele Wiederholungen ohne Ballholen.",
+      "category": "technik",
+      "focus": [
+        { "focus": "aufschlag", "weight": 3 }
+      ],
+      "levels": ["einsteiger", "freizeit"],
+      "durationMin": 15,
+      "players": { "min": 4, "max": 16 },
+      "courts": 1,
+      "material": ["baelle", "netz", "huetchen"],
+      "intensity": 3,
+      "character": "statisch",
+      "contactsPerMin": 2.5,
+      "waitPct": 30,
+      "errors": [
+        { "error": "Beim Aufschlag von unten wird der Ball hochgeworfen und dadurch ungleichmäßig getroffen.", "correction": "Ball nur kurz aus der ruhigen Haltehand lösen oder direkt aus der Hand schlagen – der Ball bewegt sich kaum, bevor er getroffen wird." },
+        { "error": "Beim Aufschlag von oben landet der Ballwurf hinter dem Kopf; der Ball steigt steil und fliegt ins Aus.", "correction": "Ballwurf vor die Schlagschulter: zur Kontrolle den Ball einmal fallen lassen – er soll etwa eine Fußlänge vor dem vorderen Fuß aufkommen." },
+        { "error": "Der Ball wird mit lockerer Hand oder den Fingern getroffen und dreht seitlich weg.", "correction": "Mit fester, offener Handfläche hinter den Ball schlagen und nach dem Schlag in Richtung Partner zeigen." },
+        { "error": "Es wird zu früh zurückgegangen – viele Fehler, wenig Erfolgserlebnisse.", "correction": "Regel konsequent anwenden: erst drei Treffer in Folge, dann eine Linie zurück; nach zwei Fehlern in Folge eine Linie nach vorn." }
+      ],
+      "questions": [
+        "Wo muss der Ball nach deinem Ballwurf sein, damit er gerade zu deinem Partner fliegt?",
+        "Was ändert sich an der Flugkurve, wenn du eine Linie weiter hinten stehst?",
+        "Woran merkst du, dass du bereit für die nächste Linie bist?"
+      ],
+      "mixedHints": [
+        "Wer viel Schlagkraft hat, erreicht die Grundlinie schnell – Zusatzaufgabe: von dort gezielt in die hintere Feldhälfte schlagen.",
+        "Wer für den Aufschlag von oben noch wenig Kraft hat, bleibt an der Grundlinie beim sicheren Aufschlag von unten – im Spiel zählt zuerst, dass der Ball im Feld landet."
+      ],
+      "safety": [
+        "Paare versetzt aufstellen und erst schlagen, wenn der Partner bereit ist – niemand soll von einem fremden Ball getroffen werden.",
+        "Liegen gebliebene Bälle sofort aus den Laufwegen rollen."
+      ],
+      "tags": ["Aufschlag", "Einsteiger", "Distanzleiter", "Aufschlag von unten", "Aufschlag von oben"],
+      "variants": [
+        {
+          "level": "leicht",
+          "name": "Von unten über das Netz",
+          "description": "Paare stehen sich über das Netz gegenüber. Aufschlag von unten ab der 4,5-m-Linie (Hütchen), der Partner fängt und schlägt von seiner Seite zurück. Nach drei Treffern in Folge geht man eine Linie zurück (6 m, 7,5 m, Grundlinie).",
+          "progression": "Sicher von der Grundlinie von unten → Variante mittel (Aufschlag von oben ab 6 m).",
+          "regression": "Start bei 3 m; Ball zunächst nur beidhändig von unten über das Netz werfen.",
+          "constraints": ["Aufschlag von unten", "Start an der 4,5-m-Linie", "3 Treffer in Folge = eine Linie zurück"],
+          "coachingPoints": [
+            "Schau vor dem Schlag kurz zu deinem Partner – er ist dein Ziel, nicht das Netz.",
+            "Triff den Ball unten-hinten, damit er im Bogen über die Netzkante steigt.",
+            "Der Ball soll so ankommen, dass dein Partner ohne Schritt fangen kann."
+          ],
+          "durationMin": 5,
+          "animation": {
+            "view": "full",
+            "actors": [
+              { "id": "S", "team": "A", "g": "f", "label": "S", "pos": [1.5, 4.6] },
+              { "id": "P", "team": "B", "g": "m", "label": "P", "pos": [1.2, -5.0] }
+            ],
+            "objects": [
+              { "kind": "cone", "pos": [-4.5, 4.5], "label": "4,5 m" },
+              { "kind": "cone", "pos": [4.5, 4.5] },
+              { "kind": "cone", "pos": [-4.5, 6.0], "label": "6 m" },
+              { "kind": "cone", "pos": [4.5, 6.0] },
+              { "kind": "cone", "pos": [-4.5, 7.5], "label": "7,5 m" },
+              { "kind": "cone", "pos": [4.5, 7.5] }
+            ],
+            "moves": [
+              { "a": "S", "t": 6.3, "to": [1.5, 6.0], "style": "walk" }
+            ],
+            "touches": [
+              { "t": 1.0, "a": "S", "act": "underserve" },
+              { "t": 2.6, "a": "P", "act": "catch" },
+              { "t": 4.2, "a": "P", "act": "underserve" },
+              { "t": 5.8, "a": "S", "act": "catch" }
+            ],
+            "cues": [
+              { "t": 0.1, "d": 1.0, "cp": 0, "a": "S" },
+              { "t": 1.1, "d": 1.2, "cp": 1, "a": "S" },
+              { "t": 2.4, "d": 1.4, "cp": 2, "a": "P" }
+            ],
+            "marks": [
+              { "t": 1.0, "label": "Aufschlag von unten" },
+              { "t": 6.3, "label": "3 Treffer → eine Linie zurück" }
+            ]
+          }
+        },
+        {
+          "level": "mittel",
+          "name": "Von oben aus der Feldmitte",
+          "description": "Aufschlag von oben (Tennisaufschlag) ab der 6-m-Linie, zwei Paare pro Feld versetzt. Gleiche Distanzregel: 3 Treffer in Folge → eine Linie zurück, 2 Fehler in Folge → eine Linie vor. Der Partner fängt, ruft „gerade“ oder „seitlich“ und schlägt zurück.",
+          "progression": "Von der Grundlinie; Partner steht diagonal statt direkt gegenüber.",
+          "regression": "Zurück auf 4,5 m oder an der aktuellen Linie wieder von unten aufschlagen.",
+          "constraints": ["Aufschlag von oben", "Start an der 6-m-Linie", "Partner gibt ein Wort Rückmeldung"],
+          "coachingPoints": [
+            "Der Ballwurf würde eine Fußlänge vor dir auf Höhe deiner Schlagseite landen.",
+            "Triff den Ball am höchsten Punkt, den du gestreckt erreichst – kurz und hörbar.",
+            "Ziel ist der Oberkörper deines Partners: Der Ball fliegt gerade auf ihn zu."
+          ],
+          "durationMin": 5,
+          "animation": {
+            "view": "full",
+            "actors": [
+              { "id": "S1", "team": "A", "g": "f", "label": "S", "pos": [2.0, 6.0] },
+              { "id": "S2", "team": "A", "g": "m", "label": "S", "pos": [-2.0, 7.5] },
+              { "id": "P1", "team": "B", "g": "m", "label": "P", "pos": [2.0, -6.0] },
+              { "id": "P2", "team": "B", "g": "f", "label": "P", "pos": [-2.0, -7.0] }
+            ],
+            "objects": [
+              { "kind": "cone", "pos": [4.5, 6.0], "label": "6 m" },
+              { "kind": "cone", "pos": [-4.5, 7.5], "label": "7,5 m" }
+            ],
+            "touches": [
+              { "t": 1.0, "a": "S1", "act": "serve" },
+              { "t": 2.4, "a": "P1", "act": "catch" },
+              { "t": 2.2, "a": "S2", "act": "serve", "b": "b2" },
+              { "t": 3.7, "a": "P2", "act": "catch", "b": "b2" },
+              { "t": 4.2, "a": "P1", "act": "serve" },
+              { "t": 5.6, "a": "S1", "act": "catch" }
+            ],
+            "cues": [
+              { "t": 0.1, "d": 1.0, "cp": 0, "a": "S1" },
+              { "t": 1.1, "d": 1.0, "cp": 1, "a": "S1" },
+              { "t": 2.4, "d": 1.3, "cp": 2, "a": "P1" }
+            ],
+            "marks": [
+              { "t": 0.15, "label": "Ballwurf vor die Schlagschulter" },
+              { "t": 2.4, "label": "Partner fängt: „gerade“" }
+            ],
+            "wrong": {
+              "label": "Ballwurf über den Kopf: Ball wird hinter dem Körper getroffen und fliegt ins Aus",
+              "touches": [
+                { "t": 1.0, "a": "S1", "act": "serve", "to": [2.4, -10.6], "d": 1.9 },
+                { "t": 2.2, "a": "S2", "act": "serve", "b": "b2" },
+                { "t": 3.7, "a": "P2", "act": "catch", "b": "b2" }
+              ],
+              "cues": [
+                { "t": 1.0, "d": 2.0, "text": "Treffpunkt hinter dem Kopf: Der Ball steigt steil und landet hinter der Grundlinie." }
+              ]
+            }
+          }
+        },
+        {
+          "level": "schwer",
+          "name": "Grundlinie mit Annahme und Feldlauf",
+          "description": "Aufschlag von oben von der Grundlinie auf eine Partnerin, die annimmt und zu einer Fängerin am Netz spielt. Der Aufschläger läuft nach jedem Aufschlag sofort ins Feld auf seine Abwehrposition. Rotation nach 5 Aufschlägen: Aufschlag → Annahme → Fangen → Aufschlag.",
+          "progression": "Nur Aufschläge, die eine Annahme erzwingen (nicht direkt auf den Körper), zählen; Ziel 7 von 10.",
+          "regression": "Aufschlag von unten von der Grundlinie oder von oben aus 7,5 m.",
+          "constraints": ["Aufschlag von der Grundlinie", "Sofort nach dem Aufschlag ins Feld laufen", "Annehmende spielt zur Fängerin am Netz"],
+          "coachingPoints": [
+            "Schau vor dem Ballwurf auf die Annehmende – sie ist dein Ziel.",
+            "Triff den Ball hoch, damit er flach über die Netzkante fliegt.",
+            "Nach dem Schlag direkt ins Feld laufen – der Ballwechsel beginnt jetzt."
+          ],
+          "durationMin": 5,
+          "animation": {
+            "view": "full",
+            "actors": [
+              { "id": "S1", "team": "A", "g": "m", "label": "S", "pos": [2.5, 9.8] },
+              { "id": "S2", "team": "A", "g": "f", "label": "S", "pos": [-1.5, 10.8] },
+              { "id": "R", "team": "B", "g": "f", "label": "A", "pos": [0, -7.0] },
+              { "id": "F", "team": "B", "g": "m", "label": "F", "pos": [-1.5, -1.0] }
+            ],
+            "moves": [
+              { "a": "R", "t": 1.1, "to": [-1.0, -6.8], "style": "shuffle", "d": 0.6 },
+              { "a": "S1", "t": 1.5, "to": [2.5, 7.0], "style": "jog" }
+            ],
+            "touches": [
+              { "t": 1.0, "a": "S1", "act": "serve" },
+              { "t": 2.5, "a": "R", "act": "pass" },
+              { "t": 4.0, "a": "F", "act": "catch" }
+            ],
+            "cues": [
+              { "t": 0.1, "d": 1.0, "cp": 0, "a": "S1" },
+              { "t": 1.1, "d": 0.9, "cp": 1, "a": "S1" },
+              { "t": 2.1, "d": 1.4, "cp": 2, "a": "S1" }
+            ],
+            "marks": [
+              { "t": 1.0, "label": "Aufschlag" },
+              { "t": 1.5, "label": "Sofort ins Feld" }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "auf-zielzonen-matten",
+      "title": "Aufschlag auf Zielzonen und Matten",
+      "summary": "Aufschläge auf ein großes Zielfeld und auf Matten in den Zonen 1, 6 und 5 – mit Trefferzählung und, für Fortgeschrittene, einer Zielansage während des Ballwurfs.",
+      "goal": "Den Aufschlag gezielt in festgelegte Zonen platzieren und die Zielgenauigkeit auch bei spät angesagten Zielen halten.",
+      "rationale": "Matten und Zielfelder liefern sofortige, objektive Rückmeldung über das Ergebnis und lenken die Aufmerksamkeit auf den Effekt des Schlags (externer Fokus nach Wulf) statt auf die Bewegung. Wechselnde Ziele statt Blockwiederholung erhöhen die Kontextinterferenz und verbessern das Behalten. Die Zielansage im Ballwurf erzwingt eine späte Entscheidung wie im Spiel, wenn man noch auf die gegnerische Formation reagiert.",
+      "category": "technik",
+      "focus": [
+        { "focus": "aufschlag", "weight": 3 },
+        { "focus": "spielverstaendnis", "weight": 1 }
+      ],
+      "levels": ["einsteiger", "freizeit", "mixedliga"],
+      "durationMin": 12,
+      "players": { "min": 4, "max": 14 },
+      "courts": 1,
+      "material": ["baelle", "netz", "matten", "huetchen", "ballwagen"],
+      "intensity": 3,
+      "character": "statisch",
+      "contactsPerMin": 2,
+      "waitPct": 40,
+      "errors": [
+        { "error": "Der Blick bleibt am Ball, das Ziel wird nie angepeilt – die Aufschläge streuen.", "correction": "Routine: Ziel anschauen, ausatmen, Ballwurf. Der letzte Blick vor dem Ballwurf gilt der Matte." },
+        { "error": "Für jedes Ziel wird der Ballwurf verändert, der Aufschlag wird unsicher.", "correction": "Ballwurf immer gleich; die Richtung entsteht durch die Ausrichtung zum Ziel vor dem Ballwurf." },
+        { "error": "Kurze Ziele werden hart geschlagen und landen im Netz.", "correction": "Kurze Ziele weich treffen: Der Ball steigt höher über die Netzkante und fällt dahinter steil ab." }
+      ],
+      "questions": [
+        "Wo stehst du hinter der Grundlinie, wenn du Zone 1 gegenüber treffen willst – und wo für Zone 5?",
+        "Welche Flugkurve braucht ein Ball, der kurz hinter dem Netz landen soll?",
+        "Welche Zone würdest du im Spiel wählen, wenn die gegnerische Annahme dort eine Lücke hat?"
+      ],
+      "mixedHints": [
+        "Differenzierung über die Entfernung: Wer kraftvoll schlägt, zielt von der Grundlinie auf kleine Matten; wer noch an der Reichweite arbeitet, schlägt aus 7,5 m auf das große Zielfeld – gleichzeitig auf demselben Feld möglich.",
+        "Aufschläge von unten sind gleichwertig zugelassen; gezählt wird nur der Treffer, nicht die Technik."
+      ],
+      "safety": [
+        "Matten rutschfest legen und Ränder kontrollieren – Stolpergefahr beim Ballholen.",
+        "Ballholer auf der Gegenseite stehen außerhalb des Feldes und betreten es nur in der Aufschlagpause."
+      ],
+      "tags": ["Aufschlag", "Zielzonen", "Matten", "Kontextinterferenz"],
+      "variants": [
+        {
+          "level": "leicht",
+          "name": "Großes Zielfeld hinten",
+          "description": "Das hintere Drittel der Gegenseite (6–9 m vom Netz) ist mit Hütchen als Zielfeld markiert. Je eine Gruppe auf jeder Grundlinie, abwechselnd aufschlagen; jede Person zählt laut ihre Treffer. Aufschlag von unten oder oben, Startdistanz frei wählbar (7,5 m oder Grundlinie).",
+          "progression": "Alle von der Grundlinie; 5 Treffer aus 8 Versuchen als Ziel.",
+          "regression": "Zielfeld auf die ganze Gegenhälfte vergrößern; Aufschlag aus 6 m.",
+          "constraints": ["Zielfeld 9 × 3 m hinten", "Distanz frei wählbar", "Treffer laut zählen"],
+          "coachingPoints": [
+            "Such dir einen Punkt im Zielfeld und schau ihn vor dem Ballwurf an.",
+            "Der Ball fliegt in einer ruhigen Kurve über die Netzmitte in die hintere Zone.",
+            "Zähl laut – nur Bälle im Zielfeld zählen."
+          ],
+          "durationMin": 4,
+          "animation": {
+            "view": "full",
+            "actors": [
+              { "id": "S1", "team": "A", "g": "f", "label": "S", "pos": [1.0, 9.8] },
+              { "id": "S2", "team": "A", "g": "m", "label": "S", "pos": [-2.0, 11.0] }
+            ],
+            "objects": [
+              { "kind": "zone", "rect": [-4.5, -9, 4.5, -6], "label": "Zielfeld hinten", "color": "green" },
+              { "kind": "cone", "pos": [-4.5, -6] },
+              { "kind": "cone", "pos": [4.5, -6] }
+            ],
+            "moves": [
+              { "a": "S1", "t": 2.0, "to": [3.5, 11.0], "style": "walk" },
+              { "a": "S2", "t": 2.0, "to": [-2.0, 9.8], "style": "walk" }
+            ],
+            "touches": [
+              { "t": 1.0, "a": "S1", "act": "serve", "to": [0.6, -7.6], "d": 1.5 },
+              { "t": 4.4, "a": "S2", "act": "underserve", "b": "b2", "to": [-2.5, -7.8], "d": 1.8 }
+            ],
+            "cues": [
+              { "t": 0.1, "d": 1.0, "cp": 0, "a": "S1" },
+              { "t": 1.2, "d": 1.3, "cp": 1 },
+              { "t": 4.6, "d": 1.4, "cp": 2, "a": "S2" }
+            ],
+            "marks": [
+              { "t": 2.5, "label": "Treffer: 1" },
+              { "t": 6.2, "label": "Treffer (von unten): 1" }
+            ]
+          }
+        },
+        {
+          "level": "mittel",
+          "name": "Matten-Serie 1 – 6 – 5",
+          "description": "Drei Matten liegen auf der Gegenseite in den Zonen 1, 6 und 5. Jede Person schlägt eine Serie in fester Reihenfolge 1 → 6 → 5; ein Mattentreffer zählt 2 Punkte, ein Treffer ins Feld 1 Punkt. Danach ist die nächste Person dran.",
+          "progression": "Reihenfolge zufällig per Würfel oder Karte; Matten verkleinern (Reifen).",
+          "regression": "Nur zwei Matten (1 und 5) oder Aufschlag aus 7,5 m.",
+          "constraints": ["Serie 1 → 6 → 5", "Matte 2 Punkte, Feld 1 Punkt", "3 Aufschläge, dann Wechsel"],
+          "coachingPoints": [
+            "Wähle die Matte und schau sie an, bevor du den Ball wirfst.",
+            "Der Ballwurf ist bei jedem Ziel gleich – nur die Richtung zum Ziel ändert sich.",
+            "Zone 1 liegt diagonal, Zone 5 die Linie entlang – such dir die Stelle über dem Netz, durch die der Ball fliegt."
+          ],
+          "durationMin": 4,
+          "animation": {
+            "view": "full",
+            "actors": [
+              { "id": "S", "team": "A", "g": "m", "label": "S", "pos": [2.5, 9.8] },
+              { "id": "S2", "team": "A", "g": "f", "label": "S", "pos": [0.5, 11.2] }
+            ],
+            "objects": [
+              { "kind": "mat", "rect": [-4.0, -8.0, -2.0, -6.5], "label": "Zone 1" },
+              { "kind": "mat", "rect": [-1.0, -8.0, 1.0, -6.5], "label": "Zone 6" },
+              { "kind": "mat", "rect": [2.0, -8.0, 4.0, -6.5], "label": "Zone 5" }
+            ],
+            "touches": [
+              { "t": 1.0, "a": "S", "act": "serve", "to": [-3.0, -7.2], "d": 1.5 },
+              { "t": 3.6, "a": "S", "act": "serve", "b": "b2", "to": [0.1, -7.3], "d": 1.5 },
+              { "t": 6.2, "a": "S", "act": "serve", "b": "b3", "to": [3.0, -7.1], "d": 1.45 }
+            ],
+            "cues": [
+              { "t": 0.1, "d": 1.0, "cp": 0, "a": "S" },
+              { "t": 2.7, "d": 1.0, "cp": 1, "a": "S" },
+              { "t": 5.3, "d": 1.2, "cp": 2, "a": "S" }
+            ],
+            "marks": [
+              { "t": 2.5, "label": "Zone 1: 2 Punkte" },
+              { "t": 5.1, "label": "Zone 6: 2 Punkte" },
+              { "t": 7.65, "label": "Zone 5: Serie komplett" }
+            ],
+            "wrong": {
+              "label": "Ziel nicht angepeilt: Aufschläge streuen zwischen die Matten",
+              "touches": [
+                { "t": 1.0, "a": "S", "act": "serve", "to": [-1.5, -5.2], "d": 1.45 },
+                { "t": 3.6, "a": "S", "act": "serve", "b": "b2", "to": [1.8, -8.8], "d": 1.5 },
+                { "t": 6.2, "a": "S", "act": "serve", "b": "b3", "to": [4.1, -5.4], "d": 1.45 }
+              ],
+              "cues": [
+                { "t": 0.1, "d": 2.0, "text": "Blick nur am Ball, kein Zielbild: Die Bälle landen zufällig im Feld." }
+              ]
+            }
+          }
+        },
+        {
+          "level": "schwer",
+          "name": "Zielansage im Ballwurf",
+          "description": "Vier Matten: Zone 1 und 5 lang, Zone 2 und 4 kurz. Der Trainer steht seitlich hinter dem Aufschläger und ruft das Ziel erst, wenn der Ball die Hand verlässt. Treffer auf die angesagte Matte 3 Punkte, andere Matte 1 Punkt, Fehler −1. Wer zuerst 10 Punkte hat, wechselt.",
+          "progression": "Ansage per Handzeichen auf der Gegenseite (Blick über das Netz nötig); Matten durch Reifen ersetzen.",
+          "regression": "Ansage vor dem Ballwurf; nur lange Ziele.",
+          "constraints": ["Ansage erst im Ballwurf", "Vier Ziele, zwei kurz und zwei lang", "Fehler kostet einen Punkt"],
+          "coachingPoints": [
+            "Hör die Ansage und bleib beim gewohnten Ballwurf – nur das Ziel ändert sich.",
+            "Kurze Ziele: Ball weich treffen, er fällt hinter der Netzkante steil ab.",
+            "Lange Ziele: Ball flach über die Netzkante, die Matte ist das Ende der Flugbahn."
+          ],
+          "durationMin": 4,
+          "intensity": 4,
+          "animation": {
+            "view": "full",
+            "actors": [
+              { "id": "T", "team": "C", "g": "x", "label": "T", "pos": [4.8, 10.6] },
+              { "id": "S", "team": "A", "g": "f", "label": "S", "pos": [-1.0, 9.8] }
+            ],
+            "objects": [
+              { "kind": "mat", "rect": [-4.0, -8.0, -2.0, -6.5], "label": "Zone 1" },
+              { "kind": "mat", "rect": [2.0, -8.0, 4.0, -6.5], "label": "Zone 5" },
+              { "kind": "mat", "rect": [-4.0, -3.5, -2.0, -2.0], "label": "Zone 2 kurz" },
+              { "kind": "mat", "rect": [2.0, -3.5, 4.0, -2.0], "label": "Zone 4 kurz" }
+            ],
+            "poses": [
+              { "t": 0.25, "a": "T", "pose": "point", "d": 0.8 },
+              { "t": 3.75, "a": "T", "pose": "point", "d": 0.8 }
+            ],
+            "touches": [
+              { "t": 1.1, "a": "S", "act": "serve", "to": [3.0, -7.2], "d": 1.5 },
+              { "t": 4.6, "a": "S", "act": "serve", "b": "b2", "to": [-3.0, -2.8], "d": 1.6 }
+            ],
+            "cues": [
+              { "t": 0.3, "d": 1.0, "cp": 0, "a": "S" },
+              { "t": 1.3, "d": 1.3, "cp": 2 },
+              { "t": 4.8, "d": 1.4, "cp": 1 }
+            ],
+            "marks": [
+              { "t": 0.25, "label": "Ruf im Ballwurf: „Fünf!“" },
+              { "t": 3.75, "label": "Ruf im Ballwurf: „Zwei kurz!“" }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "auf-flatter-flugbahnfenster",
+      "title": "Flatteraufschlag durch das Flugbahnfenster",
+      "summary": "Eine Zauberschnur etwa 1 m über der Netzkante bildet ein Flugbahnfenster: Der Flatteraufschlag muss flach dazwischen hindurch – erst aus 6 m, dann von der Grundlinie und aus der Tiefe.",
+      "goal": "Einen flachen, rotationsarmen Flatteraufschlag entwickeln, der knapp über die Netzkante fliegt und für die Annahme schwer zu berechnen ist.",
+      "rationale": "Die Zauberschnur ist ein Constraint, der die gewünschte Flugbahn erzwingt, ohne die Bewegung vorzuschreiben – die Spieler finden ihre eigene Lösung für flach und druckvoll (Constraints-Led Approach). Rückmeldung kommt direkt über das Ergebnis (Fenster getroffen, Ball flattert ja/nein) und hält den Fokus extern. Die Annahme auf der Gegenseite liefert in den höheren Stufen eine realistische Bewertung der Aufschlagwirkung.",
+      "category": "technik",
+      "focus": [
+        { "focus": "aufschlag", "weight": 3 },
+        { "focus": "annahme", "weight": 1 }
+      ],
+      "levels": ["freizeit", "mixedliga", "ambitioniert"],
+      "durationMin": 15,
+      "players": { "min": 4, "max": 12 },
+      "courts": 1,
+      "material": ["baelle", "netz", "zauberschnur", "huetchen"],
+      "intensity": 4,
+      "character": "statisch",
+      "contactsPerMin": 2,
+      "waitPct": 40,
+      "errors": [
+        { "error": "Der Ball dreht sich nach vorn und taucht berechenbar ab (kein Flattern).", "correction": "Ball mit fester, flacher Hand genau durch die Ballmitte treffen und die Schlagbewegung kurz stoppen – der Ball soll ohne Drehung fliegen." },
+        { "error": "Der Aufschlag steigt hoch über die Zauberschnur und kommt langsam an.", "correction": "Treffpunkt etwas vor dem Körper und höher wählen; Ziel ist die Netzkante plus eine Handbreite, nicht die Hallendecke." },
+        { "error": "Ballwurf zu hoch, Treffpunkt schwankt von Aufschlag zu Aufschlag.", "correction": "Niedriger, ruhiger Ballwurf ohne Drall knapp über die Reichhöhe – je kürzer der Wurf, desto konstanter der Treffpunkt." }
+      ],
+      "questions": [
+        "Woran erkennst du an der Flugbahn, dass dein Aufschlag flattert?",
+        "Was passiert mit der Flugkurve, wenn du den Ball unterhalb der Mitte triffst?",
+        "Was sagt dir die Annahme auf der Gegenseite über die Wirkung deines Aufschlags?"
+      ],
+      "mixedHints": [
+        "Wer eine große Reichhöhe hat, kommt leichter flach über das Netz; wer kleiner ist, startet näher am Netz oder spannt die Zauberschnur etwas höher.",
+        "Annehmende mit wenig Erfahrung bekommen zuerst Flatterbälle aus 6 m, Erfahrene von der Grundlinie – beide Gruppen gleichzeitig auf getrennten Hälften."
+      ],
+      "safety": [
+        "Zauberschnur an den Antennen oder Pfosten sicher befestigen, nicht über Kopfhöhe von Laufwegen spannen.",
+        "Aufschläge aus der Tiefe nur, wenn hinter der Grundlinie mindestens 3 m Auslauf frei von Bänken und Wänden sind."
+      ],
+      "tags": ["Aufschlag", "Flatter", "Zauberschnur", "Constraints", "Flugbahn"],
+      "variants": [
+        {
+          "level": "leicht",
+          "name": "Flatter aus 6 m durchs Fenster",
+          "description": "Zauberschnur ca. 1 m über der Netzkante. Paare stehen je 6 m vom Netz entfernt. Flatteraufschlag durch das Fenster zwischen Netzkante und Schnur, der Partner fängt, ruft „flattert“ oder „dreht“ und schlägt zurück.",
+          "progression": "Abstand auf 7,5 m vergrößern; Schnur auf 0,7 m über der Netzkante absenken.",
+          "regression": "Schnur auf 1,5 m über der Netzkante; Aufschlag aus 4,5 m.",
+          "constraints": ["Ball muss unter der Zauberschnur durch", "Partner ruft „flattert“ oder „dreht“", "Aufschlag aus 6 m"],
+          "coachingPoints": [
+            "Der Ball fliegt flach zwischen Netzkante und Schnur hindurch.",
+            "Treffe den Ball genau in der Mitte, sodass er ohne Drehung fliegt.",
+            "Der Ball soll beim Partner noch leicht steigen oder wackeln – das ist dein Erfolg."
+          ],
+          "durationMin": 5,
+          "animation": {
+            "view": "full",
+            "actors": [
+              { "id": "S", "team": "A", "g": "m", "label": "S", "pos": [-1.5, 6.2] },
+              { "id": "P", "team": "B", "g": "f", "label": "P", "pos": [-1.5, -6.0] }
+            ],
+            "objects": [
+              { "kind": "band", "from": [-4.5, 0.05], "to": [4.5, 0.05], "label": "Schnur 1 m über Netz" },
+              { "kind": "cone", "pos": [-4.5, 6.0], "label": "6 m" },
+              { "kind": "cone", "pos": [4.5, -6.0], "label": "6 m" }
+            ],
+            "touches": [
+              { "t": 1.0, "a": "S", "act": "serve" },
+              { "t": 2.05, "a": "P", "act": "catch" },
+              { "t": 3.6, "a": "P", "act": "serve" },
+              { "t": 4.65, "a": "S", "act": "catch" }
+            ],
+            "cues": [
+              { "t": 0.2, "d": 1.0, "cp": 1, "a": "S" },
+              { "t": 1.2, "d": 0.9, "cp": 0 },
+              { "t": 2.1, "d": 1.3, "cp": 2, "a": "P" }
+            ],
+            "marks": [
+              { "t": 1.5, "label": "Flach durchs Fenster" },
+              { "t": 2.1, "label": "Ruf: „flattert!“" }
+            ],
+            "wrong": {
+              "label": "Hoher Bogen mit Vorwärtsdrehung: Ball fliegt über die Schnur",
+              "touches": [
+                { "t": 1.0, "a": "S", "act": "serve" },
+                { "t": 2.6, "a": "P", "act": "catch" }
+              ],
+              "cues": [
+                { "t": 1.2, "d": 1.6, "text": "Hoher Bogen über die Schnur: Der Ball dreht und ist für die Annahme leicht zu berechnen." }
+              ]
+            }
+          }
+        },
+        {
+          "level": "mittel",
+          "name": "Grundlinie gegen echte Annahme",
+          "description": "Flatteraufschlag von der Grundlinie durch das Fenster auf eine Annehmende, die zur Fängerin am Netz annimmt. Die Annehmende bewertet jeden Aufschlag: 0 = leicht, 1 = unangenehm, 2 = Annahmefehler oder Ass. Ziel: 10 Punkte aus 8 Aufschlägen.",
+          "progression": "Zwei Annehmende; Aufschlag nur noch auf die Person mit dem Leibchen (Ziel wird kurz vorher gezeigt).",
+          "regression": "Aufschlag aus 7,5 m; Schnur höher.",
+          "constraints": ["Grundlinie", "Fenster bleibt Pflicht", "Bewertung 0–2 durch die Annehmende"],
+          "coachingPoints": [
+            "Flach über die Netzkante – das Fenster ist dein Ziel über dem Netz.",
+            "Ziel ist der Körper der Annehmenden: Sie soll sich bewegen müssen.",
+            "Nach dem Schlag ins Feld laufen und die Annahme beobachten – wie reagiert sie?"
+          ],
+          "durationMin": 5,
+          "animation": {
+            "view": "full",
+            "actors": [
+              { "id": "S", "team": "A", "g": "f", "label": "S", "pos": [2.5, 9.8] },
+              { "id": "R", "team": "B", "g": "m", "label": "A", "pos": [-2.0, -6.8] },
+              { "id": "F", "team": "B", "g": "f", "label": "F", "pos": [-1.5, -0.8] }
+            ],
+            "objects": [
+              { "kind": "band", "from": [-4.5, 0.05], "to": [4.5, 0.05], "label": "Schnur 1 m über Netz" }
+            ],
+            "moves": [
+              { "a": "R", "t": 1.2, "to": [-1.4, -6.6], "style": "shuffle", "d": 0.6 },
+              { "a": "S", "t": 1.5, "to": [2.5, 7.0], "style": "jog" }
+            ],
+            "touches": [
+              { "t": 1.0, "a": "S", "act": "serve" },
+              { "t": 2.25, "a": "R", "act": "pass" },
+              { "t": 3.75, "a": "F", "act": "catch" }
+            ],
+            "cues": [
+              { "t": 0.2, "d": 1.0, "cp": 1, "a": "S" },
+              { "t": 1.2, "d": 0.9, "cp": 0 },
+              { "t": 2.3, "d": 1.5, "cp": 2, "a": "S" }
+            ],
+            "marks": [
+              { "t": 1.0, "label": "Flatter von der Grundlinie" },
+              { "t": 2.25, "label": "Bewertung: 1 = unangenehm" }
+            ]
+          }
+        },
+        {
+          "level": "schwer",
+          "name": "Flatter aus der Tiefe",
+          "description": "Ein Aufschläger schlägt aus 2–3 m hinter der Grundlinie (längere Flugstrecke, stärkeres Flattern), der zweite direkt von der Grundlinie. Zwei Annehmende plus Fängerin. Pro Aufschläger 6 Bälle; gezählt werden Aufschläge, nach denen die Fängerin den Ball nicht ohne Schritt erreicht.",
+          "progression": "Abwechselnd Tiefe und Grundlinie durch denselben Aufschläger (Rhythmuswechsel für die Annahme).",
+          "regression": "Nur Grundlinie; Zauberschnur entfernen und Fenster nur als Ziel ansagen.",
+          "constraints": ["Ein Aufschläger aus 2–3 m hinter der Grundlinie", "Zwei Annehmende", "Wertung über die Annahmequalität"],
+          "coachingPoints": [
+            "Aus der Tiefe trotzdem flach: Der höchste Punkt der Flugbahn liegt vor dem Netz.",
+            "Ziel ist die Lücke zwischen den beiden Annehmenden.",
+            "Beobachte die Annahme: Muss die Fängerin laufen, war dein Aufschlag gut."
+          ],
+          "durationMin": 5,
+          "intensity": 5,
+          "animation": {
+            "view": "full",
+            "actors": [
+              { "id": "S1", "team": "A", "g": "m", "label": "S", "pos": [0.5, 12.3] },
+              { "id": "S2", "team": "A", "g": "f", "label": "S", "pos": [-3.0, 9.8] },
+              { "id": "R1", "team": "B", "g": "f", "label": "A", "pos": [-2.0, -6.5] },
+              { "id": "R2", "team": "B", "g": "m", "label": "A", "pos": [2.0, -6.5] },
+              { "id": "F", "team": "B", "g": "f", "label": "F", "pos": [-1.5, -0.8] }
+            ],
+            "objects": [
+              { "kind": "band", "from": [-4.5, 0.05], "to": [4.5, 0.05], "label": "Schnur 1 m über Netz" },
+              { "kind": "cone", "pos": [-4.5, 12.0], "label": "3 m hinter Grundlinie" }
+            ],
+            "moves": [
+              { "a": "R1", "t": 1.3, "to": [-0.6, -6.7], "style": "shuffle", "d": 0.7 },
+              { "a": "R2", "t": 4.4, "to": [1.2, -7.4], "style": "back", "d": 0.7 }
+            ],
+            "touches": [
+              { "t": 1.0, "a": "S1", "act": "serve" },
+              { "t": 2.6, "a": "R1", "act": "pass" },
+              { "t": 4.1, "a": "F", "act": "catch" },
+              { "t": 4.0, "a": "S2", "act": "serve", "b": "b2" },
+              { "t": 5.35, "a": "R2", "act": "pass", "b": "b2", "to": [-3.2, -1.8], "d": 1.5 }
+            ],
+            "cues": [
+              { "t": 0.2, "d": 1.0, "cp": 0, "a": "S1" },
+              { "t": 1.4, "d": 1.1, "cp": 1 },
+              { "t": 5.4, "d": 1.4, "cp": 2, "a": "F" }
+            ],
+            "marks": [
+              { "t": 1.0, "label": "Flatter aus 3 m Tiefe" },
+              { "t": 5.35, "label": "Annahme ungenau = Punkt" }
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}
