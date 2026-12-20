@@ -1,0 +1,2031 @@
+{
+  "exercises": [
+    {
+      "id": "cd-auslaufen-ballspiel",
+      "title": "Auslaufen mit lockerem Ballspiel",
+      "summary": "Lockeres Traben und Gehen mit großen Armbewegungen, danach kooperatives Ballhochhalten in kleinen Gruppen – Puls und Atmung kommen zur Ruhe, ohne dass das Training abrupt endet.",
+      "goal": "Herzfrequenz und Atmung sinken innerhalb von 4–6 Minuten spürbar, während die Spieler mit niedriger Intensität in Bewegung und am Ball bleiben.",
+      "rationale": "Ein aktives Auslaufen beschleunigt nach aktueller Studienlage die Erholung der Leistungsfähigkeit bis zum nächsten Tag kaum messbar (Übersichtsarbeit Van Hooren & Peake, 2018). Es ist aber ein angenehmer, gleitender Übergang aus hoher Belastung, senkt Puls und Atmung kontrolliert und kann Kreislaufbeschwerden durch abruptes Stehenbleiben nach intensiven Phasen vorbeugen. Mit Ball und Kooperationsaufgabe bleibt der Ausklang volleyballnah und gemeinschaftlich; Zählziele ohne Wettkampf halten die Intensität bewusst niedrig.",
+      "category": "cooldown",
+      "focus": [
+        {
+          "focus": "mobilitaet",
+          "weight": 3
+        },
+        {
+          "focus": "zuspiel",
+          "weight": 1
+        },
+        {
+          "focus": "kommunikation",
+          "weight": 1
+        }
+      ],
+      "levels": [
+        "einsteiger",
+        "freizeit",
+        "mixedliga",
+        "ambitioniert"
+      ],
+      "durationMin": 6,
+      "players": {
+        "min": 3,
+        "max": 16
+      },
+      "courts": 0,
+      "material": [
+        "baelle"
+      ],
+      "intensity": 2,
+      "character": "statisch",
+      "contactsPerMin": 4,
+      "waitPct": 20,
+      "errors": [
+        {
+          "error": "Das Auslaufen wird zum Wettrennen, der Puls bleibt hoch.",
+          "correction": "Tempo, bei dem man sich in ganzen Sätzen unterhalten kann; wer schneller wird, geht ein Stück."
+        },
+        {
+          "error": "Beim Ballhochhalten wird wieder hart und flach gespielt.",
+          "correction": "Hohe, weiche Bälle zum Partner – gezählt werden Kontakte, nicht Punkte."
+        },
+        {
+          "error": "Spieler setzen oder legen sich direkt nach dem letzten Ballwechsel auf den Boden.",
+          "correction": "Erst 2–3 Minuten in lockerer Bewegung bleiben, dann zu Übungen am Boden wechseln."
+        }
+      ],
+      "questions": [
+        "Woran merkst du, dass dein Puls wieder ruhig wird?",
+        "Wie viele Kontakte schafft eure Gruppe, wenn alle den Ball weich und hoch spielen?"
+      ],
+      "mixedHints": [
+        "Kooperatives Zählen statt Wettkampf: Wer sehr sicher spielt, setzt die Bälle so, dass auch Unerfahrenere viele Kontakte bekommen – die Gruppenzahl zählt.",
+        "Wer im Training viele Sprünge hatte (Hauptangreifer, Blocker), läuft länger locker aus als Spieler mit wenig Sprungvolumen."
+      ],
+      "safety": [
+        "Um das Feld herum auslaufen, nicht zwischen Netzpfosten und Wand hindurch; liegende Bälle vorher wegräumen.",
+        "Bei Schwindel oder Unwohlsein nicht hinlegen, sondern langsam gehen und trinken; bei anhaltenden Beschwerden das Training beenden."
+      ],
+      "tags": [
+        "Cool-down",
+        "Auslaufen",
+        "Ballgefühl",
+        "Kooperation"
+      ],
+      "variants": [
+        {
+          "level": "leicht",
+          "name": "Traben und Gehen mit Armkreisen",
+          "description": "Alle traben 1–2 Runden locker um das Feld, danach gehen sie eine Runde mit großen Armkreisen vorwärts und rückwärts und atmen dabei bewusst länger aus als ein. Tempo: Unterhalten muss möglich sein. 3–4 Minuten.",
+          "progression": "Nach der Gehrunde in Dreiergruppen Ballhochhalten – Variante mittel.",
+          "regression": "Nur gehen; Armkreisen einarmig und kleiner.",
+          "constraints": [
+            "Unterhaltungstempo",
+            "Eine Gehrunde mit Armkreisen",
+            "Ausatmen länger als Einatmen"
+          ],
+          "coachingPoints": [
+            "Lauf so locker, dass du dich mit deinem Nebenmann unterhalten kannst.",
+            "Male beim Gehen mit den Fingerspitzen große Kreise in die Luft.",
+            "Atme so lange aus, als würdest du eine Kerzenflamme sanft zum Flackern bringen."
+          ],
+          "animation": {
+            "view": "hall",
+            "noNet": true,
+            "actors": [
+              {
+                "id": "P1",
+                "team": "A",
+                "g": "f",
+                "pos": [
+                  -5.5,
+                  -7.0
+                ]
+              },
+              {
+                "id": "P2",
+                "team": "A",
+                "g": "m",
+                "pos": [
+                  -5.5,
+                  -9.5
+                ]
+              },
+              {
+                "id": "P3",
+                "team": "A",
+                "g": "f",
+                "pos": [
+                  5.5,
+                  8.0
+                ]
+              },
+              {
+                "id": "P4",
+                "team": "A",
+                "g": "m",
+                "pos": [
+                  5.5,
+                  10.0
+                ]
+              }
+            ],
+            "moves": [
+              {
+                "a": "P1",
+                "t": 0.3,
+                "to": [
+                  -5.5,
+                  5.0
+                ],
+                "style": "jog"
+              },
+              {
+                "a": "P2",
+                "t": 0.3,
+                "to": [
+                  -5.5,
+                  3.0
+                ],
+                "style": "jog"
+              },
+              {
+                "a": "P3",
+                "t": 0.3,
+                "to": [
+                  5.5,
+                  -4.0
+                ],
+                "style": "jog"
+              },
+              {
+                "a": "P4",
+                "t": 0.3,
+                "to": [
+                  5.5,
+                  -2.0
+                ],
+                "style": "jog"
+              },
+              {
+                "a": "P1",
+                "t": 5.3,
+                "to": [
+                  -1.0,
+                  8.5
+                ],
+                "style": "walk"
+              },
+              {
+                "a": "P2",
+                "t": 5.4,
+                "to": [
+                  -2.5,
+                  7.5
+                ],
+                "style": "walk"
+              },
+              {
+                "a": "P3",
+                "t": 5.3,
+                "to": [
+                  1.0,
+                  -8.5
+                ],
+                "style": "walk"
+              },
+              {
+                "a": "P4",
+                "t": 5.4,
+                "to": [
+                  2.5,
+                  -7.5
+                ],
+                "style": "walk"
+              }
+            ],
+            "poses": [
+              {
+                "t": 5.3,
+                "a": "P1",
+                "pose": "armcircle",
+                "d": 4.0,
+                "reps": 4
+              },
+              {
+                "t": 5.4,
+                "a": "P2",
+                "pose": "armcircle",
+                "d": 4.0,
+                "reps": 4
+              },
+              {
+                "t": 5.3,
+                "a": "P3",
+                "pose": "armcircle",
+                "d": 4.0,
+                "reps": 4
+              },
+              {
+                "t": 5.4,
+                "a": "P4",
+                "pose": "armcircle",
+                "d": 4.0,
+                "reps": 4
+              }
+            ],
+            "cues": [
+              {
+                "t": 1.0,
+                "d": 2.0,
+                "cp": 0,
+                "a": "P1"
+              },
+              {
+                "t": 5.6,
+                "d": 2.0,
+                "cp": 1,
+                "a": "P3"
+              },
+              {
+                "t": 7.8,
+                "d": 1.8,
+                "cp": 2,
+                "a": "P2"
+              }
+            ],
+            "marks": [
+              {
+                "t": 0.3,
+                "label": "Lockeres Traben"
+              },
+              {
+                "t": 5.3,
+                "label": "Gehen mit Armkreisen"
+              }
+            ]
+          }
+        },
+        {
+          "level": "mittel",
+          "name": "Ballhochhalten im Dreieck",
+          "description": "Dreiergruppen stehen im Dreieck mit 3–4 m Abstand und halten den Ball mit hohen, weichen Pritsch- und Baggerbällen in der Luft. Die Gruppe zählt laut; nach jedem eigenen Kontakt macht der Spieler ein ruhiges Armkreisen rückwärts. Nach 2 Minuten neue Gruppen. Ziel ist eine Gruppenbestzeit an Kontakten, nicht Tempo.",
+          "progression": "Nach 20 Kontakten den Abstand um einen Schritt vergrößern; danach Pritschen im Gehen – Variante schwer.",
+          "regression": "Fangen und hoch anwerfen erlaubt; Abstand 2–3 m.",
+          "constraints": [
+            "Hohe, weiche Bälle",
+            "Gruppe zählt laut",
+            "Nach dem Kontakt ein Armkreis rückwärts"
+          ],
+          "coachingPoints": [
+            "Spiel den Ball so hoch, dass er über der Stirn deines Gegenübers herunterfällt.",
+            "Zähl laut mit, wenn du den Ball spielst.",
+            "Lass nach deinem Kontakt die Arme in einem großen Kreis nach hinten schwingen."
+          ],
+          "animation": {
+            "view": "hall",
+            "noNet": true,
+            "actors": [
+              {
+                "id": "P1",
+                "team": "A",
+                "g": "f",
+                "pos": [
+                  -2.0,
+                  3.5
+                ]
+              },
+              {
+                "id": "P2",
+                "team": "A",
+                "g": "m",
+                "pos": [
+                  2.0,
+                  3.5
+                ]
+              },
+              {
+                "id": "P3",
+                "team": "A",
+                "g": "f",
+                "pos": [
+                  0.0,
+                  6.8
+                ]
+              }
+            ],
+            "touches": [
+              {
+                "t": 0.5,
+                "a": "P1",
+                "act": "set"
+              },
+              {
+                "t": 2.1,
+                "a": "P2",
+                "act": "set"
+              },
+              {
+                "t": 3.7,
+                "a": "P3",
+                "act": "pass"
+              },
+              {
+                "t": 5.3,
+                "a": "P1",
+                "act": "set"
+              },
+              {
+                "t": 6.9,
+                "a": "P2",
+                "act": "set"
+              },
+              {
+                "t": 8.5,
+                "a": "P3",
+                "act": "catch"
+              }
+            ],
+            "poses": [
+              {
+                "t": 0.9,
+                "a": "P1",
+                "pose": "armcircle",
+                "d": 1.0,
+                "reps": 1
+              },
+              {
+                "t": 2.5,
+                "a": "P2",
+                "pose": "armcircle",
+                "d": 1.0,
+                "reps": 1
+              },
+              {
+                "t": 4.1,
+                "a": "P3",
+                "pose": "armcircle",
+                "d": 1.0,
+                "reps": 1
+              },
+              {
+                "t": 5.7,
+                "a": "P1",
+                "pose": "armcircle",
+                "d": 1.0,
+                "reps": 1
+              },
+              {
+                "t": 7.3,
+                "a": "P2",
+                "pose": "armcircle",
+                "d": 1.0,
+                "reps": 1
+              }
+            ],
+            "cues": [
+              {
+                "t": 1.0,
+                "d": 1.4,
+                "cp": 0,
+                "a": "P2"
+              },
+              {
+                "t": 3.2,
+                "d": 1.2,
+                "cp": 1,
+                "a": "P3"
+              },
+              {
+                "t": 5.7,
+                "d": 1.2,
+                "cp": 2,
+                "a": "P1"
+              }
+            ],
+            "marks": [
+              {
+                "t": 0.5,
+                "label": "Hohe, weiche Bälle"
+              },
+              {
+                "t": 3.7,
+                "label": "Bagger bei tiefem Ball"
+              }
+            ]
+          }
+        },
+        {
+          "level": "schwer",
+          "name": "Pritschen im Gehen zu zweit",
+          "description": "Paare gehen mit 2–3 m Abstand nebeneinander eine Hallenlänge und pritschen sich den Ball dabei seitlich zu; zurück wird rückwärts gegangen und gebaggert. Gespielt wird nur im Stehen: Der Spieler bleibt zum Kontakt kurz stehen und geht danach weiter. Die Belastung bleibt niedrig, die Anforderung an Ballgefühl und Timing ist hoch.",
+          "progression": "Abstand auf 4 m vergrößern; nur Bälle mit der schwächeren Variante (Bagger statt Pritschen) erlaubt.",
+          "regression": "Im Stand nebeneinander spielen; Fangen nach jedem zweiten Kontakt erlaubt.",
+          "constraints": [
+            "Ball seitlich zum Partner",
+            "Zum Kontakt kurz stehen bleiben",
+            "Zurück rückwärts mit Bagger"
+          ],
+          "coachingPoints": [
+            "Spiel den Ball ein Stück vor deinen Partner in seine Gehrichtung.",
+            "Steh beim Kontakt kurz still, dann geh weiter.",
+            "Halte den Ball so hoch, dass ihr nie laufen müsst."
+          ],
+          "animation": {
+            "view": "hall",
+            "noNet": true,
+            "actors": [
+              {
+                "id": "P1",
+                "team": "A",
+                "g": "f",
+                "pos": [
+                  -5.0,
+                  3.0
+                ]
+              },
+              {
+                "id": "P2",
+                "team": "A",
+                "g": "m",
+                "pos": [
+                  -4.0,
+                  5.5
+                ]
+              }
+            ],
+            "moves": [
+              {
+                "a": "P1",
+                "t": 0.8,
+                "to": [
+                  -2.0,
+                  3.0
+                ],
+                "style": "walk",
+                "d": 2.1
+              },
+              {
+                "a": "P2",
+                "t": 2.4,
+                "to": [
+                  -1.0,
+                  5.5
+                ],
+                "style": "walk",
+                "d": 2.1
+              },
+              {
+                "a": "P1",
+                "t": 4.0,
+                "to": [
+                  1.0,
+                  3.0
+                ],
+                "style": "walk",
+                "d": 2.1
+              },
+              {
+                "a": "P2",
+                "t": 5.6,
+                "to": [
+                  2.0,
+                  5.5
+                ],
+                "style": "walk",
+                "d": 2.1
+              },
+              {
+                "a": "P1",
+                "t": 7.2,
+                "to": [
+                  4.0,
+                  3.0
+                ],
+                "style": "walk",
+                "d": 2.1
+              }
+            ],
+            "touches": [
+              {
+                "t": 0.5,
+                "a": "P1",
+                "act": "set"
+              },
+              {
+                "t": 2.1,
+                "a": "P2",
+                "act": "set"
+              },
+              {
+                "t": 3.7,
+                "a": "P1",
+                "act": "set"
+              },
+              {
+                "t": 5.3,
+                "a": "P2",
+                "act": "set"
+              },
+              {
+                "t": 6.9,
+                "a": "P1",
+                "act": "set"
+              },
+              {
+                "t": 8.5,
+                "a": "P2",
+                "act": "set"
+              },
+              {
+                "t": 10.1,
+                "a": "P1",
+                "act": "catch"
+              }
+            ],
+            "cues": [
+              {
+                "t": 0.6,
+                "d": 1.5,
+                "cp": 0,
+                "a": "P1"
+              },
+              {
+                "t": 2.0,
+                "d": 1.3,
+                "cp": 1,
+                "a": "P2"
+              },
+              {
+                "t": 5.4,
+                "d": 1.5,
+                "cp": 2,
+                "a": "P2"
+              }
+            ],
+            "marks": [
+              {
+                "t": 0.5,
+                "label": "Kontakt im Stand"
+              },
+              {
+                "t": 0.9,
+                "label": "Zwischen den Kontakten gehen"
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "cd-huefte-beine-dehnen",
+      "title": "Hüfte und Beine lösen: Hüftbeuger, Oberschenkel, hintere Kette",
+      "summary": "Ruhige Dehnpositionen für Hüftbeuger, Oberschenkelvorder- und -rückseite, Gesäß und Adduktoren – nach vielen Sprüngen und tiefen Abwehrpositionen zum Entspannen und Erhalten der Beweglichkeit.",
+      "goal": "Die Spieler kennen Dehnpositionen für die beanspruchte Bein- und Hüftmuskulatur, halten sie entspannt 20–30 s im angenehmen Ziehbereich und verbinden sie mit ruhiger Atmung.",
+      "rationale": "Statisches Dehnen nach dem Training dient hier der Entspannung und – regelmäßig angewendet – dem Erhalt bzw. der Verbesserung der Beweglichkeit. Einen Schutz vor Verletzungen oder spürbar weniger Muskelkater belegen Studien nicht (u. a. Cochrane-Review Herbert et al., 2011, zum Muskelkater). Volleyball beansprucht durch Absprünge, Landungen und tiefe Abwehrpositionen vor allem Hüftbeuger, Oberschenkel und Gesäß; diese Bereiche werden in gut kontrollierbaren Positionen angesprochen. 20–30 s pro Position genügen bei regelmäßiger Anwendung für Beweglichkeitseffekte und passen in einen kurzen Ausklang.",
+      "category": "cooldown",
+      "focus": [
+        {
+          "focus": "mobilitaet",
+          "weight": 3
+        }
+      ],
+      "levels": [
+        "einsteiger",
+        "freizeit",
+        "mixedliga",
+        "ambitioniert"
+      ],
+      "durationMin": 6,
+      "players": {
+        "min": 2,
+        "max": 16
+      },
+      "courts": 0,
+      "material": [
+        "matten",
+        "theraband"
+      ],
+      "intensity": 2,
+      "character": "statisch",
+      "contactsPerMin": 0,
+      "waitPct": 5,
+      "errors": [
+        {
+          "error": "Ins Ziehen hineinwippen oder bis in den Schmerz dehnen.",
+          "correction": "Langsam bis zu einem deutlichen, aber angenehmen Ziehen gehen und dort ruhig halten; beim Ausatmen ein kleines Stück nachgeben."
+        },
+        {
+          "error": "Beim Hüftbeuger-Dehnen im Ausfallschritt fällt das Becken ins Hohlkreuz.",
+          "correction": "Hinteres Knie auf der Matte, Gesäß leicht anspannen und das Becken aufrichten, bis es vorn an der Leiste zieht – erst dann die Hüfte nach vorn schieben."
+        },
+        {
+          "error": "Bei der Oberschenkelrückseite wird der Rücken rund, das Ziehen landet im Rücken.",
+          "correction": "Mit langem Rücken aus der Hüfte nach vorn kippen; das Knie darf leicht gebeugt bleiben."
+        }
+      ],
+      "questions": [
+        "Auf welcher Seite spürst du heute mehr Spannung – und passt das zu deinem Absprungbein?",
+        "Was verändert sich in der Dehnung, wenn du lange ausatmest?"
+      ],
+      "mixedHints": [
+        "Beweglichkeit ist individuell sehr verschieden: Sehr bewegliche Spieler bleiben in einer mittleren Position und halten die Spannung aktiv, steifere Spieler nutzen Hilfsmittel (Theraband, Handtuch) statt sich in die Endposition zu zwingen.",
+        "Wer viele Sprünge hatte (Angreifer, Blocker), hält Hüftbeuger- und Oberschenkeldehnung je Seite zweimal."
+      ],
+      "safety": [
+        "Nur im schmerzfreien Bereich dehnen; bei frischen Zerrungen oder Leistenschmerzen die betroffene Position weglassen und abklären lassen.",
+        "Beim Dehnen der Oberschenkelvorderseite im Stand an der Wand oder am Partner abstützen – Sturzgefahr auf dem Standbein."
+      ],
+      "tags": [
+        "Cool-down",
+        "Statisches Dehnen",
+        "Hüfte",
+        "Oberschenkel",
+        "Hintere Kette"
+      ],
+      "variants": [
+        {
+          "level": "leicht",
+          "name": "Vier Positionen im Stand",
+          "description": "Halbkreis mit 2 m Abstand. Oberschenkelvorderseite im Stand (Ferse zum Gesäß, mit einer Hand am Partner oder an der Wand abstützen), Oberschenkelrückseite im Stand (Ferse nach vorn, Hüfte nach hinten schieben), Hüftbeuger im Ausfallschritt, Seitneige mit Arm über Kopf. Je Position 20–30 s pro Seite, ruhig atmen.",
+          "progression": "Positionen am Boden auf Matten – Variante mittel.",
+          "regression": "Kürzer halten (15 s); bei allen Positionen im Stand am Partner abstützen.",
+          "constraints": [
+            "20–30 s pro Seite",
+            "Kein Wippen",
+            "In die Dehnung ausatmen"
+          ],
+          "coachingPoints": [
+            "Zieh die Ferse so zum Gesäß, dass dein Knie unter der Hüfte bleibt und zum Boden zeigt.",
+            "Schieb dein Gesäß nach hinten, als wolltest du eine Tür hinter dir zudrücken.",
+            "Lass das Ziehen mit jedem langen Ausatmen etwas weicher werden."
+          ],
+          "animation": {
+            "view": "hall",
+            "noNet": true,
+            "actors": [
+              {
+                "id": "P1",
+                "team": "A",
+                "g": "f",
+                "pos": [
+                  -3.5,
+                  3.5
+                ]
+              },
+              {
+                "id": "P2",
+                "team": "A",
+                "g": "m",
+                "pos": [
+                  -1.5,
+                  4.5
+                ]
+              },
+              {
+                "id": "P3",
+                "team": "A",
+                "g": "f",
+                "pos": [
+                  0.5,
+                  4.8
+                ]
+              },
+              {
+                "id": "P4",
+                "team": "A",
+                "g": "m",
+                "pos": [
+                  2.5,
+                  4.3
+                ]
+              },
+              {
+                "id": "P5",
+                "team": "A",
+                "g": "f",
+                "pos": [
+                  4.2,
+                  3.3
+                ]
+              },
+              {
+                "id": "T",
+                "team": "C",
+                "g": "x",
+                "label": "T",
+                "pos": [
+                  0,
+                  1.5
+                ]
+              }
+            ],
+            "poses": [
+              {
+                "t": 0.3,
+                "a": "P1",
+                "pose": "quadstretch",
+                "d": 3.0
+              },
+              {
+                "t": 0.3,
+                "a": "P2",
+                "pose": "quadstretch",
+                "d": 3.0
+              },
+              {
+                "t": 0.3,
+                "a": "P3",
+                "pose": "quadstretch",
+                "d": 3.0
+              },
+              {
+                "t": 0.3,
+                "a": "P4",
+                "pose": "quadstretch",
+                "d": 3.0
+              },
+              {
+                "t": 0.3,
+                "a": "P5",
+                "pose": "quadstretch",
+                "d": 3.0
+              },
+              {
+                "t": 0.3,
+                "a": "T",
+                "pose": "quadstretch",
+                "d": 3.0
+              },
+              {
+                "t": 3.5,
+                "a": "P1",
+                "pose": "hamstring",
+                "d": 3.0
+              },
+              {
+                "t": 3.5,
+                "a": "P2",
+                "pose": "hamstring",
+                "d": 3.0
+              },
+              {
+                "t": 3.5,
+                "a": "P3",
+                "pose": "hamstring",
+                "d": 3.0
+              },
+              {
+                "t": 3.5,
+                "a": "P4",
+                "pose": "hamstring",
+                "d": 3.0
+              },
+              {
+                "t": 3.5,
+                "a": "P5",
+                "pose": "hamstring",
+                "d": 3.0
+              },
+              {
+                "t": 3.5,
+                "a": "T",
+                "pose": "hamstring",
+                "d": 3.0
+              },
+              {
+                "t": 6.7,
+                "a": "P1",
+                "pose": "lunge",
+                "d": 3.0,
+                "reps": 1
+              },
+              {
+                "t": 6.7,
+                "a": "P2",
+                "pose": "lunge",
+                "d": 3.0,
+                "reps": 1
+              },
+              {
+                "t": 6.7,
+                "a": "P3",
+                "pose": "lunge",
+                "d": 3.0,
+                "reps": 1
+              },
+              {
+                "t": 6.7,
+                "a": "P4",
+                "pose": "lunge",
+                "d": 3.0,
+                "reps": 1
+              },
+              {
+                "t": 6.7,
+                "a": "P5",
+                "pose": "lunge",
+                "d": 3.0,
+                "reps": 1
+              },
+              {
+                "t": 6.7,
+                "a": "T",
+                "pose": "lunge",
+                "d": 3.0,
+                "reps": 1
+              },
+              {
+                "t": 9.9,
+                "a": "P1",
+                "pose": "sidestretch",
+                "d": 2.5
+              },
+              {
+                "t": 9.9,
+                "a": "P2",
+                "pose": "sidestretch",
+                "d": 2.5
+              },
+              {
+                "t": 9.9,
+                "a": "P3",
+                "pose": "sidestretch",
+                "d": 2.5
+              },
+              {
+                "t": 9.9,
+                "a": "P4",
+                "pose": "sidestretch",
+                "d": 2.5
+              },
+              {
+                "t": 9.9,
+                "a": "P5",
+                "pose": "sidestretch",
+                "d": 2.5
+              },
+              {
+                "t": 9.9,
+                "a": "T",
+                "pose": "sidestretch",
+                "d": 2.5
+              }
+            ],
+            "cues": [
+              {
+                "t": 0.6,
+                "d": 2.4,
+                "cp": 0,
+                "a": "P2"
+              },
+              {
+                "t": 3.8,
+                "d": 2.4,
+                "cp": 1,
+                "a": "P4"
+              },
+              {
+                "t": 7.0,
+                "d": 2.4,
+                "cp": 2,
+                "a": "P3"
+              }
+            ],
+            "marks": [
+              {
+                "t": 0.3,
+                "label": "Oberschenkel vorn – 20–30 s"
+              },
+              {
+                "t": 3.5,
+                "label": "Oberschenkel hinten"
+              },
+              {
+                "t": 6.7,
+                "label": "Hüftbeuger im Ausfallschritt"
+              },
+              {
+                "t": 9.9,
+                "label": "Seitneige"
+              }
+            ]
+          }
+        },
+        {
+          "level": "mittel",
+          "name": "Am Boden: Kniestand, Rückenlage, Sitz",
+          "description": "Auf Matten. Hüftbeuger im Kniestand (hinteres Knie auf der Matte, Becken aufgerichtet), Oberschenkelrückseite in Rückenlage mit gestrecktem Bein im Theraband oder Handtuch, Gesäß in Rückenlage (Knöchel auf das andere Knie, Oberschenkel zur Brust ziehen), Adduktoren im Schmetterlingssitz. Je 30 s pro Seite.",
+          "progression": "Zwei Durchgänge; im zweiten 10 s länger halten mit Atemrhythmus 4 s ein, 6 s aus.",
+          "regression": "Matte doppelt legen für das Knie; Gesäßdehnung im Sitzen auf der Bank.",
+          "constraints": [
+            "Auf Matten",
+            "30 s pro Seite",
+            "Ruhiger Atemrhythmus"
+          ],
+          "coachingPoints": [
+            "Schieb die Gürtelschnalle Richtung Hallendecke, dann die Hüfte langsam nach vorn.",
+            "Zieh am Band, bis dein Bein wie eine lange Schiene zur Decke zeigt.",
+            "Lass im Schmetterlingssitz die Knie schwer Richtung Matte sinken."
+          ],
+          "animation": {
+            "view": "hall",
+            "noNet": true,
+            "actors": [
+              {
+                "id": "P1",
+                "team": "A",
+                "g": "m",
+                "pos": [
+                  -3.0,
+                  3.5
+                ],
+                "face": 90
+              },
+              {
+                "id": "P2",
+                "team": "A",
+                "g": "f",
+                "pos": [
+                  -1.0,
+                  3.5
+                ],
+                "face": 90
+              },
+              {
+                "id": "P3",
+                "team": "A",
+                "g": "f",
+                "pos": [
+                  1.0,
+                  5.5
+                ],
+                "face": 90
+              },
+              {
+                "id": "P4",
+                "team": "A",
+                "g": "m",
+                "pos": [
+                  3.0,
+                  5.5
+                ],
+                "face": 90
+              }
+            ],
+            "objects": [
+              {
+                "kind": "mat",
+                "rect": [
+                  -4.0,
+                  3.0,
+                  0.0,
+                  4.0
+                ]
+              },
+              {
+                "kind": "mat",
+                "rect": [
+                  0.0,
+                  5.0,
+                  4.0,
+                  6.0
+                ]
+              }
+            ],
+            "poses": [
+              {
+                "t": 0.3,
+                "a": "P1",
+                "pose": "kneel",
+                "d": 3.0
+              },
+              {
+                "t": 0.3,
+                "a": "P2",
+                "pose": "kneel",
+                "d": 3.0
+              },
+              {
+                "t": 0.3,
+                "a": "P3",
+                "pose": "kneel",
+                "d": 3.0
+              },
+              {
+                "t": 0.3,
+                "a": "P4",
+                "pose": "kneel",
+                "d": 3.0
+              },
+              {
+                "t": 3.5,
+                "a": "P1",
+                "pose": "lie",
+                "d": 3.0
+              },
+              {
+                "t": 3.5,
+                "a": "P2",
+                "pose": "lie",
+                "d": 3.0
+              },
+              {
+                "t": 3.5,
+                "a": "P3",
+                "pose": "lie",
+                "d": 3.0
+              },
+              {
+                "t": 3.5,
+                "a": "P4",
+                "pose": "lie",
+                "d": 3.0
+              },
+              {
+                "t": 6.7,
+                "a": "P1",
+                "pose": "lie",
+                "d": 2.6
+              },
+              {
+                "t": 6.7,
+                "a": "P2",
+                "pose": "lie",
+                "d": 2.6
+              },
+              {
+                "t": 6.7,
+                "a": "P3",
+                "pose": "lie",
+                "d": 2.6
+              },
+              {
+                "t": 6.7,
+                "a": "P4",
+                "pose": "lie",
+                "d": 2.6
+              },
+              {
+                "t": 9.5,
+                "a": "P1",
+                "pose": "sit",
+                "d": 3.0
+              },
+              {
+                "t": 9.5,
+                "a": "P2",
+                "pose": "sit",
+                "d": 3.0
+              },
+              {
+                "t": 9.5,
+                "a": "P3",
+                "pose": "sit",
+                "d": 3.0
+              },
+              {
+                "t": 9.5,
+                "a": "P4",
+                "pose": "sit",
+                "d": 3.0
+              }
+            ],
+            "cues": [
+              {
+                "t": 0.6,
+                "d": 2.4,
+                "cp": 0,
+                "a": "P2"
+              },
+              {
+                "t": 3.8,
+                "d": 2.4,
+                "cp": 1,
+                "a": "P3"
+              },
+              {
+                "t": 9.8,
+                "d": 2.4,
+                "cp": 2,
+                "a": "P1"
+              }
+            ],
+            "marks": [
+              {
+                "t": 0.3,
+                "label": "Hüftbeuger im Kniestand"
+              },
+              {
+                "t": 3.5,
+                "label": "Oberschenkel hinten mit Band"
+              },
+              {
+                "t": 6.7,
+                "label": "Gesäß in Rückenlage"
+              },
+              {
+                "t": 9.5,
+                "label": "Schmetterlingssitz"
+              }
+            ]
+          }
+        },
+        {
+          "level": "schwer",
+          "name": "Fließende Folge mit Anspannen-Entspannen",
+          "description": "Fließende Folge auf der Matte, ohne aufzustehen: Ausfallschritt mit hinterem Knie am Boden, Hüftbeuger 30 s halten → Gewicht nach hinten auf das hintere Bein, vorderes Bein strecken (Oberschenkelrückseite, 30 s) → Seitenwechsel. In jeder Endposition einmal 5 s mit etwa einem Drittel der Kraft gegen die Dehnung anspannen (z. B. vordere Ferse in den Boden drücken), dann lösen, ausatmen und ein kleines Stück weiter gehen.",
+          "progression": "Im Hüftbeuger-Halt zusätzlich den Oberkörper zur Seite des vorderen Beins drehen.",
+          "regression": "Ohne Anspannphase; Haltezeit 20 s.",
+          "constraints": [
+            "Wechsel ohne Aufstehen",
+            "5 s anspannen, dann lösen",
+            "Beide Seiten gleich lang"
+          ],
+          "coachingPoints": [
+            "Drück die vordere Ferse 5 s sanft in die Matte, als wolltest du sie wegschieben – dann loslassen.",
+            "Schieb beim Lösen die Hüfte ein kleines Stück weiter nach vorn.",
+            "Wechsel die Seite, ohne aufzustehen – deine Hände bleiben auf der Matte."
+          ],
+          "animation": {
+            "view": "hall",
+            "noNet": true,
+            "actors": [
+              {
+                "id": "P1",
+                "team": "A",
+                "g": "m",
+                "pos": [
+                  -3.0,
+                  3.5
+                ],
+                "face": 90
+              },
+              {
+                "id": "P2",
+                "team": "A",
+                "g": "f",
+                "pos": [
+                  -1.0,
+                  3.5
+                ],
+                "face": 90
+              },
+              {
+                "id": "P3",
+                "team": "A",
+                "g": "f",
+                "pos": [
+                  1.5,
+                  5.5
+                ],
+                "face": 90
+              }
+            ],
+            "objects": [
+              {
+                "kind": "mat",
+                "rect": [
+                  -4.0,
+                  3.0,
+                  0.0,
+                  4.0
+                ]
+              },
+              {
+                "kind": "mat",
+                "rect": [
+                  0.0,
+                  5.0,
+                  4.0,
+                  6.0
+                ]
+              }
+            ],
+            "poses": [
+              {
+                "t": 0.3,
+                "a": "P1",
+                "pose": "kneel",
+                "d": 2.6
+              },
+              {
+                "t": 0.3,
+                "a": "P2",
+                "pose": "kneel",
+                "d": 2.6
+              },
+              {
+                "t": 0.3,
+                "a": "P3",
+                "pose": "kneel",
+                "d": 2.6
+              },
+              {
+                "t": 2.9,
+                "a": "P1",
+                "pose": "hamstring",
+                "d": 2.6
+              },
+              {
+                "t": 2.9,
+                "a": "P2",
+                "pose": "hamstring",
+                "d": 2.6
+              },
+              {
+                "t": 2.9,
+                "a": "P3",
+                "pose": "hamstring",
+                "d": 2.6
+              },
+              {
+                "t": 5.5,
+                "a": "P1",
+                "pose": "lunge",
+                "d": 1.0,
+                "reps": 1
+              },
+              {
+                "t": 5.5,
+                "a": "P2",
+                "pose": "lunge",
+                "d": 1.0,
+                "reps": 1
+              },
+              {
+                "t": 5.5,
+                "a": "P3",
+                "pose": "lunge",
+                "d": 1.0,
+                "reps": 1
+              },
+              {
+                "t": 6.5,
+                "a": "P1",
+                "pose": "kneel",
+                "d": 2.6
+              },
+              {
+                "t": 6.5,
+                "a": "P2",
+                "pose": "kneel",
+                "d": 2.6
+              },
+              {
+                "t": 6.5,
+                "a": "P3",
+                "pose": "kneel",
+                "d": 2.6
+              },
+              {
+                "t": 9.1,
+                "a": "P1",
+                "pose": "hamstring",
+                "d": 2.6
+              },
+              {
+                "t": 9.1,
+                "a": "P2",
+                "pose": "hamstring",
+                "d": 2.6
+              },
+              {
+                "t": 9.1,
+                "a": "P3",
+                "pose": "hamstring",
+                "d": 2.6
+              }
+            ],
+            "cues": [
+              {
+                "t": 0.6,
+                "d": 2.2,
+                "cp": 1,
+                "a": "P2"
+              },
+              {
+                "t": 3.2,
+                "d": 2.2,
+                "cp": 0,
+                "a": "P1"
+              },
+              {
+                "t": 5.5,
+                "d": 1.4,
+                "cp": 2,
+                "a": "P3"
+              }
+            ],
+            "marks": [
+              {
+                "t": 0.3,
+                "label": "Hüftbeuger: 5 s anspannen, lösen"
+              },
+              {
+                "t": 2.9,
+                "label": "Oberschenkel hinten"
+              },
+              {
+                "t": 5.5,
+                "label": "Seitenwechsel am Boden"
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "cd-schulterpflege",
+      "title": "Schulterpflege nach Angriff und Aufschlag",
+      "summary": "Ruhige Dehnpositionen für Schulterrückseite, Brust und breiten Rückenmuskel – nach vielen Überkopfschlägen zum Lösen und zum Erhalt der Innenrotation der Schlagschulter.",
+      "goal": "Die Spieler dehnen Schulterrückseite, Brustmuskulatur und breiten Rückenmuskel kontrolliert im schmerzfreien Bereich und kennen eine kurze Routine, die sie nach jedem Training selbst durchführen können.",
+      "rationale": "Bei Überkopfsportlern einschließlich Volleyballern wird häufig eine verminderte Innenrotation der Schlagschulter beobachtet (oft als GIRD bezeichnet). Cross-Body- und Sleeper-Stretch können die Innenrotation in Studien mit Überkopfsportlern verbessern; dass sie Schulterverletzungen verhindern, ist nicht belegt. Die Übung ergänzt die dynamische Schulteraktivierung im Aufwärmen bewusst mit ruhigen, gehaltenen Positionen am Trainingsende, wenn das Gewebe warm ist.",
+      "category": "cooldown",
+      "focus": [
+        {
+          "focus": "mobilitaet",
+          "weight": 3
+        },
+        {
+          "focus": "angriff",
+          "weight": 1
+        },
+        {
+          "focus": "aufschlag",
+          "weight": 1
+        }
+      ],
+      "levels": [
+        "einsteiger",
+        "freizeit",
+        "mixedliga",
+        "ambitioniert"
+      ],
+      "durationMin": 6,
+      "players": {
+        "min": 2,
+        "max": 16
+      },
+      "courts": 0,
+      "material": [
+        "matten"
+      ],
+      "intensity": 2,
+      "character": "statisch",
+      "contactsPerMin": 0,
+      "waitPct": 10,
+      "errors": [
+        {
+          "error": "Beim Cross-Body-Stretch zieht die Schulter nach vorn und zum Ohr.",
+          "correction": "Schulterblatt zuerst nach hinten-unten legen („in die Gesäßtasche“), dann den Arm quer vor die Brust ziehen."
+        },
+        {
+          "error": "Beim Sleeper-Stretch wird der Unterarm kräftig Richtung Matte gedrückt.",
+          "correction": "Nur das Gewicht der anderen Hand wirken lassen; Ziehen hinten in der Schulter ist richtig, Druck oder Stechen vorn im Gelenk nicht."
+        },
+        {
+          "error": "Brustdehnung mit Ellbogen über Schulterhöhe und Hohlkreuz.",
+          "correction": "Ellbogen auf Schulterhöhe, Bauch leicht fest, nur so weit wegdrehen, bis es vorn an der Brust zieht."
+        }
+      ],
+      "questions": [
+        "Ist die Innendrehung auf deiner Schlagseite eingeschränkter als auf der anderen Seite?",
+        "Wo genau spürst du das Ziehen – hinten an der Schulter oder vorn im Gelenk? Was bedeutet das für die Position?"
+      ],
+      "mixedHints": [
+        "Wer viel und hart angreift oder aufschlägt, macht die Routine auf der Schlagseite länger; Spieler mit sehr beweglichen Schultern (hohe Gelenklaxität) dehnen nur bis zum leichten Ziehen und betonen eher die Kräftigung aus dem Athletikteil."
+      ],
+      "safety": [
+        "Bei Schulterinstabilität, früheren Auskugelungen oder stechendem Schmerz vorn im Gelenk keine Sleeper- oder Brustdehnung in die Endposition – ärztlich bzw. physiotherapeutisch abklären lassen.",
+        "Zum Brustdehnen nur Wand oder gepolsterten, fest stehenden Netzpfosten nutzen, nicht am Netz oder an Spannseilen ziehen."
+      ],
+      "tags": [
+        "Cool-down",
+        "Schulter",
+        "Innenrotation",
+        "Cross-Body-Stretch",
+        "Sleeper-Stretch",
+        "Überkopf"
+      ],
+      "variants": [
+        {
+          "level": "leicht",
+          "name": "Cross-Body, Seitneige und Armkreisen im Stand",
+          "description": "Im Halbkreis mit 2 m Abstand. Cross-Body-Stretch: Arm waagerecht quer vor die Brust zur anderen Schulter ziehen, Schulterblatt bleibt unten, 3 × 20 s pro Seite. Seitneige mit Arm über Kopf (breiter Rückenmuskel), 20 s pro Seite. Abschluss: langsame große Armkreise rückwärts.",
+          "progression": "Sleeper-Stretch und Brustdehnung auf Matten – Variante mittel.",
+          "regression": "Cross-Body nur 2 × 15 s; Seitneige ohne Arm über Kopf.",
+          "constraints": [
+            "3 × 20 s Cross-Body pro Seite",
+            "Schulterblatt bleibt unten",
+            "Langsame Armkreise zum Schluss"
+          ],
+          "coachingPoints": [
+            "Leg das Schulterblatt in die Gesäßtasche, bevor du den Arm quer ziehst.",
+            "Greif bei der Seitneige mit den Fingerspitzen über eine gedachte Netzkante.",
+            "Male mit den Fingerspitzen große, langsame Kreise an die Hallenwand."
+          ],
+          "animation": {
+            "view": "hall",
+            "noNet": true,
+            "actors": [
+              {
+                "id": "P1",
+                "team": "A",
+                "g": "f",
+                "pos": [
+                  -3.0,
+                  4.0
+                ]
+              },
+              {
+                "id": "P2",
+                "team": "A",
+                "g": "m",
+                "pos": [
+                  -1.0,
+                  4.6
+                ]
+              },
+              {
+                "id": "P3",
+                "team": "A",
+                "g": "f",
+                "pos": [
+                  1.0,
+                  4.6
+                ]
+              },
+              {
+                "id": "P4",
+                "team": "A",
+                "g": "m",
+                "pos": [
+                  3.0,
+                  4.0
+                ]
+              },
+              {
+                "id": "T",
+                "team": "C",
+                "g": "x",
+                "label": "T",
+                "pos": [
+                  0,
+                  1.8
+                ]
+              }
+            ],
+            "poses": [
+              {
+                "t": 0.3,
+                "a": "P1",
+                "pose": "stand",
+                "d": 3.0
+              },
+              {
+                "t": 0.3,
+                "a": "P2",
+                "pose": "stand",
+                "d": 3.0
+              },
+              {
+                "t": 0.3,
+                "a": "P3",
+                "pose": "stand",
+                "d": 3.0
+              },
+              {
+                "t": 0.3,
+                "a": "P4",
+                "pose": "stand",
+                "d": 3.0
+              },
+              {
+                "t": 0.3,
+                "a": "T",
+                "pose": "stand",
+                "d": 3.0
+              },
+              {
+                "t": 3.5,
+                "a": "P1",
+                "pose": "sidestretch",
+                "d": 2.6
+              },
+              {
+                "t": 3.5,
+                "a": "P2",
+                "pose": "sidestretch",
+                "d": 2.6
+              },
+              {
+                "t": 3.5,
+                "a": "P3",
+                "pose": "sidestretch",
+                "d": 2.6
+              },
+              {
+                "t": 3.5,
+                "a": "P4",
+                "pose": "sidestretch",
+                "d": 2.6
+              },
+              {
+                "t": 3.5,
+                "a": "T",
+                "pose": "sidestretch",
+                "d": 2.6
+              },
+              {
+                "t": 6.3,
+                "a": "P1",
+                "pose": "sidestretch",
+                "d": 2.6
+              },
+              {
+                "t": 6.3,
+                "a": "P2",
+                "pose": "sidestretch",
+                "d": 2.6
+              },
+              {
+                "t": 6.3,
+                "a": "P3",
+                "pose": "sidestretch",
+                "d": 2.6
+              },
+              {
+                "t": 6.3,
+                "a": "P4",
+                "pose": "sidestretch",
+                "d": 2.6
+              },
+              {
+                "t": 6.3,
+                "a": "T",
+                "pose": "sidestretch",
+                "d": 2.6
+              },
+              {
+                "t": 9.1,
+                "a": "P1",
+                "pose": "armcircle",
+                "d": 3.6,
+                "reps": 3
+              },
+              {
+                "t": 9.1,
+                "a": "P2",
+                "pose": "armcircle",
+                "d": 3.6,
+                "reps": 3
+              },
+              {
+                "t": 9.1,
+                "a": "P3",
+                "pose": "armcircle",
+                "d": 3.6,
+                "reps": 3
+              },
+              {
+                "t": 9.1,
+                "a": "P4",
+                "pose": "armcircle",
+                "d": 3.6,
+                "reps": 3
+              },
+              {
+                "t": 9.1,
+                "a": "T",
+                "pose": "armcircle",
+                "d": 3.6,
+                "reps": 3
+              }
+            ],
+            "cues": [
+              {
+                "t": 0.4,
+                "d": 2.6,
+                "cp": 0,
+                "a": "P2"
+              },
+              {
+                "t": 3.6,
+                "d": 2.4,
+                "cp": 1,
+                "a": "P3"
+              },
+              {
+                "t": 9.2,
+                "d": 2.6,
+                "cp": 2,
+                "a": "P1"
+              }
+            ],
+            "marks": [
+              {
+                "t": 0.3,
+                "label": "Cross-Body: Arm quer vor die Brust"
+              },
+              {
+                "t": 3.5,
+                "label": "Seitneige links und rechts"
+              },
+              {
+                "t": 9.1,
+                "label": "Armkreise rückwärts"
+              }
+            ]
+          }
+        },
+        {
+          "level": "mittel",
+          "name": "Sleeper-Stretch, Brust an der Wand, Kindhaltung",
+          "description": "Auf Matten an der Hallenwand. Sleeper-Stretch: Seitlage auf der Schlagschulter, Oberarm 90° vor dem Körper, Ellbogen 90° gebeugt; die andere Hand führt den Unterarm sanft Richtung Matte, 3 × 20 s. Brustdehnung: Unterarm mit Ellbogen auf Schulterhöhe an die Wand legen und den Oberkörper langsam wegdrehen, 2 × 20 s pro Seite. Abschluss: Kindhaltung mit weit nach vorn gestreckten Armen, 30 s.",
+          "progression": "Kindhaltung mit Händen zur Seite versetzen (Dehnung des breiten Rückenmuskels einseitig); zwei Durchgänge.",
+          "regression": "Sleeper-Stretch durch Cross-Body im Liegen ersetzen; Brustdehnung mit Ellbogen unter Schulterhöhe.",
+          "constraints": [
+            "Sleeper nur mit dem Gewicht der Hand",
+            "Ellbogen auf Schulterhöhe an der Wand",
+            "Abschluss Kindhaltung"
+          ],
+          "coachingPoints": [
+            "Lass beim Sleeper-Stretch nur das Gewicht deiner Hand den Unterarm Richtung Matte sinken.",
+            "Dreh den Oberkörper von der Wand weg, bis die Brust vorn zieht.",
+            "Schieb in der Kindhaltung die Fingerspitzen so weit nach vorn, wie es geht."
+          ],
+          "animation": {
+            "view": "hall",
+            "noNet": true,
+            "actors": [
+              {
+                "id": "P1",
+                "team": "A",
+                "g": "f",
+                "pos": [
+                  -2.5,
+                  8.2
+                ],
+                "face": 90
+              },
+              {
+                "id": "P2",
+                "team": "A",
+                "g": "m",
+                "pos": [
+                  0.5,
+                  8.2
+                ],
+                "face": 90
+              },
+              {
+                "id": "P3",
+                "team": "A",
+                "g": "f",
+                "pos": [
+                  3.0,
+                  8.2
+                ],
+                "face": 90
+              }
+            ],
+            "objects": [
+              {
+                "kind": "line",
+                "from": [
+                  -5.0,
+                  9.6
+                ],
+                "to": [
+                  5.0,
+                  9.6
+                ],
+                "label": "Wand"
+              },
+              {
+                "kind": "mat",
+                "rect": [
+                  -4.0,
+                  7.6,
+                  4.0,
+                  8.8
+                ]
+              }
+            ],
+            "moves": [
+              {
+                "a": "P1",
+                "t": 4.2,
+                "to": [
+                  -2.5,
+                  9.2
+                ],
+                "style": "walk",
+                "d": 0.8
+              },
+              {
+                "a": "P2",
+                "t": 4.2,
+                "to": [
+                  0.5,
+                  9.2
+                ],
+                "style": "walk",
+                "d": 0.8
+              },
+              {
+                "a": "P3",
+                "t": 4.2,
+                "to": [
+                  3.0,
+                  9.2
+                ],
+                "style": "walk",
+                "d": 0.8
+              },
+              {
+                "a": "P1",
+                "t": 8.4,
+                "to": [
+                  -2.5,
+                  8.2
+                ],
+                "style": "walk",
+                "d": 0.8
+              },
+              {
+                "a": "P2",
+                "t": 8.4,
+                "to": [
+                  0.5,
+                  8.2
+                ],
+                "style": "walk",
+                "d": 0.8
+              },
+              {
+                "a": "P3",
+                "t": 8.4,
+                "to": [
+                  3.0,
+                  8.2
+                ],
+                "style": "walk",
+                "d": 0.8
+              }
+            ],
+            "poses": [
+              {
+                "t": 0.3,
+                "a": "P1",
+                "pose": "lie",
+                "d": 3.8
+              },
+              {
+                "t": 0.3,
+                "a": "P2",
+                "pose": "lie",
+                "d": 3.8
+              },
+              {
+                "t": 0.3,
+                "a": "P3",
+                "pose": "lie",
+                "d": 3.8
+              },
+              {
+                "t": 5.1,
+                "a": "P1",
+                "pose": "stand",
+                "d": 3.2
+              },
+              {
+                "t": 5.1,
+                "a": "P2",
+                "pose": "stand",
+                "d": 3.2
+              },
+              {
+                "t": 5.1,
+                "a": "P3",
+                "pose": "stand",
+                "d": 3.2
+              },
+              {
+                "t": 9.3,
+                "a": "P1",
+                "pose": "kneel",
+                "d": 3.0
+              },
+              {
+                "t": 9.3,
+                "a": "P2",
+                "pose": "kneel",
+                "d": 3.0
+              },
+              {
+                "t": 9.3,
+                "a": "P3",
+                "pose": "kneel",
+                "d": 3.0
+              }
+            ],
+            "cues": [
+              {
+                "t": 0.5,
+                "d": 2.8,
+                "cp": 0,
+                "a": "P2"
+              },
+              {
+                "t": 5.2,
+                "d": 2.6,
+                "cp": 1,
+                "a": "P1"
+              },
+              {
+                "t": 9.4,
+                "d": 2.6,
+                "cp": 2,
+                "a": "P3"
+              }
+            ],
+            "marks": [
+              {
+                "t": 0.3,
+                "label": "Sleeper-Stretch in Seitlage"
+              },
+              {
+                "t": 5.1,
+                "label": "Brustdehnung an der Wand"
+              },
+              {
+                "t": 9.3,
+                "label": "Kindhaltung"
+              }
+            ]
+          }
+        },
+        {
+          "level": "schwer",
+          "name": "Seitenvergleich mit Partner und gezielte Dosierung",
+          "description": "Paare auf Matten. Zuerst Seitenvergleich: Rückenlage, Oberarm 90° seitlich abgespreizt auf der Matte, Ellbogen 90°; der Partner legt nach Absprache eine Hand locker vorn auf die Schulter und beobachtet, wie weit der Unterarm in die Innendrehung sinkt, bevor die Schulter abhebt – beide Seiten vergleichen (grober Eindruck, keine Diagnose). Danach Cross-Body in Seitlage auf der Schlagseite (Schulterblatt durch das Körpergewicht fixiert), 3 × 30 s auf der eingeschränkteren, 1 × 30 s auf der anderen Seite. Ergebnis notieren und nach vier Wochen erneut vergleichen.",
+          "progression": "Zusätzlich Brustdehnung an der Wand und Vergleich der Außenrotation.",
+          "regression": "Ohne Partner: Seitenvergleich vor dem Spiegel bzw. per Handyfoto; nur Cross-Body im Stand.",
+          "constraints": [
+            "Berührung nur nach Absprache",
+            "Mehr Umfang auf der eingeschränkteren Seite",
+            "Ergebnis notieren"
+          ],
+          "coachingPoints": [
+            "Lass den Unterarm langsam sinken, bis dein Partner „Stopp – Schulter hebt ab“ sagt.",
+            "Notiere, wie weit die Hand auf beiden Seiten Richtung Matte kommt.",
+            "Gib der Seite mit weniger Weg die zusätzlichen Durchgänge."
+          ],
+          "animation": {
+            "view": "hall",
+            "noNet": true,
+            "actors": [
+              {
+                "id": "L1",
+                "team": "A",
+                "g": "m",
+                "pos": [
+                  -2.5,
+                  4.0
+                ],
+                "face": 90
+              },
+              {
+                "id": "H1",
+                "team": "A",
+                "g": "f",
+                "pos": [
+                  -2.5,
+                  3.0
+                ],
+                "face": 180
+              },
+              {
+                "id": "L2",
+                "team": "A",
+                "g": "f",
+                "pos": [
+                  2.0,
+                  4.0
+                ],
+                "face": 90
+              },
+              {
+                "id": "H2",
+                "team": "A",
+                "g": "m",
+                "pos": [
+                  2.0,
+                  3.0
+                ],
+                "face": 180
+              }
+            ],
+            "objects": [
+              {
+                "kind": "mat",
+                "rect": [
+                  -4.0,
+                  3.5,
+                  4.0,
+                  4.5
+                ]
+              }
+            ],
+            "poses": [
+              {
+                "t": 0.3,
+                "a": "L1",
+                "pose": "lie",
+                "d": 11.0
+              },
+              {
+                "t": 0.3,
+                "a": "L2",
+                "pose": "lie",
+                "d": 11.0
+              },
+              {
+                "t": 0.3,
+                "a": "H1",
+                "pose": "kneel",
+                "d": 4.0
+              },
+              {
+                "t": 4.4,
+                "a": "H1",
+                "pose": "point",
+                "d": 1.2
+              },
+              {
+                "t": 5.7,
+                "a": "H1",
+                "pose": "kneel",
+                "d": 5.0
+              },
+              {
+                "t": 0.3,
+                "a": "H2",
+                "pose": "kneel",
+                "d": 4.0
+              },
+              {
+                "t": 4.4,
+                "a": "H2",
+                "pose": "point",
+                "d": 1.2
+              },
+              {
+                "t": 5.7,
+                "a": "H2",
+                "pose": "kneel",
+                "d": 5.0
+              }
+            ],
+            "cues": [
+              {
+                "t": 0.6,
+                "d": 3.0,
+                "cp": 0,
+                "a": "L1"
+              },
+              {
+                "t": 4.4,
+                "d": 1.6,
+                "cp": 1,
+                "a": "H2"
+              },
+              {
+                "t": 6.2,
+                "d": 3.0,
+                "cp": 2,
+                "a": "L2"
+              }
+            ],
+            "marks": [
+              {
+                "t": 0.3,
+                "label": "Seitenvergleich Innendrehung"
+              },
+              {
+                "t": 4.4,
+                "label": "Ergebnis notieren"
+              },
+              {
+                "t": 5.7,
+                "label": "Cross-Body in Seitlage"
+              }
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}

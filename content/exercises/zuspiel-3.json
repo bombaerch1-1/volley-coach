@@ -1,0 +1,1932 @@
+{
+  "exercises": [
+    {
+      "id": "zus-sprungpass",
+      "title": "Sprungpass: Zuspiel im Sprung von Position 2",
+      "summary": "Die Zuspielerin stellt hohe, netznahe Annahmen im Sprung: höherer Kontaktpunkt, weniger Zeit für den Block und die Option, den zweiten Ball selbst zu spielen. Vom Wurf zum Fänger bis zur Wahl Pass oder Finte.",
+      "goal": "Die Zuspielerin springt bei hohen, netznahen Bällen senkrecht ab, spielt den Ball am höchsten Punkt gleichmäßig hoch nach 4 bzw. zurück nach 2 und landet ohne Netz- oder Mittellinienkontakt.",
+      "rationale": "Bei 2,35 m Netzhöhe kommen netznahe Annahmen oft zu hoch für einen ruhigen Stand-Pass – der Sprungpass nutzt sie und macht die Zuspielerin selbst zur Angriffsdrohung. Weil Sprung und Ballkontakt zeitlich abgestimmt werden müssen, beginnt die Übung mit planbaren Würfen und steigert zu echten Annahmen. Die Entscheidung Pass oder Finte wird erst eingeführt, wenn die Technik trägt.",
+      "category": "technik",
+      "focus": [
+        {
+          "focus": "zuspiel",
+          "weight": 3
+        },
+        {
+          "focus": "spielverstaendnis",
+          "weight": 1
+        },
+        {
+          "focus": "angriff",
+          "weight": 1
+        }
+      ],
+      "levels": [
+        "mixedliga",
+        "ambitioniert"
+      ],
+      "durationMin": 15,
+      "players": {
+        "min": 4,
+        "max": 10
+      },
+      "courts": 1,
+      "material": [
+        "baelle",
+        "netz",
+        "reifen"
+      ],
+      "intensity": 5,
+      "character": "dynamisch",
+      "contactsPerMin": 3,
+      "waitPct": 35,
+      "errors": [
+        {
+          "error": "Absprung zu früh, der Ball wird im Fallen gespielt – das Zuspiel wird zu kurz.",
+          "correction": "Erst unter den Ball laufen, dann springen; der Kontakt liegt am höchsten Punkt des Sprungs."
+        },
+        {
+          "error": "Die Zuspielerin springt Richtung Netz und landet unter dem Netz.",
+          "correction": "Senkrecht abspringen, am Absprungpunkt landen; Absprung mindestens 0,5 m vom Netz entfernt."
+        },
+        {
+          "error": "Aus dem Sprung wird der Ball zu flach gespielt, weil die Beine nicht mehr mithelfen.",
+          "correction": "Zuspiel aus Armen und Handgelenken bewusst etwas höher anlegen; Ziel ist dieselbe Flugkurve wie im Stand."
+        }
+      ],
+      "questions": [
+        "Bei welchen Annahmen springst du, bei welchen bleibst du stehen?",
+        "Woran erkennt der gegnerische Block, ob du passt oder den Ball selbst spielst?",
+        "Wo landest du nach dem Sprung – und warum ist das wichtig?"
+      ],
+      "mixedHints": [
+        "Der Sprungpass hängt an Sprungkraft und Ballgefühl, nicht am Geschlecht: Wer wenig Sprungerfahrung hat, spielt zunächst mit kleinem Hüpfer und demselben Kontaktzeitpunkt.",
+        "Zuspielende mit großer Reichhöhe machen die Zweitball-Finte besonders wirkungsvoll – das eigene Team stimmt dann die Sicherung kurz hinter dem Block ab."
+      ],
+      "safety": [
+        "Absprung mit Abstand zum Netz; beidbeinig landen, Blick kurz zur Mittellinie.",
+        "Bei der Finte bleiben die Füße auf der eigenen Seite – gegnerische Blockspieler landen direkt gegenüber."
+      ],
+      "tags": [
+        "Zuspiel",
+        "Sprungpass",
+        "Zweitball",
+        "4-2",
+        "Ambitioniert"
+      ],
+      "variants": [
+        {
+          "level": "leicht",
+          "name": "Sprungpass nach Wurf zum Fänger",
+          "description": "Eine Anwerferin auf Position 6 wirft den Ball hoch und netznah in die Zuspielzone. Die Zuspielerin läuft unter den Ball, springt senkrecht ab und stellt im Sprung hoch zu einer Fängerin im Reifen auf Position 4; jeder zweite Ball geht als Rückpass zur Fängerin auf Position 2. Nach 10 Bällen wechselt die Zuspielerin.",
+          "progression": "Würfe flacher und variabler in der Höhe; die Zuspielerin entscheidet selbst, ob sie springt.",
+          "regression": "Kleiner Hüpfer statt vollem Sprung; Wurf direkt über die Stirn der Zuspielerin.",
+          "constraints": [
+            "Wurf hoch und netznah",
+            "Im Wechsel nach 4 und nach 2",
+            "Fängerinnen stehen im Reifen"
+          ],
+          "coachingPoints": [
+            "Lauf unter den Ball, dann spring – der Ball kommt zu dir herunter.",
+            "Spiel den Ball am höchsten Punkt deines Sprungs.",
+            "Lande dort, wo du abgesprungen bist."
+          ],
+          "intensity": 4,
+          "animation": {
+            "view": "full",
+            "actors": [
+              {
+                "id": "W",
+                "team": "A",
+                "g": "m",
+                "label": "W",
+                "pos": [
+                  0.5,
+                  5.0
+                ]
+              },
+              {
+                "id": "Z",
+                "team": "A",
+                "g": "f",
+                "label": "Z",
+                "pos": [
+                  1.5,
+                  0.8
+                ]
+              },
+              {
+                "id": "F4",
+                "team": "A",
+                "g": "m",
+                "label": "F",
+                "pos": [
+                  -3.3,
+                  1.2
+                ]
+              },
+              {
+                "id": "F2",
+                "team": "A",
+                "g": "f",
+                "label": "F",
+                "pos": [
+                  3.4,
+                  1.2
+                ]
+              }
+            ],
+            "objects": [
+              {
+                "kind": "zone",
+                "rect": [
+                  0.5,
+                  0.2,
+                  2.5,
+                  2.2
+                ],
+                "label": "Zuspielzone",
+                "color": "green"
+              },
+              {
+                "kind": "hoop",
+                "pos": [
+                  -3.3,
+                  1.2
+                ]
+              },
+              {
+                "kind": "hoop",
+                "pos": [
+                  3.4,
+                  1.2
+                ]
+              }
+            ],
+            "touches": [
+              {
+                "t": 0.6,
+                "a": "W",
+                "act": "throw"
+              },
+              {
+                "t": 2.0,
+                "a": "Z",
+                "act": "jumpset"
+              },
+              {
+                "t": 3.5,
+                "a": "F4",
+                "act": "catch"
+              },
+              {
+                "t": 4.2,
+                "a": "W",
+                "act": "throw",
+                "b": "b2"
+              },
+              {
+                "t": 5.6,
+                "a": "Z",
+                "act": "jumpset",
+                "b": "b2"
+              },
+              {
+                "t": 6.9,
+                "a": "F2",
+                "act": "catch",
+                "b": "b2"
+              }
+            ],
+            "cues": [
+              {
+                "t": 0.9,
+                "d": 1.0,
+                "cp": 0,
+                "a": "Z"
+              },
+              {
+                "t": 1.9,
+                "d": 1.0,
+                "cp": 1,
+                "a": "Z"
+              },
+              {
+                "t": 2.8,
+                "d": 1.2,
+                "cp": 2,
+                "a": "Z"
+              }
+            ],
+            "marks": [
+              {
+                "t": 2.0,
+                "label": "Kontakt am höchsten Punkt"
+              },
+              {
+                "t": 5.6,
+                "label": "Rückpass im Sprung"
+              }
+            ],
+            "wrong": {
+              "label": "Absprung zu früh: Ball im Fallen gespielt, Zuspiel zu kurz",
+              "touches": [
+                {
+                  "t": 0.6,
+                  "a": "W",
+                  "act": "throw"
+                },
+                {
+                  "t": 2.0,
+                  "a": "Z",
+                  "act": "jumpset",
+                  "to": [
+                    -1.6,
+                    1.8
+                  ],
+                  "d": 1.1
+                },
+                {
+                  "t": 4.2,
+                  "a": "W",
+                  "act": "throw",
+                  "b": "b2"
+                },
+                {
+                  "t": 5.6,
+                  "a": "Z",
+                  "act": "jumpset",
+                  "b": "b2"
+                },
+                {
+                  "t": 6.9,
+                  "a": "F2",
+                  "act": "catch",
+                  "b": "b2"
+                }
+              ],
+              "cues": [
+                {
+                  "t": 1.6,
+                  "d": 1.8,
+                  "text": "Zu früh gesprungen – der Ball wird im Fallen gespielt und kommt zu kurz."
+                }
+              ]
+            }
+          }
+        },
+        {
+          "level": "mittel",
+          "name": "Sprungpass aus der Annahme mit Angriff",
+          "description": "Der Trainer wirft von der Gegenseite über das Netz zur Annehmenden auf Position 6. Sie spielt die Annahme in die Zone. Ist die Annahme hoch und netznah, stellt die Zuspielerin im Sprung; ist sie tief oder weit vom Netz, im Stand. Die Angreiferin auf 4 schließt mit Anlauf ab und meldet zurück: „gut“, „zu nah“ oder „zu flach“.",
+          "progression": "Aufschlag von unten statt Wurf; zusätzlich Rückpass nach 2.",
+          "regression": "Trainer wirft direkt in die Zone; Fängerin statt Angreiferin.",
+          "constraints": [
+            "Selbst entscheiden: Sprung oder Stand",
+            "Angreiferin gibt eine Rückmeldung in drei Wörtern",
+            "5 Bälle, dann Rollenwechsel"
+          ],
+          "coachingPoints": [
+            "Annahme hoch und nah: Spring. Annahme tief oder weit: Steh.",
+            "Der Ball fliegt genauso hoch wie dein Zuspiel im Stand.",
+            "Lande senkrecht, Blick zur Angreiferin und zum Netz."
+          ],
+          "animation": {
+            "view": "full",
+            "actors": [
+              {
+                "id": "T",
+                "team": "C",
+                "g": "m",
+                "label": "T",
+                "pos": [
+                  -1.0,
+                  -4.5
+                ]
+              },
+              {
+                "id": "R",
+                "team": "A",
+                "g": "m",
+                "label": "A",
+                "pos": [
+                  0,
+                  5.8
+                ]
+              },
+              {
+                "id": "Z",
+                "team": "A",
+                "g": "f",
+                "label": "Z",
+                "pos": [
+                  1.5,
+                  0.8
+                ]
+              },
+              {
+                "id": "H",
+                "team": "A",
+                "g": "f",
+                "label": "H",
+                "pos": [
+                  -4.0,
+                  3.5
+                ]
+              }
+            ],
+            "objects": [
+              {
+                "kind": "zone",
+                "rect": [
+                  0.5,
+                  0.2,
+                  2.5,
+                  2.2
+                ],
+                "label": "Zuspielzone",
+                "color": "green"
+              }
+            ],
+            "moves": [
+              {
+                "a": "H",
+                "t": 4.0,
+                "to": [
+                  -3.3,
+                  0.9
+                ],
+                "style": "approach",
+                "d": 0.9
+              }
+            ],
+            "touches": [
+              {
+                "t": 0.6,
+                "a": "T",
+                "act": "throw"
+              },
+              {
+                "t": 2.1,
+                "a": "R",
+                "act": "pass"
+              },
+              {
+                "t": 3.7,
+                "a": "Z",
+                "act": "jumpset"
+              },
+              {
+                "t": 5.1,
+                "a": "H",
+                "act": "attack",
+                "to": [
+                  1.8,
+                  -6.5
+                ],
+                "d": 0.65
+              }
+            ],
+            "cues": [
+              {
+                "t": 2.4,
+                "d": 1.2,
+                "cp": 0,
+                "a": "Z"
+              },
+              {
+                "t": 3.8,
+                "d": 1.2,
+                "cp": 1,
+                "a": "Z"
+              },
+              {
+                "t": 4.5,
+                "d": 1.2,
+                "cp": 2,
+                "a": "Z"
+              }
+            ],
+            "marks": [
+              {
+                "t": 2.1,
+                "label": "Annahme hoch und netznah"
+              },
+              {
+                "t": 3.7,
+                "label": "Sprungpass"
+              }
+            ]
+          }
+        },
+        {
+          "level": "schwer",
+          "name": "Pass oder Zweitball-Finte",
+          "description": "Wie mittel, aber gegenüber stehen ein Mittelblock und ein Außenblock. Die Zuspielerin achtet im Sprung auf den gegnerischen Mittelblock: Geht er früh mit zur Außenangreiferin, legt sie den zweiten Ball als Finte kurz hinter den Block in die freie Zone; bleibt er vor ihr, stellt sie nach 4. Die Außenangreiferin läuft bei jedem Ball an. Punkt für die Zuspielerin bei Finte auf den Boden oder gelungenem Angriff. Hinweis: Die Finte ist nur erlaubt, wenn die Zuspielerin Vorderspielerin ist – im 4-2 mit Zuspiel von Position 2 ist das der Fall.",
+          "progression": "Zusätzlich ein Abwehrspieler, der die Finte sichern darf; Rückpass nach 2 als dritte Option.",
+          "regression": "Mittelblock zeigt seine Entscheidung schon vor der Annahme.",
+          "constraints": [
+            "Finte nur bei Vorderspielerin als Zuspielerin",
+            "Außenangreiferin läuft immer an",
+            "Punkt bei Finte auf den Boden oder Angriffspunkt"
+          ],
+          "coachingPoints": [
+            "Im Sprung kurz auf den gegnerischen Mittelblock achten: Geht er mit nach außen, ist die Zone hinter dem Netz frei.",
+            "Pass und Finte sehen bis zum Kontakt gleich aus.",
+            "Finte kurz hinter den Block in die freie Zone."
+          ],
+          "intensity": 6,
+          "animation": {
+            "view": "full",
+            "actors": [
+              {
+                "id": "T",
+                "team": "C",
+                "g": "m",
+                "label": "T",
+                "pos": [
+                  -1.0,
+                  -4.5
+                ]
+              },
+              {
+                "id": "R",
+                "team": "A",
+                "g": "m",
+                "label": "A",
+                "pos": [
+                  0,
+                  5.8
+                ]
+              },
+              {
+                "id": "Z",
+                "team": "A",
+                "g": "f",
+                "label": "Z",
+                "pos": [
+                  1.5,
+                  0.8
+                ]
+              },
+              {
+                "id": "H",
+                "team": "A",
+                "g": "m",
+                "label": "H",
+                "pos": [
+                  -4.0,
+                  3.5
+                ]
+              },
+              {
+                "id": "BM",
+                "team": "B",
+                "g": "m",
+                "label": "B",
+                "pos": [
+                  1.2,
+                  -0.5
+                ]
+              },
+              {
+                "id": "BA",
+                "team": "B",
+                "g": "f",
+                "label": "B",
+                "pos": [
+                  -3.0,
+                  -0.5
+                ]
+              }
+            ],
+            "objects": [
+              {
+                "kind": "zone",
+                "rect": [
+                  0.5,
+                  0.2,
+                  2.5,
+                  2.2
+                ],
+                "label": "Zuspielzone",
+                "color": "green"
+              },
+              {
+                "kind": "zone",
+                "rect": [
+                  0.5,
+                  -3.0,
+                  3.5,
+                  -1.0
+                ],
+                "label": "Finten-Zone",
+                "color": "yellow"
+              }
+            ],
+            "moves": [
+              {
+                "a": "BM",
+                "t": 2.6,
+                "to": [
+                  -2.2,
+                  -0.5
+                ],
+                "style": "shuffle",
+                "d": 1.2
+              },
+              {
+                "a": "H",
+                "t": 3.0,
+                "to": [
+                  -3.3,
+                  0.9
+                ],
+                "style": "approach",
+                "d": 0.9
+              }
+            ],
+            "touches": [
+              {
+                "t": 0.6,
+                "a": "T",
+                "act": "throw"
+              },
+              {
+                "t": 2.1,
+                "a": "R",
+                "act": "pass"
+              },
+              {
+                "t": 3.7,
+                "a": "Z",
+                "act": "tip",
+                "to": [
+                  2.0,
+                  -2.3
+                ],
+                "d": 0.9
+              }
+            ],
+            "cues": [
+              {
+                "t": 2.6,
+                "d": 1.0,
+                "cp": 0,
+                "a": "Z"
+              },
+              {
+                "t": 3.5,
+                "d": 0.8,
+                "cp": 1,
+                "a": "Z"
+              },
+              {
+                "t": 4.0,
+                "d": 1.4,
+                "cp": 2,
+                "a": "Z"
+              }
+            ],
+            "marks": [
+              {
+                "t": 2.6,
+                "label": "Mittelblock geht nach außen"
+              },
+              {
+                "t": 3.7,
+                "label": "Zweitball-Finte"
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "zus-blockstellung-entscheidung",
+      "title": "Zuspielerentscheidung: dorthin, wo der Block fehlt",
+      "summary": "Die Zuspielerin nimmt den gegnerischen Block wahr und stellt zur Seite ohne oder mit kleinerem Block – vom sichtbaren Seitenwechsel über zwei Blockspieler bis zur Entscheidung unter Aufschlagdruck.",
+      "goal": "Die Zuspielerin schaut über das Netz, während die Annahme fliegt, erkennt die Blockstellung und spielt zuverlässig zur günstigeren Angriffsseite, ohne an Zuspielgenauigkeit zu verlieren.",
+      "rationale": "Im Mixed stehen Blockspieler mit großer Reichhöhe oft fest auf einer Seite – wer das liest, verschafft den eigenen Angreifenden leichtere Bälle. Die Entscheidung wird nur gelernt, wenn die Information aus echten Blockspielern kommt (repräsentatives Lerndesign) und der Zeitdruck schrittweise wächst. Der Blick über das Netz muss vor dem Kontakt liegen, damit die Zuspielqualität nicht leidet.",
+      "category": "komplex",
+      "focus": [
+        {
+          "focus": "zuspiel",
+          "weight": 3
+        },
+        {
+          "focus": "spielverstaendnis",
+          "weight": 2
+        },
+        {
+          "focus": "angriff",
+          "weight": 1
+        }
+      ],
+      "levels": [
+        "freizeit",
+        "mixedliga",
+        "ambitioniert"
+      ],
+      "durationMin": 15,
+      "players": {
+        "min": 7,
+        "max": 12
+      },
+      "courts": 1,
+      "material": [
+        "baelle",
+        "netz",
+        "leibchen",
+        "reifen"
+      ],
+      "intensity": 5,
+      "character": "dynamisch",
+      "contactsPerMin": 2,
+      "waitPct": 40,
+      "errors": [
+        {
+          "error": "Die Zuspielerin schaut beim Kontakt zum Block – das Zuspiel wird ungenau.",
+          "correction": "Blick über das Netz, während der Ball noch zu ihr fliegt; beim Kontakt sind die Augen wieder am Ball."
+        },
+        {
+          "error": "Es wird immer zur Lieblingsangreiferin gestellt, egal wie der Block steht.",
+          "correction": "Punkte nur für Zuspiele zur Seite ohne bzw. mit kleinerem Block; nach jeder Serie kurz auswerten."
+        },
+        {
+          "error": "Bei der Entscheidung gegen die Laufrichtung wird das Zuspiel zu kurz.",
+          "correction": "Grundhaltung immer Richtung Position 4; der Rückpass entsteht aus derselben Haltung über Handgelenke und Hüftstreckung."
+        }
+      ],
+      "questions": [
+        "Wann hast du zum Block geschaut – während die Annahme flog oder beim Zuspiel?",
+        "Welcher gegnerische Blockspieler ist für eure Angreifenden am gefährlichsten?",
+        "Was machst du, wenn beide Seiten gleich gut zugestellt sind?"
+      ],
+      "mixedHints": [
+        "Blockspieler mit großer Reichhöhe tragen ein farbiges Leibchen – so ist die Information „großer Block“ eindeutig, ohne nach Geschlecht zu sortieren.",
+        "Angreifende sagen der Zuspielerin vorab, gegen welche Blockhöhe sie sich sicher fühlen; daraus entsteht eine gemeinsame Regel für das Spiel."
+      ],
+      "safety": [
+        "Blockspieler landen auf der eigenen Seite hinter der Mittellinie, Angreifende vor dem Netz.",
+        "Bälle nach dem Angriff sofort aus dem Feld rollen; die nächste Aktion startet erst, wenn die Landezonen frei sind."
+      ],
+      "tags": [
+        "Zuspiel",
+        "Entscheidung",
+        "Block lesen",
+        "Wahrnehmung",
+        "4-2"
+      ],
+      "variants": [
+        {
+          "level": "leicht",
+          "name": "Blockspieler wechselt sichtbar die Seite",
+          "description": "Eine Anwerferin auf Position 6 wirft zur Zuspielerin. Auf der Gegenseite läuft ein Blockspieler, während der Ball fliegt, vor Position 4 oder vor Position 2. Die Zuspielerin stellt zur anderen Seite: hoch nach 4 oder Rückpass nach 2, wo jeweils eine Fängerin im Reifen steht. Nach 10 Bällen wechselt die Zuspielerin.",
+          "progression": "Der Blockspieler läuft später los; Angreifende statt Fängerinnen.",
+          "regression": "Blockspieler steht schon vor dem Wurf auf seiner Seite.",
+          "constraints": [
+            "Block wechselt während des Wurfs",
+            "Zuspiel zur freien Seite",
+            "Fängerinnen im Reifen auf 4 und 2"
+          ],
+          "coachingPoints": [
+            "Schau über das Netz, während der Ball zu dir fliegt.",
+            "Stell zur Seite ohne Block.",
+            "Beim Kontakt sind deine Augen wieder am Ball."
+          ],
+          "intensity": 4,
+          "animation": {
+            "view": "full",
+            "actors": [
+              {
+                "id": "W",
+                "team": "A",
+                "g": "m",
+                "label": "W",
+                "pos": [
+                  0.5,
+                  5.5
+                ]
+              },
+              {
+                "id": "Z",
+                "team": "A",
+                "g": "f",
+                "label": "Z",
+                "pos": [
+                  1.5,
+                  0.8
+                ]
+              },
+              {
+                "id": "F4",
+                "team": "A",
+                "g": "m",
+                "label": "F",
+                "pos": [
+                  -3.3,
+                  1.2
+                ]
+              },
+              {
+                "id": "F2",
+                "team": "A",
+                "g": "f",
+                "label": "F",
+                "pos": [
+                  3.4,
+                  1.2
+                ]
+              },
+              {
+                "id": "BL",
+                "team": "B",
+                "g": "m",
+                "label": "B",
+                "pos": [
+                  0,
+                  -0.5
+                ]
+              }
+            ],
+            "objects": [
+              {
+                "kind": "zone",
+                "rect": [
+                  0.5,
+                  0.2,
+                  2.5,
+                  2.2
+                ],
+                "label": "Zuspielzone",
+                "color": "green"
+              },
+              {
+                "kind": "hoop",
+                "pos": [
+                  -3.3,
+                  1.2
+                ]
+              },
+              {
+                "kind": "hoop",
+                "pos": [
+                  3.4,
+                  1.2
+                ]
+              }
+            ],
+            "moves": [
+              {
+                "a": "BL",
+                "t": 0.6,
+                "to": [
+                  -3.0,
+                  -0.5
+                ],
+                "style": "shuffle",
+                "d": 1.1
+              },
+              {
+                "a": "BL",
+                "t": 3.6,
+                "to": [
+                  3.0,
+                  -0.5
+                ],
+                "style": "run",
+                "d": 1.6
+              }
+            ],
+            "touches": [
+              {
+                "t": 0.5,
+                "a": "W",
+                "act": "toss"
+              },
+              {
+                "t": 1.8,
+                "a": "Z",
+                "act": "set"
+              },
+              {
+                "t": 3.1,
+                "a": "F2",
+                "act": "catch"
+              },
+              {
+                "t": 4.0,
+                "a": "W",
+                "act": "toss",
+                "b": "b2"
+              },
+              {
+                "t": 5.3,
+                "a": "Z",
+                "act": "set",
+                "b": "b2"
+              },
+              {
+                "t": 6.8,
+                "a": "F4",
+                "act": "catch",
+                "b": "b2"
+              }
+            ],
+            "cues": [
+              {
+                "t": 0.7,
+                "d": 1.0,
+                "cp": 0,
+                "a": "Z"
+              },
+              {
+                "t": 1.9,
+                "d": 1.1,
+                "cp": 1,
+                "a": "Z"
+              },
+              {
+                "t": 4.4,
+                "d": 0.9,
+                "cp": 2,
+                "a": "Z"
+              }
+            ],
+            "marks": [
+              {
+                "t": 1.2,
+                "label": "Block vor 4 → Rückpass nach 2"
+              },
+              {
+                "t": 4.6,
+                "label": "Block vor 2 → hoch nach 4"
+              }
+            ]
+          }
+        },
+        {
+          "level": "mittel",
+          "name": "Zwei Blockspieler, einer mit Leibchen",
+          "description": "Der Trainer wirft von der Gegenseite über das Netz zur Annehmenden auf Position 6. Auf der Gegenseite stehen zwei Blockspieler; der mit Leibchen markiert den großen Block. Vor jedem Ball tauschen sie frei ihre Seiten. Die Zuspielerin stellt zur Seite ohne Leibchen, die Angreifenden auf 4 und 2 laufen bei jedem Ball an. Punkt für die Zuspielerin, wenn sie zur richtigen Seite stellt und der Angriff ins Feld geht.",
+          "progression": "Blockspieler tauschen erst während der Annahme; zusätzlich Mitte als dritte Option.",
+          "regression": "Nur ein Blockspieler; Angreifende fangen statt zu schlagen.",
+          "constraints": [
+            "Leibchen = großer Block",
+            "Beide Angreifende laufen immer an",
+            "Punkt nur bei richtiger Seite und Angriff ins Feld"
+          ],
+          "coachingPoints": [
+            "Wo steht der große Block? Dorthin stellst du nicht.",
+            "Schau rüber, während die Annahme fliegt.",
+            "Bis zum Kontakt bleibt offen, wohin der Ball geht."
+          ],
+          "animation": {
+            "view": "full",
+            "actors": [
+              {
+                "id": "T",
+                "team": "C",
+                "g": "m",
+                "label": "T",
+                "pos": [
+                  0,
+                  -5.0
+                ]
+              },
+              {
+                "id": "R",
+                "team": "A",
+                "g": "f",
+                "label": "A",
+                "pos": [
+                  0,
+                  6.0
+                ]
+              },
+              {
+                "id": "Z",
+                "team": "A",
+                "g": "f",
+                "label": "Z",
+                "pos": [
+                  1.5,
+                  0.8
+                ]
+              },
+              {
+                "id": "H4",
+                "team": "A",
+                "g": "m",
+                "label": "H",
+                "pos": [
+                  -4.0,
+                  3.5
+                ]
+              },
+              {
+                "id": "H2",
+                "team": "A",
+                "g": "f",
+                "label": "H",
+                "pos": [
+                  4.2,
+                  3.8
+                ]
+              },
+              {
+                "id": "BG",
+                "team": "B",
+                "g": "m",
+                "label": "B+",
+                "pos": [
+                  -3.0,
+                  -0.5
+                ]
+              },
+              {
+                "id": "BK",
+                "team": "B",
+                "g": "f",
+                "label": "B",
+                "pos": [
+                  0.5,
+                  -0.5
+                ]
+              }
+            ],
+            "objects": [
+              {
+                "kind": "zone",
+                "rect": [
+                  0.5,
+                  0.2,
+                  2.5,
+                  2.2
+                ],
+                "label": "Zuspielzone",
+                "color": "green"
+              }
+            ],
+            "moves": [
+              {
+                "a": "H4",
+                "t": 3.9,
+                "to": [
+                  -3.3,
+                  0.9
+                ],
+                "style": "approach",
+                "d": 0.9
+              },
+              {
+                "a": "H2",
+                "t": 3.85,
+                "to": [
+                  3.3,
+                  0.9
+                ],
+                "style": "approach",
+                "d": 0.95
+              },
+              {
+                "a": "BK",
+                "t": 4.0,
+                "to": [
+                  2.6,
+                  -0.5
+                ],
+                "style": "shuffle",
+                "d": 0.8
+              }
+            ],
+            "touches": [
+              {
+                "t": 0.6,
+                "a": "T",
+                "act": "throw"
+              },
+              {
+                "t": 2.1,
+                "a": "R",
+                "act": "pass"
+              },
+              {
+                "t": 3.7,
+                "a": "Z",
+                "act": "set"
+              },
+              {
+                "t": 5.0,
+                "a": "H2",
+                "act": "attack",
+                "to": [
+                  -2.5,
+                  -6.5
+                ],
+                "d": 0.7
+              }
+            ],
+            "poses": [
+              {
+                "t": 4.85,
+                "a": "BK",
+                "pose": "jump",
+                "d": 0.6
+              },
+              {
+                "t": 4.85,
+                "a": "BG",
+                "pose": "jump",
+                "d": 0.6
+              }
+            ],
+            "cues": [
+              {
+                "t": 1.2,
+                "d": 1.0,
+                "cp": 0,
+                "a": "Z"
+              },
+              {
+                "t": 2.3,
+                "d": 1.2,
+                "cp": 1,
+                "a": "Z"
+              },
+              {
+                "t": 4.0,
+                "d": 1.2,
+                "cp": 2,
+                "a": "Z"
+              }
+            ],
+            "marks": [
+              {
+                "t": 2.2,
+                "label": "Großer Block vor Position 4"
+              },
+              {
+                "t": 3.7,
+                "label": "Rückpass zur kleineren Seite"
+              }
+            ]
+          }
+        },
+        {
+          "level": "schwer",
+          "name": "Unter Aufschlagdruck: Mittelblock liest mit",
+          "description": "Aufschlag von oben auf drei Annehmende. Die Zuspielerin hat drei Optionen: hoch nach 4, schnell in die Mitte oder Rückpass nach 2. Auf der Gegenseite stehen drei Blockspieler; der Mittelblock darf frei entscheiden, wohin er geht. Die Zuspielerin schaut während der Annahme zum Mittelblock und stellt dorthin, wo er nicht ist. Punkt für die Zuspielerin bei Angriff gegen keinen oder einen Einerblock.",
+          "progression": "Blockspieler dürfen die Bewegung des Mittelblocks antäuschen; Wertung nur bei Angriffspunkt.",
+          "regression": "Nur zwei Optionen (4 und Mitte); Aufschlag von unten.",
+          "constraints": [
+            "Drei Optionen: 4, Mitte, 2",
+            "Mittelblock entscheidet frei",
+            "Punkt bei Angriff gegen keinen oder einen Einerblock"
+          ],
+          "coachingPoints": [
+            "Schau während der Annahme: Wohin läuft der gegnerische Mittelblock?",
+            "Läuft die Mitte nach außen, ist die Mitte frei – schnell und flach.",
+            "Bleibt der Mittelblock vor dir, geht der Ball hoch nach außen."
+          ],
+          "intensity": 6,
+          "animation": {
+            "view": "full",
+            "actors": [
+              {
+                "id": "S",
+                "team": "B",
+                "g": "m",
+                "label": "S",
+                "pos": [
+                  -2.0,
+                  -9.8
+                ]
+              },
+              {
+                "id": "R",
+                "team": "A",
+                "g": "m",
+                "label": "A",
+                "pos": [
+                  -2.5,
+                  6.3
+                ]
+              },
+              {
+                "id": "Z",
+                "team": "A",
+                "g": "f",
+                "label": "Z",
+                "pos": [
+                  1.5,
+                  0.8
+                ]
+              },
+              {
+                "id": "M",
+                "team": "A",
+                "g": "m",
+                "label": "M",
+                "pos": [
+                  0.6,
+                  3.0
+                ]
+              },
+              {
+                "id": "H4",
+                "team": "A",
+                "g": "f",
+                "label": "H",
+                "pos": [
+                  -4.0,
+                  3.5
+                ]
+              },
+              {
+                "id": "B4",
+                "team": "B",
+                "g": "f",
+                "label": "B",
+                "pos": [
+                  -3.0,
+                  -0.5
+                ]
+              },
+              {
+                "id": "B3",
+                "team": "B",
+                "g": "m",
+                "label": "B",
+                "pos": [
+                  0.3,
+                  -0.5
+                ]
+              },
+              {
+                "id": "B2",
+                "team": "B",
+                "g": "m",
+                "label": "B",
+                "pos": [
+                  3.0,
+                  -0.5
+                ]
+              }
+            ],
+            "objects": [
+              {
+                "kind": "zone",
+                "rect": [
+                  0.5,
+                  0.2,
+                  2.5,
+                  2.2
+                ],
+                "label": "Zuspielzone",
+                "color": "green"
+              }
+            ],
+            "moves": [
+              {
+                "a": "B3",
+                "t": 3.0,
+                "to": [
+                  -2.2,
+                  -0.5
+                ],
+                "style": "shuffle",
+                "d": 1.0
+              },
+              {
+                "a": "M",
+                "t": 3.75,
+                "to": [
+                  0.3,
+                  0.8
+                ],
+                "style": "approach",
+                "d": 0.75
+              },
+              {
+                "a": "H4",
+                "t": 3.8,
+                "to": [
+                  -3.3,
+                  0.9
+                ],
+                "style": "approach",
+                "d": 0.9
+              }
+            ],
+            "touches": [
+              {
+                "t": 1.0,
+                "a": "S",
+                "act": "serve"
+              },
+              {
+                "t": 2.5,
+                "a": "R",
+                "act": "pass"
+              },
+              {
+                "t": 4.1,
+                "a": "Z",
+                "act": "set"
+              },
+              {
+                "t": 4.7,
+                "a": "M",
+                "act": "attack",
+                "to": [
+                  0.5,
+                  -6.0
+                ],
+                "d": 0.55
+              }
+            ],
+            "poses": [
+              {
+                "t": 4.55,
+                "a": "B4",
+                "pose": "jump",
+                "d": 0.6
+              },
+              {
+                "t": 4.55,
+                "a": "B3",
+                "pose": "jump",
+                "d": 0.6
+              }
+            ],
+            "cues": [
+              {
+                "t": 2.6,
+                "d": 1.2,
+                "cp": 0,
+                "a": "Z"
+              },
+              {
+                "t": 3.6,
+                "d": 1.0,
+                "cp": 1,
+                "a": "Z"
+              }
+            ],
+            "marks": [
+              {
+                "t": 3.0,
+                "label": "Mittelblock geht nach außen"
+              },
+              {
+                "t": 4.1,
+                "label": "Schnell in die Mitte"
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "zus-differenziell-variabel",
+      "title": "Differenzielles Zuspiel: wechselnde Ausgangslagen, gleiches Ziel",
+      "summary": "Kein Zuspiel gleicht dem vorherigen: Ausgangslage, Anlaufweg und Anspiel wechseln ständig – das Ergebnis bleibt konstant gefordert: ein hoher, genauer Ball zum Ziel.",
+      "goal": "Zuspielende stellen trotz wechselnder Ausgangslagen und Störungen einen gleichbleibend hohen, genauen Ball zur Partnerin bzw. auf Position 4 oder 2.",
+      "rationale": "Differenzielles Lernen setzt auf gezielte Schwankungen in der Ausführung: Das Bewegungssystem sucht selbst nach stabilen Lösungen, statt eine Idealform zu kopieren. Im Spiel gleicht kein Zuspiel dem anderen – deshalb werden die Bedingungen variiert, das Ergebnis aber konstant verlangt. Die Überlegenheit gegenüber klassischem Wiederholungstraining ist in Studien nicht einheitlich belegt; der Ansatz wird hier als Ergänzung genutzt, nicht als Ersatz.",
+      "category": "technik",
+      "focus": [
+        {
+          "focus": "zuspiel",
+          "weight": 3
+        },
+        {
+          "focus": "stellungsspiel",
+          "weight": 1
+        }
+      ],
+      "levels": [
+        "einsteiger",
+        "freizeit",
+        "mixedliga",
+        "ambitioniert"
+      ],
+      "durationMin": 12,
+      "players": {
+        "min": 4,
+        "max": 16
+      },
+      "courts": 1,
+      "material": [
+        "baelle",
+        "netz",
+        "reifen",
+        "huetchen"
+      ],
+      "intensity": 4,
+      "character": "dynamisch",
+      "contactsPerMin": 5,
+      "waitPct": 25,
+      "errors": [
+        {
+          "error": "Die Variationen sind so extrem, dass kaum ein Ball gelingt.",
+          "correction": "Schwierigkeit so wählen, dass etwa zwei Drittel der Zuspiele fangbar ankommen; sonst eine Variation zurücknehmen."
+        },
+        {
+          "error": "Nach Drehung oder Rückwärtslaufen wird der Ball gespielt, bevor die Zuspielerin unter dem Ball steht.",
+          "correction": "Erst ankommen, dann spielen: Der Ball wird über der Stirn erwartet, nicht seitlich neben dem Kopf."
+        },
+        {
+          "error": "Die Partnerin korrigiert nach jeder Ausführung die Technik.",
+          "correction": "Nur das Ergebnis zählt (Höhe, Ziel); zwischen den Variationen keine Technikkorrektur."
+        }
+      ],
+      "questions": [
+        "Welche Variation hat dein Zuspiel am meisten gestört – und was hast du dagegen getan?",
+        "Was bleibt bei jedem guten Zuspiel gleich, egal wie du gestartet bist?"
+      ],
+      "mixedHints": [
+        "Paare nach ähnlicher Zuspielsicherheit bilden, nicht nach Geschlecht; Sicherere wählen schwierige Variationen (Drehung plus Rückwärtslaufen), andere einfache (Sitzen, Knien).",
+        "Die Fängerinnen auf 4 und 2 haben unterschiedliche Reichhöhen: Ziel ist ein Ball, den die jeweilige Person mit gestrecktem Arm erreicht – die Zuspielenden passen die Höhe an."
+      ],
+      "safety": [
+        "Bei Drehungen und Rückwärtslaufen mindestens 3 m Abstand zu anderen Paaren; keine Bälle am Boden.",
+        "Aus dem Sitzen oder Knien nur auf geeignetem Hallenboden; bei Kniebeschwerden stattdessen Schrittvariationen."
+      ],
+      "tags": [
+        "Zuspiel",
+        "Differenzielles Lernen",
+        "Variabilität",
+        "Pritschen"
+      ],
+      "variants": [
+        {
+          "level": "leicht",
+          "name": "Partnerzuspiel mit wechselnder Ausgangslage",
+          "description": "Paare im Abstand von 4–5 m. A wirft den Ball hoch zu B. Vor jedem Ball wählt B eine andere Ausgangslage: aus dem Sitzen aufstehen, aus dem Knien, nach einer Drehung, nach zwei Schritten rückwärts, mit dem Rücken zur Werferin und Drehung auf Zuruf. B pritscht hoch zurück, A fängt. Nach 10 Bällen Rollenwechsel; gezählt werden fangbare Bälle.",
+          "progression": "Statt Werfen pritscht A zu; zwei Variationen pro Ball kombinieren.",
+          "regression": "Nur zwei Ausgangslagen im Wechsel; Ball darf einmal gefangen und sofort hochgeworfen werden.",
+          "constraints": [
+            "Jede Wiederholung mit anderer Ausgangslage",
+            "Ziel: Ball hoch und fangbar zur Partnerin",
+            "Keine Technikkorrektur zwischen den Bällen"
+          ],
+          "coachingPoints": [
+            "Egal wie du startest: Der Ball fliegt wieder hoch über deine Partnerin.",
+            "Komm zuerst unter den Ball, dann spiel.",
+            "Zähl laut, wie viele Bälle fangbar ankommen."
+          ],
+          "intensity": 3,
+          "animation": {
+            "view": "half",
+            "actors": [
+              {
+                "id": "A1",
+                "team": "A",
+                "g": "m",
+                "label": "1",
+                "pos": [
+                  -1.8,
+                  6.4
+                ]
+              },
+              {
+                "id": "B1",
+                "team": "A",
+                "g": "f",
+                "label": "2",
+                "pos": [
+                  -1.8,
+                  2.2
+                ]
+              },
+              {
+                "id": "A2",
+                "team": "A",
+                "g": "f",
+                "label": "1",
+                "pos": [
+                  2.2,
+                  6.4
+                ]
+              },
+              {
+                "id": "B2",
+                "team": "A",
+                "g": "m",
+                "label": "2",
+                "pos": [
+                  2.2,
+                  2.2
+                ]
+              }
+            ],
+            "moves": [
+              {
+                "a": "B2",
+                "t": 0.3,
+                "to": [
+                  2.2,
+                  3.3
+                ],
+                "style": "back",
+                "d": 0.6
+              },
+              {
+                "a": "B2",
+                "t": 1.0,
+                "to": [
+                  2.2,
+                  2.2
+                ],
+                "style": "run",
+                "d": 0.5
+              }
+            ],
+            "touches": [
+              {
+                "t": 1.0,
+                "a": "A1",
+                "act": "toss"
+              },
+              {
+                "t": 2.2,
+                "a": "B1",
+                "act": "set"
+              },
+              {
+                "t": 3.5,
+                "a": "A1",
+                "act": "catch"
+              },
+              {
+                "t": 5.0,
+                "a": "A1",
+                "act": "toss"
+              },
+              {
+                "t": 6.2,
+                "a": "B1",
+                "act": "set"
+              },
+              {
+                "t": 7.5,
+                "a": "A1",
+                "act": "catch"
+              },
+              {
+                "t": 1.4,
+                "a": "A2",
+                "act": "toss",
+                "b": "b2"
+              },
+              {
+                "t": 2.6,
+                "a": "B2",
+                "act": "set",
+                "b": "b2"
+              },
+              {
+                "t": 3.9,
+                "a": "A2",
+                "act": "catch",
+                "b": "b2"
+              }
+            ],
+            "poses": [
+              {
+                "t": 0.1,
+                "a": "B1",
+                "pose": "sit",
+                "d": 0.9
+              },
+              {
+                "t": 3.8,
+                "a": "B1",
+                "pose": "kneel",
+                "d": 1.1
+              }
+            ],
+            "cues": [
+              {
+                "t": 2.3,
+                "d": 1.2,
+                "cp": 0,
+                "a": "B1"
+              },
+              {
+                "t": 1.0,
+                "d": 1.0,
+                "cp": 1,
+                "a": "B2"
+              },
+              {
+                "t": 6.3,
+                "d": 1.2,
+                "cp": 2,
+                "a": "B1"
+              }
+            ],
+            "marks": [
+              {
+                "t": 0.1,
+                "label": "Start aus dem Sitzen"
+              },
+              {
+                "t": 0.3,
+                "label": "Start rückwärts"
+              },
+              {
+                "t": 3.8,
+                "label": "Start aus dem Knien"
+              }
+            ]
+          }
+        },
+        {
+          "level": "mittel",
+          "name": "Zuspiel nach 4 mit Störaufgabe",
+          "description": "Die Zuspielerin startet vor jedem Ball mit einer anderen Aufgabe: von der 3-m-Linie vorlaufen, rückwärts zur 3-m-Linie und wieder vor, um ein Hütchen laufen, eine ganze Drehung. Die Anwerferin auf Position 6 variiert zusätzlich Höhe und Tempo ihrer Würfe. Das Ziel bleibt gleich: ein hoher Ball, der aus etwa 2 m über der Netzkante in den Reifen auf Position 4 fällt, wo eine Fängerin steht. 8 Bälle, dann Wechsel.",
+          "progression": "Zusätzlich wechselnde Ziele (4 oder Rückpass nach 2) auf Zuruf.",
+          "regression": "Nur Vorlaufen von der 3-m-Linie; Würfe gleich hoch.",
+          "constraints": [
+            "Jeder Ball mit anderer Störaufgabe",
+            "Würfe variieren in Höhe und Tempo",
+            "Ziel bleibt der Reifen auf Position 4"
+          ],
+          "coachingPoints": [
+            "Der Reifen auf Position 4 ist immer das Ziel – egal, was vorher war.",
+            "Bring dich zuerst unter den Ball.",
+            "Der Ball fällt aus etwa 2 m über der Netzkante in den Reifen."
+          ],
+          "animation": {
+            "view": "full",
+            "actors": [
+              {
+                "id": "W",
+                "team": "A",
+                "g": "m",
+                "label": "W",
+                "pos": [
+                  0.5,
+                  5.5
+                ]
+              },
+              {
+                "id": "Z",
+                "team": "A",
+                "g": "f",
+                "label": "Z",
+                "pos": [
+                  2.5,
+                  2.8
+                ]
+              },
+              {
+                "id": "F",
+                "team": "A",
+                "g": "m",
+                "label": "F",
+                "pos": [
+                  -3.3,
+                  1.2
+                ]
+              }
+            ],
+            "objects": [
+              {
+                "kind": "zone",
+                "rect": [
+                  0.5,
+                  0.2,
+                  2.5,
+                  2.2
+                ],
+                "label": "Zuspielzone",
+                "color": "green"
+              },
+              {
+                "kind": "hoop",
+                "pos": [
+                  -3.3,
+                  1.2
+                ]
+              },
+              {
+                "kind": "cone",
+                "pos": [
+                  2.5,
+                  2.8
+                ]
+              }
+            ],
+            "moves": [
+              {
+                "a": "Z",
+                "t": 0.3,
+                "to": [
+                  1.5,
+                  0.8
+                ],
+                "style": "run",
+                "d": 0.7
+              },
+              {
+                "a": "Z",
+                "t": 2.4,
+                "to": [
+                  2.3,
+                  2.8
+                ],
+                "style": "back",
+                "d": 1.0
+              },
+              {
+                "a": "Z",
+                "t": 3.6,
+                "to": [
+                  1.5,
+                  0.8
+                ],
+                "style": "run",
+                "d": 0.6
+              }
+            ],
+            "touches": [
+              {
+                "t": 0.6,
+                "a": "W",
+                "act": "toss"
+              },
+              {
+                "t": 1.8,
+                "a": "Z",
+                "act": "set"
+              },
+              {
+                "t": 3.2,
+                "a": "F",
+                "act": "catch"
+              },
+              {
+                "t": 4.0,
+                "a": "W",
+                "act": "throw",
+                "b": "b2"
+              },
+              {
+                "t": 5.2,
+                "a": "Z",
+                "act": "set",
+                "b": "b2"
+              },
+              {
+                "t": 6.6,
+                "a": "F",
+                "act": "catch",
+                "b": "b2"
+              }
+            ],
+            "cues": [
+              {
+                "t": 0.4,
+                "d": 1.0,
+                "cp": 1,
+                "a": "Z"
+              },
+              {
+                "t": 1.9,
+                "d": 1.3,
+                "cp": 2,
+                "a": "Z"
+              },
+              {
+                "t": 5.3,
+                "d": 1.3,
+                "cp": 0,
+                "a": "Z"
+              }
+            ],
+            "marks": [
+              {
+                "t": 0.3,
+                "label": "Vorlaufen von der Linie"
+              },
+              {
+                "t": 2.4,
+                "label": "Rückwärts zur Linie und wieder vor"
+              }
+            ]
+          }
+        },
+        {
+          "level": "schwer",
+          "name": "Variable Anspiele, Ziel auf Zuruf, mit Angriff",
+          "description": "Eine Mitspielerin auf Position 5 spielt die Bälle wechselnd an: geworfen, hoch, flach, zu kurz, zu weit. Der Trainer ruft während des Anspiels das Ziel: „Vier“ oder „Zwei“. Die Zuspielerin stellt dorthin, die Angreifenden auf 4 und 2 laufen bei jedem Ball an und schließen ab. Wertung durch die Angreifenden: „gut“, „zu nah“, „zu flach“. Nach 8 Bällen Wechsel der Zuspielerin.",
+          "progression": "Ruf erst nach dem Kontakt der Anspielerin; zusätzlich Ziel „Mitte“.",
+          "regression": "Ziel vor dem Anspiel ansagen; nur hohe Anspiele.",
+          "constraints": [
+            "Anspiel variiert in Art und Flugkurve",
+            "Ziel per Zuruf während des Anspiels",
+            "Angreifende bewerten jedes Zuspiel"
+          ],
+          "coachingPoints": [
+            "Hör auf den Ruf, aber schau auf den Ball.",
+            "Jedes Anspiel ist anders – dein Zuspiel kommt trotzdem vor der Schlagschulter an.",
+            "Rückpass aus derselben Haltung wie nach vorn."
+          ],
+          "intensity": 5,
+          "animation": {
+            "view": "full",
+            "actors": [
+              {
+                "id": "W",
+                "team": "A",
+                "g": "m",
+                "label": "W",
+                "pos": [
+                  -1.5,
+                  5.5
+                ]
+              },
+              {
+                "id": "Z",
+                "team": "A",
+                "g": "f",
+                "label": "Z",
+                "pos": [
+                  1.5,
+                  0.8
+                ]
+              },
+              {
+                "id": "H4",
+                "team": "A",
+                "g": "f",
+                "label": "H",
+                "pos": [
+                  -4.0,
+                  3.5
+                ]
+              },
+              {
+                "id": "H2",
+                "team": "A",
+                "g": "m",
+                "label": "H",
+                "pos": [
+                  4.2,
+                  3.8
+                ]
+              },
+              {
+                "id": "T",
+                "team": "C",
+                "g": "m",
+                "label": "T",
+                "pos": [
+                  -5.2,
+                  2.0
+                ]
+              }
+            ],
+            "objects": [
+              {
+                "kind": "zone",
+                "rect": [
+                  0.5,
+                  0.2,
+                  2.5,
+                  2.2
+                ],
+                "label": "Zuspielzone",
+                "color": "green"
+              }
+            ],
+            "moves": [
+              {
+                "a": "H4",
+                "t": 2.1,
+                "to": [
+                  -3.3,
+                  0.9
+                ],
+                "style": "approach",
+                "d": 0.9
+              },
+              {
+                "a": "H4",
+                "t": 3.9,
+                "to": [
+                  -4.0,
+                  3.5
+                ],
+                "style": "jog"
+              },
+              {
+                "a": "H2",
+                "t": 5.45,
+                "to": [
+                  3.3,
+                  0.9
+                ],
+                "style": "approach",
+                "d": 0.95
+              }
+            ],
+            "touches": [
+              {
+                "t": 0.5,
+                "a": "W",
+                "act": "toss"
+              },
+              {
+                "t": 1.7,
+                "a": "Z",
+                "act": "set"
+              },
+              {
+                "t": 3.2,
+                "a": "H4",
+                "act": "attack",
+                "to": [
+                  2.0,
+                  -6.5
+                ],
+                "d": 0.65
+              },
+              {
+                "t": 4.2,
+                "a": "W",
+                "act": "throw",
+                "b": "b2"
+              },
+              {
+                "t": 5.3,
+                "a": "Z",
+                "act": "set",
+                "b": "b2"
+              },
+              {
+                "t": 6.6,
+                "a": "H2",
+                "act": "attack",
+                "b": "b2",
+                "to": [
+                  -2.5,
+                  -6.8
+                ],
+                "d": 0.7
+              }
+            ],
+            "poses": [
+              {
+                "t": 0.8,
+                "a": "T",
+                "pose": "point",
+                "d": 0.8
+              },
+              {
+                "t": 4.4,
+                "a": "T",
+                "pose": "point",
+                "d": 0.8
+              }
+            ],
+            "cues": [
+              {
+                "t": 0.9,
+                "d": 1.0,
+                "cp": 0,
+                "a": "Z"
+              },
+              {
+                "t": 1.8,
+                "d": 1.2,
+                "cp": 1,
+                "a": "Z"
+              },
+              {
+                "t": 5.4,
+                "d": 1.2,
+                "cp": 2,
+                "a": "Z"
+              }
+            ],
+            "marks": [
+              {
+                "t": 0.9,
+                "label": "Ruf: „Vier“"
+              },
+              {
+                "t": 4.5,
+                "label": "Ruf: „Zwei“"
+              }
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}

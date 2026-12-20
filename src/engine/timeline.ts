@@ -19,6 +19,7 @@ import {
   JUMP_HEIGHT,
   MOVE_SPEED,
   SERVE_TOSS,
+  BOX_HEIGHT,
   TOUCH_WINDOW,
   genderScale,
 } from './constants';
@@ -39,6 +40,8 @@ export interface ActorTrack {
   g: Gender;
   label?: string;
   start: Vec2;
+  /** Standhöhe (z. B. Trainer auf dem Kasten) */
+  elev: number;
   face?: number;
   moves: MoveSeg[];
 }
@@ -139,7 +142,10 @@ const easeInOut = (t: number) => (t < 0.5 ? 2 * t * t : 1 - (-2 * t + 2) ** 2 / 
 function buildActorTracks(scene: Scene): Map<string, ActorTrack> {
   const map = new Map<string, ActorTrack>();
   for (const a of scene.actors) {
-    map.set(a.id, { id: a.id, team: a.team, g: a.g, label: a.label, start: a.pos, face: a.face, moves: [] });
+    // Steht der Akteur auf einem Kasten, wird er um dessen Höhe angehoben
+    const onBox = scene.objects.some((o) => o.kind === 'box' && o.pos && Math.abs(o.pos[0] - a.pos[0]) <= 0.55 && Math.abs(o.pos[1] - a.pos[1]) <= 0.45);
+    const elev = onBox && !scene.moves.some((m) => m.a === a.id) ? BOX_HEIGHT : 0;
+    map.set(a.id, { id: a.id, team: a.team, g: a.g, label: a.label, start: a.pos, elev, face: a.face, moves: [] });
   }
   const sorted = [...scene.moves].sort((p, q) => p.t - q.t);
   for (const m of sorted) {
@@ -219,7 +225,7 @@ export function compileScene(sceneIn: Scene, netHeightOverride?: number): Compil
     const list = byBall.get(tc.ball) ?? [];
     list.push(tc);
     byBall.set(tc.ball, list);
-    const h = contactHeight(tc.act, track.g, netHeight);
+    const h = contactHeight(tc.act, track.g, netHeight) + track.elev;
     const fwd = netDir(track.team, tc.point[1]);
     const off = tc.act === 'block' ? 0.35 : tc.act === 'pass' || tc.act === 'dig' ? 0.35 : 0.2;
     const px = tc.point[0] + fwd[0] * off;
@@ -239,7 +245,7 @@ export function compileScene(sceneIn: Scene, netHeightOverride?: number): Compil
     const segs: BallSeg[] = [];
     const first = list[0];
     const toss = SERVE_TOSS[first.act];
-    const holdHeight = 1.15 * genderScale(actors.get(first.actor)!.g);
+    const holdH = (id: string) => 1.15 * genderScale(actors.get(id)!.g) + actors.get(id)!.elev;
     let visibleFrom = Math.max(0, first.t - (toss ?? 0) - 1.2);
     if (first.t - (toss ?? 0) < 1.6) visibleFrom = 0;
     for (let i = 0; i < list.length; i++) {
@@ -250,11 +256,11 @@ export function compileScene(sceneIn: Scene, netHeightOverride?: number): Compil
       const holdStart = i === 0 ? visibleFrom : prev && prev.act === 'catch' && prev.actor === cur.actor ? prev.t : undefined;
       if (holdStart !== undefined) {
         const holdEnd = toss_i ? cur.t - toss_i : cur.t;
-        if (holdEnd > holdStart) segs.push({ kind: 'hold', t0: holdStart, t1: holdEnd, actor: cur.actor, height: holdHeight });
+        if (holdEnd > holdStart) segs.push({ kind: 'hold', t0: holdStart, t1: holdEnd, actor: cur.actor, height: holdH(cur.actor) });
         if (toss_i) {
           const tr = actors.get(cur.actor)!;
           const p0Pos = actorPosAt(tr, holdEnd).pos;
-          const p0: Vec3 = [p0Pos[0], p0Pos[1], holdHeight + 0.2];
+          const p0: Vec3 = [p0Pos[0], p0Pos[1], holdH(cur.actor) + 0.2];
           segs.push({ kind: 'fly', t0: holdEnd, t1: cur.t, p0, v0: projectile(p0, cur.point, toss_i) });
         }
       }
@@ -265,7 +271,7 @@ export function compileScene(sceneIn: Scene, netHeightOverride?: number): Compil
         if (T <= 0) continue;
         segs.push({ kind: 'fly', t0: cur.t, t1: next.t, p0: cur.point, v0: projectile(cur.point, next.point, T) });
       } else if (cur.act === 'catch') {
-        segs.push({ kind: 'hold', t0: cur.t, t1: Number.POSITIVE_INFINITY, actor: cur.actor, height: holdHeight });
+        segs.push({ kind: 'hold', t0: cur.t, t1: Number.POSITIVE_INFINITY, actor: cur.actor, height: holdH(cur.actor) });
         lastEvent = Math.max(lastEvent, cur.t + 0.5);
       } else {
         const target: Vec2 = cur.to ?? [cur.point[0], cur.point[1] + (netDir(actors.get(cur.actor)!.team, cur.point[1])[1] * 6)];
@@ -393,7 +399,7 @@ export function evaluate(cs: CompiledScene, tIn: number): FrameState {
       }
     }
 
-    actors.push({ id: tr.id, team: tr.team, g: tr.g, label: tr.label, x: pos[0], y: pos[1], z, heading, motion, phase, speed, moveStyle });
+    actors.push({ id: tr.id, team: tr.team, g: tr.g, label: tr.label, x: pos[0], y: pos[1], z: z + tr.elev, heading, motion, phase, speed, moveStyle });
   }
 
   const cues: CueState[] = [];

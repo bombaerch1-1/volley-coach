@@ -1,0 +1,2430 @@
+{
+  "cards": [
+    {
+      "id": "reg-netz-nach-landung",
+      "title": "Netzberührung nach der Landung",
+      "area": "international",
+      "topic": "netz",
+      "situation": "Der Mittelblocker von Team A blockt einen Angriff, der Ball springt zurück ins Feld von Team B und wird dort abgewehrt. Er ist sicher gelandet und hat sich schon zum eigenen Feld umgedreht, um sich für die Abwehr zu lösen. Dabei streift er mit der Schulter das Netz zwischen den Antennen, während Team B den Ball weiterspielt. Die Berührung beeinflusst niemanden.",
+      "question": "Wie entscheidet der Schiedsrichter?",
+      "options": [
+        "Fehler von Team A: Jede Netzberührung zwischen den Antennen ist ein Fehler, solange der Ball im Spiel ist",
+        "Kein Fehler: Seine Spielaktion war mit der sicheren Landung und dem Umdrehen beendet",
+        "Kein Fehler, weil nur die Schulter und keine Hand das Netz berührt hat",
+        "Der Ballwechsel wird wiederholt"
+      ],
+      "correct": 1,
+      "explanation": "Fehler ist die Netzberührung zwischen den Antennen während der Aktion des Ballspielens (11.3.1, 11.4.4). Zur Aktion gehören Absprung, Schlag oder Blockversuch und die sichere Landung, bis der Spieler für eine neue Aktion bereit ist. Ist er gelandet und hat sich umgedreht, ist die Aktion beendet; eine spätere Berührung ohne Einfluss auf das Spiel ist kein Fehler (Casebook 3.21). Anders wäre es, wenn er sich am Netz abstützt, sich einen Vorteil verschafft oder einen Gegner beim Spielen behindert (11.4.4).",
+      "sources": [
+        {
+          "document": "FIVB/DVV Offizielle Volleyballregeln 2025–2028 (FIVB-Original, sinngemäß übersetzt)",
+          "rule": "11.3.1, 11.4.4",
+          "url": "https://www.fivb.com/wp-content/uploads/2025/01/FIVB-Volleyball_Rules2025_2028-EN-v05.pdf",
+          "asOf": "2025-01-01"
+        },
+        {
+          "document": "FIVB Casebook 2025 (Rules of the Game – Volleyball Casebook)",
+          "rule": "Fall 3.21",
+          "url": "https://inside.cev.eu/media/n40ey4ap/casebook-2025.pdf",
+          "asOf": "2025"
+        }
+      ],
+      "isNew": false,
+      "frame": {
+        "players": [
+          {
+            "id": "A1",
+            "team": "A",
+            "g": "m",
+            "label": "1",
+            "pos": [
+              3,
+              7
+            ]
+          },
+          {
+            "id": "A2",
+            "team": "A",
+            "g": "f",
+            "label": "2",
+            "pos": [
+              2.5,
+              1.2
+            ]
+          },
+          {
+            "id": "A3",
+            "team": "A",
+            "g": "m",
+            "label": "M",
+            "pos": [
+              0.3,
+              0.25
+            ],
+            "highlight": true
+          },
+          {
+            "id": "A4",
+            "team": "A",
+            "g": "f",
+            "label": "4",
+            "pos": [
+              -3,
+              2.5
+            ]
+          },
+          {
+            "id": "A5",
+            "team": "A",
+            "g": "m",
+            "label": "5",
+            "pos": [
+              -3,
+              7
+            ]
+          },
+          {
+            "id": "A6",
+            "team": "A",
+            "g": "f",
+            "label": "6",
+            "pos": [
+              0,
+              7
+            ]
+          },
+          {
+            "id": "B1",
+            "team": "B",
+            "g": "f",
+            "label": "1",
+            "pos": [
+              -3,
+              -7
+            ]
+          },
+          {
+            "id": "B2",
+            "team": "B",
+            "g": "m",
+            "label": "2",
+            "pos": [
+              -3,
+              -1.5
+            ]
+          },
+          {
+            "id": "B3",
+            "team": "B",
+            "g": "f",
+            "label": "3",
+            "pos": [
+              0,
+              -1.5
+            ]
+          },
+          {
+            "id": "B4",
+            "team": "B",
+            "g": "m",
+            "label": "4",
+            "pos": [
+              3,
+              -3.5
+            ]
+          },
+          {
+            "id": "B5",
+            "team": "B",
+            "g": "f",
+            "label": "5",
+            "pos": [
+              3,
+              -7
+            ]
+          },
+          {
+            "id": "B6",
+            "team": "B",
+            "g": "m",
+            "label": "6",
+            "pos": [
+              0,
+              -7
+            ]
+          }
+        ],
+        "ball": [
+          2,
+          -5.5
+        ],
+        "arrows": [
+          {
+            "from": [
+              0.3,
+              0.25
+            ],
+            "to": [
+              0.6,
+              3
+            ],
+            "kind": "run",
+            "label": "Lösen nach Landung"
+          },
+          {
+            "from": [
+              3,
+              -3.5
+            ],
+            "to": [
+              2,
+              -5.5
+            ],
+            "kind": "ball",
+            "label": "Abwehr B"
+          }
+        ],
+        "zones": [
+          {
+            "rect": [
+              -4.5,
+              0,
+              4.5,
+              0.6
+            ],
+            "color": "yellow",
+            "label": "Netzbereich A"
+          }
+        ]
+      }
+    },
+    {
+      "id": "reg-netz-ball-drueckt-netz",
+      "title": "Ball drückt das Netz an die Blockerin",
+      "area": "international",
+      "topic": "netz",
+      "situation": "Team B greift über seine Position 4 hart an, der Ball geht unterhalb der Netzkante ins Netz. Das Netz wölbt sich durch den Ball nach vorn und berührt die Blockerin von Team A, die dicht am Netz steht und sich nicht zum Ball bewegt. Der Ball fällt auf die Seite von Team B zurück.",
+      "question": "Wie entscheidet der Schiedsrichter?",
+      "options": [
+        "Fehler von Team A: Netzberührung – Punkt für Team B",
+        "Kein Fehler: Der Ballwechsel läuft weiter, Team B darf den Ball im Rahmen seiner drei Kontakte weiterspielen",
+        "Fehler von Team B, weil der Ball ins Netz geschlagen wurde",
+        "Wiederholung, weil das Netz durch den Ball bewegt wurde"
+      ],
+      "correct": 1,
+      "explanation": "Wird der Ball ins Netz geschlagen und berührt das Netz dadurch einen Gegner, begeht dieser keinen Fehler (11.3.3, Casebook 3.20). Ein Ball im Netz darf im Rahmen der drei Kontakte weitergespielt werden (10.3.1). Bewegt sich die Blockerin dagegen aktiv zum Ball und verändert dadurch den Abprall, ist das ein Fehler (Casebook 3.27.4, Guidelines Rule 10/11).",
+      "sources": [
+        {
+          "document": "FIVB/DVV Offizielle Volleyballregeln 2025–2028 (FIVB-Original, sinngemäß übersetzt)",
+          "rule": "11.3.3, 10.3.1",
+          "url": "https://www.fivb.com/wp-content/uploads/2025/01/FIVB-Volleyball_Rules2025_2028-EN-v05.pdf",
+          "asOf": "2025-01-01"
+        },
+        {
+          "document": "FIVB Casebook 2025 (Rules of the Game – Volleyball Casebook)",
+          "rule": "Fall 3.20, 3.27.4",
+          "url": "https://inside.cev.eu/media/n40ey4ap/casebook-2025.pdf",
+          "asOf": "2025"
+        },
+        {
+          "document": "FIVB Refereeing Guidelines and Instructions 2025",
+          "rule": "Rule 10/11 Item 2",
+          "url": "https://inside.cev.eu/media/bm4jik3r/new-guidelines-instructions-2025.pdf",
+          "asOf": "2025-05-29"
+        }
+      ],
+      "isNew": false,
+      "frame": {
+        "players": [
+          {
+            "id": "A1",
+            "team": "A",
+            "g": "m",
+            "label": "1",
+            "pos": [
+              3,
+              7
+            ]
+          },
+          {
+            "id": "A2",
+            "team": "A",
+            "g": "f",
+            "label": "B",
+            "pos": [
+              3,
+              0.35
+            ],
+            "highlight": true
+          },
+          {
+            "id": "A3",
+            "team": "A",
+            "g": "m",
+            "label": "3",
+            "pos": [
+              0.5,
+              0.6
+            ]
+          },
+          {
+            "id": "A4",
+            "team": "A",
+            "g": "f",
+            "label": "4",
+            "pos": [
+              -3,
+              1.5
+            ]
+          },
+          {
+            "id": "A5",
+            "team": "A",
+            "g": "m",
+            "label": "5",
+            "pos": [
+              -3,
+              7
+            ]
+          },
+          {
+            "id": "A6",
+            "team": "A",
+            "g": "f",
+            "label": "6",
+            "pos": [
+              0,
+              7
+            ]
+          },
+          {
+            "id": "B1",
+            "team": "B",
+            "g": "f",
+            "label": "1",
+            "pos": [
+              -3,
+              -7
+            ]
+          },
+          {
+            "id": "B2",
+            "team": "B",
+            "g": "m",
+            "label": "Z",
+            "pos": [
+              -2.5,
+              -0.8
+            ]
+          },
+          {
+            "id": "B3",
+            "team": "B",
+            "g": "f",
+            "label": "3",
+            "pos": [
+              0,
+              -1.5
+            ]
+          },
+          {
+            "id": "B4",
+            "team": "B",
+            "g": "m",
+            "label": "4",
+            "pos": [
+              3.2,
+              -0.9
+            ],
+            "highlight": true
+          },
+          {
+            "id": "B5",
+            "team": "B",
+            "g": "f",
+            "label": "5",
+            "pos": [
+              3,
+              -7
+            ]
+          },
+          {
+            "id": "B6",
+            "team": "B",
+            "g": "m",
+            "label": "6",
+            "pos": [
+              0,
+              -7
+            ]
+          }
+        ],
+        "ball": [
+          3,
+          -0.15
+        ],
+        "arrows": [
+          {
+            "from": [
+              3.2,
+              -0.9
+            ],
+            "to": [
+              3,
+              -0.15
+            ],
+            "kind": "attack",
+            "label": "Angriff ins Netz"
+          },
+          {
+            "from": [
+              3,
+              -0.15
+            ],
+            "to": [
+              2.8,
+              -1.2
+            ],
+            "kind": "ball",
+            "label": "fällt zurück"
+          }
+        ],
+        "zones": []
+      }
+    },
+    {
+      "id": "reg-netz-pfosten-ausserhalb",
+      "title": "Gegen den Pfosten nach dem Rettungsball",
+      "area": "international",
+      "topic": "netz",
+      "situation": "Eine abgefälschte Annahme fliegt bei Team A seitlich neben das Feld Richtung Netzpfosten. Spieler A5 sprintet hinterher, baggert den Ball zurück ins eigene Feld und prallt danach mit dem Arm gegen den Pfosten und das Netz außerhalb der Antenne. Das Netz wackelt kurz, die Antenne bleibt an ihrem Platz, Team B wird nicht gestört.",
+      "question": "Wie entscheidet der Schiedsrichter?",
+      "options": [
+        "Fehler von Team A: Netzberührung während der Spielaktion",
+        "Kein Fehler: Pfosten und Netz außerhalb der Antennen dürfen berührt werden, solange das Spiel nicht beeinflusst wird",
+        "Kein Fehler, aber Verwarnung wegen Gefährdung der Netzanlage",
+        "Fehler, weil A5 die Freizone neben dem Netz nicht betreten darf"
+      ],
+      "correct": 1,
+      "explanation": "Die Berührung von Pfosten, Seilen oder Netz außerhalb der Antennen ist kein Fehler, solange sie das Spiel nicht beeinflusst (11.3.2). Laut FIVB-Guidelines ist der Kontakt mit äußeren Netzteilen nur dann ein Fehler, wenn er die Netzkonstruktion gefährdet oder absichtlich erfolgt. Fehler wäre dagegen eine Berührung der Antenne selbst oder des Netzes zwischen den Antennen während der Aktion (11.4.4).",
+      "sources": [
+        {
+          "document": "FIVB/DVV Offizielle Volleyballregeln 2025–2028 (FIVB-Original, sinngemäß übersetzt)",
+          "rule": "11.3.2, 11.4.4",
+          "url": "https://www.fivb.com/wp-content/uploads/2025/01/FIVB-Volleyball_Rules2025_2028-EN-v05.pdf",
+          "asOf": "2025-01-01"
+        },
+        {
+          "document": "FIVB Refereeing Guidelines and Instructions 2025",
+          "rule": "Rule 10/11 Item 3",
+          "url": "https://inside.cev.eu/media/bm4jik3r/new-guidelines-instructions-2025.pdf",
+          "asOf": "2025-05-29"
+        },
+        {
+          "document": "FIVB Casebook 2025 (Rules of the Game – Volleyball Casebook)",
+          "rule": "Fall 3.24",
+          "url": "https://inside.cev.eu/media/n40ey4ap/casebook-2025.pdf",
+          "asOf": "2025"
+        }
+      ],
+      "isNew": false,
+      "frame": {
+        "players": [
+          {
+            "id": "A1",
+            "team": "A",
+            "g": "m",
+            "label": "1",
+            "pos": [
+              3,
+              7
+            ]
+          },
+          {
+            "id": "A2",
+            "team": "A",
+            "g": "f",
+            "label": "Z",
+            "pos": [
+              2.5,
+              0.8
+            ]
+          },
+          {
+            "id": "A3",
+            "team": "A",
+            "g": "m",
+            "label": "3",
+            "pos": [
+              0,
+              1.5
+            ]
+          },
+          {
+            "id": "A4",
+            "team": "A",
+            "g": "f",
+            "label": "4",
+            "pos": [
+              -2.5,
+              2
+            ]
+          },
+          {
+            "id": "A5",
+            "team": "A",
+            "g": "m",
+            "label": "5",
+            "pos": [
+              -5.4,
+              0.7
+            ],
+            "highlight": true
+          },
+          {
+            "id": "A6",
+            "team": "A",
+            "g": "f",
+            "label": "6",
+            "pos": [
+              0,
+              7
+            ]
+          },
+          {
+            "id": "B1",
+            "team": "B",
+            "g": "f",
+            "label": "1",
+            "pos": [
+              -3,
+              -7
+            ]
+          },
+          {
+            "id": "B2",
+            "team": "B",
+            "g": "m",
+            "label": "2",
+            "pos": [
+              -3,
+              -1.5
+            ]
+          },
+          {
+            "id": "B3",
+            "team": "B",
+            "g": "f",
+            "label": "3",
+            "pos": [
+              0,
+              -1.5
+            ]
+          },
+          {
+            "id": "B4",
+            "team": "B",
+            "g": "m",
+            "label": "4",
+            "pos": [
+              3,
+              -1.5
+            ]
+          },
+          {
+            "id": "B5",
+            "team": "B",
+            "g": "f",
+            "label": "5",
+            "pos": [
+              3,
+              -7
+            ]
+          },
+          {
+            "id": "B6",
+            "team": "B",
+            "g": "m",
+            "label": "6",
+            "pos": [
+              0,
+              -7
+            ]
+          }
+        ],
+        "ball": [
+          -5.1,
+          1.1
+        ],
+        "arrows": [
+          {
+            "from": [
+              -3,
+              7
+            ],
+            "to": [
+              -5.4,
+              0.9
+            ],
+            "kind": "run",
+            "label": "Sprint"
+          },
+          {
+            "from": [
+              -5.1,
+              1.1
+            ],
+            "to": [
+              -0.5,
+              3.5
+            ],
+            "kind": "ball",
+            "label": "Rettung"
+          }
+        ],
+        "zones": [
+          {
+            "rect": [
+              -6.0,
+              -0.15,
+              -4.6,
+              0.15
+            ],
+            "color": "white",
+            "label": "Pfosten/Netz außen"
+          }
+        ]
+      }
+    },
+    {
+      "id": "reg-mittellinie-fuss-ganz",
+      "title": "Fuß komplett im gegnerischen Feld",
+      "area": "international",
+      "topic": "mittellinie",
+      "situation": "Die Außenangreiferin von Team A schlägt über Position 4 an und landet etwas nach vorn gedriftet. Ihr rechter Fuß steht danach vollständig im Feld von Team B; kein Teil des Fußes berührt die Mittellinie oder befindet sich direkt über ihr. Der nächste Spieler von Team B steht zwei Meter entfernt, niemand wird behindert.",
+      "question": "Wie entscheidet der Schiedsrichter?",
+      "options": [
+        "Kein Fehler, solange sie niemanden behindert",
+        "Fehler von Team A: Ein Fuß vollständig im gegnerischen Feld ist immer ein Fehler",
+        "Kein Fehler, weil der Angriff bereits abgeschlossen war",
+        "Fehler nur, wenn beide Füße im gegnerischen Feld sind"
+      ],
+      "correct": 1,
+      "explanation": "Ein Fuß darf in das gegnerische Feld eindringen, wenn ein Teil davon noch die Mittellinie berührt oder sich direkt über ihr befindet und der Gegner nicht behindert wird (11.2.2.1). Steht der Fuß vollständig im gegnerischen Feld, ist das ein Fehler – unabhängig von einer Behinderung (11.4.3). Die Mittellinie gehört beiden Feldhälften (1.3.3). Ebenso gilt: Auch die gegnerische Seitenlinie gehört zum gegnerischen Feld (Casebook 3.18).",
+      "sources": [
+        {
+          "document": "FIVB/DVV Offizielle Volleyballregeln 2025–2028 (FIVB-Original, sinngemäß übersetzt)",
+          "rule": "11.2.2.1, 11.4.3, 1.3.3",
+          "url": "https://www.fivb.com/wp-content/uploads/2025/01/FIVB-Volleyball_Rules2025_2028-EN-v05.pdf",
+          "asOf": "2025-01-01"
+        },
+        {
+          "document": "FIVB Casebook 2025 (Rules of the Game – Volleyball Casebook)",
+          "rule": "Fall 3.18",
+          "url": "https://inside.cev.eu/media/n40ey4ap/casebook-2025.pdf",
+          "asOf": "2025"
+        }
+      ],
+      "isNew": false,
+      "frame": {
+        "players": [
+          {
+            "id": "A1",
+            "team": "A",
+            "g": "m",
+            "label": "1",
+            "pos": [
+              3,
+              7
+            ]
+          },
+          {
+            "id": "A2",
+            "team": "A",
+            "g": "f",
+            "label": "Z",
+            "pos": [
+              2.5,
+              0.8
+            ]
+          },
+          {
+            "id": "A3",
+            "team": "A",
+            "g": "m",
+            "label": "3",
+            "pos": [
+              0,
+              1.5
+            ]
+          },
+          {
+            "id": "A4",
+            "team": "A",
+            "g": "f",
+            "label": "4",
+            "pos": [
+              -3.2,
+              -0.35
+            ],
+            "highlight": true
+          },
+          {
+            "id": "A5",
+            "team": "A",
+            "g": "m",
+            "label": "5",
+            "pos": [
+              -3,
+              7
+            ]
+          },
+          {
+            "id": "A6",
+            "team": "A",
+            "g": "f",
+            "label": "6",
+            "pos": [
+              0,
+              7
+            ]
+          },
+          {
+            "id": "B1",
+            "team": "B",
+            "g": "f",
+            "label": "1",
+            "pos": [
+              -3,
+              -7
+            ]
+          },
+          {
+            "id": "B2",
+            "team": "B",
+            "g": "m",
+            "label": "2",
+            "pos": [
+              -1.2,
+              -2.2
+            ]
+          },
+          {
+            "id": "B3",
+            "team": "B",
+            "g": "f",
+            "label": "3",
+            "pos": [
+              0,
+              -1.5
+            ]
+          },
+          {
+            "id": "B4",
+            "team": "B",
+            "g": "m",
+            "label": "4",
+            "pos": [
+              3,
+              -1.5
+            ]
+          },
+          {
+            "id": "B5",
+            "team": "B",
+            "g": "f",
+            "label": "5",
+            "pos": [
+              3,
+              -7
+            ]
+          },
+          {
+            "id": "B6",
+            "team": "B",
+            "g": "m",
+            "label": "6",
+            "pos": [
+              0,
+              -7
+            ]
+          }
+        ],
+        "ball": [
+          -1,
+          -6
+        ],
+        "arrows": [
+          {
+            "from": [
+              -3.3,
+              0.9
+            ],
+            "to": [
+              -3.2,
+              -0.35
+            ],
+            "kind": "run",
+            "label": "Landung"
+          },
+          {
+            "from": [
+              -3.3,
+              0.9
+            ],
+            "to": [
+              -1,
+              -6
+            ],
+            "kind": "attack"
+          }
+        ],
+        "zones": [
+          {
+            "rect": [
+              -4.5,
+              -0.06,
+              4.5,
+              0.06
+            ],
+            "color": "red",
+            "label": "Mittellinie"
+          }
+        ]
+      }
+    },
+    {
+      "id": "reg-mittellinie-knie-hand",
+      "title": "Mit Knie und Hand über die Mittellinie",
+      "area": "international",
+      "topic": "mittellinie",
+      "situation": "Ein abgeblockter Ball fällt bei Team A direkt hinter das Netz. Spielerin A3 hechtet, rettet ihn mit einem Bagger hoch ins eigene Feld und rutscht danach mit Knie und Hand über die Mittellinie in die Hälfte von Team B. Ihre Füße bleiben auf der eigenen Seite, Spielerin B3 steht einen Meter entfernt und wird nicht behindert.",
+      "question": "Wie entscheidet der Schiedsrichter?",
+      "options": [
+        "Fehler von Team A: Körperkontakt mit dem gegnerischen Feld",
+        "Kein Fehler: Körperteile oberhalb der Füße dürfen das gegnerische Feld berühren, solange der Gegner nicht behindert wird",
+        "Kein Fehler nur, wenn die Hand die Mittellinie noch berührt",
+        "Wiederholung, weil die Situation für Team B gefährlich war"
+      ],
+      "correct": 1,
+      "explanation": "Jeder Körperteil oberhalb der Füße (Hand, Knie, Oberkörper) darf das gegnerische Feld berühren, wenn der Gegner dadurch nicht behindert wird (11.2.2.2; Casebook 3.16). Für die Füße gilt die strengere Regel 11.2.2.1. Behinderung ist auch ohne Berührung möglich, etwa wenn ein Gegner ausweichen oder erschrecken muss (Casebook 3.14). Dann wäre es ein Fehler.",
+      "sources": [
+        {
+          "document": "FIVB/DVV Offizielle Volleyballregeln 2025–2028 (FIVB-Original, sinngemäß übersetzt)",
+          "rule": "11.2.2.2, 11.2.1",
+          "url": "https://www.fivb.com/wp-content/uploads/2025/01/FIVB-Volleyball_Rules2025_2028-EN-v05.pdf",
+          "asOf": "2025-01-01"
+        },
+        {
+          "document": "FIVB Casebook 2025 (Rules of the Game – Volleyball Casebook)",
+          "rule": "Fall 3.16, 3.14",
+          "url": "https://inside.cev.eu/media/n40ey4ap/casebook-2025.pdf",
+          "asOf": "2025"
+        }
+      ],
+      "isNew": false,
+      "frame": {
+        "players": [
+          {
+            "id": "A1",
+            "team": "A",
+            "g": "m",
+            "label": "1",
+            "pos": [
+              3,
+              7
+            ]
+          },
+          {
+            "id": "A2",
+            "team": "A",
+            "g": "f",
+            "label": "Z",
+            "pos": [
+              2.5,
+              0.8
+            ]
+          },
+          {
+            "id": "A3",
+            "team": "A",
+            "g": "f",
+            "label": "3",
+            "pos": [
+              0.2,
+              -0.3
+            ],
+            "highlight": true
+          },
+          {
+            "id": "A4",
+            "team": "A",
+            "g": "f",
+            "label": "4",
+            "pos": [
+              -3,
+              1.5
+            ]
+          },
+          {
+            "id": "A5",
+            "team": "A",
+            "g": "m",
+            "label": "5",
+            "pos": [
+              -3,
+              7
+            ]
+          },
+          {
+            "id": "A6",
+            "team": "A",
+            "g": "f",
+            "label": "6",
+            "pos": [
+              0,
+              7
+            ]
+          },
+          {
+            "id": "B1",
+            "team": "B",
+            "g": "f",
+            "label": "1",
+            "pos": [
+              -3,
+              -7
+            ]
+          },
+          {
+            "id": "B2",
+            "team": "B",
+            "g": "m",
+            "label": "2",
+            "pos": [
+              -3,
+              -1.5
+            ]
+          },
+          {
+            "id": "B3",
+            "team": "B",
+            "g": "f",
+            "label": "3",
+            "pos": [
+              0.8,
+              -1.3
+            ]
+          },
+          {
+            "id": "B4",
+            "team": "B",
+            "g": "m",
+            "label": "4",
+            "pos": [
+              3,
+              -1.5
+            ]
+          },
+          {
+            "id": "B5",
+            "team": "B",
+            "g": "f",
+            "label": "5",
+            "pos": [
+              3,
+              -7
+            ]
+          },
+          {
+            "id": "B6",
+            "team": "B",
+            "g": "m",
+            "label": "6",
+            "pos": [
+              0,
+              -7
+            ]
+          }
+        ],
+        "ball": [
+          0.8,
+          3.2
+        ],
+        "arrows": [
+          {
+            "from": [
+              0,
+              1.5
+            ],
+            "to": [
+              0.2,
+              -0.2
+            ],
+            "kind": "run",
+            "label": "Hechtbagger"
+          },
+          {
+            "from": [
+              0.2,
+              0.3
+            ],
+            "to": [
+              0.8,
+              3.2
+            ],
+            "kind": "ball"
+          }
+        ],
+        "zones": [
+          {
+            "rect": [
+              -4.5,
+              -0.06,
+              4.5,
+              0.06
+            ],
+            "color": "red",
+            "label": "Mittellinie"
+          }
+        ]
+      }
+    },
+    {
+      "id": "reg-aussensektor-erster-kontakt",
+      "title": "Annahme fliegt außen an der Antenne vorbei",
+      "area": "international",
+      "topic": "antenne",
+      "situation": "Die Annahme von A5 wird abgefälscht und fliegt außerhalb der linken Antenne über die Netzebene in die Freizone von Team B. A6 läuft hinterher, ohne das Feld von Team B zu betreten, und spielt den Ball als zweiten Kontakt wieder außerhalb derselben Antenne zurück in die eigene Hälfte. A4 greift den dritten Ball an.",
+      "question": "Wie entscheidet der Schiedsrichter?",
+      "options": [
+        "Ball „aus“ in dem Moment, in dem er außerhalb der Antenne die Netzebene überquert",
+        "Kein Fehler: Ein Ball vom ersten Teamkontakt darf aus der gegnerischen Freizone durch denselben Außensektor zurückgespielt werden",
+        "Fehler, weil A6 sich in der Freizone des Gegners aufhält",
+        "Kein Fehler nur, wenn der Ball zwischen den Antennen zurückkommt"
+      ],
+      "correct": 1,
+      "explanation": "Neu seit 2025: Nur ein Ball, der vom ersten Teamkontakt kommt, darf über den Außensektor aus der gegnerischen Freizone zurückgeholt werden (10.1.2). Dabei darf das gegnerische Feld nicht berührt werden (10.1.2.1) und der Ball muss auf derselben Seite wieder ganz oder teilweise durch den Außensektor zurück, sonst ist er „aus“ (10.1.2.2). Team B darf den Spieler nicht behindern. Käme der Ball vom zweiten oder dritten Kontakt, wäre er schon beim Überqueren der Netzebene „aus“ (10.1.2.3).",
+      "sources": [
+        {
+          "document": "FIVB/DVV Offizielle Volleyballregeln 2025–2028 (FIVB-Original, sinngemäß übersetzt)",
+          "rule": "10.1.2, 10.1.2.1, 10.1.2.2, 10.1.2.3",
+          "url": "https://www.fivb.com/wp-content/uploads/2025/01/FIVB-Volleyball_Rules2025_2028-EN-v05.pdf",
+          "asOf": "2025-01-01"
+        },
+        {
+          "document": "BVV Schiedsrichter-Lehrwart: Regelinformation zur Saison 25/26 (V2.0)",
+          "rule": "Regel 10.1.2",
+          "url": "https://volleyball.bayern/fileadmin/user_upload/BVV/Downloads/Schiedrichter/Regelinfomation_25-26_V2.0.pdf",
+          "asOf": "2025-08-24"
+        }
+      ],
+      "isNew": true,
+      "frame": {
+        "players": [
+          {
+            "id": "A1",
+            "team": "A",
+            "g": "m",
+            "label": "1",
+            "pos": [
+              3,
+              7
+            ]
+          },
+          {
+            "id": "A2",
+            "team": "A",
+            "g": "f",
+            "label": "Z",
+            "pos": [
+              2.5,
+              0.8
+            ]
+          },
+          {
+            "id": "A3",
+            "team": "A",
+            "g": "m",
+            "label": "3",
+            "pos": [
+              0,
+              1.5
+            ]
+          },
+          {
+            "id": "A4",
+            "team": "A",
+            "g": "f",
+            "label": "4",
+            "pos": [
+              -3,
+              1.5
+            ]
+          },
+          {
+            "id": "A5",
+            "team": "A",
+            "g": "m",
+            "label": "5",
+            "pos": [
+              -3,
+              6.5
+            ],
+            "highlight": true
+          },
+          {
+            "id": "A6",
+            "team": "A",
+            "g": "f",
+            "label": "6",
+            "pos": [
+              -6.2,
+              -2.6
+            ],
+            "highlight": true
+          },
+          {
+            "id": "B1",
+            "team": "B",
+            "g": "f",
+            "label": "1",
+            "pos": [
+              -3,
+              -7
+            ]
+          },
+          {
+            "id": "B2",
+            "team": "B",
+            "g": "m",
+            "label": "2",
+            "pos": [
+              -3,
+              -1.5
+            ]
+          },
+          {
+            "id": "B3",
+            "team": "B",
+            "g": "f",
+            "label": "3",
+            "pos": [
+              0,
+              -1.5
+            ]
+          },
+          {
+            "id": "B4",
+            "team": "B",
+            "g": "m",
+            "label": "4",
+            "pos": [
+              3,
+              -1.5
+            ]
+          },
+          {
+            "id": "B5",
+            "team": "B",
+            "g": "f",
+            "label": "5",
+            "pos": [
+              3,
+              -7
+            ]
+          },
+          {
+            "id": "B6",
+            "team": "B",
+            "g": "m",
+            "label": "6",
+            "pos": [
+              0,
+              -7
+            ]
+          }
+        ],
+        "ball": [
+          -6.0,
+          -2.8
+        ],
+        "arrows": [
+          {
+            "from": [
+              -3,
+              6.5
+            ],
+            "to": [
+              -6.0,
+              -2.8
+            ],
+            "kind": "ball",
+            "label": "1. Kontakt"
+          },
+          {
+            "from": [
+              0,
+              7
+            ],
+            "to": [
+              -6.2,
+              -2.4
+            ],
+            "kind": "run",
+            "label": "zurückholen"
+          },
+          {
+            "from": [
+              -6.0,
+              -2.8
+            ],
+            "to": [
+              -2.5,
+              2.8
+            ],
+            "kind": "ball",
+            "label": "2. Kontakt zurück"
+          }
+        ],
+        "zones": [
+          {
+            "rect": [
+              -9,
+              -0.25,
+              -4.5,
+              0.25
+            ],
+            "color": "yellow",
+            "label": "Außensektor links"
+          },
+          {
+            "rect": [
+              -9,
+              -9,
+              -4.5,
+              -0.3
+            ],
+            "color": "blue",
+            "label": "Freizone B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "reg-aussensektor-zuspiel",
+      "title": "Zuspiel fliegt außerhalb der Antenne rüber",
+      "area": "international",
+      "topic": "antenne",
+      "situation": "Nach guter Annahme spielt Zuspielerin A2 den zweiten Ball zu weit nach außen. Der Ball fliegt außerhalb der rechten Antenne über die Netzebene in Richtung Freizone von Team B. A2 sprintet hinterher und will ihn durch denselben Außensektor zurückholen, damit A3 noch angreifen kann.",
+      "question": "Wie entscheidet der Schiedsrichter?",
+      "options": [
+        "Weiterspielen: Sie darf den Ball zurückholen, solange sie das Feld von Team B nicht betritt",
+        "Ball „aus“ im Moment, in dem er außerhalb der Antenne die Netzebene überquert – Punkt für Team B",
+        "Ball „aus“ erst, wenn er in der Freizone von Team B den Boden berührt",
+        "Wiederholung, weil Team B beim Zurückholen stören könnte"
+      ],
+      "correct": 1,
+      "explanation": "Seit den Regeln 2025–2028 darf ein Ball nur dann aus der gegnerischen Freizone zurückgespielt werden, wenn er vom ersten Teamkontakt kommt (10.1.2). Kommt er vom zweiten oder dritten Kontakt und fliegt durch den Außensektor, ist er im Moment der Überquerung der Netzebene „aus“ (10.1.2.3); der erste Schiedsrichter pfeift sofort. Team B erhält Punkt und Aufschlag.",
+      "sources": [
+        {
+          "document": "FIVB/DVV Offizielle Volleyballregeln 2025–2028 (FIVB-Original, sinngemäß übersetzt)",
+          "rule": "10.1.2, 10.1.2.3",
+          "url": "https://www.fivb.com/wp-content/uploads/2025/01/FIVB-Volleyball_Rules2025_2028-EN-v05.pdf",
+          "asOf": "2025-01-01"
+        },
+        {
+          "document": "BVV Schiedsrichter-Lehrwart: Regelinformation zur Saison 25/26 (V2.0)",
+          "rule": "Regel 10.1.2",
+          "url": "https://volleyball.bayern/fileadmin/user_upload/BVV/Downloads/Schiedrichter/Regelinfomation_25-26_V2.0.pdf",
+          "asOf": "2025-08-24"
+        },
+        {
+          "document": "FIVB Refereeing Guidelines and Instructions 2025",
+          "rule": "Rule 10/11",
+          "url": "https://inside.cev.eu/media/bm4jik3r/new-guidelines-instructions-2025.pdf",
+          "asOf": "2025-05-29"
+        }
+      ],
+      "isNew": true,
+      "frame": {
+        "players": [
+          {
+            "id": "A1",
+            "team": "A",
+            "g": "m",
+            "label": "1",
+            "pos": [
+              3,
+              7
+            ]
+          },
+          {
+            "id": "A2",
+            "team": "A",
+            "g": "f",
+            "label": "Z",
+            "pos": [
+              2.5,
+              0.8
+            ],
+            "highlight": true
+          },
+          {
+            "id": "A3",
+            "team": "A",
+            "g": "m",
+            "label": "3",
+            "pos": [
+              0.6,
+              2.8
+            ]
+          },
+          {
+            "id": "A4",
+            "team": "A",
+            "g": "f",
+            "label": "4",
+            "pos": [
+              -3,
+              1.5
+            ]
+          },
+          {
+            "id": "A5",
+            "team": "A",
+            "g": "m",
+            "label": "5",
+            "pos": [
+              -3,
+              7
+            ]
+          },
+          {
+            "id": "A6",
+            "team": "A",
+            "g": "f",
+            "label": "6",
+            "pos": [
+              0,
+              7
+            ]
+          },
+          {
+            "id": "B1",
+            "team": "B",
+            "g": "f",
+            "label": "1",
+            "pos": [
+              -3,
+              -7
+            ]
+          },
+          {
+            "id": "B2",
+            "team": "B",
+            "g": "m",
+            "label": "2",
+            "pos": [
+              -3,
+              -1.5
+            ]
+          },
+          {
+            "id": "B3",
+            "team": "B",
+            "g": "f",
+            "label": "3",
+            "pos": [
+              0,
+              -1.5
+            ]
+          },
+          {
+            "id": "B4",
+            "team": "B",
+            "g": "m",
+            "label": "4",
+            "pos": [
+              3,
+              -1.5
+            ]
+          },
+          {
+            "id": "B5",
+            "team": "B",
+            "g": "f",
+            "label": "5",
+            "pos": [
+              3,
+              -7
+            ]
+          },
+          {
+            "id": "B6",
+            "team": "B",
+            "g": "m",
+            "label": "6",
+            "pos": [
+              0,
+              -7
+            ]
+          }
+        ],
+        "ball": [
+          5.2,
+          0
+        ],
+        "arrows": [
+          {
+            "from": [
+              0,
+              6.5
+            ],
+            "to": [
+              2.5,
+              0.8
+            ],
+            "kind": "ball",
+            "label": "Annahme"
+          },
+          {
+            "from": [
+              2.5,
+              0.8
+            ],
+            "to": [
+              5.2,
+              0
+            ],
+            "kind": "ball",
+            "label": "2. Kontakt"
+          },
+          {
+            "from": [
+              2.5,
+              0.8
+            ],
+            "to": [
+              5.8,
+              -1.5
+            ],
+            "kind": "run"
+          }
+        ],
+        "zones": [
+          {
+            "rect": [
+              4.5,
+              -0.25,
+              9,
+              0.25
+            ],
+            "color": "red",
+            "label": "Außensektor: sofort aus"
+          }
+        ]
+      }
+    },
+    {
+      "id": "reg-doppel-annahme-pritschen",
+      "title": "Annahme gepritscht, Ball „rutscht“ nacheinander über beide Hände",
+      "area": "international",
+      "topic": "beruehrung",
+      "situation": "Team B schlägt einen flachen Flatteraufschlag. Annehmerin A6 spielt ihn mit oberem Zuspiel an. Der Ball berührt erkennbar erst die linke, dann die rechte Hand, alles in einer einzigen Bewegung; er wird nicht gefangen oder geworfen und fliegt zur Zuspielerin.",
+      "question": "Wie entscheidet der Schiedsrichter?",
+      "options": [
+        "Doppelberührung: Punkt und Aufschlag für Team B",
+        "Kein Fehler: Beim ersten Teamkontakt sind aufeinanderfolgende Berührungen in einer Aktion erlaubt",
+        "Fehler, weil der Aufschlag nicht oben angenommen werden darf",
+        "Kein Fehler nur, wenn der Ball danach im Bagger weitergespielt wird"
+      ],
+      "correct": 1,
+      "explanation": "Beim ersten Teamkontakt darf der Ball nacheinander verschiedene Körperteile berühren, sofern das in einer Aktion geschieht (9.2.3.2). Die FIVB-Guidelines formulieren: Der erste Kontakt ist frei, außer der Ball wird gefangen oder geworfen. Erste Kontakte sind u. a. Aufschlagannahme und Abwehr (Casebook 3.3). Erkennt der Schiedsrichter zwei Phasen (erst halten, dann werfen), pfeift er auch beim ersten Ball „gefangen/geworfen“ (9.2.2, 9.3.3).",
+      "sources": [
+        {
+          "document": "FIVB/DVV Offizielle Volleyballregeln 2025–2028 (FIVB-Original, sinngemäß übersetzt)",
+          "rule": "9.2.3.2, 9.2.2, 9.3.3",
+          "url": "https://www.fivb.com/wp-content/uploads/2025/01/FIVB-Volleyball_Rules2025_2028-EN-v05.pdf",
+          "asOf": "2025-01-01"
+        },
+        {
+          "document": "FIVB Refereeing Guidelines and Instructions 2025",
+          "rule": "Rule 9 Item 7.3",
+          "url": "https://inside.cev.eu/media/bm4jik3r/new-guidelines-instructions-2025.pdf",
+          "asOf": "2025-05-29"
+        },
+        {
+          "document": "FIVB Casebook 2025 (Rules of the Game – Volleyball Casebook)",
+          "rule": "Fall 3.3",
+          "url": "https://inside.cev.eu/media/n40ey4ap/casebook-2025.pdf",
+          "asOf": "2025"
+        }
+      ],
+      "isNew": false,
+      "uncertain": "Dass die Ausnahme ausdrücklich auch für das obere Zuspiel in der Annahme gilt, ist aus Regel 9.2.3.2 und den FIVB-Guidelines abgeleitet (die Regel unterscheidet nicht nach Technik). Ein ausdrücklicher Casebook-Fall zum Pritschen in der Annahme wurde nicht gefunden.",
+      "frame": {
+        "players": [
+          {
+            "id": "A1",
+            "team": "A",
+            "g": "m",
+            "label": "1",
+            "pos": [
+              3,
+              7
+            ]
+          },
+          {
+            "id": "A2",
+            "team": "A",
+            "g": "f",
+            "label": "Z",
+            "pos": [
+              2.5,
+              0.8
+            ]
+          },
+          {
+            "id": "A3",
+            "team": "A",
+            "g": "m",
+            "label": "3",
+            "pos": [
+              0,
+              1.5
+            ]
+          },
+          {
+            "id": "A4",
+            "team": "A",
+            "g": "f",
+            "label": "4",
+            "pos": [
+              -3,
+              1.5
+            ]
+          },
+          {
+            "id": "A5",
+            "team": "A",
+            "g": "m",
+            "label": "5",
+            "pos": [
+              -3,
+              7
+            ]
+          },
+          {
+            "id": "A6",
+            "team": "A",
+            "g": "f",
+            "label": "6",
+            "pos": [
+              0,
+              6.5
+            ],
+            "highlight": true
+          },
+          {
+            "id": "B1",
+            "team": "B",
+            "g": "f",
+            "label": "S",
+            "pos": [
+              -3,
+              -9.8
+            ]
+          },
+          {
+            "id": "B2",
+            "team": "B",
+            "g": "m",
+            "label": "2",
+            "pos": [
+              -3,
+              -1.5
+            ]
+          },
+          {
+            "id": "B3",
+            "team": "B",
+            "g": "f",
+            "label": "3",
+            "pos": [
+              0,
+              -1.5
+            ]
+          },
+          {
+            "id": "B4",
+            "team": "B",
+            "g": "m",
+            "label": "4",
+            "pos": [
+              3,
+              -1.5
+            ]
+          },
+          {
+            "id": "B5",
+            "team": "B",
+            "g": "f",
+            "label": "5",
+            "pos": [
+              3,
+              -7
+            ]
+          },
+          {
+            "id": "B6",
+            "team": "B",
+            "g": "m",
+            "label": "6",
+            "pos": [
+              0,
+              -7
+            ]
+          }
+        ],
+        "ball": [
+          0,
+          6.5
+        ],
+        "arrows": [
+          {
+            "from": [
+              -3,
+              -9.8
+            ],
+            "to": [
+              0,
+              6.5
+            ],
+            "kind": "serve"
+          },
+          {
+            "from": [
+              0,
+              6.5
+            ],
+            "to": [
+              2.5,
+              0.8
+            ],
+            "kind": "ball",
+            "label": "oberes Zuspiel"
+          }
+        ],
+        "zones": [
+          {
+            "rect": [
+              -4.5,
+              3,
+              4.5,
+              9
+            ],
+            "color": "yellow",
+            "label": "Annahmeraum"
+          }
+        ]
+      }
+    },
+    {
+      "id": "reg-doppel-zuspiel-bvv",
+      "title": "Zuspiel dreht sich: Doppelberührung beim Stellen",
+      "area": "international",
+      "topic": "beruehrung",
+      "situation": "Zuspielerin A2 pritscht den zweiten Ball zur Außenangreiferin auf Position 4. Der Ball dreht sich deutlich, sie hat ihn kurz nacheinander mit beiden Händen berührt – in einer einzigen Pritschbewegung, nur mit den Händen, ohne den Ball festzuhalten. Er fliegt sauber zur Angreiferin. Das Spiel findet im Bereich des BVV statt.",
+      "question": "Wie entscheidet der Schiedsrichter?",
+      "options": [
+        "Doppelberührung: Punkt und Aufschlag für Team B",
+        "Kein Fehler: Eine Doppelberührung beim oberen Zuspiel in einer Aktion, nur mit den Händen und nicht zum Gegner, wird nicht gepfiffen",
+        "Kein Fehler, aber nur beim ersten Teamkontakt",
+        "Fehler nur dann, wenn sich der Ball sichtbar dreht"
+      ],
+      "correct": 1,
+      "explanation": "Nach der BVV-Auslegung ab der Saison 2025/26 ist eine Doppelberührung beim oberen Fingerzuspiel kein Fehler, wenn sie in einer Aktion geschieht und der Ball nicht zum Gegner fliegt; die BVV-Information zur Saison 2026/27 präzisiert: nur die Hände berühren den Ball. Berührt der Ball zusätzlich z. B. den Kopf, ist es keine einheitliche Aktion und damit ein Fehler. Gefangene oder geworfene Bälle bleiben ein Fehler (9.2.2, 9.3.3). Der Regeltext 9.2.3/9.3.4 selbst wurde nicht geändert; die Mixedrunde wies beim Staffeltag 2025 auf diese Neuerung hin.",
+      "sources": [
+        {
+          "document": "BVV Schiedsrichter-Lehrwart: Regelinformation zur Saison 25/26 (V2.0)",
+          "rule": "Doppelberührung beim oberen Zuspiel",
+          "url": "https://volleyball.bayern/fileadmin/user_upload/BVV/Downloads/Schiedrichter/Regelinfomation_25-26_V2.0.pdf",
+          "asOf": "2025-08-24"
+        },
+        {
+          "document": "BVV-News: Informationen zum Saisonstart 2026/27",
+          "rule": "Doppelberührung",
+          "url": "https://volleyball.bayern/news-1/details/informationen-zum-saisonstart-2026-27",
+          "asOf": "2026-09-10"
+        },
+        {
+          "document": "FIVB/DVV Offizielle Volleyballregeln 2025–2028 (FIVB-Original, sinngemäß übersetzt)",
+          "rule": "9.2.3, 9.3.4, 9.2.2, 9.3.3",
+          "url": "https://www.fivb.com/wp-content/uploads/2025/01/FIVB-Volleyball_Rules2025_2028-EN-v05.pdf",
+          "asOf": "2025-01-01"
+        },
+        {
+          "document": "Mixedrunde Mittelfranken: Staffeltag-Protokoll 2025/26",
+          "rule": "Hinweise neue Regeln",
+          "url": "https://mfr.volleyball.bayern/fileadmin/user_upload/Bezirke/Mittelfranken/Mixed/Protokolle/Staffeltag_2025-26_Protokoll.pdf",
+          "asOf": "2025-09-23"
+        }
+      ],
+      "isNew": true,
+      "uncertain": "Für den BVV durch die Regelinformation 25/26 gesichert. Auf FIVB-Ebene steht diese Auslegung nicht in den Guidelines 2025; die FIVB testet sie 2026 nur in ausgewählten Wettbewerben. Außerhalb des BVV kann anders gepfiffen werden.",
+      "frame": {
+        "players": [
+          {
+            "id": "A1",
+            "team": "A",
+            "g": "m",
+            "label": "1",
+            "pos": [
+              3,
+              7
+            ]
+          },
+          {
+            "id": "A2",
+            "team": "A",
+            "g": "f",
+            "label": "Z",
+            "pos": [
+              2.5,
+              0.8
+            ],
+            "highlight": true
+          },
+          {
+            "id": "A3",
+            "team": "A",
+            "g": "m",
+            "label": "3",
+            "pos": [
+              0,
+              1.5
+            ]
+          },
+          {
+            "id": "A4",
+            "team": "A",
+            "g": "f",
+            "label": "H",
+            "pos": [
+              -3.3,
+              2.5
+            ]
+          },
+          {
+            "id": "A5",
+            "team": "A",
+            "g": "m",
+            "label": "5",
+            "pos": [
+              -3,
+              7
+            ]
+          },
+          {
+            "id": "A6",
+            "team": "A",
+            "g": "f",
+            "label": "6",
+            "pos": [
+              0,
+              7
+            ]
+          },
+          {
+            "id": "B1",
+            "team": "B",
+            "g": "f",
+            "label": "1",
+            "pos": [
+              -3,
+              -7
+            ]
+          },
+          {
+            "id": "B2",
+            "team": "B",
+            "g": "m",
+            "label": "2",
+            "pos": [
+              -3,
+              -1.5
+            ]
+          },
+          {
+            "id": "B3",
+            "team": "B",
+            "g": "f",
+            "label": "3",
+            "pos": [
+              0,
+              -1.5
+            ]
+          },
+          {
+            "id": "B4",
+            "team": "B",
+            "g": "m",
+            "label": "4",
+            "pos": [
+              3,
+              -1.5
+            ]
+          },
+          {
+            "id": "B5",
+            "team": "B",
+            "g": "f",
+            "label": "5",
+            "pos": [
+              3,
+              -7
+            ]
+          },
+          {
+            "id": "B6",
+            "team": "B",
+            "g": "m",
+            "label": "6",
+            "pos": [
+              0,
+              -7
+            ]
+          }
+        ],
+        "ball": [
+          2.5,
+          0.8
+        ],
+        "arrows": [
+          {
+            "from": [
+              0,
+              6.5
+            ],
+            "to": [
+              2.5,
+              0.8
+            ],
+            "kind": "ball",
+            "label": "Annahme"
+          },
+          {
+            "from": [
+              2.5,
+              0.8
+            ],
+            "to": [
+              -3.3,
+              0.9
+            ],
+            "kind": "ball",
+            "label": "Zuspiel Pos. 4"
+          },
+          {
+            "from": [
+              -3.3,
+              2.5
+            ],
+            "to": [
+              -3.3,
+              1.0
+            ],
+            "kind": "run",
+            "label": "Anlauf"
+          }
+        ],
+        "zones": []
+      }
+    },
+    {
+      "id": "reg-doppel-pritschen-zum-gegner",
+      "title": "Mit Doppelberührung direkt rübergelegt",
+      "area": "international",
+      "topic": "beruehrung",
+      "situation": "Eine zu lange Annahme fliegt direkt ans Netz. Zuspielerin A2 legt den Ball mit oberem Zuspiel (Pritschen) als zweiten Kontakt direkt ins Feld von Team B. Dabei berührt der Ball nacheinander erst die eine, dann die andere Hand – in einer Bewegung, ohne Festhalten. Das Spiel findet im Bereich des BVV statt.",
+      "question": "Wie entscheidet der Schiedsrichter?",
+      "options": [
+        "Kein Fehler: Doppelberührungen beim Pritschen werden im BVV nicht mehr gepfiffen",
+        "Fehler von Team A (Doppelberührung): Die Lockerung gilt nicht, wenn der Ball direkt zum Gegner fliegt",
+        "Kein Fehler, weil eine Zuspielerin am Netz immer zweimal berühren darf",
+        "Fehler wegen Angriffs im gegnerischen Raum"
+      ],
+      "correct": 1,
+      "explanation": "Die BVV-Auslegung erlaubt eine Doppelberührung beim oberen Zuspiel nur, wenn der Ball nicht zum Gegner fliegt (BVV-Regelinformation 25/26). Wird der Ball mit einer Doppelberührung direkt ins gegnerische Feld gespielt, bleibt es eine Doppelberührung nach 9.3.4 – Punkt und Aufschlag für Team B. Ein zweiter Ball „rüber“ ist zudem ein Angriffsschlag (13.1.1).",
+      "sources": [
+        {
+          "document": "BVV Schiedsrichter-Lehrwart: Regelinformation zur Saison 25/26 (V2.0)",
+          "rule": "Doppelberührung beim oberen Zuspiel",
+          "url": "https://volleyball.bayern/fileadmin/user_upload/BVV/Downloads/Schiedrichter/Regelinfomation_25-26_V2.0.pdf",
+          "asOf": "2025-08-24"
+        },
+        {
+          "document": "FIVB/DVV Offizielle Volleyballregeln 2025–2028 (FIVB-Original, sinngemäß übersetzt)",
+          "rule": "9.3.4, 13.1.1",
+          "url": "https://www.fivb.com/wp-content/uploads/2025/01/FIVB-Volleyball_Rules2025_2028-EN-v05.pdf",
+          "asOf": "2025-01-01"
+        }
+      ],
+      "isNew": false,
+      "frame": {
+        "players": [
+          {
+            "id": "A1",
+            "team": "A",
+            "g": "m",
+            "label": "1",
+            "pos": [
+              3,
+              7
+            ]
+          },
+          {
+            "id": "A2",
+            "team": "A",
+            "g": "f",
+            "label": "Z",
+            "pos": [
+              1.5,
+              0.5
+            ],
+            "highlight": true
+          },
+          {
+            "id": "A3",
+            "team": "A",
+            "g": "m",
+            "label": "3",
+            "pos": [
+              0,
+              1.5
+            ]
+          },
+          {
+            "id": "A4",
+            "team": "A",
+            "g": "f",
+            "label": "4",
+            "pos": [
+              -3,
+              1.5
+            ]
+          },
+          {
+            "id": "A5",
+            "team": "A",
+            "g": "m",
+            "label": "5",
+            "pos": [
+              -3,
+              7
+            ]
+          },
+          {
+            "id": "A6",
+            "team": "A",
+            "g": "f",
+            "label": "6",
+            "pos": [
+              0,
+              7
+            ]
+          },
+          {
+            "id": "B1",
+            "team": "B",
+            "g": "f",
+            "label": "1",
+            "pos": [
+              -3,
+              -7
+            ]
+          },
+          {
+            "id": "B2",
+            "team": "B",
+            "g": "m",
+            "label": "2",
+            "pos": [
+              -3,
+              -1.5
+            ]
+          },
+          {
+            "id": "B3",
+            "team": "B",
+            "g": "f",
+            "label": "3",
+            "pos": [
+              0,
+              -1.5
+            ]
+          },
+          {
+            "id": "B4",
+            "team": "B",
+            "g": "m",
+            "label": "4",
+            "pos": [
+              3,
+              -1.5
+            ]
+          },
+          {
+            "id": "B5",
+            "team": "B",
+            "g": "f",
+            "label": "5",
+            "pos": [
+              3,
+              -7
+            ]
+          },
+          {
+            "id": "B6",
+            "team": "B",
+            "g": "m",
+            "label": "6",
+            "pos": [
+              0,
+              -7
+            ]
+          }
+        ],
+        "ball": [
+          1.5,
+          0.3
+        ],
+        "arrows": [
+          {
+            "from": [
+              -3,
+              6.5
+            ],
+            "to": [
+              1.5,
+              0.3
+            ],
+            "kind": "ball",
+            "label": "Annahme zu lang"
+          },
+          {
+            "from": [
+              1.5,
+              0.3
+            ],
+            "to": [
+              1.5,
+              -4
+            ],
+            "kind": "ball",
+            "label": "rübergelegt"
+          }
+        ],
+        "zones": []
+      }
+    },
+    {
+      "id": "reg-sichtblock-haende-ueber-kopf",
+      "title": "Hände über dem Kopf beim eigenen Aufschlag",
+      "area": "international",
+      "topic": "aufschlag",
+      "situation": "A1 schlägt auf. Mittelblocker A3 steht am Netz und hebt beide Hände über den Kopf, bis der Ball über das Netz geflogen ist. Der Aufschlag fliegt weit entfernt von ihm auf der linken Seite ins Feld. Der Schiedsrichter hatte Team A vorher nicht vorgewarnt.",
+      "question": "Wie entscheidet der Schiedsrichter?",
+      "options": [
+        "Kein Fehler, weil der Ball nicht über ihn geflogen ist",
+        "Kein Fehler, weil zuerst eine Vorwarnung über den Kapitän nötig ist",
+        "Fehler von Team A (Sichtblock): Punkt und Aufschlag für Team B",
+        "Aufschlag wird wiederholt"
+      ],
+      "correct": 2,
+      "explanation": "Neu seit 2025: Spielern der aufschlagenden Mannschaft ist es verboten, während des Aufschlags die Hände über den Kopf zu heben, bis der Ball über das Netz ist (12.5.3). Laut BVV gilt das unabhängig davon, wo der Spieler steht; auch nach dem Casebook ist seine Position zur Flugbahn ohne Bedeutung (3.31.2). Der erste Schiedsrichter darf vorwarnen, muss es aber nicht. Den Kopf mit den Händen zu schützen ist erlaubt (Guidelines Rule 12).",
+      "sources": [
+        {
+          "document": "FIVB/DVV Offizielle Volleyballregeln 2025–2028 (FIVB-Original, sinngemäß übersetzt)",
+          "rule": "12.5.3",
+          "url": "https://www.fivb.com/wp-content/uploads/2025/01/FIVB-Volleyball_Rules2025_2028-EN-v05.pdf",
+          "asOf": "2025-01-01"
+        },
+        {
+          "document": "BVV Schiedsrichter-Lehrwart: Regelinformation zur Saison 25/26 (V2.0)",
+          "rule": "Regel 12.5.3",
+          "url": "https://volleyball.bayern/fileadmin/user_upload/BVV/Downloads/Schiedrichter/Regelinfomation_25-26_V2.0.pdf",
+          "asOf": "2025-08-24"
+        },
+        {
+          "document": "FIVB Casebook 2025 (Rules of the Game – Volleyball Casebook)",
+          "rule": "Fall 3.31.2",
+          "url": "https://inside.cev.eu/media/n40ey4ap/casebook-2025.pdf",
+          "asOf": "2025"
+        },
+        {
+          "document": "FIVB Refereeing Guidelines and Instructions 2025",
+          "rule": "Rule 12 Item 5",
+          "url": "https://inside.cev.eu/media/bm4jik3r/new-guidelines-instructions-2025.pdf",
+          "asOf": "2025-05-29"
+        }
+      ],
+      "isNew": true,
+      "frame": {
+        "players": [
+          {
+            "id": "A1",
+            "team": "A",
+            "g": "m",
+            "label": "S",
+            "pos": [
+              3,
+              9.8
+            ]
+          },
+          {
+            "id": "A2",
+            "team": "A",
+            "g": "f",
+            "label": "Z",
+            "pos": [
+              2.5,
+              0.8
+            ]
+          },
+          {
+            "id": "A3",
+            "team": "A",
+            "g": "m",
+            "label": "M",
+            "pos": [
+              0,
+              0.5
+            ],
+            "highlight": true
+          },
+          {
+            "id": "A4",
+            "team": "A",
+            "g": "f",
+            "label": "4",
+            "pos": [
+              -3,
+              1.5
+            ]
+          },
+          {
+            "id": "A5",
+            "team": "A",
+            "g": "m",
+            "label": "5",
+            "pos": [
+              -3,
+              7
+            ]
+          },
+          {
+            "id": "A6",
+            "team": "A",
+            "g": "f",
+            "label": "6",
+            "pos": [
+              0,
+              7
+            ]
+          },
+          {
+            "id": "B1",
+            "team": "B",
+            "g": "f",
+            "label": "1",
+            "pos": [
+              -3,
+              -7
+            ]
+          },
+          {
+            "id": "B2",
+            "team": "B",
+            "g": "m",
+            "label": "2",
+            "pos": [
+              -3,
+              -1.5
+            ]
+          },
+          {
+            "id": "B3",
+            "team": "B",
+            "g": "f",
+            "label": "3",
+            "pos": [
+              0,
+              -1.5
+            ]
+          },
+          {
+            "id": "B4",
+            "team": "B",
+            "g": "m",
+            "label": "4",
+            "pos": [
+              3,
+              -1.5
+            ]
+          },
+          {
+            "id": "B5",
+            "team": "B",
+            "g": "f",
+            "label": "5",
+            "pos": [
+              3,
+              -7
+            ]
+          },
+          {
+            "id": "B6",
+            "team": "B",
+            "g": "m",
+            "label": "6",
+            "pos": [
+              0,
+              -7
+            ]
+          }
+        ],
+        "ball": [
+          3,
+          9.8
+        ],
+        "arrows": [
+          {
+            "from": [
+              3,
+              9.8
+            ],
+            "to": [
+              -3.5,
+              -6
+            ],
+            "kind": "serve",
+            "label": "Aufschlag links"
+          }
+        ],
+        "zones": [
+          {
+            "rect": [
+              -1,
+              0,
+              1,
+              1
+            ],
+            "color": "red",
+            "label": "Hände oben"
+          }
+        ]
+      }
+    },
+    {
+      "id": "reg-sichtblock-gruppe",
+      "title": "Drei Spieler bilden eine Wand vor der Aufschlägerin",
+      "area": "international",
+      "topic": "aufschlag",
+      "situation": "Team B schlägt auf. Drei Spieler von B stehen Schulter an Schulter in der Mitte ihres Feldes direkt in der Linie zwischen Aufschlägerin und Annahme; die Annahme von Team A kann weder die Aufschlägerin noch die Flugbahn sehen. Der Schiedsrichter hatte das Team vor dem Pfiff über den Kapitän aufgefordert, die Gruppe aufzulösen – sie bleibt stehen. Der Aufschlag fliegt genau über die Gruppe.",
+      "question": "Wie entscheidet der Schiedsrichter?",
+      "options": [
+        "Kein Fehler: Die Aufschlagmannschaft darf seit 2025 beliebig stehen",
+        "Kein Fehler, weil niemand die Arme hebt",
+        "Sichtblock: Fehler von Team B, Punkt und Aufschlag für Team A",
+        "Aufschlag wird nach erneuter Ermahnung wiederholt"
+      ],
+      "correct": 2,
+      "explanation": "Die aufschlagende Mannschaft darf die Sicht auf Aufschläger und Flugbahn nicht durch einen Einzel- oder Gruppensichtblock verdecken (12.5.1, 12.5.2). Ein Gruppensichtblock liegt vor, wenn Spieler so zusammenstehen, dass Aufschläger und Flugbahn bis zur Netzebene verdeckt sind. Geht der Aufschlag darüber, ist es ein Fehler (12.6.2.3). Die freie Positionswahl der Aufschlagmannschaft (7.4) ändert daran nichts.",
+      "sources": [
+        {
+          "document": "FIVB/DVV Offizielle Volleyballregeln 2025–2028 (FIVB-Original, sinngemäß übersetzt)",
+          "rule": "12.5.1, 12.5.2, 12.6.2.3",
+          "url": "https://www.fivb.com/wp-content/uploads/2025/01/FIVB-Volleyball_Rules2025_2028-EN-v05.pdf",
+          "asOf": "2025-01-01"
+        },
+        {
+          "document": "FIVB Refereeing Guidelines and Instructions 2025",
+          "rule": "Rule 12 Item 5",
+          "url": "https://inside.cev.eu/media/bm4jik3r/new-guidelines-instructions-2025.pdf",
+          "asOf": "2025-05-29"
+        },
+        {
+          "document": "BVV Bezirk Oberpfalz: Gruppensichtblock – Änderung der Herangehensweise",
+          "rule": "Beispiele",
+          "url": "https://volleyball.bayern/fileadmin/user_upload/Bezirke/Oberpfalz/Gruppensichtblock.pdf",
+          "asOf": "2025-11-10"
+        },
+        {
+          "document": "BVV-News: Informationen zum Saisonstart 2026/27",
+          "rule": "Sichtblock",
+          "url": "https://volleyball.bayern/news-1/details/informationen-zum-saisonstart-2026-27",
+          "asOf": "2026-09-10"
+        }
+      ],
+      "isNew": false,
+      "uncertain": "Das Verfahren ist uneinheitlich ausgelegt: FIVB-Guidelines (Aufforderung, sonst sofort nach dem Aufschlag pfeifen), BVV Oberpfalz (erst ermahnen, bleibt die Gruppe stehen, unabhängig von der Flugbahn pfeifen), andere Verbände warten, bis der Ball über die Gruppe geflogen ist. Eindeutig ist nur dieser Fall: Gruppe trotz Aufforderung, Aufschläger und Flugbahn verdeckt.",
+      "frame": {
+        "players": [
+          {
+            "id": "A1",
+            "team": "A",
+            "g": "m",
+            "label": "1",
+            "pos": [
+              3,
+              7
+            ]
+          },
+          {
+            "id": "A2",
+            "team": "A",
+            "g": "f",
+            "label": "Z",
+            "pos": [
+              2.5,
+              0.8
+            ]
+          },
+          {
+            "id": "A3",
+            "team": "A",
+            "g": "m",
+            "label": "3",
+            "pos": [
+              0,
+              1.5
+            ]
+          },
+          {
+            "id": "A4",
+            "team": "A",
+            "g": "f",
+            "label": "4",
+            "pos": [
+              -3,
+              1.5
+            ]
+          },
+          {
+            "id": "A5",
+            "team": "A",
+            "g": "m",
+            "label": "5",
+            "pos": [
+              -3,
+              7
+            ]
+          },
+          {
+            "id": "A6",
+            "team": "A",
+            "g": "f",
+            "label": "6",
+            "pos": [
+              0,
+              7
+            ]
+          },
+          {
+            "id": "B1",
+            "team": "B",
+            "g": "f",
+            "label": "S",
+            "pos": [
+              0,
+              -9.8
+            ]
+          },
+          {
+            "id": "B2",
+            "team": "B",
+            "g": "m",
+            "label": "2",
+            "pos": [
+              -3,
+              -1.5
+            ]
+          },
+          {
+            "id": "B3",
+            "team": "B",
+            "g": "f",
+            "label": "3",
+            "pos": [
+              0,
+              -4.5
+            ],
+            "highlight": true
+          },
+          {
+            "id": "B4",
+            "team": "B",
+            "g": "m",
+            "label": "4",
+            "pos": [
+              3,
+              -1.5
+            ]
+          },
+          {
+            "id": "B5",
+            "team": "B",
+            "g": "f",
+            "label": "5",
+            "pos": [
+              0.6,
+              -4.5
+            ]
+          },
+          {
+            "id": "B6",
+            "team": "B",
+            "g": "m",
+            "label": "6",
+            "pos": [
+              -0.6,
+              -4.5
+            ]
+          }
+        ],
+        "ball": [
+          0,
+          -9.8
+        ],
+        "arrows": [
+          {
+            "from": [
+              0,
+              -9.8
+            ],
+            "to": [
+              0.5,
+              6.5
+            ],
+            "kind": "serve",
+            "label": "über die Gruppe"
+          }
+        ],
+        "zones": [
+          {
+            "rect": [
+              -1.1,
+              -5,
+              1.1,
+              -4
+            ],
+            "color": "red",
+            "label": "Gruppensichtblock"
+          }
+        ]
+      }
+    }
+  ]
+}

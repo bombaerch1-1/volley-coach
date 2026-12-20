@@ -1,0 +1,1920 @@
+{
+  "exercises": [
+    {
+      "id": "ang-lob-finte",
+      "title": "Lob, Finte, Hartschlag: gleiche Ausholbewegung",
+      "summary": "Aus demselben Anlauf und derselben Ausholbewegung hart schlagen oder den Ball als Lob hinter den Block bzw. in die kurze Zone legen – erst nach Ansage, dann gegen Block, zuletzt nach Abwehrstellung.",
+      "goal": "Lob und Finte kommen aus dem gleichen Anlauf wie der Hartschlag, landen gezielt in freien Räumen (hinter dem Block, an der 3-m-Linie, Feldmitte) und verraten sich nicht früh.",
+      "rationale": "Im Mixed-Amateurbereich stehen Abwehrspieler oft tief – ein platzierter Lob ist dann einer der sichersten Punktgewinne, gerade für Angreifende ohne große Schlaghärte. Weil Lob und Schlag nur wirken, wenn sie gleich aussehen, werden beide im Wechsel geübt. Die Entscheidung wird schrittweise an die Wahrnehmung von Block und Abwehr gekoppelt.",
+      "category": "technik",
+      "focus": [
+        {
+          "focus": "angriff",
+          "weight": 3
+        },
+        {
+          "focus": "spielverstaendnis",
+          "weight": 2
+        },
+        {
+          "focus": "feldabwehr",
+          "weight": 1
+        }
+      ],
+      "levels": [
+        "freizeit",
+        "mixedliga",
+        "ambitioniert"
+      ],
+      "durationMin": 15,
+      "players": {
+        "min": 6,
+        "max": 12
+      },
+      "courts": 1,
+      "material": [
+        "baelle",
+        "netz",
+        "matten",
+        "huetchen"
+      ],
+      "intensity": 5,
+      "character": "dynamisch",
+      "contactsPerMin": 1.5,
+      "waitPct": 40,
+      "errors": [
+        {
+          "error": "Der Lob ist schon im Anlauf erkennbar: Die Angreiferin läuft langsamer und springt kaum.",
+          "correction": "Anlauf, Sprung und Ausholbewegung wie beim Hartschlag; erst kurz vor dem Treffpunkt wird die Hand abgebremst."
+        },
+        {
+          "error": "Der Ball wird geschoben oder kurz festgehalten – der Schiedsrichter pfeift einen gehaltenen Ball.",
+          "correction": "Ball mit festen, gespreizten Fingern kurz anstoßen, nicht mitführen; der Kontakt ist hörbar kurz."
+        },
+        {
+          "error": "Der Lob fliegt zu flach und landet in den Blockhänden oder direkt bei der Abwehr.",
+          "correction": "Ball über die Blockhände anheben; Ziel ist der Raum 1–3 m hinter dem Netz oder die freie Feldmitte."
+        }
+      ],
+      "questions": [
+        "Wo stehen die gegnerischen Abwehrspieler, wenn du anläufst – vorn oder hinten?",
+        "Woran erkennt die Abwehr, dass du lobben willst? Wie kannst du das verbergen?",
+        "Nach wie vielen Lobs in Folge solltest du wieder hart schlagen – und warum?"
+      ],
+      "mixedHints": [
+        "Für Angreifende mit geringerer Sprunghöhe oder Schlaghärte ist der Lob keine Notlösung, sondern eine Waffe; Hartschläger setzen ihn als Überraschung ein – beide Gruppen üben gleichzeitig, mit unterschiedlicher Schlag-Lob-Quote.",
+        "In der schweren Variante wechselt die Abwehrrolle nach jeder Serie, damit alle erleben, wie schwer ein gut versteckter Lob zu lesen ist."
+      ],
+      "safety": [
+        "Abwehrspieler, die zum Lob nach vorn sprinten, stoppen vor dem Netz und tauchen nicht unter dem Netz durch.",
+        "Landezone der Angreifenden frei halten; Bälle seitlich zurückrollen, nicht quer durch das Feld."
+      ],
+      "tags": [
+        "Angriff",
+        "Lob",
+        "Finte",
+        "Täuschung",
+        "Spielverständnis"
+      ],
+      "variants": [
+        {
+          "level": "leicht",
+          "name": "Hart oder Lob nach Ansage",
+          "description": "Der Trainer wirft vom Netz hoch auf Position 4. Die Angreiferin sagt vor jedem Ball „hart“ oder „Lob“ an. Hartschläge gehen in die hintere Feldhälfte, Lobs auf eine Matte in der Feldmitte kurz hinter der 3-m-Linie der Gegenseite. Serie: hart – Lob – hart – Lob; ein Beobachter auf der Gegenseite meldet, ob er den Lob vorher erkannt hat.",
+          "progression": "Ansage erst beim Anwurf; die Lob-Matte wechselt zwischen Feldmitte und Position 1.",
+          "regression": "Lob aus dem Stand am Netz; größere Zielfläche.",
+          "constraints": [
+            "Ansage vor jedem Ball",
+            "Lob-Ziel: Matte in der Feldmitte",
+            "Beobachter meldet, ob der Lob erkennbar war"
+          ],
+          "coachingPoints": [
+            "Lauf beim Lob genauso schnell an wie beim harten Schlag.",
+            "Heb den Lob über gedachte Blockhände auf die Matte.",
+            "Der Ball springt von deinen Fingern ab, als wäre er heiß."
+          ],
+          "intensity": 4,
+          "animation": {
+            "view": "full",
+            "actors": [
+              {
+                "id": "T",
+                "team": "C",
+                "g": "m",
+                "label": "T",
+                "pos": [
+                  -2.2,
+                  0.6
+                ]
+              },
+              {
+                "id": "H",
+                "team": "A",
+                "g": "f",
+                "label": "H",
+                "pos": [
+                  -4.0,
+                  3.5
+                ]
+              },
+              {
+                "id": "BO",
+                "team": "B",
+                "g": "m",
+                "label": "D",
+                "pos": [
+                  0.5,
+                  -7.5
+                ]
+              }
+            ],
+            "objects": [
+              {
+                "kind": "mat",
+                "rect": [
+                  -1.0,
+                  -4.6,
+                  1.5,
+                  -3.2
+                ],
+                "label": "Lob-Ziel"
+              }
+            ],
+            "moves": [
+              {
+                "a": "H",
+                "t": 0.9,
+                "to": [
+                  -3.3,
+                  0.9
+                ],
+                "style": "approach",
+                "d": 0.9
+              },
+              {
+                "a": "H",
+                "t": 2.8,
+                "to": [
+                  -4.0,
+                  3.5
+                ],
+                "style": "jog"
+              },
+              {
+                "a": "H",
+                "t": 4.7,
+                "to": [
+                  -3.3,
+                  0.9
+                ],
+                "style": "approach",
+                "d": 0.9
+              }
+            ],
+            "touches": [
+              {
+                "t": 0.8,
+                "a": "T",
+                "act": "toss"
+              },
+              {
+                "t": 2.0,
+                "a": "H",
+                "act": "attack",
+                "to": [
+                  1.5,
+                  -7.0
+                ],
+                "d": 0.65
+              },
+              {
+                "t": 4.6,
+                "a": "T",
+                "act": "toss",
+                "b": "b2"
+              },
+              {
+                "t": 5.8,
+                "a": "H",
+                "act": "tip",
+                "b": "b2",
+                "to": [
+                  0.2,
+                  -3.9
+                ],
+                "d": 1.0
+              }
+            ],
+            "cues": [
+              {
+                "t": 4.8,
+                "d": 0.9,
+                "cp": 0,
+                "a": "H"
+              },
+              {
+                "t": 5.9,
+                "d": 1.1,
+                "cp": 1,
+                "a": "H"
+              },
+              {
+                "t": 6.9,
+                "d": 1.1,
+                "cp": 2,
+                "a": "H"
+              }
+            ],
+            "marks": [
+              {
+                "t": 0.5,
+                "label": "Ansage: hart"
+              },
+              {
+                "t": 4.3,
+                "label": "Ansage: Lob"
+              }
+            ],
+            "wrong": {
+              "label": "Lob verrät sich: halber Anlauf ohne Sprungschwung",
+              "moves": [
+                {
+                  "a": "H",
+                  "t": 0.9,
+                  "to": [
+                    -3.3,
+                    0.9
+                  ],
+                  "style": "approach",
+                  "d": 0.9
+                },
+                {
+                  "a": "H",
+                  "t": 2.8,
+                  "to": [
+                    -4.0,
+                    3.5
+                  ],
+                  "style": "jog"
+                },
+                {
+                  "a": "H",
+                  "t": 4.0,
+                  "to": [
+                    -3.3,
+                    0.9
+                  ],
+                  "style": "walk",
+                  "d": 1.6
+                }
+              ],
+              "cues": [
+                {
+                  "t": 4.4,
+                  "d": 1.8,
+                  "text": "Langsamer Anlauf – der Abwehrspieler läuft schon nach vorn."
+                }
+              ]
+            }
+          }
+        },
+        {
+          "level": "mittel",
+          "name": "Lob hinter den Einerblock",
+          "description": "Eine Anwerferin auf Position 6 wirft zur Zuspielerin, die hoch nach 4 stellt. Gegenüber steht ein Einerblock, dahinter zwei tiefe Abwehrspieler auf 1 und 5. Die Angreiferin entscheidet: Hartschlag am Block vorbei oder Lob knapp über die Blockhände in die Zone 1–3 m hinter dem Netz. Der Lob zählt nur, wenn er in dieser Zone landet.",
+          "progression": "Ein dritter Abwehrspieler sichert kurz hinter dem Block; die Angreiferin muss nun zwischen Lob in die Feldmitte und Schlag wählen.",
+          "regression": "Block steht ohne Sprung mit erhobenen Armen; Abwehr bleibt stehen.",
+          "constraints": [
+            "Einerblock gegenüber Position 4",
+            "Lob-Zone 1–3 m hinter dem Netz",
+            "Abwehr startet tief"
+          ],
+          "coachingPoints": [
+            "Schau im Anlauf: Stehen die Abwehrspieler tief? Dann ist hinter dem Block Platz.",
+            "Heb den Ball knapp über die Blockhände – er fällt direkt dahinter.",
+            "Gleicher Anlauf wie beim Hartschlag."
+          ],
+          "animation": {
+            "view": "full",
+            "actors": [
+              {
+                "id": "W",
+                "team": "A",
+                "g": "m",
+                "label": "W",
+                "pos": [
+                  0.5,
+                  5.5
+                ]
+              },
+              {
+                "id": "Z",
+                "team": "A",
+                "g": "f",
+                "label": "Z",
+                "pos": [
+                  1.5,
+                  0.8
+                ]
+              },
+              {
+                "id": "H",
+                "team": "A",
+                "g": "m",
+                "label": "H",
+                "pos": [
+                  -4.0,
+                  3.5
+                ]
+              },
+              {
+                "id": "BL",
+                "team": "B",
+                "g": "f",
+                "label": "B",
+                "pos": [
+                  -3.0,
+                  -0.6
+                ]
+              },
+              {
+                "id": "D1",
+                "team": "B",
+                "g": "m",
+                "label": "D",
+                "pos": [
+                  -3.0,
+                  -7.0
+                ]
+              },
+              {
+                "id": "D5",
+                "team": "B",
+                "g": "f",
+                "label": "D",
+                "pos": [
+                  3.0,
+                  -7.0
+                ]
+              }
+            ],
+            "objects": [
+              {
+                "kind": "zone",
+                "rect": [
+                  0.5,
+                  0.2,
+                  2.5,
+                  2.2
+                ],
+                "label": "Zuspielzone",
+                "color": "green"
+              },
+              {
+                "kind": "zone",
+                "rect": [
+                  -4.5,
+                  -3.2,
+                  -1.0,
+                  -1.0
+                ],
+                "label": "Lob-Zone",
+                "color": "yellow"
+              }
+            ],
+            "moves": [
+              {
+                "a": "H",
+                "t": 2.0,
+                "to": [
+                  -3.3,
+                  0.9
+                ],
+                "style": "approach",
+                "d": 0.9
+              },
+              {
+                "a": "D1",
+                "t": 3.4,
+                "to": [
+                  -2.6,
+                  -4.6
+                ],
+                "style": "sprint",
+                "d": 0.6
+              }
+            ],
+            "touches": [
+              {
+                "t": 0.5,
+                "a": "W",
+                "act": "toss"
+              },
+              {
+                "t": 1.6,
+                "a": "Z",
+                "act": "set"
+              },
+              {
+                "t": 3.1,
+                "a": "H",
+                "act": "tip",
+                "to": [
+                  -2.5,
+                  -2.4
+                ],
+                "d": 1.0
+              }
+            ],
+            "poses": [
+              {
+                "t": 2.85,
+                "a": "BL",
+                "pose": "jump",
+                "d": 0.6
+              }
+            ],
+            "cues": [
+              {
+                "t": 2.0,
+                "d": 1.0,
+                "cp": 0,
+                "a": "H"
+              },
+              {
+                "t": 3.2,
+                "d": 1.2,
+                "cp": 1,
+                "a": "H"
+              }
+            ],
+            "marks": [
+              {
+                "t": 3.1,
+                "label": "Lob über die Blockhände"
+              }
+            ]
+          }
+        },
+        {
+          "level": "schwer",
+          "name": "Entscheidung nach Abwehrstellung",
+          "description": "Wie mittel, aber mit drei Abwehrspielern hinter dem Block. Vor jedem Zuspiel entscheidet die Abwehr frei: alle tief, oder einer rückt als Lobsicherung nach vorn. Die Angreiferin liest die Stellung im Anlauf und wählt zwischen Hartschlag in den frei gewordenen Raum, Lob hinter den Block und Finte an die 3-m-Linie. Punkt für den Angriff, wenn die Abwehr den Ball nicht kontrolliert.",
+          "progression": "Die Abwehr darf noch während des Anlaufs verschieben; Angreifende müssen in Folge zwei verschiedene Lösungen erfolgreich spielen.",
+          "regression": "Die Abwehr zeigt ihre Stellung schon vor dem Anwurf deutlich an.",
+          "constraints": [
+            "Abwehr wählt frei: alle tief oder Lobsicherung",
+            "Drei Lösungen erlaubt: Hartschlag, Lob, Finte",
+            "Punkt nur bei nicht kontrollierter Abwehr"
+          ],
+          "coachingPoints": [
+            "Lies vor dem Absprung: Steht jemand vorn, geht der Ball nach hinten – und umgekehrt.",
+            "Nach einem Lob kommt der nächste Ball hart.",
+            "Bis zum Treffpunkt sehen alle drei Lösungen gleich aus."
+          ],
+          "intensity": 6,
+          "animation": {
+            "view": "full",
+            "actors": [
+              {
+                "id": "W",
+                "team": "A",
+                "g": "f",
+                "label": "W",
+                "pos": [
+                  0.5,
+                  5.5
+                ]
+              },
+              {
+                "id": "Z",
+                "team": "A",
+                "g": "f",
+                "label": "Z",
+                "pos": [
+                  1.5,
+                  0.8
+                ]
+              },
+              {
+                "id": "H",
+                "team": "A",
+                "g": "f",
+                "label": "H",
+                "pos": [
+                  -4.0,
+                  3.5
+                ]
+              },
+              {
+                "id": "BL",
+                "team": "B",
+                "g": "m",
+                "label": "B",
+                "pos": [
+                  -3.0,
+                  -0.6
+                ]
+              },
+              {
+                "id": "D1",
+                "team": "B",
+                "g": "f",
+                "label": "D",
+                "pos": [
+                  -3.0,
+                  -7.0
+                ]
+              },
+              {
+                "id": "D6",
+                "team": "B",
+                "g": "m",
+                "label": "D",
+                "pos": [
+                  0,
+                  -7.0
+                ]
+              },
+              {
+                "id": "D5",
+                "team": "B",
+                "g": "m",
+                "label": "D",
+                "pos": [
+                  3.0,
+                  -7.0
+                ]
+              }
+            ],
+            "objects": [
+              {
+                "kind": "zone",
+                "rect": [
+                  0.5,
+                  0.2,
+                  2.5,
+                  2.2
+                ],
+                "label": "Zuspielzone",
+                "color": "green"
+              }
+            ],
+            "moves": [
+              {
+                "a": "D6",
+                "t": 1.0,
+                "to": [
+                  0,
+                  -4.2
+                ],
+                "style": "run",
+                "d": 0.9
+              },
+              {
+                "a": "H",
+                "t": 2.0,
+                "to": [
+                  -3.3,
+                  0.9
+                ],
+                "style": "approach",
+                "d": 0.9
+              }
+            ],
+            "touches": [
+              {
+                "t": 0.5,
+                "a": "W",
+                "act": "toss"
+              },
+              {
+                "t": 1.6,
+                "a": "Z",
+                "act": "set"
+              },
+              {
+                "t": 3.1,
+                "a": "H",
+                "act": "attack",
+                "to": [
+                  0.4,
+                  -8.2
+                ],
+                "d": 0.75
+              }
+            ],
+            "poses": [
+              {
+                "t": 2.85,
+                "a": "BL",
+                "pose": "jump",
+                "d": 0.6
+              }
+            ],
+            "cues": [
+              {
+                "t": 2.0,
+                "d": 1.1,
+                "cp": 0,
+                "a": "H"
+              },
+              {
+                "t": 3.2,
+                "d": 1.3,
+                "cp": 2,
+                "a": "H"
+              }
+            ],
+            "marks": [
+              {
+                "t": 1.0,
+                "label": "Lobsicherung rückt vor"
+              },
+              {
+                "t": 3.1,
+                "label": "Hartschlag in den freien Raum"
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "ang-block-loesungen",
+      "title": "Angriff gegen den Block: vorbei, durch, Blockout",
+      "summary": "Angreifende lösen den Block: erst gegen eine Blockattrappe auf dem Kasten, dann gegen einen spät verschiebenden Einerblock, zuletzt gegen einen Doppelblock – vorbei, durch die Lücke oder gezielt an die Außenhand.",
+      "goal": "Die Angreifenden nehmen den Block im Anlauf wahr und wählen die passende Lösung: in die offene Richtung am Block vorbei, durch die Lücke im Doppelblock oder gezielt an die Außenhand ins Aus (Blockout).",
+      "rationale": "Blockangst führt im Amateurbereich zu Bällen ins Netz oder ins Aus. Eine stabile Blockattrappe macht die Wahrnehmung „Wo sind die Hände?“ ohne Risiko übbar; danach verschiebt ein echter Block spät, sodass der Blick über das Netz zur Gewohnheit wird. Lösungen wie Blockout entstehen aus der Aufgabe, nicht aus einer Technikvorgabe.",
+      "category": "technik",
+      "focus": [
+        {
+          "focus": "angriff",
+          "weight": 3
+        },
+        {
+          "focus": "spielverstaendnis",
+          "weight": 2
+        },
+        {
+          "focus": "block",
+          "weight": 1
+        }
+      ],
+      "levels": [
+        "freizeit",
+        "mixedliga",
+        "ambitioniert"
+      ],
+      "durationMin": 15,
+      "players": {
+        "min": 6,
+        "max": 12
+      },
+      "courts": 1,
+      "material": [
+        "baelle",
+        "netz",
+        "kasten",
+        "matten"
+      ],
+      "intensity": 5,
+      "character": "dynamisch",
+      "contactsPerMin": 1.5,
+      "waitPct": 45,
+      "errors": [
+        {
+          "error": "Die Angreiferin schaut nur auf den Ball und schlägt direkt in die Blockhände.",
+          "correction": "Im Anlauf ein kurzer Blick über das Netz zum Block, dann wieder zum Ball; im Treffpunkt den Block im Augenwinkel behalten."
+        },
+        {
+          "error": "Blockout wird versucht, der Ball fliegt aber weit am Block vorbei ins Aus.",
+          "correction": "Ziel ist die Außenseite der äußeren Blockhand, nicht der Raum daneben; Schlagrichtung von innen nach außen."
+        },
+        {
+          "error": "Die Angreiferin springt in den Block hinein und berührt das Netz.",
+          "correction": "Absprung 0,8–1 m vor dem Netz; Treffpunkt vor der Schulter, Landung vor dem Netz."
+        }
+      ],
+      "questions": [
+        "Wo standen die Blockhände – auf der Linie oder auf der Diagonale?",
+        "Wann ist Blockout die bessere Wahl als am Block vorbei?",
+        "Was machst du, wenn der Block hoch und genau vor dir steht?"
+      ],
+      "mixedHints": [
+        "Blockende mit großer Reichhöhe sind für Angreifende mit niedrigerem Treffpunkt eine echte Hürde: Dann zählen Lob und Blockout doppelt. Gegen kleinere Blockende dürfen Angreifende mit hohem Treffpunkt auch über den Block schlagen – das Ziel bleibt aber die Lösung, nicht die Härte.",
+        "Kastenhöhe für die Attrappe so wählen, dass die Hände 10–20 cm über der Netzkante stehen – realistisch für einen Block im Mixed."
+      ],
+      "safety": [
+        "Kasten stabil, mit Matte daneben und mindestens 30 cm vom Netz; die Person auf dem Kasten springt nicht und steigt nur bei Ballruhe ab.",
+        "Echter Block: Blockende landen beidbeinig auf der eigenen Seite, Angreifende vor dem Netz – keine Füße unter dem Netz."
+      ],
+      "tags": [
+        "Angriff",
+        "Block",
+        "Blockout",
+        "Wahrnehmung"
+      ],
+      "variants": [
+        {
+          "level": "leicht",
+          "name": "Blockattrappe auf dem Kasten",
+          "description": "Gegenüber Position 4 stehen zwei Kästen nebeneinander am Netz, darauf ein Helfer mit gestreckten Armen über der Netzkante. Vor jedem Ball stellt er sich auf die Linie oder die Diagonale. Der Trainer wirft vom Netz hoch auf Position 4. Die Angreiferin schaut im Anlauf zur Attrappe und schlägt in die offene Richtung. Serie von 6 Bällen, Helfer wechselt nach jeder Serie.",
+          "progression": "Der Helfer wechselt die Seite erst, wenn der Ball angeworfen ist.",
+          "regression": "Helfer bleibt für eine ganze Serie auf einer Seite stehen.",
+          "constraints": [
+            "Attrappe wechselt vor jedem Ball",
+            "Schlag in die offene Richtung",
+            "Kein Schlag in die Hände – sonst 0 Punkte"
+          ],
+          "coachingPoints": [
+            "Schau im Anlauf zum Kasten: Wo sind die Hände?",
+            "Schlag dorthin, wo keine Hand ist."
+          ],
+          "intensity": 4,
+          "animation": {
+            "view": "full",
+            "actors": [
+              {
+                "id": "T",
+                "team": "C",
+                "g": "m",
+                "label": "T",
+                "pos": [
+                  -2.2,
+                  0.6
+                ]
+              },
+              {
+                "id": "H",
+                "team": "A",
+                "g": "f",
+                "label": "H",
+                "pos": [
+                  -4.0,
+                  3.5
+                ]
+              },
+              {
+                "id": "BX",
+                "team": "C",
+                "g": "m",
+                "label": "B",
+                "pos": [
+                  -3.6,
+                  -0.8
+                ]
+              }
+            ],
+            "objects": [
+              {
+                "kind": "box",
+                "pos": [
+                  -3.6,
+                  -0.8
+                ]
+              },
+              {
+                "kind": "box",
+                "pos": [
+                  -2.7,
+                  -0.8
+                ]
+              }
+            ],
+            "moves": [
+              {
+                "a": "H",
+                "t": 0.9,
+                "to": [
+                  -3.3,
+                  0.9
+                ],
+                "style": "approach",
+                "d": 0.9
+              },
+              {
+                "a": "H",
+                "t": 2.8,
+                "to": [
+                  -4.0,
+                  3.5
+                ],
+                "style": "jog"
+              },
+              {
+                "a": "BX",
+                "t": 3.4,
+                "to": [
+                  -2.7,
+                  -0.8
+                ],
+                "style": "shuffle",
+                "d": 0.5
+              },
+              {
+                "a": "H",
+                "t": 4.9,
+                "to": [
+                  -3.3,
+                  0.9
+                ],
+                "style": "approach",
+                "d": 0.9
+              }
+            ],
+            "touches": [
+              {
+                "t": 0.8,
+                "a": "T",
+                "act": "toss"
+              },
+              {
+                "t": 2.0,
+                "a": "H",
+                "act": "attack",
+                "to": [
+                  2.5,
+                  -6.5
+                ],
+                "d": 0.65
+              },
+              {
+                "t": 4.8,
+                "a": "T",
+                "act": "toss",
+                "b": "b2"
+              },
+              {
+                "t": 6.0,
+                "a": "H",
+                "act": "attack",
+                "b": "b2",
+                "to": [
+                  -3.7,
+                  -7.5
+                ],
+                "d": 0.7
+              }
+            ],
+            "poses": [
+              {
+                "t": 0.2,
+                "a": "BX",
+                "pose": "stretchup",
+                "d": 3.0
+              },
+              {
+                "t": 4.0,
+                "a": "BX",
+                "pose": "stretchup",
+                "d": 3.6
+              }
+            ],
+            "cues": [
+              {
+                "t": 1.0,
+                "d": 1.0,
+                "cp": 0,
+                "a": "H"
+              },
+              {
+                "t": 2.1,
+                "d": 1.2,
+                "cp": 1,
+                "a": "H"
+              },
+              {
+                "t": 5.0,
+                "d": 1.0,
+                "cp": 0,
+                "a": "H"
+              }
+            ],
+            "marks": [
+              {
+                "t": 0.8,
+                "label": "Hände auf der Linie → Diagonale"
+              },
+              {
+                "t": 4.8,
+                "label": "Hände auf der Diagonale → Linie"
+              }
+            ],
+            "wrong": {
+              "label": "Nur auf den Ball geschaut: Schlag direkt in die Hände",
+              "touches": [
+                {
+                  "t": 0.8,
+                  "a": "T",
+                  "act": "toss"
+                },
+                {
+                  "t": 2.0,
+                  "a": "H",
+                  "act": "attack"
+                },
+                {
+                  "t": 2.3,
+                  "a": "BX",
+                  "act": "block",
+                  "to": [
+                    -3.0,
+                    1.8
+                  ],
+                  "d": 0.8
+                },
+                {
+                  "t": 4.8,
+                  "a": "T",
+                  "act": "toss",
+                  "b": "b2"
+                },
+                {
+                  "t": 6.0,
+                  "a": "H",
+                  "act": "attack",
+                  "b": "b2",
+                  "to": [
+                    -3.7,
+                    -7.5
+                  ],
+                  "d": 0.7
+                }
+              ],
+              "cues": [
+                {
+                  "t": 2.0,
+                  "d": 1.8,
+                  "text": "Blick nur am Ball – der Schlag geht genau in die Blockhände."
+                }
+              ]
+            }
+          }
+        },
+        {
+          "level": "mittel",
+          "name": "Einerblock verschiebt spät",
+          "description": "Eine Anwerferin auf Position 6 wirft zur Zuspielerin, die hoch nach 4 stellt. Ein echter Blockspieler startet mittig gegenüber und entscheidet erst während des Zuspiels, ob er Linie oder Diagonale zumacht. Die Angreiferin schlägt am Block vorbei oder – wenn die Hände direkt vor ihr sind – an die Außenhand ins Aus. Punkte: vorbei ins Feld 1, Blockout 2, geblockt 0.",
+          "progression": "Zwei Abwehrspieler hinter dem Block; Punkt nur bei nicht kontrollierter Abwehr.",
+          "regression": "Blockspieler zeigt seine Seite schon beim Anwurf.",
+          "constraints": [
+            "Block entscheidet beim Zuspiel",
+            "Vorbei 1 Punkt, Blockout 2, geblockt 0",
+            "Wechsel nach 6 Bällen"
+          ],
+          "coachingPoints": [
+            "Blick im Anlauf über das Netz: Wohin verschiebt der Block?",
+            "Schlag in die Richtung, die die Hände freilassen.",
+            "Hände direkt vor dir: an die Außenhand ins Aus."
+          ],
+          "animation": {
+            "view": "full",
+            "actors": [
+              {
+                "id": "W",
+                "team": "A",
+                "g": "m",
+                "label": "W",
+                "pos": [
+                  0.5,
+                  5.5
+                ]
+              },
+              {
+                "id": "Z",
+                "team": "A",
+                "g": "f",
+                "label": "Z",
+                "pos": [
+                  1.5,
+                  0.8
+                ]
+              },
+              {
+                "id": "H",
+                "team": "A",
+                "g": "m",
+                "label": "H",
+                "pos": [
+                  -4.0,
+                  3.5
+                ]
+              },
+              {
+                "id": "BL",
+                "team": "B",
+                "g": "f",
+                "label": "B",
+                "pos": [
+                  -2.0,
+                  -0.5
+                ]
+              }
+            ],
+            "objects": [
+              {
+                "kind": "zone",
+                "rect": [
+                  0.5,
+                  0.2,
+                  2.5,
+                  2.2
+                ],
+                "label": "Zuspielzone",
+                "color": "green"
+              }
+            ],
+            "moves": [
+              {
+                "a": "BL",
+                "t": 2.1,
+                "to": [
+                  -3.4,
+                  -0.5
+                ],
+                "style": "shuffle",
+                "d": 0.6
+              },
+              {
+                "a": "H",
+                "t": 2.0,
+                "to": [
+                  -3.3,
+                  0.9
+                ],
+                "style": "approach",
+                "d": 0.9
+              }
+            ],
+            "touches": [
+              {
+                "t": 0.5,
+                "a": "W",
+                "act": "toss"
+              },
+              {
+                "t": 1.6,
+                "a": "Z",
+                "act": "set"
+              },
+              {
+                "t": 3.1,
+                "a": "H",
+                "act": "attack",
+                "to": [
+                  2.8,
+                  -6.8
+                ],
+                "d": 0.65
+              }
+            ],
+            "poses": [
+              {
+                "t": 2.9,
+                "a": "BL",
+                "pose": "jump",
+                "d": 0.6
+              }
+            ],
+            "cues": [
+              {
+                "t": 2.0,
+                "d": 1.0,
+                "cp": 0,
+                "a": "H"
+              },
+              {
+                "t": 3.2,
+                "d": 1.3,
+                "cp": 1,
+                "a": "H"
+              }
+            ],
+            "marks": [
+              {
+                "t": 2.1,
+                "label": "Block geht auf die Linie"
+              }
+            ]
+          }
+        },
+        {
+          "level": "schwer",
+          "name": "Doppelblock: Lücke oder Außenhand",
+          "description": "Wie mittel, aber mit Doppelblock: Außenblock gegenüber Position 4, die Mitte läuft zu. Die Mitte schließt mal rechtzeitig, mal bleibt eine Lücke. Die Angreiferin wählt: durch die Lücke, an die Außenhand ins Aus oder – wenn der Block geschlossen und hoch ist – Lob dahinter. Zwei Abwehrspieler sichern hinten. Punkt für den Angriff bei Blockout oder nicht kontrollierter Abwehr.",
+          "progression": "Zuspielerin variiert zwischen hohem und halbhohem Ball, sodass der Block unterschiedlich viel Zeit zum Schließen hat.",
+          "regression": "Mitte schließt nie ganz; Lücke bleibt immer sichtbar.",
+          "constraints": [
+            "Doppelblock mit variablem Schließen",
+            "Lösungen: Lücke, Blockout, Lob",
+            "Zwei Abwehrspieler hinten"
+          ],
+          "coachingPoints": [
+            "Zuerst die Lücke suchen: Schließt die Mitte nicht, geht der Ball dazwischen durch.",
+            "Block geschlossen: Ziel ist die Außenseite der äußeren Hand.",
+            "Kein freier Weg: Lob hinter den Block."
+          ],
+          "intensity": 6,
+          "animation": {
+            "view": "full",
+            "actors": [
+              {
+                "id": "W",
+                "team": "A",
+                "g": "f",
+                "label": "W",
+                "pos": [
+                  0.5,
+                  5.5
+                ]
+              },
+              {
+                "id": "Z",
+                "team": "A",
+                "g": "f",
+                "label": "Z",
+                "pos": [
+                  1.5,
+                  0.8
+                ]
+              },
+              {
+                "id": "H",
+                "team": "A",
+                "g": "m",
+                "label": "H",
+                "pos": [
+                  -4.0,
+                  3.5
+                ]
+              },
+              {
+                "id": "BA",
+                "team": "B",
+                "g": "m",
+                "label": "B",
+                "pos": [
+                  -3.6,
+                  -0.5
+                ]
+              },
+              {
+                "id": "BM",
+                "team": "B",
+                "g": "f",
+                "label": "B",
+                "pos": [
+                  0,
+                  -0.5
+                ]
+              },
+              {
+                "id": "D1",
+                "team": "B",
+                "g": "f",
+                "label": "D",
+                "pos": [
+                  -3.0,
+                  -7.0
+                ]
+              },
+              {
+                "id": "D5",
+                "team": "B",
+                "g": "m",
+                "label": "D",
+                "pos": [
+                  3.0,
+                  -7.0
+                ]
+              }
+            ],
+            "objects": [
+              {
+                "kind": "zone",
+                "rect": [
+                  0.5,
+                  0.2,
+                  2.5,
+                  2.2
+                ],
+                "label": "Zuspielzone",
+                "color": "green"
+              }
+            ],
+            "moves": [
+              {
+                "a": "BM",
+                "t": 1.8,
+                "to": [
+                  -2.6,
+                  -0.5
+                ],
+                "style": "shuffle",
+                "d": 1.0
+              },
+              {
+                "a": "H",
+                "t": 2.0,
+                "to": [
+                  -3.3,
+                  0.9
+                ],
+                "style": "approach",
+                "d": 0.9
+              }
+            ],
+            "touches": [
+              {
+                "t": 0.5,
+                "a": "W",
+                "act": "toss"
+              },
+              {
+                "t": 1.6,
+                "a": "Z",
+                "act": "set"
+              },
+              {
+                "t": 3.1,
+                "a": "H",
+                "act": "attack"
+              },
+              {
+                "t": 3.35,
+                "a": "BA",
+                "act": "block",
+                "to": [
+                  -6.6,
+                  -4.2
+                ],
+                "d": 0.9
+              }
+            ],
+            "poses": [
+              {
+                "t": 2.9,
+                "a": "BM",
+                "pose": "jump",
+                "d": 0.6
+              }
+            ],
+            "cues": [
+              {
+                "t": 2.0,
+                "d": 1.0,
+                "cp": 0,
+                "a": "H"
+              },
+              {
+                "t": 3.0,
+                "d": 1.4,
+                "cp": 1,
+                "a": "H"
+              }
+            ],
+            "marks": [
+              {
+                "t": 3.35,
+                "label": "Blockout: über die Außenhand ins Aus"
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "ang-hoher-ball-hinterfeld",
+      "title": "Angriff nach hohem Notzuspiel aus dem Hinterfeld",
+      "summary": "Viele Bälle kommen im Amateurspiel nicht von der Zuspielerin, sondern als hohes Notzuspiel von hinten. Die Angreifenden passen Startpunkt und Absprung an diese Bälle an und schließen sicher ab.",
+      "goal": "Die Angreifenden erkennen die Flugkurve hoher Bälle aus dem Hinterfeld, setzen den Absprung hinter den Ball und wählen zwischen kontrolliertem Schlag und Lob.",
+      "rationale": "Ein Ball von hinten fliegt anders auf die Angreiferin zu als ein Zuspiel von der Seite: Sie muss ihn über die Schulter verfolgen und weiter vom Netz abspringen. Weil das im Spiel häufig ist, aber selten geübt wird, kommen die Bälle aus wechselnden Positionen des Hinterfelds. Die Wahl zwischen Schlag und Lob verhindert riskante Angriffe aus schlechter Position.",
+      "category": "technik",
+      "focus": [
+        {
+          "focus": "angriff",
+          "weight": 3
+        },
+        {
+          "focus": "spielverstaendnis",
+          "weight": 1
+        },
+        {
+          "focus": "zuspiel",
+          "weight": 1
+        }
+      ],
+      "levels": [
+        "einsteiger",
+        "freizeit",
+        "mixedliga"
+      ],
+      "durationMin": 12,
+      "players": {
+        "min": 6,
+        "max": 12
+      },
+      "courts": 1,
+      "material": [
+        "baelle",
+        "netz",
+        "huetchen"
+      ],
+      "intensity": 5,
+      "character": "dynamisch",
+      "contactsPerMin": 1.5,
+      "waitPct": 45,
+      "errors": [
+        {
+          "error": "Die Angreiferin startet wie gewohnt nah am Netz – der Ball fliegt über sie hinweg.",
+          "correction": "Bei Bällen von hinten zuerst Abstand gewinnen: Startpunkt an oder hinter der 3-m-Linie, Ball über die Schulter verfolgen."
+        },
+        {
+          "error": "Absprung direkt unter dem Ball, Treffpunkt hinter dem Kopf.",
+          "correction": "Absprung hinter dem Ball, sodass er vor der Schlagschulter fällt; lieber ein Anlaufschritt weniger."
+        },
+        {
+          "error": "Voller Hartschlag aus schlechter Position, der Ball geht ins Netz.",
+          "correction": "Ball weit vom Netz oder zu tief: kontrollierter Schlag mit Bogen tief ins Feld oder Lob – Hauptsache, er kommt sicher rüber."
+        }
+      ],
+      "questions": [
+        "Wie siehst du den Ball, wenn er von hinten kommt – und wann startest du?",
+        "Woran erkennst du, dass ein Hartschlag zu riskant ist?",
+        "Was rufst du der Person zu, die den zweiten Ball spielt?"
+      ],
+      "mixedHints": [
+        "Wer das Notzuspiel spielt, zielt hoch auf Position 4 und mindestens 1,5 m vom Netz weg – das hilft Angreifenden mit geringerer Sprunghöhe mehr als ein knapper Ball.",
+        "Angreifende mit hohem Treffpunkt dürfen auch weit vom Netz hart schlagen, müssen dann aber das hintere Drittel treffen; für alle anderen zählt jeder kontrollierte Ball ins Feld."
+      ],
+      "safety": [
+        "Die Landezone vor dem Netz ist frei; Bälle am Boden sofort an den Rand rollen.",
+        "Wer den zweiten Ball spielt, ruft laut – so gibt es keine Zusammenstöße im Hinterfeld."
+      ],
+      "tags": [
+        "Angriff",
+        "Notzuspiel",
+        "Hoher Ball",
+        "Entscheidung"
+      ],
+      "variants": [
+        {
+          "level": "leicht",
+          "name": "Hoher Wurf aus dem Hinterfeld",
+          "description": "Der Trainer steht im Hinterfeld – im Wechsel auf Position 6 und 1 – und wirft den Ball beidhändig hoch auf Position 4, etwa 1,5–2 m vom Netz. Die Angreiferin startet an der 3-m-Linie, verfolgt den Ball über die Schulter, springt hinter dem Ball ab und schlägt kontrolliert ins Feld. Zwei Reihen auf 4 und 2, der Trainer wirft im Wechsel.",
+          "progression": "Der Trainer variiert Höhe und Netzabstand; die Angreiferin startet weiter vorn und muss sich erst lösen.",
+          "regression": "Wurf von Position 4 im Hinterfeld (gerade nach vorn); Ball nach dem Wurf aus dem Stand schlagen.",
+          "constraints": [
+            "Wurf hoch, 1,5–2 m vom Netz",
+            "Start an der 3-m-Linie",
+            "Ziel: kontrolliert ins Feld"
+          ],
+          "coachingPoints": [
+            "Schau über die Schulter: Der Ball kommt von hinten – starte erst, wenn du ihn sicher siehst.",
+            "Spring hinter dem Ball ab, sodass er vor dir herunterfällt.",
+            "Spiel ihn tief ins Feld – lieber mit Bogen als ins Netz."
+          ],
+          "intensity": 4,
+          "animation": {
+            "view": "full",
+            "actors": [
+              {
+                "id": "T",
+                "team": "C",
+                "g": "m",
+                "label": "T",
+                "pos": [
+                  0,
+                  6.0
+                ]
+              },
+              {
+                "id": "H",
+                "team": "A",
+                "g": "f",
+                "label": "H",
+                "pos": [
+                  -3.8,
+                  3.6
+                ]
+              }
+            ],
+            "moves": [
+              {
+                "a": "H",
+                "t": 1.5,
+                "to": [
+                  -3.0,
+                  2.0
+                ],
+                "style": "approach",
+                "d": 0.6
+              },
+              {
+                "a": "T",
+                "t": 2.6,
+                "to": [
+                  2.8,
+                  6.5
+                ],
+                "style": "jog"
+              },
+              {
+                "a": "H",
+                "t": 3.0,
+                "to": [
+                  -3.8,
+                  3.6
+                ],
+                "style": "jog"
+              },
+              {
+                "a": "H",
+                "t": 5.25,
+                "to": [
+                  -2.8,
+                  1.6
+                ],
+                "style": "approach",
+                "d": 0.65
+              }
+            ],
+            "touches": [
+              {
+                "t": 0.8,
+                "a": "T",
+                "act": "throw"
+              },
+              {
+                "t": 2.3,
+                "a": "H",
+                "act": "attack",
+                "to": [
+                  0.5,
+                  -7.0
+                ],
+                "d": 0.8
+              },
+              {
+                "t": 4.6,
+                "a": "T",
+                "act": "throw",
+                "b": "b2"
+              },
+              {
+                "t": 6.1,
+                "a": "H",
+                "act": "attack",
+                "b": "b2",
+                "to": [
+                  1.0,
+                  -8.0
+                ],
+                "d": 0.9
+              }
+            ],
+            "cues": [
+              {
+                "t": 0.9,
+                "d": 1.0,
+                "cp": 0,
+                "a": "H"
+              },
+              {
+                "t": 1.9,
+                "d": 0.9,
+                "cp": 1,
+                "a": "H"
+              },
+              {
+                "t": 2.5,
+                "d": 1.3,
+                "cp": 2,
+                "a": "H"
+              }
+            ],
+            "marks": [
+              {
+                "t": 0.8,
+                "label": "Wurf von Position 6"
+              },
+              {
+                "t": 4.6,
+                "label": "Wurf von Position 1"
+              }
+            ],
+            "wrong": {
+              "label": "Absprung am Netz: Ball fliegt über den Kopf, Treffpunkt hinter dem Körper",
+              "moves": [
+                {
+                  "a": "H",
+                  "t": 1.2,
+                  "to": [
+                    -3.3,
+                    0.9
+                  ],
+                  "style": "approach",
+                  "d": 0.9
+                },
+                {
+                  "a": "T",
+                  "t": 2.6,
+                  "to": [
+                    2.8,
+                    6.5
+                  ],
+                  "style": "jog"
+                },
+                {
+                  "a": "H",
+                  "t": 3.0,
+                  "to": [
+                    -3.8,
+                    3.6
+                  ],
+                  "style": "jog"
+                },
+                {
+                  "a": "H",
+                  "t": 5.25,
+                  "to": [
+                    -2.8,
+                    1.6
+                  ],
+                  "style": "approach",
+                  "d": 0.65
+                }
+              ],
+              "cues": [
+                {
+                  "t": 1.6,
+                  "d": 1.8,
+                  "text": "Zu nah am Netz: Der Ball kommt hinter dem Kopf herunter."
+                }
+              ]
+            }
+          }
+        },
+        {
+          "level": "mittel",
+          "name": "Notzuspiel aus wechselnden Positionen",
+          "description": "Der Trainer steht am Netz und wirft den Ball zu einer Spielerin im Hinterfeld – mal auf Position 6, mal auf 5. Diese spielt ein Bagger-Notzuspiel hoch nach 4. Die Angreiferin startet an der 3-m-Linie und muss je nach Herkunft des Balls (schräg von hinten oder gerade von hinten) Startzeitpunkt und Absprungpunkt anpassen. Nach 5 Bällen Rollenwechsel.",
+          "progression": "Würfe in die Lücke zwischen zwei Hinterspielern; wer den Ball spielt, muss rufen.",
+          "regression": "Notzuspiel immer von Position 6; Hinterspielerin pritscht statt baggert.",
+          "constraints": [
+            "Notzuspiel von wechselnden Positionen",
+            "Hoher Ball, mindestens 1,5 m vom Netz",
+            "Angreiferin ruft „Hoch!“"
+          ],
+          "coachingPoints": [
+            "Beobachte die Flugkurve, bevor du losläufst – sie zeigt dir den Absprungpunkt.",
+            "Ruf „Hoch!“ – du brauchst Zeit, nicht Tempo.",
+            "Ball hinter der 3-m-Linie: Schlag mit Bogen ins hintere Feld."
+          ],
+          "animation": {
+            "view": "full",
+            "actors": [
+              {
+                "id": "T",
+                "team": "C",
+                "g": "m",
+                "label": "T",
+                "pos": [
+                  0.5,
+                  0.6
+                ]
+              },
+              {
+                "id": "N6",
+                "team": "A",
+                "g": "m",
+                "label": "6",
+                "pos": [
+                  0,
+                  5.6
+                ]
+              },
+              {
+                "id": "N5",
+                "team": "A",
+                "g": "f",
+                "label": "5",
+                "pos": [
+                  -2.8,
+                  6.6
+                ]
+              },
+              {
+                "id": "H",
+                "team": "A",
+                "g": "f",
+                "label": "H",
+                "pos": [
+                  -3.8,
+                  3.6
+                ]
+              }
+            ],
+            "moves": [
+              {
+                "a": "H",
+                "t": 2.45,
+                "to": [
+                  -3.0,
+                  1.7
+                ],
+                "style": "approach",
+                "d": 0.65
+              },
+              {
+                "a": "H",
+                "t": 4.0,
+                "to": [
+                  -3.8,
+                  3.6
+                ],
+                "style": "jog"
+              },
+              {
+                "a": "H",
+                "t": 6.5,
+                "to": [
+                  -3.1,
+                  1.8
+                ],
+                "style": "approach",
+                "d": 0.6
+              }
+            ],
+            "touches": [
+              {
+                "t": 0.6,
+                "a": "T",
+                "act": "toss"
+              },
+              {
+                "t": 1.7,
+                "a": "N6",
+                "act": "pass"
+              },
+              {
+                "t": 3.3,
+                "a": "H",
+                "act": "attack",
+                "to": [
+                  1.5,
+                  -7.0
+                ],
+                "d": 0.8
+              },
+              {
+                "t": 4.6,
+                "a": "T",
+                "act": "toss",
+                "b": "b2"
+              },
+              {
+                "t": 5.8,
+                "a": "N5",
+                "act": "pass",
+                "b": "b2"
+              },
+              {
+                "t": 7.3,
+                "a": "H",
+                "act": "attack",
+                "b": "b2",
+                "to": [
+                  -0.5,
+                  -7.8
+                ],
+                "d": 0.85
+              }
+            ],
+            "cues": [
+              {
+                "t": 1.8,
+                "d": 1.0,
+                "cp": 0,
+                "a": "H"
+              },
+              {
+                "t": 1.2,
+                "d": 0.6,
+                "cp": 1,
+                "a": "H"
+              },
+              {
+                "t": 7.4,
+                "d": 1.2,
+                "cp": 2,
+                "a": "H"
+              }
+            ],
+            "marks": [
+              {
+                "t": 1.7,
+                "label": "Notzuspiel schräg von hinten"
+              },
+              {
+                "t": 5.8,
+                "label": "Notzuspiel gerade von hinten"
+              }
+            ]
+          }
+        },
+        {
+          "level": "schwer",
+          "name": "Aus der Abwehr gegen Block und Abwehr",
+          "description": "Der Trainer schlägt vom Netz kontrolliert auf eine Abwehrspielerin auf Position 6. Sie spielt hoch in die Feldmitte, eine Mitspielerin von Position 1 läuft ein und spielt das Notzuspiel nach 4. Die Angreiferin startet aus ihrer Abwehrposition auf 4, löst sich nach außen und greift gegen Einerblock und zwei Abwehrspieler an: Schlag, wenn der Ball gut kommt, sonst Lob hinter den Block. Punkt für die Angriffsseite bei nicht kontrollierter Abwehr.",
+          "progression": "Block und Abwehr dürfen frei verschieben; der Trainer schlägt auch auf die Angreiferin selbst.",
+          "regression": "Ohne Block; die Mitspielerin von Position 1 fängt und wirft hoch nach 4.",
+          "constraints": [
+            "Ablauf: Abwehr – Notzuspiel – Angriff",
+            "Gegen Einerblock und zwei Abwehrspieler",
+            "Lob ist ausdrücklich erlaubt"
+          ],
+          "coachingPoints": [
+            "Aus der Abwehrposition erst nach außen öffnen, dann den Ball über die Schulter verfolgen.",
+            "Block vor dir und Ball weit vom Netz: Lob hinter den Block oder tief in die Ecke.",
+            "Ruf „Hoch!“, sobald der Abwehrball steigt."
+          ],
+          "intensity": 6,
+          "animation": {
+            "view": "full",
+            "actors": [
+              {
+                "id": "T",
+                "team": "C",
+                "g": "m",
+                "label": "T",
+                "pos": [
+                  0.5,
+                  1.0
+                ]
+              },
+              {
+                "id": "D",
+                "team": "A",
+                "g": "m",
+                "label": "6",
+                "pos": [
+                  -0.5,
+                  6.5
+                ]
+              },
+              {
+                "id": "N",
+                "team": "A",
+                "g": "f",
+                "label": "1",
+                "pos": [
+                  2.8,
+                  6.5
+                ]
+              },
+              {
+                "id": "H",
+                "team": "A",
+                "g": "f",
+                "label": "H",
+                "pos": [
+                  -3.4,
+                  4.6
+                ]
+              },
+              {
+                "id": "BL",
+                "team": "B",
+                "g": "m",
+                "label": "B",
+                "pos": [
+                  -2.8,
+                  -0.5
+                ]
+              },
+              {
+                "id": "B1",
+                "team": "B",
+                "g": "f",
+                "label": "D",
+                "pos": [
+                  -3.0,
+                  -7.0
+                ]
+              },
+              {
+                "id": "B5",
+                "team": "B",
+                "g": "m",
+                "label": "D",
+                "pos": [
+                  3.0,
+                  -7.0
+                ]
+              }
+            ],
+            "moves": [
+              {
+                "a": "N",
+                "t": 1.5,
+                "to": [
+                  1.2,
+                  3.6
+                ],
+                "style": "run",
+                "d": 0.8
+              },
+              {
+                "a": "H",
+                "t": 1.7,
+                "to": [
+                  -3.9,
+                  3.9
+                ],
+                "style": "back",
+                "d": 0.5
+              },
+              {
+                "a": "H",
+                "t": 3.7,
+                "to": [
+                  -3.0,
+                  1.7
+                ],
+                "style": "approach",
+                "d": 0.7
+              }
+            ],
+            "touches": [
+              {
+                "t": 0.8,
+                "a": "T",
+                "act": "hit"
+              },
+              {
+                "t": 1.5,
+                "a": "D",
+                "act": "dig"
+              },
+              {
+                "t": 3.0,
+                "a": "N",
+                "act": "pass"
+              },
+              {
+                "t": 4.6,
+                "a": "H",
+                "act": "tip",
+                "to": [
+                  -2.0,
+                  -4.0
+                ],
+                "d": 1.0
+              }
+            ],
+            "poses": [
+              {
+                "t": 4.4,
+                "a": "BL",
+                "pose": "jump",
+                "d": 0.6
+              }
+            ],
+            "cues": [
+              {
+                "t": 1.6,
+                "d": 1.2,
+                "cp": 0,
+                "a": "H"
+              },
+              {
+                "t": 2.2,
+                "d": 0.8,
+                "cp": 2,
+                "a": "H"
+              },
+              {
+                "t": 4.0,
+                "d": 1.4,
+                "cp": 1,
+                "a": "H"
+              }
+            ],
+            "marks": [
+              {
+                "t": 1.5,
+                "label": "Abwehr hoch in die Mitte"
+              },
+              {
+                "t": 3.0,
+                "label": "Notzuspiel von Position 1"
+              }
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}

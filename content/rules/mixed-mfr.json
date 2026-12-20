@@ -1,0 +1,1729 @@
+{
+  "cards": [
+    {
+      "id": "mfr-netzhoehe",
+      "title": "Netz noch auf Herrenhöhe",
+      "area": "mixed-mfr",
+      "topic": "spielbetrieb",
+      "situation": "Am Spieltag ist das Netz auf Feld 2 noch vom Herrentraining auf 2,43 m eingestellt. Team B möchte es so lassen, weil seine Angreifer groß sind; Team A verlangt eine andere Höhe.",
+      "question": "Welche Netzhöhe gilt?",
+      "options": [
+        "2,43 m – internationale Herrenhöhe",
+        "2,24 m – internationale Damenhöhe",
+        "2,35 m – Netzhöhe der Mixedrunde Mittelfranken",
+        "Die Teams vereinbaren die Höhe frei"
+      ],
+      "correct": 2,
+      "explanation": "Die Mixed-Ordnung legt die Netzhöhe auf 2,35 m fest (Ziff. 5.9). Die internationalen Höhen von 2,43 m (Männer) und 2,24 m (Frauen) nach Regel 2.1 gelten in der Mixedrunde nicht. Für alle Punkte, die die Mixed-Ordnung nicht regelt, gelten die internationalen Regeln, die VSPO und die Freizeitsportordnung des BVV (Ziff. 1.1).",
+      "sources": [
+        {
+          "document": "Mixed-Ordnung Bezirk Mittelfranken",
+          "rule": "5.9, 1.1",
+          "url": "https://mfr.volleyball.bayern/fileadmin/user_upload/Bezirke/Mittelfranken/Mixed/Mixed-Ordnung-Mittelfranken_27.02.2020.pdf",
+          "asOf": "2020-02-27"
+        },
+        {
+          "document": "FIVB/DVV Offizielle Volleyballregeln 2025–2028 (FIVB-Original, sinngemäß übersetzt)",
+          "rule": "2.1",
+          "url": "https://www.fivb.com/wp-content/uploads/2025/01/FIVB-Volleyball_Rules2025_2028-EN-v05.pdf",
+          "asOf": "2025-01-01"
+        }
+      ],
+      "isNew": false
+    },
+    {
+      "id": "mfr-aufstellung-damen-hinten",
+      "title": "Alle Damen im Hinterfeld",
+      "area": "mixed-mfr",
+      "topic": "aufstellung",
+      "situation": "Team A stellt zu Satzbeginn die drei Damen auf die Positionen 5, 6 und 1, die drei Herren auf 4, 3 und 2. Team B meint, in der Mixedrunde müssten Damen und Herren auf dem Feld verteilt stehen, also auch vorne mindestens eine Dame.",
+      "question": "Ist diese Aufstellung zulässig?",
+      "options": [
+        "Unzulässig: Vorne muss mindestens eine Dame stehen",
+        "Unzulässig: Damen und Herren müssen sich in der Rotation abwechseln",
+        "Zulässig: Es müssen nur immer mindestens 3 Damen auf dem Feld sein, die Aufstellung ist nicht geschlechtsgebunden",
+        "Zulässig nur mit Zustimmung von Team B"
+      ],
+      "correct": 2,
+      "explanation": "Ziffer 5.5 der Mixed-Ordnung verlangt nur, dass sich immer mindestens 3 Damen auf dem Feld befinden; die Aufstellung ist ausdrücklich nicht geschlechtsspezifisch. Wo die Damen in der Rotation stehen, ist frei. Mehr als 3 Damen sind nach dem Wortlaut („mindestens“) ebenfalls erlaubt. Für Rotation und Positionen gelten die internationalen Regeln (Ziff. 1.1).",
+      "sources": [
+        {
+          "document": "Mixed-Ordnung Bezirk Mittelfranken",
+          "rule": "5.5, 1.1",
+          "url": "https://mfr.volleyball.bayern/fileadmin/user_upload/Bezirke/Mittelfranken/Mixed/Mixed-Ordnung-Mittelfranken_27.02.2020.pdf",
+          "asOf": "2020-02-27"
+        }
+      ],
+      "isNew": false,
+      "frame": {
+        "players": [
+          {
+            "id": "A1",
+            "team": "A",
+            "g": "f",
+            "label": "1",
+            "pos": [
+              3,
+              7
+            ]
+          },
+          {
+            "id": "A2",
+            "team": "A",
+            "g": "m",
+            "label": "Z",
+            "pos": [
+              3,
+              1.5
+            ]
+          },
+          {
+            "id": "A3",
+            "team": "A",
+            "g": "m",
+            "label": "3",
+            "pos": [
+              0,
+              1.5
+            ]
+          },
+          {
+            "id": "A4",
+            "team": "A",
+            "g": "m",
+            "label": "4",
+            "pos": [
+              -3,
+              1.5
+            ]
+          },
+          {
+            "id": "A5",
+            "team": "A",
+            "g": "f",
+            "label": "5",
+            "pos": [
+              -3,
+              7
+            ]
+          },
+          {
+            "id": "A6",
+            "team": "A",
+            "g": "f",
+            "label": "6",
+            "pos": [
+              0,
+              7
+            ]
+          },
+          {
+            "id": "B1",
+            "team": "B",
+            "g": "f",
+            "label": "1",
+            "pos": [
+              -3,
+              -7
+            ]
+          },
+          {
+            "id": "B2",
+            "team": "B",
+            "g": "m",
+            "label": "2",
+            "pos": [
+              -3,
+              -1.5
+            ]
+          },
+          {
+            "id": "B3",
+            "team": "B",
+            "g": "f",
+            "label": "3",
+            "pos": [
+              0,
+              -1.5
+            ]
+          },
+          {
+            "id": "B4",
+            "team": "B",
+            "g": "m",
+            "label": "4",
+            "pos": [
+              3,
+              -1.5
+            ]
+          },
+          {
+            "id": "B5",
+            "team": "B",
+            "g": "f",
+            "label": "5",
+            "pos": [
+              3,
+              -7
+            ]
+          },
+          {
+            "id": "B6",
+            "team": "B",
+            "g": "m",
+            "label": "6",
+            "pos": [
+              0,
+              -7
+            ]
+          }
+        ],
+        "arrows": [],
+        "zones": [
+          {
+            "rect": [
+              -4.5,
+              3,
+              4.5,
+              9
+            ],
+            "color": "green",
+            "label": "3 Damen hinten: erlaubt"
+          }
+        ]
+      }
+    },
+    {
+      "id": "mfr-doppelwechsel-tausch",
+      "title": "Doppelwechsel: Dame und Herr tauschen die Positionen",
+      "area": "mixed-mfr",
+      "topic": "wechsel",
+      "situation": "Team A hat drei Damen auf dem Feld: auf Position 4, 6 und 1. Der Trainer beantragt in einer Unterbrechung zwei Wechsel auf einmal: Für die Dame auf Position 4 kommt ein Herr, für den Herrn auf Position 5 kommt eine Dame. Beide Auswechselspieler waren im Satz noch nicht im Spiel.",
+      "question": "Ist der Wechsel zulässig?",
+      "options": [
+        "Unzulässig: Eine Dame darf nur gegen eine Dame gewechselt werden",
+        "Zulässig: Beim Doppelwechsel dürfen Damen und Herren die Positionen tauschen, danach stehen weiter 3 Damen auf dem Feld",
+        "Zulässig, zählt aber nur als ein Wechsel",
+        "Nur zulässig, wenn die Damen anschließend wieder auf ihren alten Positionen stehen"
+      ],
+      "correct": 1,
+      "explanation": "Die Mixed-Ordnung erlaubt ausdrücklich, bei einem Doppelwechsel die Positionen zwischen Damen und Herren zu tauschen (Ziff. 5.5). Entscheidend ist, dass danach immer noch mindestens 3 Damen auf dem Feld sind. Nach den internationalen Regeln sind das zwei Auswechslungen in einem Antrag (15.2.2, 15.10.4); jede zählt einzeln und ist an die Grenzen von 15.6 gebunden (einmal raus, einmal zurück auf die alte Position, max. 6 pro Satz).",
+      "sources": [
+        {
+          "document": "Mixed-Ordnung Bezirk Mittelfranken",
+          "rule": "5.5",
+          "url": "https://mfr.volleyball.bayern/fileadmin/user_upload/Bezirke/Mittelfranken/Mixed/Mixed-Ordnung-Mittelfranken_27.02.2020.pdf",
+          "asOf": "2020-02-27"
+        },
+        {
+          "document": "FIVB/DVV Offizielle Volleyballregeln 2025–2028 (FIVB-Original, sinngemäß übersetzt)",
+          "rule": "15.1, 15.2.2, 15.6, 15.10.4",
+          "url": "https://www.fivb.com/wp-content/uploads/2025/01/FIVB-Volleyball_Rules2025_2028-EN-v05.pdf",
+          "asOf": "2025-01-01"
+        }
+      ],
+      "isNew": false,
+      "uncertain": "Die Mixed-Ordnung beschreibt den Doppelwechsel nur in einem Satz. Die Einordnung als zwei reguläre Wechsel nach den internationalen Regeln ist eine Auslegung. Im Zweifel vor dem Spiel mit der Spielleitung (Staffelleiter) klären.",
+      "frame": {
+        "players": [
+          {
+            "id": "A1",
+            "team": "A",
+            "g": "f",
+            "label": "1",
+            "pos": [
+              3,
+              7
+            ]
+          },
+          {
+            "id": "A2",
+            "team": "A",
+            "g": "m",
+            "label": "Z",
+            "pos": [
+              3,
+              1.5
+            ]
+          },
+          {
+            "id": "A3",
+            "team": "A",
+            "g": "m",
+            "label": "3",
+            "pos": [
+              0,
+              1.5
+            ]
+          },
+          {
+            "id": "A4",
+            "team": "A",
+            "g": "f",
+            "label": "4",
+            "pos": [
+              -3,
+              1.5
+            ],
+            "highlight": true
+          },
+          {
+            "id": "A5",
+            "team": "A",
+            "g": "m",
+            "label": "5",
+            "pos": [
+              -3,
+              7
+            ],
+            "highlight": true
+          },
+          {
+            "id": "A6",
+            "team": "A",
+            "g": "f",
+            "label": "6",
+            "pos": [
+              0,
+              7
+            ]
+          },
+          {
+            "id": "B1",
+            "team": "B",
+            "g": "f",
+            "label": "1",
+            "pos": [
+              -3,
+              -7
+            ]
+          },
+          {
+            "id": "B2",
+            "team": "B",
+            "g": "m",
+            "label": "2",
+            "pos": [
+              -3,
+              -1.5
+            ]
+          },
+          {
+            "id": "B3",
+            "team": "B",
+            "g": "f",
+            "label": "3",
+            "pos": [
+              0,
+              -1.5
+            ]
+          },
+          {
+            "id": "B4",
+            "team": "B",
+            "g": "m",
+            "label": "4",
+            "pos": [
+              3,
+              -1.5
+            ]
+          },
+          {
+            "id": "B5",
+            "team": "B",
+            "g": "f",
+            "label": "5",
+            "pos": [
+              3,
+              -7
+            ]
+          },
+          {
+            "id": "B6",
+            "team": "B",
+            "g": "m",
+            "label": "6",
+            "pos": [
+              0,
+              -7
+            ]
+          },
+          {
+            "id": "A7",
+            "team": "A",
+            "g": "m",
+            "label": "E1",
+            "pos": [
+              -6.3,
+              3.2
+            ],
+            "highlight": true
+          },
+          {
+            "id": "A8",
+            "team": "A",
+            "g": "f",
+            "label": "E2",
+            "pos": [
+              -6.3,
+              4.4
+            ],
+            "highlight": true
+          }
+        ],
+        "arrows": [
+          {
+            "from": [
+              -6.3,
+              3.2
+            ],
+            "to": [
+              -3.4,
+              1.8
+            ],
+            "kind": "run",
+            "label": "Herr für Pos. 4"
+          },
+          {
+            "from": [
+              -6.3,
+              4.4
+            ],
+            "to": [
+              -3.4,
+              6.6
+            ],
+            "kind": "run",
+            "label": "Dame für Pos. 5"
+          }
+        ],
+        "zones": [
+          {
+            "rect": [
+              -7,
+              2.8,
+              -4.6,
+              4.8
+            ],
+            "color": "blue",
+            "label": "Auswechselzone"
+          }
+        ]
+      }
+    },
+    {
+      "id": "mfr-einzelwechsel-dame-raus",
+      "title": "Dame raus, Herr rein – bei nur drei Damen",
+      "area": "mixed-mfr",
+      "topic": "wechsel",
+      "situation": "Team A spielt mit genau drei Damen auf dem Feld. Der Trainer möchte die Dame auf Position 2 gegen einen Herrn auswechseln, ohne gleichzeitig einen Herrn gegen eine Dame zu tauschen.",
+      "question": "Ist der Wechsel zulässig?",
+      "options": [
+        "Zulässig, wenn die Dame verletzt ist",
+        "Unzulässig: Danach wären nur noch 2 Damen auf dem Feld",
+        "Zulässig, wenn Team B zustimmt, ohne dass etwas vermerkt werden muss",
+        "Zulässig, solange der Satz bald zu Ende ist"
+      ],
+      "correct": 1,
+      "explanation": "Nach Ziff. 5.5 müssen sich immer mindestens 3 Damen auf dem Feld befinden. Ein Einzelwechsel Dame gegen Herr ist bei genau drei Damen daher nicht möglich. Möglich ist ein Doppelwechsel, bei dem gleichzeitig ein Herr durch eine Dame ersetzt wird (5.5). Ist eine Mannschaft dauerhaft nicht mehr vollständig, greift Ziff. 5.6 (Einigung mit dem Gegner, Leihspieler).",
+      "sources": [
+        {
+          "document": "Mixed-Ordnung Bezirk Mittelfranken",
+          "rule": "5.5, 5.6",
+          "url": "https://mfr.volleyball.bayern/fileadmin/user_upload/Bezirke/Mittelfranken/Mixed/Mixed-Ordnung-Mittelfranken_27.02.2020.pdf",
+          "asOf": "2020-02-27"
+        },
+        {
+          "document": "FIVB/DVV Offizielle Volleyballregeln 2025–2028 (FIVB-Original, sinngemäß übersetzt)",
+          "rule": "16.1",
+          "url": "https://www.fivb.com/wp-content/uploads/2025/01/FIVB-Volleyball_Rules2025_2028-EN-v05.pdf",
+          "asOf": "2025-01-01"
+        }
+      ],
+      "isNew": false,
+      "uncertain": "Die Mixed-Ordnung nennt keine Folge für einen solchen Antrag. Nach den internationalen Regeln (über Ziff. 1.1) würde ein unzulässiger Wechselantrag abgelehnt und als Spielverzögerung gewertet (16.1); ob das Schiedsgericht der Mixedrunde so verfährt, ist nicht belegt. Im Zweifel vor dem Spiel mit der Spielleitung (Staffelleiter) klären.",
+      "frame": {
+        "players": [
+          {
+            "id": "A1",
+            "team": "A",
+            "g": "m",
+            "label": "1",
+            "pos": [
+              3,
+              7
+            ]
+          },
+          {
+            "id": "A2",
+            "team": "A",
+            "g": "f",
+            "label": "Z",
+            "pos": [
+              3,
+              1.5
+            ],
+            "highlight": true
+          },
+          {
+            "id": "A3",
+            "team": "A",
+            "g": "m",
+            "label": "3",
+            "pos": [
+              0,
+              1.5
+            ]
+          },
+          {
+            "id": "A4",
+            "team": "A",
+            "g": "f",
+            "label": "4",
+            "pos": [
+              -3,
+              1.5
+            ]
+          },
+          {
+            "id": "A5",
+            "team": "A",
+            "g": "m",
+            "label": "5",
+            "pos": [
+              -3,
+              7
+            ]
+          },
+          {
+            "id": "A6",
+            "team": "A",
+            "g": "f",
+            "label": "6",
+            "pos": [
+              0,
+              7
+            ]
+          },
+          {
+            "id": "B1",
+            "team": "B",
+            "g": "f",
+            "label": "1",
+            "pos": [
+              -3,
+              -7
+            ]
+          },
+          {
+            "id": "B2",
+            "team": "B",
+            "g": "m",
+            "label": "2",
+            "pos": [
+              -3,
+              -1.5
+            ]
+          },
+          {
+            "id": "B3",
+            "team": "B",
+            "g": "f",
+            "label": "3",
+            "pos": [
+              0,
+              -1.5
+            ]
+          },
+          {
+            "id": "B4",
+            "team": "B",
+            "g": "m",
+            "label": "4",
+            "pos": [
+              3,
+              -1.5
+            ]
+          },
+          {
+            "id": "B5",
+            "team": "B",
+            "g": "f",
+            "label": "5",
+            "pos": [
+              3,
+              -7
+            ]
+          },
+          {
+            "id": "B6",
+            "team": "B",
+            "g": "m",
+            "label": "6",
+            "pos": [
+              0,
+              -7
+            ]
+          },
+          {
+            "id": "A7",
+            "team": "A",
+            "g": "m",
+            "label": "E",
+            "pos": [
+              6.3,
+              3.2
+            ],
+            "highlight": true
+          }
+        ],
+        "arrows": [
+          {
+            "from": [
+              6.3,
+              3.2
+            ],
+            "to": [
+              3.4,
+              1.8
+            ],
+            "kind": "run",
+            "label": "nur 2 Damen?"
+          }
+        ],
+        "zones": [
+          {
+            "rect": [
+              4.6,
+              2.8,
+              7,
+              4.2
+            ],
+            "color": "red",
+            "label": "Wechsel unzulässig"
+          }
+        ]
+      }
+    },
+    {
+      "id": "mfr-libero-fuer-dame",
+      "title": "Libero soll für eine Dame ins Hinterfeld",
+      "area": "mixed-mfr",
+      "topic": "libero",
+      "situation": "Team B spielt mit drei Damen auf den Positionen 3, 4 und 6, der Libero ist ein Herr. Nach Aufschlagverlust will der Libero für die Dame auf Position 6 ins Hinterfeld kommen.",
+      "question": "Ist der Liberowechsel zulässig?",
+      "options": [
+        "Zulässig: Liberowechsel zählen nicht als Auswechslung",
+        "Unzulässig: Auch mit Libero müssen immer mindestens 3 Damen auf dem Feld stehen",
+        "Zulässig, weil der Libero nur im Hinterfeld spielt",
+        "Zulässig, wenn der Libero deutlich gekennzeichnet ist"
+      ],
+      "correct": 1,
+      "explanation": "In der Mixedrunde gelten die internationalen Liberoregeln (Ziff. 5.10.1), mit der Ergänzung, dass Ziff. 5.5 – mindestens 3 Damen auf dem Feld – stets zu beachten ist (5.10.3). Ein Libero, der für eine Dame kommt, ist hier nur möglich, wenn danach trotzdem 3 Damen auf dem Feld stehen. Für einen Herrn im Hinterfeld (z. B. Position 5 oder 1) dürfte er dagegen kommen. Liberowechsel zählen international nicht als Auswechslung (19.3.2.1).",
+      "sources": [
+        {
+          "document": "Mixed-Ordnung Bezirk Mittelfranken",
+          "rule": "5.10.1, 5.10.3, 5.5",
+          "url": "https://mfr.volleyball.bayern/fileadmin/user_upload/Bezirke/Mittelfranken/Mixed/Mixed-Ordnung-Mittelfranken_27.02.2020.pdf",
+          "asOf": "2020-02-27"
+        },
+        {
+          "document": "FIVB/DVV Offizielle Volleyballregeln 2025–2028 (FIVB-Original, sinngemäß übersetzt)",
+          "rule": "19.3.1.1, 19.3.2.1",
+          "url": "https://www.fivb.com/wp-content/uploads/2025/01/FIVB-Volleyball_Rules2025_2028-EN-v05.pdf",
+          "asOf": "2025-01-01"
+        }
+      ],
+      "isNew": false,
+      "frame": {
+        "players": [
+          {
+            "id": "A1",
+            "team": "A",
+            "g": "m",
+            "label": "1",
+            "pos": [
+              3,
+              7
+            ]
+          },
+          {
+            "id": "A2",
+            "team": "A",
+            "g": "f",
+            "label": "2",
+            "pos": [
+              3,
+              1.5
+            ]
+          },
+          {
+            "id": "A3",
+            "team": "A",
+            "g": "m",
+            "label": "3",
+            "pos": [
+              0,
+              1.5
+            ]
+          },
+          {
+            "id": "A4",
+            "team": "A",
+            "g": "f",
+            "label": "4",
+            "pos": [
+              -3,
+              1.5
+            ]
+          },
+          {
+            "id": "A5",
+            "team": "A",
+            "g": "m",
+            "label": "5",
+            "pos": [
+              -3,
+              7
+            ]
+          },
+          {
+            "id": "A6",
+            "team": "A",
+            "g": "f",
+            "label": "6",
+            "pos": [
+              0,
+              7
+            ]
+          },
+          {
+            "id": "B1",
+            "team": "B",
+            "g": "m",
+            "label": "1",
+            "pos": [
+              -3,
+              -7
+            ]
+          },
+          {
+            "id": "B2",
+            "team": "B",
+            "g": "m",
+            "label": "2",
+            "pos": [
+              -3,
+              -1.5
+            ]
+          },
+          {
+            "id": "B3",
+            "team": "B",
+            "g": "f",
+            "label": "3",
+            "pos": [
+              0,
+              -1.5
+            ]
+          },
+          {
+            "id": "B4",
+            "team": "B",
+            "g": "f",
+            "label": "4",
+            "pos": [
+              3,
+              -1.5
+            ]
+          },
+          {
+            "id": "B5",
+            "team": "B",
+            "g": "m",
+            "label": "5",
+            "pos": [
+              3,
+              -7
+            ]
+          },
+          {
+            "id": "B6",
+            "team": "B",
+            "g": "f",
+            "label": "6",
+            "pos": [
+              0,
+              -7
+            ],
+            "highlight": true
+          },
+          {
+            "id": "BL",
+            "team": "B",
+            "g": "m",
+            "label": "L",
+            "pos": [
+              5.6,
+              -5.5
+            ],
+            "highlight": true
+          }
+        ],
+        "arrows": [
+          {
+            "from": [
+              5.6,
+              -5.5
+            ],
+            "to": [
+              0.4,
+              -6.8
+            ],
+            "kind": "run",
+            "label": "Libero für Dame?"
+          }
+        ],
+        "zones": [
+          {
+            "rect": [
+              -4.5,
+              -9,
+              4.5,
+              -3
+            ],
+            "color": "yellow",
+            "label": "Hinterfeld B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "mfr-libero-kennzeichnung",
+      "title": "Libera ohne einheitliche Trikots",
+      "area": "mixed-mfr",
+      "topic": "libero",
+      "situation": "Team A spielt in bunt gemischten T-Shirts ohne Rückennummern. Die Libera trägt über ihrem Shirt ein knallgelbes Leibchen. Team B meint, ohne einheitliche Trikots dürfe Team A überhaupt keinen Libero einsetzen.",
+      "question": "Darf Team A mit Libera spielen?",
+      "options": [
+        "Kein Libero erlaubt, weil keine einheitlichen Trikots vorhanden sind",
+        "Libero erlaubt, wenn sie deutlich erkennbar ist, z. B. durch Leibchen, Weste, Band oder Tape",
+        "Libero erlaubt, auch ohne jede Kennzeichnung",
+        "Libero erlaubt, aber nur mit Rückennummer"
+      ],
+      "correct": 1,
+      "explanation": "In der Mixedrunde sind weder einheitliche Trikots noch Nummern vorgeschrieben (Ziff. 5.4). Für den Libero gilt: Entweder einheitliche Trikots oder ein deutlich erkennbarer Libero, etwa durch Weste, Leibchen, Bändchen oder Tape (5.10.2). Ein kontrastierendes Leibchen reicht also. Daneben gelten die internationalen Liberoregeln (5.10.1).",
+      "sources": [
+        {
+          "document": "Mixed-Ordnung Bezirk Mittelfranken",
+          "rule": "5.4, 5.10.1, 5.10.2",
+          "url": "https://mfr.volleyball.bayern/fileadmin/user_upload/Bezirke/Mittelfranken/Mixed/Mixed-Ordnung-Mittelfranken_27.02.2020.pdf",
+          "asOf": "2020-02-27"
+        },
+        {
+          "document": "FIVB/DVV Offizielle Volleyballregeln 2025–2028 (FIVB-Original, sinngemäß übersetzt)",
+          "rule": "19.2",
+          "url": "https://www.fivb.com/wp-content/uploads/2025/01/FIVB-Volleyball_Rules2025_2028-EN-v05.pdf",
+          "asOf": "2025-01-01"
+        }
+      ],
+      "isNew": false,
+      "frame": {
+        "players": [
+          {
+            "id": "A1",
+            "team": "A",
+            "g": "m",
+            "label": "1",
+            "pos": [
+              3,
+              7
+            ]
+          },
+          {
+            "id": "A2",
+            "team": "A",
+            "g": "f",
+            "label": "Z",
+            "pos": [
+              3,
+              1.5
+            ]
+          },
+          {
+            "id": "A3",
+            "team": "A",
+            "g": "m",
+            "label": "3",
+            "pos": [
+              0,
+              1.5
+            ]
+          },
+          {
+            "id": "A4",
+            "team": "A",
+            "g": "f",
+            "label": "4",
+            "pos": [
+              -3,
+              1.5
+            ]
+          },
+          {
+            "id": "A5",
+            "team": "A",
+            "g": "m",
+            "label": "5",
+            "pos": [
+              -3,
+              7
+            ]
+          },
+          {
+            "id": "A6",
+            "team": "A",
+            "g": "f",
+            "label": "L",
+            "pos": [
+              0,
+              7
+            ],
+            "highlight": true
+          },
+          {
+            "id": "B1",
+            "team": "B",
+            "g": "f",
+            "label": "1",
+            "pos": [
+              -3,
+              -7
+            ]
+          },
+          {
+            "id": "B2",
+            "team": "B",
+            "g": "m",
+            "label": "2",
+            "pos": [
+              -3,
+              -1.5
+            ]
+          },
+          {
+            "id": "B3",
+            "team": "B",
+            "g": "f",
+            "label": "3",
+            "pos": [
+              0,
+              -1.5
+            ]
+          },
+          {
+            "id": "B4",
+            "team": "B",
+            "g": "m",
+            "label": "4",
+            "pos": [
+              3,
+              -1.5
+            ]
+          },
+          {
+            "id": "B5",
+            "team": "B",
+            "g": "f",
+            "label": "5",
+            "pos": [
+              3,
+              -7
+            ]
+          },
+          {
+            "id": "B6",
+            "team": "B",
+            "g": "m",
+            "label": "6",
+            "pos": [
+              0,
+              -7
+            ]
+          }
+        ],
+        "arrows": [],
+        "zones": [
+          {
+            "rect": [
+              -1,
+              6.3,
+              1,
+              7.7
+            ],
+            "color": "yellow",
+            "label": "Leibchen"
+          }
+        ]
+      }
+    },
+    {
+      "id": "mfr-satz3-zwei-punkte",
+      "title": "Dritter Satz: 15:14",
+      "area": "mixed-mfr",
+      "topic": "spielbetrieb",
+      "situation": "Nach Sätzen steht es 1:1. Im dritten Satz führt Team A mit 15:14 und jubelt schon über den Sieg.",
+      "question": "Ist das Spiel entschieden?",
+      "options": [
+        "Team A hat gewonnen, der dritte Satz geht bis 15",
+        "Weiterspielen, bis ein Team 2 Punkte Vorsprung hat",
+        "Weiterspielen bis 25",
+        "Bei 15 Punkten entscheidet der nächste Punkt"
+      ],
+      "correct": 1,
+      "explanation": "In der Mixedrunde wird auf 2 Gewinnsätze gespielt (Ziff. 4.5.2). Satz 1 und 2 gehen bis 25 Punkte, der dritte Satz bis 15 Punkte, alle Sätze mit 2 Punkten Vorsprung (5.7). Bei 15:14 läuft der Satz also weiter, z. B. bis 16:14 oder 17:15.",
+      "sources": [
+        {
+          "document": "Mixed-Ordnung Bezirk Mittelfranken",
+          "rule": "4.5.2, 5.7",
+          "url": "https://mfr.volleyball.bayern/fileadmin/user_upload/Bezirke/Mittelfranken/Mixed/Mixed-Ordnung-Mittelfranken_27.02.2020.pdf",
+          "asOf": "2020-02-27"
+        }
+      ],
+      "isNew": false
+    },
+    {
+      "id": "mfr-kein-punktedeckel",
+      "title": "31:31 im zweiten Satz",
+      "area": "mixed-mfr",
+      "topic": "spielbetrieb",
+      "situation": "Der zweite Satz steht 31:31. Auf dem Spielberichtsbogen enden die Punktefelder bei 31. Das Schiedsgericht fragt, ob der nächste Punkt den Satz entscheidet.",
+      "question": "Was gilt?",
+      "options": [
+        "Ja, bei 31 Punkten ist Schluss, der nächste Punkt entscheidet",
+        "Nein, es geht weiter bis 2 Punkte Vorsprung; der Bogen wird weitergeschrieben",
+        "Der Satz wird abgebrochen und wiederholt",
+        "Der Satz geht an das Team, das zuerst 30 Punkte hatte"
+      ],
+      "correct": 1,
+      "explanation": "Alle Sätze werden mit 2 Punkten Vorsprung gespielt, ein Punktedeckel ist nicht vorgesehen (Ziff. 5.7). Der vereinfachte Spielberichtsbogen (5.3) enthält Felder bis 31 mit dem Hinweis auf 2 Punkte Vorsprung; darüber hinaus wird einfach weitergeschrieben.",
+      "sources": [
+        {
+          "document": "Mixed-Ordnung Bezirk Mittelfranken",
+          "rule": "5.3, 5.7",
+          "url": "https://mfr.volleyball.bayern/fileadmin/user_upload/Bezirke/Mittelfranken/Mixed/Mixed-Ordnung-Mittelfranken_27.02.2020.pdf",
+          "asOf": "2020-02-27"
+        },
+        {
+          "document": "Mixedrunde Mittelfranken: Spielberichtsbogen",
+          "rule": "Satzpunkte / Hinweis 2 Punkte Vorsprung",
+          "url": "https://mfr.volleyball.bayern/fileadmin/user_upload/Bezirke/Mittelfranken/Mixed/Spielberichtsbogen.pdf",
+          "asOf": "2016"
+        }
+      ],
+      "isNew": false
+    },
+    {
+      "id": "mfr-seitenwechsel-satz3",
+      "title": "Seitenwechsel im dritten Satz?",
+      "area": "mixed-mfr",
+      "topic": "spielbetrieb",
+      "situation": "Im dritten Satz führt Team A mit 8:5. Ein Spieler von Team B fragt, ob die Seiten jetzt gewechselt werden müssen. Die Mixed-Ordnung sagt dazu nichts.",
+      "question": "Was gilt?",
+      "options": [
+        "Kein Seitenwechsel, weil die Mixed-Ordnung keinen vorsieht",
+        "Seitenwechsel jetzt, weil ein Team 8 Punkte erreicht hat",
+        "Seitenwechsel erst bei 13 Punkten",
+        "Seitenwechsel nur, wenn beide Teams es wollen"
+      ],
+      "correct": 1,
+      "explanation": "Die Mixed-Ordnung regelt den Seitenwechsel nicht. Für alle nicht erwähnten Punkte gelten die internationalen Regeln (Ziff. 1.1). Danach wird im Entscheidungssatz gewechselt, sobald das führende Team 8 Punkte erreicht (18.2.2). Bei 2 Gewinnsätzen ist der dritte Satz der Entscheidungssatz.",
+      "sources": [
+        {
+          "document": "Mixed-Ordnung Bezirk Mittelfranken",
+          "rule": "1.1, 4.5.2",
+          "url": "https://mfr.volleyball.bayern/fileadmin/user_upload/Bezirke/Mittelfranken/Mixed/Mixed-Ordnung-Mittelfranken_27.02.2020.pdf",
+          "asOf": "2020-02-27"
+        },
+        {
+          "document": "FIVB/DVV Offizielle Volleyballregeln 2025–2028 (FIVB-Original, sinngemäß übersetzt)",
+          "rule": "18.2.2",
+          "url": "https://www.fivb.com/wp-content/uploads/2025/01/FIVB-Volleyball_Rules2025_2028-EN-v05.pdf",
+          "asOf": "2025-01-01"
+        }
+      ],
+      "isNew": false,
+      "uncertain": "Dass 18.2.2 über Ziff. 1.1 auf den dritten Satz der Mixedrunde übertragen wird, ist naheliegend, aber nicht ausdrücklich geregelt. Im Zweifel vor dem Spiel mit der Spielleitung (Staffelleiter) klären."
+    },
+    {
+      "id": "mfr-zwei-damen-einigung",
+      "title": "Nur zwei Damen angereist",
+      "area": "mixed-mfr",
+      "topic": "spielbetrieb",
+      "situation": "Team B erscheint zum Spieltag mit zwei Damen und fünf Herren. Vor dem ersten Spiel gegen Team A stellt sich die Frage, wie gespielt wird.",
+      "question": "Was ist nach der Mixed-Ordnung der erste Schritt?",
+      "options": [
+        "Das Spiel ist sofort mit 2:0 Sätzen und 50:0 Punkten für Team A gewertet",
+        "Team B spielt einfach mit 4 Herren, das muss niemandem gemeldet werden",
+        "Die Teams sollen sich einigen, bevorzugt auf neutrale Leihspielerinnen; der vereinbarte Spielmodus wird dem Schiedsgericht vor Spielbeginn mitgeteilt",
+        "Team B darf sich jede beliebige Spielerin aus einer anderen Liga ausleihen"
+      ],
+      "correct": 2,
+      "explanation": "Mit weniger als 3 einsatzfähigen Damen ist Team B „nicht vollständig“ (Ziff. 5.6). Dann soll es sich mit dem Gegner auf eine Lösung einigen, bevorzugt auf „neutrale“ Leihspieler. Frei verhandelbar sind auch Spiel in Unterzahl, 4 Herren oder eine Verlegung. In allen Fällen muss dem Schiedsgericht vor Spielbeginn der Spielmodus mitgeteilt werden; der Spielberichtsbogen hat dafür das Feld „Sonderregelung wegen Unterzahl – einvernehmlich“. Erst ohne Einigung greift die Leihspielerregel aus der eigenen Liga.",
+      "sources": [
+        {
+          "document": "Mixed-Ordnung Bezirk Mittelfranken",
+          "rule": "5.5, 5.6, 5.3",
+          "url": "https://mfr.volleyball.bayern/fileadmin/user_upload/Bezirke/Mittelfranken/Mixed/Mixed-Ordnung-Mittelfranken_27.02.2020.pdf",
+          "asOf": "2020-02-27"
+        },
+        {
+          "document": "Mixedrunde Mittelfranken: Spielberichtsbogen",
+          "rule": "Sonderregelung wegen Unterzahl",
+          "url": "https://mfr.volleyball.bayern/fileadmin/user_upload/Bezirke/Mittelfranken/Mixed/Spielberichtsbogen.pdf",
+          "asOf": "2016"
+        }
+      ],
+      "isNew": false,
+      "frame": {
+        "players": [
+          {
+            "id": "A1",
+            "team": "A",
+            "g": "m",
+            "label": "1",
+            "pos": [
+              3,
+              7
+            ]
+          },
+          {
+            "id": "A2",
+            "team": "A",
+            "g": "f",
+            "label": "2",
+            "pos": [
+              3,
+              1.5
+            ]
+          },
+          {
+            "id": "A3",
+            "team": "A",
+            "g": "m",
+            "label": "3",
+            "pos": [
+              0,
+              1.5
+            ]
+          },
+          {
+            "id": "A4",
+            "team": "A",
+            "g": "f",
+            "label": "4",
+            "pos": [
+              -3,
+              1.5
+            ]
+          },
+          {
+            "id": "A5",
+            "team": "A",
+            "g": "m",
+            "label": "5",
+            "pos": [
+              -3,
+              7
+            ]
+          },
+          {
+            "id": "A6",
+            "team": "A",
+            "g": "f",
+            "label": "6",
+            "pos": [
+              0,
+              7
+            ]
+          },
+          {
+            "id": "B1",
+            "team": "B",
+            "g": "f",
+            "label": "1",
+            "pos": [
+              -3,
+              -7
+            ]
+          },
+          {
+            "id": "B2",
+            "team": "B",
+            "g": "m",
+            "label": "2",
+            "pos": [
+              -3,
+              -1.5
+            ]
+          },
+          {
+            "id": "B3",
+            "team": "B",
+            "g": "f",
+            "label": "3",
+            "pos": [
+              0,
+              -1.5
+            ]
+          },
+          {
+            "id": "B4",
+            "team": "B",
+            "g": "m",
+            "label": "4",
+            "pos": [
+              3,
+              -1.5
+            ]
+          },
+          {
+            "id": "B5",
+            "team": "B",
+            "g": "m",
+            "label": "5",
+            "pos": [
+              3,
+              -7
+            ]
+          },
+          {
+            "id": "B6",
+            "team": "B",
+            "g": "m",
+            "label": "6",
+            "pos": [
+              0,
+              -7
+            ]
+          }
+        ],
+        "arrows": [],
+        "zones": [
+          {
+            "rect": [
+              -4.5,
+              -9,
+              4.5,
+              0
+            ],
+            "color": "red",
+            "label": "nur 2 Damen: nicht vollständig"
+          }
+        ]
+      }
+    },
+    {
+      "id": "mfr-leihspielerin-ein-satz",
+      "title": "Dieselbe Leihspielerin für alle Sätze?",
+      "area": "mixed-mfr",
+      "topic": "wechsel",
+      "situation": "Team B hat nur zwei Damen, eine Einigung mit Team A kommt nicht zustande. Team B setzt deshalb eine Leihspielerin aus einem anderen Team der eigenen Liga ein. Das Spiel geht in den dritten Satz, und Team B möchte dieselbe Leihspielerin weiter einsetzen.",
+      "question": "Ist das zulässig?",
+      "options": [
+        "Zulässig: Eine gemeldete Leihspielerin darf das ganze Spiel bestreiten",
+        "Unzulässig: Jede Leihspielerin darf pro Spieltag höchstens einen Satz spielen – für drei Sätze braucht es drei verschiedene",
+        "Zulässig, wenn sie aus einer höheren Liga kommt",
+        "Unzulässig: Ohne Einigung muss Team B das Spiel kampflos abgeben"
+      ],
+      "correct": 1,
+      "explanation": "Kommt keine Einigung zustande, darf eine Mannschaft in Unterzahl Leihspieler aus Teams der eigenen Liga einsetzen, aber jeden Leihspieler nur für max. 1 Satz pro Spieltag (Ziff. 5.6). Die Ordnung nennt selbst das Beispiel: Bei 3 Sätzen werden 3 verschiedene Leihspieler benötigt, bei 3 Spielen an einem Spieltag bis zu 9. Der Spielmodus ist dem Schiedsgericht vor Spielbeginn mitzuteilen. Die Regel soll nur den Spielbetrieb sichern und das Team nicht verstärken.",
+      "sources": [
+        {
+          "document": "Mixed-Ordnung Bezirk Mittelfranken",
+          "rule": "5.6, Anlage 1 Nr. 2",
+          "url": "https://mfr.volleyball.bayern/fileadmin/user_upload/Bezirke/Mittelfranken/Mixed/Mixed-Ordnung-Mittelfranken_27.02.2020.pdf",
+          "asOf": "2020-02-27"
+        }
+      ],
+      "isNew": false,
+      "uncertain": "Ob in einem Satz auch zwei Leihspieler gleichzeitig spielen dürfen und was „nicht gemeldete Leihspieler“ (Bußgeld 50 €, Anlage 1 Nr. 2) genau bedeutet, regelt die Ordnung nicht eindeutig. Im Zweifel vor dem Spiel mit der Spielleitung (Staffelleiter) klären."
+    },
+    {
+      "id": "mfr-nur-zwei-herren",
+      "title": "Fünf Damen, aber nur zwei Herren",
+      "area": "mixed-mfr",
+      "topic": "spielbetrieb",
+      "situation": "Team A kommt mit fünf Damen und nur zwei Herren zum Spieltag und will mit vier Damen und zwei Herren spielen. Team B fragt, ob Team A damit als vollständig gilt.",
+      "question": "Was gilt nach der Mixed-Ordnung?",
+      "options": [
+        "Vollständig: Es müssen nur mindestens 3 Damen auf dem Feld stehen, die Herrenzahl ist egal",
+        "Nach dem Wortlaut der Ordnung nicht vollständig (weniger als 3 Herren): Die Teams sollen sich einigen und den Spielmodus vor Spielbeginn dem Schiedsgericht melden",
+        "Das Spiel wird als Nichtantritt gewertet",
+        "Team A muss mit 3 Damen und 2 Herren in Unterzahl spielen"
+      ],
+      "correct": 1,
+      "explanation": "Ziff. 5.5 verlangt nur mindestens 3 Damen auf dem Feld; vier Damen sind danach erlaubt. Ziff. 5.6 definiert eine Mannschaft aber als „nicht vollständig“, wenn weniger als 3 einsatzfähige Damen oder Herren da sind. Nach dem Wortlaut sollen sich die Teams also einigen (z. B. auf das Spiel mit 4 Damen) und den Spielmodus vor Spielbeginn dem Schiedsgericht mitteilen. Eine Einigung auf 4 Damen und 2 Herren ist damit unproblematisch.",
+      "sources": [
+        {
+          "document": "Mixed-Ordnung Bezirk Mittelfranken",
+          "rule": "5.5, 5.6",
+          "url": "https://mfr.volleyball.bayern/fileadmin/user_upload/Bezirke/Mittelfranken/Mixed/Mixed-Ordnung-Mittelfranken_27.02.2020.pdf",
+          "asOf": "2020-02-27"
+        }
+      ],
+      "isNew": false,
+      "uncertain": "Ob ein Team ohne Einigung freiwillig mit 4 Damen und 2 Herren spielen darf (5.5) oder als unvollständig gilt (5.6), ist widersprüchlich geregelt. Im Zweifel vor dem Spiel mit der Spielleitung (Staffelleiter) klären.",
+      "frame": {
+        "players": [
+          {
+            "id": "A1",
+            "team": "A",
+            "g": "f",
+            "label": "1",
+            "pos": [
+              3,
+              7
+            ]
+          },
+          {
+            "id": "A2",
+            "team": "A",
+            "g": "f",
+            "label": "Z",
+            "pos": [
+              3,
+              1.5
+            ]
+          },
+          {
+            "id": "A3",
+            "team": "A",
+            "g": "m",
+            "label": "3",
+            "pos": [
+              0,
+              1.5
+            ]
+          },
+          {
+            "id": "A4",
+            "team": "A",
+            "g": "f",
+            "label": "4",
+            "pos": [
+              -3,
+              1.5
+            ]
+          },
+          {
+            "id": "A5",
+            "team": "A",
+            "g": "m",
+            "label": "5",
+            "pos": [
+              -3,
+              7
+            ]
+          },
+          {
+            "id": "A6",
+            "team": "A",
+            "g": "f",
+            "label": "6",
+            "pos": [
+              0,
+              7
+            ]
+          },
+          {
+            "id": "B1",
+            "team": "B",
+            "g": "f",
+            "label": "1",
+            "pos": [
+              -3,
+              -7
+            ]
+          },
+          {
+            "id": "B2",
+            "team": "B",
+            "g": "m",
+            "label": "2",
+            "pos": [
+              -3,
+              -1.5
+            ]
+          },
+          {
+            "id": "B3",
+            "team": "B",
+            "g": "f",
+            "label": "3",
+            "pos": [
+              0,
+              -1.5
+            ]
+          },
+          {
+            "id": "B4",
+            "team": "B",
+            "g": "m",
+            "label": "4",
+            "pos": [
+              3,
+              -1.5
+            ]
+          },
+          {
+            "id": "B5",
+            "team": "B",
+            "g": "f",
+            "label": "5",
+            "pos": [
+              3,
+              -7
+            ]
+          },
+          {
+            "id": "B6",
+            "team": "B",
+            "g": "m",
+            "label": "6",
+            "pos": [
+              0,
+              -7
+            ]
+          }
+        ],
+        "arrows": [],
+        "zones": [
+          {
+            "rect": [
+              -4.5,
+              0,
+              4.5,
+              9
+            ],
+            "color": "yellow",
+            "label": "4 Damen, 2 Herren"
+          }
+        ]
+      }
+    },
+    {
+      "id": "mfr-schiedsgericht-ohne-pass",
+      "title": "Schiedsgericht ohne Schiedsrichterpass",
+      "area": "mixed-mfr",
+      "topic": "spielbetrieb",
+      "situation": "Laut Spielplan pfeift Team C das Spiel A gegen B. Niemand bei Team C hat einen Schiedsrichterpass. Team A verlangt einen lizenzierten Schiedsrichter, sonst wolle es nur unter Protest spielen.",
+      "question": "Was gilt?",
+      "options": [
+        "Team A hat recht: Ohne Schiedsrichterpass darf nicht gepfiffen werden",
+        "Kein Pass nötig: Die Mannschaften stellen das Schiedsgericht selbst, die Schiedsrichter sollen die internationalen Regeln und die Mixed-Ordnung gut kennen",
+        "Das Spiel wird verlegt",
+        "Der Ausrichter muss einen lizenzierten Schiedsrichter stellen"
+      ],
+      "correct": 1,
+      "explanation": "In der Mixedrunde brauchen Schiedsrichter keinen Schiedsrichterpass, sollen aber die internationalen Regeln und die Mixed-Ordnung gut kennen (Ziff. 5.2). Das Schiedsgericht stellen die Mannschaften laut Spielplan selbst. Der Mannschaftsvertreter informiert seine Mitspieler, besonders die, die das Schiedsgericht stellen, über die aktuellen Regeln (3.6.7). Ausrichter sind vom Schiedsgericht befreit, sofern der Spielplan es zulässt (3.5.5). Wie das Schiedsgericht im Einzelnen zu besetzen ist, regelt die Ordnung nicht.",
+      "sources": [
+        {
+          "document": "Mixed-Ordnung Bezirk Mittelfranken",
+          "rule": "5.2, 3.6.7, 3.5.5",
+          "url": "https://mfr.volleyball.bayern/fileadmin/user_upload/Bezirke/Mittelfranken/Mixed/Mixed-Ordnung-Mittelfranken_27.02.2020.pdf",
+          "asOf": "2020-02-27"
+        }
+      ],
+      "isNew": false
+    },
+    {
+      "id": "mfr-nichtantritt-wertung",
+      "title": "Gegner tritt nicht an",
+      "area": "mixed-mfr",
+      "topic": "spielbetrieb",
+      "situation": "Team B erscheint ohne Abmeldung nicht zum Spieltag. Team A hätte gegen Team B spielen sollen und fragt, wie das Spiel in die Tabelle eingeht.",
+      "question": "Wie wird das Spiel gewertet?",
+      "options": [
+        "Das Spiel wird neu angesetzt",
+        "2:0 Sätze und 50:0 Punkte für Team A, zusätzlich 50 € Bußgeld für Team B",
+        "3:0 Sätze und 75:0 Punkte für Team A",
+        "Das Spiel wird nicht gewertet"
+      ],
+      "correct": 1,
+      "explanation": "Tritt eine Mannschaft nicht an, wird das Spiel mit 2:0 Sätzen und 50:0 Punkten für den Gegner gewertet (Ziff. 5.8). Für das Nichtantreten zu einem Spieltag sieht der Bußgeldkatalog 50 € vor (Anlage 1 Nr. 4). Tritt eine unvollständige Mannschaft unter Umgehung der Leihregel zu einem Freundschaftsspiel an, zahlt sie kein Bußgeld.",
+      "sources": [
+        {
+          "document": "Mixed-Ordnung Bezirk Mittelfranken",
+          "rule": "5.8, Anlage 1 Nr. 4",
+          "url": "https://mfr.volleyball.bayern/fileadmin/user_upload/Bezirke/Mittelfranken/Mixed/Mixed-Ordnung-Mittelfranken_27.02.2020.pdf",
+          "asOf": "2020-02-27"
+        },
+        {
+          "document": "Mixedrunde Mittelfranken: Staffeltag-Protokoll 2025/26",
+          "rule": "Nichtantreten / Freundschaftsspiele",
+          "url": "https://mfr.volleyball.bayern/fileadmin/user_upload/Bezirke/Mittelfranken/Mixed/Protokolle/Staffeltag_2025-26_Protokoll.pdf",
+          "asOf": "2025-09-23"
+        }
+      ],
+      "isNew": false,
+      "uncertain": "Laut Staffeltag-Protokoll 2025 wurden Teams, die an zwei Spieltagen nicht antraten, nach VSPO 11.5 vom Spielbetrieb ausgeschlossen; der Wortlaut von VSPO 11.5 wurde nicht geprüft. Im Zweifel vor dem Spiel mit der Spielleitung (Staffelleiter) klären."
+    },
+    {
+      "id": "mfr-nachmeldung-spielerin",
+      "title": "Neue Spielerin am zweiten Spieltag",
+      "area": "mixed-mfr",
+      "topic": "spielbetrieb",
+      "situation": "Zum zweiten Spieltag bringt Team A eine neue Spielerin mit. Sie stand nicht auf dem Mannschaftsmeldebogen, den Team A vor Saisonbeginn an den Staffelleiter geschickt hat. Sie hat keine Spielberechtigung im regulären Spielbetrieb.",
+      "question": "Darf sie spielen?",
+      "options": [
+        "Sie darf erst ab der nächsten Saison spielen",
+        "Sie darf spielen, wenn der ergänzte Mannschaftsmeldebogen vor ihrem ersten Einsatz beim Staffelleiter ist",
+        "Sie darf ohne Meldung spielen, weil in der Mixedrunde kein Spielerpass nötig ist",
+        "Sie darf nur als Leihspielerin für einen Satz eingesetzt werden"
+      ],
+      "correct": 1,
+      "explanation": "Der Mannschaftsvertreter schickt den Mannschaftsmeldebogen spätestens eine Woche vor dem ersten Spieltag an den Staffelleiter (Ziff. 3.6.5). Nachmeldungen sind möglich: Der ergänzte Bogen muss vor dem ersten Einsatz beim Staffelleiter sein (3.6.6). Ein Spielerpass ist nicht nötig (5.1), teilnehmen dürfen aber nur Spieler ohne Spielberechtigung für den regulären Spielbetrieb (2.4). Jeder Spieler darf nur einer Mannschaft zugeordnet sein (2.6).",
+      "sources": [
+        {
+          "document": "Mixed-Ordnung Bezirk Mittelfranken",
+          "rule": "3.6.5, 3.6.6, 5.1, 2.4, 2.6",
+          "url": "https://mfr.volleyball.bayern/fileadmin/user_upload/Bezirke/Mittelfranken/Mixed/Mixed-Ordnung-Mittelfranken_27.02.2020.pdf",
+          "asOf": "2020-02-27"
+        },
+        {
+          "document": "Mixedrunde Mittelfranken: Webseite „Spielregeln“ (Klarstellungen zu 2.4–2.6)",
+          "rule": "Nachmelden",
+          "url": "https://mfr.volleyball.bayern/halle/mixed-wettbewerbe/mixedrunde-mittelfranken/allgemeine-informationen/spielregeln",
+          "asOf": "2026-12-19"
+        }
+      ],
+      "isNew": false
+    },
+    {
+      "id": "mfr-spielberechtigung-ligaspieler",
+      "title": "Gastspieler aus der Herren-Bezirksliga",
+      "area": "mixed-mfr",
+      "topic": "spielbetrieb",
+      "situation": "Team B bringt einen Bekannten mit, der eine Spielberechtigung für eine Herrenmannschaft der Bezirksliga im regulären Spielbetrieb hat. Vor Spielbeginn fragt Team B, ob er gegen Team A mitspielen darf.",
+      "question": "Darf er mitspielen?",
+      "options": [
+        "Ja, in der Mixedrunde braucht niemand einen Spielerpass",
+        "Ja, wenn er auf dem Mannschaftsmeldebogen nachgemeldet wird",
+        "Nur wenn Team A ausdrücklich zustimmt; das Schiedsgericht soll die Abweichung auf dem Spielberichtsbogen vermerken",
+        "Nein, unter keinen Umständen"
+      ],
+      "correct": 2,
+      "explanation": "Teilnehmen dürfen nur Spieler ohne Spielberechtigung für den regulären Spielbetrieb (Ziff. 2.4). Die Ausnahme in 2.5 gilt nur für Spieler, die ausschließlich in den beiden untersten Ligen im Jugend- oder Seniorenbereich gemeldet sind – eine Bezirksliga gehört nicht dazu. Laut den Klarstellungen der Mixedrunde dürfen beide Mannschaften eines Spiels einvernehmlich von diesen Regeln abweichen; das Schiedsgericht soll es auf dem Spielberichtsbogen vermerken. Ohne Einigung droht nach Prüfung durch den Staffelleiter Spielverlust (3.4.4) und 50 € Bußgeld (Anlage 1 Nr. 3).",
+      "sources": [
+        {
+          "document": "Mixed-Ordnung Bezirk Mittelfranken",
+          "rule": "2.4, 2.5, 3.4.4, Anlage 1 Nr. 3",
+          "url": "https://mfr.volleyball.bayern/fileadmin/user_upload/Bezirke/Mittelfranken/Mixed/Mixed-Ordnung-Mittelfranken_27.02.2020.pdf",
+          "asOf": "2020-02-27"
+        },
+        {
+          "document": "Mixedrunde Mittelfranken: Webseite „Spielregeln“ (Klarstellungen zu 2.4–2.6)",
+          "rule": "Abweichung bei Einigkeit beider Mannschaften",
+          "url": "https://mfr.volleyball.bayern/halle/mixed-wettbewerbe/mixedrunde-mittelfranken/allgemeine-informationen/spielregeln",
+          "asOf": "2026-12-19"
+        }
+      ],
+      "isNew": false
+    },
+    {
+      "id": "mfr-dame-verletzt-ausnahmewechsel",
+      "title": "Dame verletzt, auf der Bank nur Herren",
+      "area": "mixed-mfr",
+      "topic": "wechsel",
+      "situation": "Team A spielt mit genau drei Damen und hat im Satz bereits alle 6 Wechsel genutzt. Eine Dame knickt um und kann nicht weiterspielen. Auf der Bank sitzen nur noch Herren; ein Ausnahmewechsel wäre nur mit einem Herrn möglich, danach stünden 2 Damen auf dem Feld.",
+      "question": "Wie geht es weiter?",
+      "options": [
+        "Ausnahmewechsel mit einem Herrn, das Spiel läuft normal weiter",
+        "Die Mixed-Ordnung regelt den Fall nicht: Die Teams sollen sich auf eine Lösung einigen (z. B. nach Ziff. 5.6) und sie dem Schiedsgericht mitteilen",
+        "Team A verliert automatisch das ganze Spiel 0:2",
+        "Die verletzte Dame muss nach drei Minuten weiterspielen"
+      ],
+      "correct": 1,
+      "explanation": "Nach den internationalen Regeln wäre ein Ausnahmewechsel möglich (15.7). In der Mixedrunde müssen aber immer mindestens 3 Damen auf dem Feld sein (Ziff. 5.5). Für diesen Konflikt enthält die Mixed-Ordnung keine Regel. Naheliegend ist, wie bei einer unvollständigen Mannschaft eine Einigung mit dem Gegner zu suchen (5.6), z. B. Weiterspielen mit 4 Herren für diesen Satz, und das dem Schiedsgericht mitzuteilen.",
+      "sources": [
+        {
+          "document": "Mixed-Ordnung Bezirk Mittelfranken",
+          "rule": "5.5, 5.6",
+          "url": "https://mfr.volleyball.bayern/fileadmin/user_upload/Bezirke/Mittelfranken/Mixed/Mixed-Ordnung-Mittelfranken_27.02.2020.pdf",
+          "asOf": "2020-02-27"
+        },
+        {
+          "document": "FIVB/DVV Offizielle Volleyballregeln 2025–2028 (FIVB-Original, sinngemäß übersetzt)",
+          "rule": "15.7, 17.1.2",
+          "url": "https://www.fivb.com/wp-content/uploads/2025/01/FIVB-Volleyball_Rules2025_2028-EN-v05.pdf",
+          "asOf": "2025-01-01"
+        }
+      ],
+      "isNew": false,
+      "uncertain": "Dieser Fall ist in der Mixed-Ordnung (Stand 27.02.2020) nicht geregelt; die Lösung über eine Einigung nach 5.6 ist eine Auslegung. Im Zweifel vor dem Spiel mit der Spielleitung (Staffelleiter) klären.",
+      "frame": {
+        "players": [
+          {
+            "id": "A1",
+            "team": "A",
+            "g": "m",
+            "label": "1",
+            "pos": [
+              3,
+              7
+            ]
+          },
+          {
+            "id": "A2",
+            "team": "A",
+            "g": "m",
+            "label": "Z",
+            "pos": [
+              3,
+              1.5
+            ]
+          },
+          {
+            "id": "A3",
+            "team": "A",
+            "g": "f",
+            "label": "3",
+            "pos": [
+              0,
+              1.5
+            ]
+          },
+          {
+            "id": "A4",
+            "team": "A",
+            "g": "f",
+            "label": "4",
+            "pos": [
+              -3,
+              1.5
+            ],
+            "highlight": true
+          },
+          {
+            "id": "A5",
+            "team": "A",
+            "g": "m",
+            "label": "5",
+            "pos": [
+              -3,
+              7
+            ]
+          },
+          {
+            "id": "A6",
+            "team": "A",
+            "g": "f",
+            "label": "6",
+            "pos": [
+              0,
+              7
+            ]
+          },
+          {
+            "id": "B1",
+            "team": "B",
+            "g": "f",
+            "label": "1",
+            "pos": [
+              -3,
+              -7
+            ]
+          },
+          {
+            "id": "B2",
+            "team": "B",
+            "g": "m",
+            "label": "2",
+            "pos": [
+              -3,
+              -1.5
+            ]
+          },
+          {
+            "id": "B3",
+            "team": "B",
+            "g": "f",
+            "label": "3",
+            "pos": [
+              0,
+              -1.5
+            ]
+          },
+          {
+            "id": "B4",
+            "team": "B",
+            "g": "m",
+            "label": "4",
+            "pos": [
+              3,
+              -1.5
+            ]
+          },
+          {
+            "id": "B5",
+            "team": "B",
+            "g": "f",
+            "label": "5",
+            "pos": [
+              3,
+              -7
+            ]
+          },
+          {
+            "id": "B6",
+            "team": "B",
+            "g": "m",
+            "label": "6",
+            "pos": [
+              0,
+              -7
+            ]
+          },
+          {
+            "id": "A7",
+            "team": "A",
+            "g": "m",
+            "label": "E",
+            "pos": [
+              -6.3,
+              3.2
+            ],
+            "highlight": true
+          }
+        ],
+        "arrows": [
+          {
+            "from": [
+              -6.3,
+              3.2
+            ],
+            "to": [
+              -3.4,
+              1.8
+            ],
+            "kind": "run",
+            "label": "nur Herr verfügbar"
+          }
+        ],
+        "zones": [
+          {
+            "rect": [
+              -4.5,
+              0,
+              4.5,
+              9
+            ],
+            "color": "red",
+            "label": "danach nur 2 Damen"
+          }
+        ]
+      }
+    }
+  ]
+}

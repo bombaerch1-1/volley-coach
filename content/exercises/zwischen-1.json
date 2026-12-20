@@ -1,0 +1,6837 @@
+{
+  "exercises": [
+    {
+      "id": "zw-netzpendel-block",
+      "title": "Netzpendel mit Blocksprung",
+      "summary": "Pendelläufe zwischen Angriffslinie und Netz mit Blocksprung – alle gleichzeitig auf beiden Netzseiten, sofort startbar, ohne Material außer dem Netz.",
+      "goal": "Nach einem ruhigen Block Puls und Aufmerksamkeit in einer Minute wieder hochbringen und dabei das Abstoppen vor dem Netz mit senkrechtem Blocksprung wiederholen.",
+      "rationale": "Nach statischen Technikphasen sinken Herzfrequenz und Muskeltemperatur spürbar ab; kurze, intensive Pendelläufe heben beides schnell wieder an. Der Weg Angriffslinie – Netz ist der typische Weg in den Block, der bremsende letzte Schritt vor dem Absprung ist zugleich Landeprävention. Alle laufen gleichzeitig auf beiden Netzseiten, es entsteht keine Wartezeit.",
+      "category": "zwischenuebung",
+      "focus": [
+        {
+          "focus": "athletik",
+          "weight": 3
+        },
+        {
+          "focus": "block",
+          "weight": 2
+        }
+      ],
+      "levels": [
+        "einsteiger",
+        "freizeit",
+        "mixedliga",
+        "ambitioniert"
+      ],
+      "durationMin": 1,
+      "players": {
+        "min": 4,
+        "max": 16
+      },
+      "courts": 1,
+      "material": [
+        "netz"
+      ],
+      "intensity": 8,
+      "character": "dynamisch",
+      "contactsPerMin": 0,
+      "waitPct": 10,
+      "interval": {
+        "work": 20,
+        "rest": 10,
+        "rounds": 2
+      },
+      "errors": [
+        {
+          "error": "Der Sprung geht aus dem Lauf schräg nach vorne, Hände oder Körper berühren das Netz.",
+          "correction": "Den letzten Schritt als Bremsschritt setzen, kurz stehen, dann senkrecht springen – Landung auf dem Absprungpunkt."
+        },
+        {
+          "error": "Der Rückweg wird gegangen und mit dem Rücken zum Netz gelaufen.",
+          "correction": "Rückwärts in tiefer Bereitschaftsstellung zurück, Blick bleibt beim Netz – das ist der Weg vom Block in die Abwehr."
+        },
+        {
+          "error": "Landung auf einem Bein oder mit X-Beinen, weil die Serie zu schnell wird.",
+          "correction": "Tempo minimal reduzieren, beidbeinig hüftbreit landen; Qualität der Landung geht vor Anzahl der Läufe."
+        }
+      ],
+      "questions": [
+        "Woran merkst du, dass du zu nah am Netz abspringst?",
+        "Wo im Spiel brauchst du genau diesen Weg vom Netz zur Angriffslinie und wieder zurück?"
+      ],
+      "mixedHints": [
+        "Wer die Netzkante beim Sprung nicht erreicht, zielt mit den Händen auf Höhe der Netzkante – Aufgabe ist der senkrechte Sprung, nicht die Höhe.",
+        "Partner für die schwere Variante nach ähnlicher Reichhöhe zusammenstellen, damit beide gleichzeitig über der Netzkante erscheinen können."
+      ],
+      "safety": [
+        "Nicht unter dem Netz landen und die Mittellinie nicht übertreten – die Partner gegenüber springen zeitgleich.",
+        "Nebeneinander mind. 2 m Abstand; bei mehr als 8 Spielern pro Netzseite in zwei Wellen laufen (Welle 2 startet, wenn Welle 1 zurückläuft).",
+        "Pfostenpolster prüfen; herumliegende Bälle vorher aus dem Netzbereich entfernen."
+      ],
+      "tags": [
+        "Kreislauf",
+        "Blocksprung",
+        "Netz",
+        "ohne Material",
+        "Landung"
+      ],
+      "variants": [
+        {
+          "level": "leicht",
+          "name": "Pendel mit Strecksprung",
+          "description": "Alle stehen auf beiden Netzseiten auf der Angriffslinie, 2–3 m Abstand nebeneinander. Im lockeren Lauf zum Netz, 0,5 m davor abstoppen, beidbeiniger Strecksprung mit den Händen Richtung Netzkante, rückwärts zur Angriffslinie zurück und die Linie mit einer Hand antippen. 20 s Belastung, 10 s Pause, 2 Runden.",
+          "progression": "Tempo zum Netz steigern und den Strecksprung zum echten Blocksprung mit Händen über die Netzkante ausbauen.",
+          "regression": "Statt Sprung nur auf die Zehenspitzen gehen und die Arme zur Netzkante strecken; Rückweg im Gehen.",
+          "constraints": [
+            "Start und Ende an der Angriffslinie",
+            "Abstoppen 0,5 m vor dem Netz",
+            "Linie antippen vor jedem neuen Lauf"
+          ],
+          "coachingPoints": [
+            "Komm vor dem Netz zum Stehen – erst stehen, dann springen.",
+            "Deine Hände zeigen beim Sprung zur Netzkante.",
+            "Auf dem Rückweg bleibt dein Blick beim Netz."
+          ],
+          "intensity": 6,
+          "animation": {
+            "view": "full",
+            "actors": [
+              {
+                "id": "A1",
+                "team": "A",
+                "g": "f",
+                "label": "1",
+                "pos": [
+                  -3,
+                  3.0
+                ],
+                "face": 0
+              },
+              {
+                "id": "B1",
+                "team": "B",
+                "g": "m",
+                "label": "1",
+                "pos": [
+                  -3,
+                  -3.0
+                ],
+                "face": 180
+              },
+              {
+                "id": "A2",
+                "team": "A",
+                "g": "m",
+                "label": "2",
+                "pos": [
+                  0,
+                  3.0
+                ],
+                "face": 0
+              },
+              {
+                "id": "B2",
+                "team": "B",
+                "g": "f",
+                "label": "2",
+                "pos": [
+                  0,
+                  -3.0
+                ],
+                "face": 180
+              },
+              {
+                "id": "A3",
+                "team": "A",
+                "g": "f",
+                "label": "3",
+                "pos": [
+                  3,
+                  3.0
+                ],
+                "face": 0
+              },
+              {
+                "id": "B3",
+                "team": "B",
+                "g": "m",
+                "label": "3",
+                "pos": [
+                  3,
+                  -3.0
+                ],
+                "face": 180
+              }
+            ],
+            "objects": [],
+            "moves": [
+              {
+                "a": "A1",
+                "t": 0.5,
+                "to": [
+                  -3,
+                  0.8
+                ],
+                "style": "jog",
+                "d": 1.0
+              },
+              {
+                "a": "A1",
+                "t": 2.5,
+                "to": [
+                  -3,
+                  3.0
+                ],
+                "style": "back",
+                "d": 1.3
+              },
+              {
+                "a": "A1",
+                "t": 4.6,
+                "to": [
+                  -3,
+                  0.8
+                ],
+                "style": "jog",
+                "d": 1.0
+              },
+              {
+                "a": "A1",
+                "t": 6.6,
+                "to": [
+                  -3,
+                  3.0
+                ],
+                "style": "back",
+                "d": 1.3
+              },
+              {
+                "a": "B1",
+                "t": 0.8,
+                "to": [
+                  -3,
+                  -0.8
+                ],
+                "style": "jog",
+                "d": 1.0
+              },
+              {
+                "a": "B1",
+                "t": 2.8,
+                "to": [
+                  -3,
+                  -3.0
+                ],
+                "style": "back",
+                "d": 1.3
+              },
+              {
+                "a": "B1",
+                "t": 4.9,
+                "to": [
+                  -3,
+                  -0.8
+                ],
+                "style": "jog",
+                "d": 1.0
+              },
+              {
+                "a": "B1",
+                "t": 6.9,
+                "to": [
+                  -3,
+                  -3.0
+                ],
+                "style": "back",
+                "d": 1.3
+              },
+              {
+                "a": "A2",
+                "t": 0.5,
+                "to": [
+                  0,
+                  0.8
+                ],
+                "style": "jog",
+                "d": 1.0
+              },
+              {
+                "a": "A2",
+                "t": 2.5,
+                "to": [
+                  0,
+                  3.0
+                ],
+                "style": "back",
+                "d": 1.3
+              },
+              {
+                "a": "A2",
+                "t": 4.6,
+                "to": [
+                  0,
+                  0.8
+                ],
+                "style": "jog",
+                "d": 1.0
+              },
+              {
+                "a": "A2",
+                "t": 6.6,
+                "to": [
+                  0,
+                  3.0
+                ],
+                "style": "back",
+                "d": 1.3
+              },
+              {
+                "a": "B2",
+                "t": 0.8,
+                "to": [
+                  0,
+                  -0.8
+                ],
+                "style": "jog",
+                "d": 1.0
+              },
+              {
+                "a": "B2",
+                "t": 2.8,
+                "to": [
+                  0,
+                  -3.0
+                ],
+                "style": "back",
+                "d": 1.3
+              },
+              {
+                "a": "B2",
+                "t": 4.9,
+                "to": [
+                  0,
+                  -0.8
+                ],
+                "style": "jog",
+                "d": 1.0
+              },
+              {
+                "a": "B2",
+                "t": 6.9,
+                "to": [
+                  0,
+                  -3.0
+                ],
+                "style": "back",
+                "d": 1.3
+              },
+              {
+                "a": "A3",
+                "t": 0.5,
+                "to": [
+                  3,
+                  0.8
+                ],
+                "style": "jog",
+                "d": 1.0
+              },
+              {
+                "a": "A3",
+                "t": 2.5,
+                "to": [
+                  3,
+                  3.0
+                ],
+                "style": "back",
+                "d": 1.3
+              },
+              {
+                "a": "A3",
+                "t": 4.6,
+                "to": [
+                  3,
+                  0.8
+                ],
+                "style": "jog",
+                "d": 1.0
+              },
+              {
+                "a": "A3",
+                "t": 6.6,
+                "to": [
+                  3,
+                  3.0
+                ],
+                "style": "back",
+                "d": 1.3
+              },
+              {
+                "a": "B3",
+                "t": 0.8,
+                "to": [
+                  3,
+                  -0.8
+                ],
+                "style": "jog",
+                "d": 1.0
+              },
+              {
+                "a": "B3",
+                "t": 2.8,
+                "to": [
+                  3,
+                  -3.0
+                ],
+                "style": "back",
+                "d": 1.3
+              },
+              {
+                "a": "B3",
+                "t": 4.9,
+                "to": [
+                  3,
+                  -0.8
+                ],
+                "style": "jog",
+                "d": 1.0
+              },
+              {
+                "a": "B3",
+                "t": 6.9,
+                "to": [
+                  3,
+                  -3.0
+                ],
+                "style": "back",
+                "d": 1.3
+              }
+            ],
+            "touches": [],
+            "poses": [
+              {
+                "t": 1.6,
+                "a": "A1",
+                "pose": "jump",
+                "d": 0.8
+              },
+              {
+                "t": 3.9,
+                "a": "A1",
+                "pose": "squat",
+                "d": 0.6
+              },
+              {
+                "t": 5.7,
+                "a": "A1",
+                "pose": "jump",
+                "d": 0.8
+              },
+              {
+                "t": 8.0,
+                "a": "A1",
+                "pose": "squat",
+                "d": 0.6
+              },
+              {
+                "t": 1.9,
+                "a": "B1",
+                "pose": "jump",
+                "d": 0.8
+              },
+              {
+                "t": 4.2,
+                "a": "B1",
+                "pose": "squat",
+                "d": 0.6
+              },
+              {
+                "t": 6.0,
+                "a": "B1",
+                "pose": "jump",
+                "d": 0.8
+              },
+              {
+                "t": 8.3,
+                "a": "B1",
+                "pose": "squat",
+                "d": 0.6
+              },
+              {
+                "t": 1.6,
+                "a": "A2",
+                "pose": "jump",
+                "d": 0.8
+              },
+              {
+                "t": 3.9,
+                "a": "A2",
+                "pose": "squat",
+                "d": 0.6
+              },
+              {
+                "t": 5.7,
+                "a": "A2",
+                "pose": "jump",
+                "d": 0.8
+              },
+              {
+                "t": 8.0,
+                "a": "A2",
+                "pose": "squat",
+                "d": 0.6
+              },
+              {
+                "t": 1.9,
+                "a": "B2",
+                "pose": "jump",
+                "d": 0.8
+              },
+              {
+                "t": 4.2,
+                "a": "B2",
+                "pose": "squat",
+                "d": 0.6
+              },
+              {
+                "t": 6.0,
+                "a": "B2",
+                "pose": "jump",
+                "d": 0.8
+              },
+              {
+                "t": 8.3,
+                "a": "B2",
+                "pose": "squat",
+                "d": 0.6
+              },
+              {
+                "t": 1.6,
+                "a": "A3",
+                "pose": "jump",
+                "d": 0.8
+              },
+              {
+                "t": 3.9,
+                "a": "A3",
+                "pose": "squat",
+                "d": 0.6
+              },
+              {
+                "t": 5.7,
+                "a": "A3",
+                "pose": "jump",
+                "d": 0.8
+              },
+              {
+                "t": 8.0,
+                "a": "A3",
+                "pose": "squat",
+                "d": 0.6
+              },
+              {
+                "t": 1.9,
+                "a": "B3",
+                "pose": "jump",
+                "d": 0.8
+              },
+              {
+                "t": 4.2,
+                "a": "B3",
+                "pose": "squat",
+                "d": 0.6
+              },
+              {
+                "t": 6.0,
+                "a": "B3",
+                "pose": "jump",
+                "d": 0.8
+              },
+              {
+                "t": 8.3,
+                "a": "B3",
+                "pose": "squat",
+                "d": 0.6
+              }
+            ],
+            "cues": [
+              {
+                "t": 0.9,
+                "d": 1.2,
+                "cp": 0,
+                "a": "A2"
+              },
+              {
+                "t": 1.7,
+                "d": 1.2,
+                "cp": 1,
+                "a": "A1"
+              },
+              {
+                "t": 2.6,
+                "d": 1.4,
+                "cp": 2,
+                "a": "A3"
+              }
+            ],
+            "marks": [
+              {
+                "t": 1.6,
+                "label": "Strecksprung vor dem Netz"
+              },
+              {
+                "t": 3.9,
+                "label": "Angriffslinie antippen"
+              }
+            ]
+          }
+        },
+        {
+          "level": "mittel",
+          "name": "Sprint, Blocksprung, Abwehrstellung",
+          "description": "Wie leicht, aber im Sprint zum Netz und mit Blocksprung (Hände über die Netzkante schieben). Zurück rückwärts in Abwehrstellung, die Angriffslinie mit beiden Händen antippen und sofort wieder starten. Die beiden Netzseiten laufen versetzt im Wechsel: Wenn Seite A springt, tippt Seite B gerade die Linie an. 40 s am Stück oder 2 × 20 s.",
+          "progression": "Zählen: Wie viele Blocksprünge schafft ihr in 20 s mit sauberer Landung? Das Ergebnis der nächsten Zwischenübung soll gleich bleiben.",
+          "regression": "Pause nach jedem zweiten Lauf (3 s stehen) oder nur 20 s Belastung.",
+          "constraints": [
+            "Sprint hin, rückwärts zurück",
+            "Linie mit beiden Händen antippen",
+            "Netzseiten laufen versetzt"
+          ],
+          "coachingPoints": [
+            "Der letzte Schritt vor dem Netz bremst – der Sprung geht senkrecht nach oben.",
+            "Schieb die Hände über die Netzkante, als wolltest du einen Ball ins gegnerische Feld drücken.",
+            "Tipp die Angriffslinie an und starte sofort wieder."
+          ],
+          "intensity": 8,
+          "animation": {
+            "view": "full",
+            "actors": [
+              {
+                "id": "A1",
+                "team": "A",
+                "g": "m",
+                "label": "B",
+                "pos": [
+                  -3,
+                  3.0
+                ],
+                "face": 0
+              },
+              {
+                "id": "B1",
+                "team": "B",
+                "g": "f",
+                "label": "B",
+                "pos": [
+                  -3,
+                  -3.0
+                ],
+                "face": 180
+              },
+              {
+                "id": "A2",
+                "team": "A",
+                "g": "f",
+                "label": "B",
+                "pos": [
+                  0,
+                  3.0
+                ],
+                "face": 0
+              },
+              {
+                "id": "B2",
+                "team": "B",
+                "g": "m",
+                "label": "B",
+                "pos": [
+                  0,
+                  -3.0
+                ],
+                "face": 180
+              },
+              {
+                "id": "A3",
+                "team": "A",
+                "g": "m",
+                "label": "B",
+                "pos": [
+                  3,
+                  3.0
+                ],
+                "face": 0
+              },
+              {
+                "id": "B3",
+                "team": "B",
+                "g": "f",
+                "label": "B",
+                "pos": [
+                  3,
+                  -3.0
+                ],
+                "face": 180
+              }
+            ],
+            "objects": [],
+            "moves": [
+              {
+                "a": "A1",
+                "t": 0.7,
+                "to": [
+                  -3,
+                  0.7
+                ],
+                "style": "sprint",
+                "d": 0.55
+              },
+              {
+                "a": "A1",
+                "t": 2.2,
+                "to": [
+                  -3,
+                  3.0
+                ],
+                "style": "back",
+                "d": 1.1
+              },
+              {
+                "a": "A1",
+                "t": 3.95,
+                "to": [
+                  -3,
+                  0.7
+                ],
+                "style": "sprint",
+                "d": 0.55
+              },
+              {
+                "a": "A1",
+                "t": 5.45,
+                "to": [
+                  -3,
+                  3.0
+                ],
+                "style": "back",
+                "d": 1.1
+              },
+              {
+                "a": "B1",
+                "t": 2.3,
+                "to": [
+                  -3,
+                  -0.7
+                ],
+                "style": "sprint",
+                "d": 0.55
+              },
+              {
+                "a": "B1",
+                "t": 3.8,
+                "to": [
+                  -3,
+                  -3.0
+                ],
+                "style": "back",
+                "d": 1.1
+              },
+              {
+                "a": "B1",
+                "t": 5.55,
+                "to": [
+                  -3,
+                  -0.7
+                ],
+                "style": "sprint",
+                "d": 0.55
+              },
+              {
+                "a": "B1",
+                "t": 7.05,
+                "to": [
+                  -3,
+                  -3.0
+                ],
+                "style": "back",
+                "d": 1.1
+              },
+              {
+                "a": "A2",
+                "t": 0.7,
+                "to": [
+                  0,
+                  0.7
+                ],
+                "style": "sprint",
+                "d": 0.55
+              },
+              {
+                "a": "A2",
+                "t": 2.2,
+                "to": [
+                  0,
+                  3.0
+                ],
+                "style": "back",
+                "d": 1.1
+              },
+              {
+                "a": "A2",
+                "t": 3.95,
+                "to": [
+                  0,
+                  0.7
+                ],
+                "style": "sprint",
+                "d": 0.55
+              },
+              {
+                "a": "A2",
+                "t": 5.45,
+                "to": [
+                  0,
+                  3.0
+                ],
+                "style": "back",
+                "d": 1.1
+              },
+              {
+                "a": "B2",
+                "t": 2.3,
+                "to": [
+                  0,
+                  -0.7
+                ],
+                "style": "sprint",
+                "d": 0.55
+              },
+              {
+                "a": "B2",
+                "t": 3.8,
+                "to": [
+                  0,
+                  -3.0
+                ],
+                "style": "back",
+                "d": 1.1
+              },
+              {
+                "a": "B2",
+                "t": 5.55,
+                "to": [
+                  0,
+                  -0.7
+                ],
+                "style": "sprint",
+                "d": 0.55
+              },
+              {
+                "a": "B2",
+                "t": 7.05,
+                "to": [
+                  0,
+                  -3.0
+                ],
+                "style": "back",
+                "d": 1.1
+              },
+              {
+                "a": "A3",
+                "t": 0.7,
+                "to": [
+                  3,
+                  0.7
+                ],
+                "style": "sprint",
+                "d": 0.55
+              },
+              {
+                "a": "A3",
+                "t": 2.2,
+                "to": [
+                  3,
+                  3.0
+                ],
+                "style": "back",
+                "d": 1.1
+              },
+              {
+                "a": "A3",
+                "t": 3.95,
+                "to": [
+                  3,
+                  0.7
+                ],
+                "style": "sprint",
+                "d": 0.55
+              },
+              {
+                "a": "A3",
+                "t": 5.45,
+                "to": [
+                  3,
+                  3.0
+                ],
+                "style": "back",
+                "d": 1.1
+              },
+              {
+                "a": "B3",
+                "t": 2.3,
+                "to": [
+                  3,
+                  -0.7
+                ],
+                "style": "sprint",
+                "d": 0.55
+              },
+              {
+                "a": "B3",
+                "t": 3.8,
+                "to": [
+                  3,
+                  -3.0
+                ],
+                "style": "back",
+                "d": 1.1
+              },
+              {
+                "a": "B3",
+                "t": 5.55,
+                "to": [
+                  3,
+                  -0.7
+                ],
+                "style": "sprint",
+                "d": 0.55
+              },
+              {
+                "a": "B3",
+                "t": 7.05,
+                "to": [
+                  3,
+                  -3.0
+                ],
+                "style": "back",
+                "d": 1.1
+              }
+            ],
+            "touches": [],
+            "poses": [
+              {
+                "t": 0.2,
+                "a": "A1",
+                "pose": "ready",
+                "d": 0.4
+              },
+              {
+                "t": 0.2,
+                "a": "B1",
+                "pose": "ready",
+                "d": 1.9
+              },
+              {
+                "t": 1.3,
+                "a": "A1",
+                "pose": "jump",
+                "d": 0.8
+              },
+              {
+                "t": 3.35,
+                "a": "A1",
+                "pose": "squat",
+                "d": 0.5
+              },
+              {
+                "t": 4.55,
+                "a": "A1",
+                "pose": "jump",
+                "d": 0.8
+              },
+              {
+                "t": 6.6,
+                "a": "A1",
+                "pose": "squat",
+                "d": 0.5
+              },
+              {
+                "t": 2.9,
+                "a": "B1",
+                "pose": "jump",
+                "d": 0.8
+              },
+              {
+                "t": 4.95,
+                "a": "B1",
+                "pose": "squat",
+                "d": 0.5
+              },
+              {
+                "t": 6.15,
+                "a": "B1",
+                "pose": "jump",
+                "d": 0.8
+              },
+              {
+                "t": 8.2,
+                "a": "B1",
+                "pose": "squat",
+                "d": 0.5
+              },
+              {
+                "t": 0.2,
+                "a": "A2",
+                "pose": "ready",
+                "d": 0.4
+              },
+              {
+                "t": 0.2,
+                "a": "B2",
+                "pose": "ready",
+                "d": 1.9
+              },
+              {
+                "t": 1.3,
+                "a": "A2",
+                "pose": "jump",
+                "d": 0.8
+              },
+              {
+                "t": 3.35,
+                "a": "A2",
+                "pose": "squat",
+                "d": 0.5
+              },
+              {
+                "t": 4.55,
+                "a": "A2",
+                "pose": "jump",
+                "d": 0.8
+              },
+              {
+                "t": 6.6,
+                "a": "A2",
+                "pose": "squat",
+                "d": 0.5
+              },
+              {
+                "t": 2.9,
+                "a": "B2",
+                "pose": "jump",
+                "d": 0.8
+              },
+              {
+                "t": 4.95,
+                "a": "B2",
+                "pose": "squat",
+                "d": 0.5
+              },
+              {
+                "t": 6.15,
+                "a": "B2",
+                "pose": "jump",
+                "d": 0.8
+              },
+              {
+                "t": 8.2,
+                "a": "B2",
+                "pose": "squat",
+                "d": 0.5
+              },
+              {
+                "t": 0.2,
+                "a": "A3",
+                "pose": "ready",
+                "d": 0.4
+              },
+              {
+                "t": 0.2,
+                "a": "B3",
+                "pose": "ready",
+                "d": 1.9
+              },
+              {
+                "t": 1.3,
+                "a": "A3",
+                "pose": "jump",
+                "d": 0.8
+              },
+              {
+                "t": 3.35,
+                "a": "A3",
+                "pose": "squat",
+                "d": 0.5
+              },
+              {
+                "t": 4.55,
+                "a": "A3",
+                "pose": "jump",
+                "d": 0.8
+              },
+              {
+                "t": 6.6,
+                "a": "A3",
+                "pose": "squat",
+                "d": 0.5
+              },
+              {
+                "t": 2.9,
+                "a": "B3",
+                "pose": "jump",
+                "d": 0.8
+              },
+              {
+                "t": 4.95,
+                "a": "B3",
+                "pose": "squat",
+                "d": 0.5
+              },
+              {
+                "t": 6.15,
+                "a": "B3",
+                "pose": "jump",
+                "d": 0.8
+              },
+              {
+                "t": 8.2,
+                "a": "B3",
+                "pose": "squat",
+                "d": 0.5
+              }
+            ],
+            "cues": [
+              {
+                "t": 0.7,
+                "d": 1.2,
+                "cp": 0,
+                "a": "A2"
+              },
+              {
+                "t": 1.4,
+                "d": 1.3,
+                "cp": 1,
+                "a": "A1"
+              },
+              {
+                "t": 3.3,
+                "d": 1.3,
+                "cp": 2,
+                "a": "A3"
+              }
+            ],
+            "marks": [
+              {
+                "t": 1.3,
+                "label": "Blocksprung Seite A"
+              },
+              {
+                "t": 2.9,
+                "label": "Blocksprung Seite B"
+              }
+            ]
+          }
+        },
+        {
+          "level": "schwer",
+          "name": "Z-Weg mit Partner gegenüber",
+          "description": "Paare stehen sich auf beiden Netzseiten gegenüber. Sprint zum Netz, Blocksprung, Sidestep 2 m parallel zum Netz, zweiter Blocksprung, schräg rückwärts zurück zur Angriffslinie, Linie antippen. Die Partner laufen synchron und versuchen, ihre Hände in beiden Blocks gleichzeitig über der Netzkante zu zeigen. 2 × 20 s, nach jeder Runde Richtung wechseln.",
+          "progression": "Ein Partner führt und wählt die Seite des Sidesteps, der andere muss spiegelnd folgen.",
+          "regression": "Nur ein Blocksprung pro Lauf, Sidestep ohne zweiten Sprung.",
+          "constraints": [
+            "Zwei Blocksprünge pro Lauf",
+            "Synchron mit dem Partner",
+            "Rückweg schräg rückwärts"
+          ],
+          "coachingPoints": [
+            "Springt gleichzeitig: Eure Hände erscheinen im selben Moment über der Netzkante – ohne das Netz zu berühren.",
+            "Nach dem Sidestep erst stehen, dann springen: Du landest dort, wo du abgesprungen bist.",
+            "Rückweg schräg zur Angriffslinie, Blick zum Netz."
+          ],
+          "intensity": 9,
+          "animation": {
+            "view": "full",
+            "actors": [
+              {
+                "id": "A1",
+                "team": "A",
+                "g": "f",
+                "label": "B",
+                "pos": [
+                  -4.0,
+                  3.0
+                ],
+                "face": 0
+              },
+              {
+                "id": "B1",
+                "team": "B",
+                "g": "m",
+                "label": "B",
+                "pos": [
+                  -4.0,
+                  -3.0
+                ],
+                "face": 180
+              },
+              {
+                "id": "A2",
+                "team": "A",
+                "g": "m",
+                "label": "B",
+                "pos": [
+                  -1.5,
+                  3.0
+                ],
+                "face": 0
+              },
+              {
+                "id": "B2",
+                "team": "B",
+                "g": "f",
+                "label": "B",
+                "pos": [
+                  -1.5,
+                  -3.0
+                ],
+                "face": 180
+              },
+              {
+                "id": "A3",
+                "team": "A",
+                "g": "f",
+                "label": "B",
+                "pos": [
+                  1.5,
+                  3.0
+                ],
+                "face": 0
+              },
+              {
+                "id": "B3",
+                "team": "B",
+                "g": "m",
+                "label": "B",
+                "pos": [
+                  1.5,
+                  -3.0
+                ],
+                "face": 180
+              }
+            ],
+            "objects": [],
+            "moves": [
+              {
+                "a": "A1",
+                "t": 0.6,
+                "to": [
+                  -4.0,
+                  0.7
+                ],
+                "style": "sprint",
+                "d": 0.5
+              },
+              {
+                "a": "A1",
+                "t": 2.1,
+                "to": [
+                  -2.0,
+                  0.7
+                ],
+                "style": "shuffle",
+                "d": 0.9
+              },
+              {
+                "a": "A1",
+                "t": 4.0,
+                "to": [
+                  -4.0,
+                  3.0
+                ],
+                "style": "back",
+                "d": 1.5
+              },
+              {
+                "a": "A1",
+                "t": 6.2,
+                "to": [
+                  -4.0,
+                  0.7
+                ],
+                "style": "sprint",
+                "d": 0.5
+              },
+              {
+                "a": "A1",
+                "t": 7.7,
+                "to": [
+                  -2.0,
+                  0.7
+                ],
+                "style": "shuffle",
+                "d": 0.9
+              },
+              {
+                "a": "A1",
+                "t": 9.6,
+                "to": [
+                  -4.0,
+                  3.0
+                ],
+                "style": "back",
+                "d": 1.5
+              },
+              {
+                "a": "B1",
+                "t": 0.6,
+                "to": [
+                  -4.0,
+                  -0.7
+                ],
+                "style": "sprint",
+                "d": 0.5
+              },
+              {
+                "a": "B1",
+                "t": 2.1,
+                "to": [
+                  -2.0,
+                  -0.7
+                ],
+                "style": "shuffle",
+                "d": 0.9
+              },
+              {
+                "a": "B1",
+                "t": 4.0,
+                "to": [
+                  -4.0,
+                  -3.0
+                ],
+                "style": "back",
+                "d": 1.5
+              },
+              {
+                "a": "B1",
+                "t": 6.2,
+                "to": [
+                  -4.0,
+                  -0.7
+                ],
+                "style": "sprint",
+                "d": 0.5
+              },
+              {
+                "a": "B1",
+                "t": 7.7,
+                "to": [
+                  -2.0,
+                  -0.7
+                ],
+                "style": "shuffle",
+                "d": 0.9
+              },
+              {
+                "a": "B1",
+                "t": 9.6,
+                "to": [
+                  -4.0,
+                  -3.0
+                ],
+                "style": "back",
+                "d": 1.5
+              },
+              {
+                "a": "A2",
+                "t": 0.6,
+                "to": [
+                  -1.5,
+                  0.7
+                ],
+                "style": "sprint",
+                "d": 0.5
+              },
+              {
+                "a": "A2",
+                "t": 2.1,
+                "to": [
+                  0.5,
+                  0.7
+                ],
+                "style": "shuffle",
+                "d": 0.9
+              },
+              {
+                "a": "A2",
+                "t": 4.0,
+                "to": [
+                  -1.5,
+                  3.0
+                ],
+                "style": "back",
+                "d": 1.5
+              },
+              {
+                "a": "A2",
+                "t": 6.2,
+                "to": [
+                  -1.5,
+                  0.7
+                ],
+                "style": "sprint",
+                "d": 0.5
+              },
+              {
+                "a": "A2",
+                "t": 7.7,
+                "to": [
+                  0.5,
+                  0.7
+                ],
+                "style": "shuffle",
+                "d": 0.9
+              },
+              {
+                "a": "A2",
+                "t": 9.6,
+                "to": [
+                  -1.5,
+                  3.0
+                ],
+                "style": "back",
+                "d": 1.5
+              },
+              {
+                "a": "B2",
+                "t": 0.6,
+                "to": [
+                  -1.5,
+                  -0.7
+                ],
+                "style": "sprint",
+                "d": 0.5
+              },
+              {
+                "a": "B2",
+                "t": 2.1,
+                "to": [
+                  0.5,
+                  -0.7
+                ],
+                "style": "shuffle",
+                "d": 0.9
+              },
+              {
+                "a": "B2",
+                "t": 4.0,
+                "to": [
+                  -1.5,
+                  -3.0
+                ],
+                "style": "back",
+                "d": 1.5
+              },
+              {
+                "a": "B2",
+                "t": 6.2,
+                "to": [
+                  -1.5,
+                  -0.7
+                ],
+                "style": "sprint",
+                "d": 0.5
+              },
+              {
+                "a": "B2",
+                "t": 7.7,
+                "to": [
+                  0.5,
+                  -0.7
+                ],
+                "style": "shuffle",
+                "d": 0.9
+              },
+              {
+                "a": "B2",
+                "t": 9.6,
+                "to": [
+                  -1.5,
+                  -3.0
+                ],
+                "style": "back",
+                "d": 1.5
+              },
+              {
+                "a": "A3",
+                "t": 0.6,
+                "to": [
+                  1.5,
+                  0.7
+                ],
+                "style": "sprint",
+                "d": 0.5
+              },
+              {
+                "a": "A3",
+                "t": 2.1,
+                "to": [
+                  3.5,
+                  0.7
+                ],
+                "style": "shuffle",
+                "d": 0.9
+              },
+              {
+                "a": "A3",
+                "t": 4.0,
+                "to": [
+                  1.5,
+                  3.0
+                ],
+                "style": "back",
+                "d": 1.5
+              },
+              {
+                "a": "A3",
+                "t": 6.2,
+                "to": [
+                  1.5,
+                  0.7
+                ],
+                "style": "sprint",
+                "d": 0.5
+              },
+              {
+                "a": "A3",
+                "t": 7.7,
+                "to": [
+                  3.5,
+                  0.7
+                ],
+                "style": "shuffle",
+                "d": 0.9
+              },
+              {
+                "a": "A3",
+                "t": 9.6,
+                "to": [
+                  1.5,
+                  3.0
+                ],
+                "style": "back",
+                "d": 1.5
+              },
+              {
+                "a": "B3",
+                "t": 0.6,
+                "to": [
+                  1.5,
+                  -0.7
+                ],
+                "style": "sprint",
+                "d": 0.5
+              },
+              {
+                "a": "B3",
+                "t": 2.1,
+                "to": [
+                  3.5,
+                  -0.7
+                ],
+                "style": "shuffle",
+                "d": 0.9
+              },
+              {
+                "a": "B3",
+                "t": 4.0,
+                "to": [
+                  1.5,
+                  -3.0
+                ],
+                "style": "back",
+                "d": 1.5
+              },
+              {
+                "a": "B3",
+                "t": 6.2,
+                "to": [
+                  1.5,
+                  -0.7
+                ],
+                "style": "sprint",
+                "d": 0.5
+              },
+              {
+                "a": "B3",
+                "t": 7.7,
+                "to": [
+                  3.5,
+                  -0.7
+                ],
+                "style": "shuffle",
+                "d": 0.9
+              },
+              {
+                "a": "B3",
+                "t": 9.6,
+                "to": [
+                  1.5,
+                  -3.0
+                ],
+                "style": "back",
+                "d": 1.5
+              }
+            ],
+            "touches": [],
+            "poses": [
+              {
+                "t": 1.2,
+                "a": "A1",
+                "pose": "jump",
+                "d": 0.8
+              },
+              {
+                "t": 3.1,
+                "a": "A1",
+                "pose": "jump",
+                "d": 0.8
+              },
+              {
+                "t": 5.6,
+                "a": "A1",
+                "pose": "squat",
+                "d": 0.5
+              },
+              {
+                "t": 6.8,
+                "a": "A1",
+                "pose": "jump",
+                "d": 0.8
+              },
+              {
+                "t": 8.7,
+                "a": "A1",
+                "pose": "jump",
+                "d": 0.8
+              },
+              {
+                "t": 11.2,
+                "a": "A1",
+                "pose": "squat",
+                "d": 0.5
+              },
+              {
+                "t": 1.2,
+                "a": "B1",
+                "pose": "jump",
+                "d": 0.8
+              },
+              {
+                "t": 3.1,
+                "a": "B1",
+                "pose": "jump",
+                "d": 0.8
+              },
+              {
+                "t": 5.6,
+                "a": "B1",
+                "pose": "squat",
+                "d": 0.5
+              },
+              {
+                "t": 6.8,
+                "a": "B1",
+                "pose": "jump",
+                "d": 0.8
+              },
+              {
+                "t": 8.7,
+                "a": "B1",
+                "pose": "jump",
+                "d": 0.8
+              },
+              {
+                "t": 11.2,
+                "a": "B1",
+                "pose": "squat",
+                "d": 0.5
+              },
+              {
+                "t": 1.2,
+                "a": "A2",
+                "pose": "jump",
+                "d": 0.8
+              },
+              {
+                "t": 3.1,
+                "a": "A2",
+                "pose": "jump",
+                "d": 0.8
+              },
+              {
+                "t": 5.6,
+                "a": "A2",
+                "pose": "squat",
+                "d": 0.5
+              },
+              {
+                "t": 6.8,
+                "a": "A2",
+                "pose": "jump",
+                "d": 0.8
+              },
+              {
+                "t": 8.7,
+                "a": "A2",
+                "pose": "jump",
+                "d": 0.8
+              },
+              {
+                "t": 11.2,
+                "a": "A2",
+                "pose": "squat",
+                "d": 0.5
+              },
+              {
+                "t": 1.2,
+                "a": "B2",
+                "pose": "jump",
+                "d": 0.8
+              },
+              {
+                "t": 3.1,
+                "a": "B2",
+                "pose": "jump",
+                "d": 0.8
+              },
+              {
+                "t": 5.6,
+                "a": "B2",
+                "pose": "squat",
+                "d": 0.5
+              },
+              {
+                "t": 6.8,
+                "a": "B2",
+                "pose": "jump",
+                "d": 0.8
+              },
+              {
+                "t": 8.7,
+                "a": "B2",
+                "pose": "jump",
+                "d": 0.8
+              },
+              {
+                "t": 11.2,
+                "a": "B2",
+                "pose": "squat",
+                "d": 0.5
+              },
+              {
+                "t": 1.2,
+                "a": "A3",
+                "pose": "jump",
+                "d": 0.8
+              },
+              {
+                "t": 3.1,
+                "a": "A3",
+                "pose": "jump",
+                "d": 0.8
+              },
+              {
+                "t": 5.6,
+                "a": "A3",
+                "pose": "squat",
+                "d": 0.5
+              },
+              {
+                "t": 6.8,
+                "a": "A3",
+                "pose": "jump",
+                "d": 0.8
+              },
+              {
+                "t": 8.7,
+                "a": "A3",
+                "pose": "jump",
+                "d": 0.8
+              },
+              {
+                "t": 11.2,
+                "a": "A3",
+                "pose": "squat",
+                "d": 0.5
+              },
+              {
+                "t": 1.2,
+                "a": "B3",
+                "pose": "jump",
+                "d": 0.8
+              },
+              {
+                "t": 3.1,
+                "a": "B3",
+                "pose": "jump",
+                "d": 0.8
+              },
+              {
+                "t": 5.6,
+                "a": "B3",
+                "pose": "squat",
+                "d": 0.5
+              },
+              {
+                "t": 6.8,
+                "a": "B3",
+                "pose": "jump",
+                "d": 0.8
+              },
+              {
+                "t": 8.7,
+                "a": "B3",
+                "pose": "jump",
+                "d": 0.8
+              },
+              {
+                "t": 11.2,
+                "a": "B3",
+                "pose": "squat",
+                "d": 0.5
+              }
+            ],
+            "cues": [
+              {
+                "t": 1.0,
+                "d": 1.4,
+                "cp": 0,
+                "a": "A2"
+              },
+              {
+                "t": 2.2,
+                "d": 1.3,
+                "cp": 1,
+                "a": "A3"
+              },
+              {
+                "t": 4.0,
+                "d": 1.4,
+                "cp": 2,
+                "a": "A1"
+              }
+            ],
+            "marks": [
+              {
+                "t": 1.2,
+                "label": "Block 1 – synchron"
+              },
+              {
+                "t": 3.1,
+                "label": "Block 2 nach Sidestep"
+              },
+              {
+                "t": 4.0,
+                "label": "Rückweg schräg"
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "zw-linien-shuffle",
+      "title": "Linienläufe mit Abwehr-Shuffle",
+      "summary": "Seitliche Linienläufe quer über das Feld in tiefer Abwehrstellung – mit Abwehr-Stopps, Kreuzschritt-Rückweg und in der schweren Stufe als Partnerduell.",
+      "goal": "Kreislauf und Konzentration nach einer Wartephase schnell anheben und dabei die tiefe, seitliche Abwehrbewegung mit Blick nach vorn unter Belastung halten.",
+      "rationale": "Seitliche Fortbewegung in tiefer Position ist die häufigste Laufform in der Feldabwehr, wird in Technikphasen aber kaum belastet. Die Feldlinien geben ohne Aufbau klare Wendepunkte, alle Spieler laufen gleichzeitig auf eigenen Bahnen. Das Antippen der Linie erzwingt das tiefe Abbremsen, das Duell in der schweren Stufe hebt die Intensität ohne zusätzliche Erklärung.",
+      "category": "zwischenuebung",
+      "focus": [
+        {
+          "focus": "athletik",
+          "weight": 3
+        },
+        {
+          "focus": "feldabwehr",
+          "weight": 1
+        }
+      ],
+      "levels": [
+        "einsteiger",
+        "freizeit",
+        "mixedliga",
+        "ambitioniert"
+      ],
+      "durationMin": 0.75,
+      "players": {
+        "min": 4,
+        "max": 16
+      },
+      "courts": 0,
+      "material": [
+        "huetchen"
+      ],
+      "intensity": 7,
+      "character": "dynamisch",
+      "contactsPerMin": 0,
+      "waitPct": 5,
+      "interval": {
+        "work": 45,
+        "rest": 0,
+        "rounds": 1
+      },
+      "errors": [
+        {
+          "error": "Die Füße kreuzen beim Sidestep oder schlagen aneinander, der Spieler stolpert.",
+          "correction": "Kurze, flache Schritte: der führende Fuß öffnet, der andere schließt nur nach – Füße berühren sich nie."
+        },
+        {
+          "error": "Der Oberkörper richtet sich nach wenigen Metern auf, der Spieler hüpft statt zu gleiten.",
+          "correction": "Kopf auf gleicher Höhe halten, als liefe man unter einer gespannten Schnur durch."
+        },
+        {
+          "error": "An der Linie wird ausgerollt statt abgebremst.",
+          "correction": "Mit dem Außenfuß bremsen, tief gehen und die Linie mit der Hand antippen – erst dann zurück."
+        }
+      ],
+      "questions": [
+        "Woran merkst du, dass du beim Seitwärtslaufen zu hoch wirst?",
+        "Welcher Fuß bremst, wenn du an der rechten Linie umkehrst?"
+      ],
+      "mixedHints": [
+        "Schnelle, explosive Spieler und ausdauernde Spieler gemeinsam: In der schweren Stufe Duellpartner mit ähnlichem Tempo wählen, sonst ist das Duell nach einer Bahn entschieden.",
+        "Wer längere Beine hat, macht nicht größere, sondern gleich viele schnelle Schritte – Ziel ist die tiefe Position, nicht die Schrittlänge."
+      ],
+      "safety": [
+        "Bahnen mind. 1,4 m auseinander, damit beim tiefen Abbremsen niemand in die Nachbarbahn kippt.",
+        "Bälle und Trinkflaschen vorher von den Seitenlinien entfernen – dort wird gebremst.",
+        "Bei glattem Hallenboden die Stopps weniger abrupt ausführen."
+      ],
+      "tags": [
+        "Kreislauf",
+        "Sidestep",
+        "Abwehrstellung",
+        "Feldlinien",
+        "Duell"
+      ],
+      "variants": [
+        {
+          "level": "leicht",
+          "name": "Halbe Breite bis zum Hütchen",
+          "description": "Drei Bahnen auf einer Feldhälfte (Grundlinie, Mitte Hinterfeld, Angriffslinie), in jeder Bahn ein Hütchen in der Feldmitte. Pro Bahn starten zwei Spieler an den Seitenlinien, gleiten im Sidestep zum Hütchen (ca. 4 m), tippen es an und gleiten zurück zur Seitenlinie. 45 s am Stück, Tempo so, dass die Position tief bleibt. Bei mehr Spielern beide Feldhälften nutzen.",
+          "progression": "Ganze Feldbreite ohne Hütchen; beim Antippen jeweils mit der äußeren Hand.",
+          "regression": "Im Gehen mit Nachstellschritt, Antippen nur an der Seitenlinie.",
+          "constraints": [
+            "Sidestep in beide Richtungen",
+            "Hütchen und Seitenlinie antippen",
+            "Blick bleibt Richtung Netz"
+          ],
+          "coachingPoints": [
+            "Gleite so, dass dein Kopf immer auf derselben Höhe bleibt.",
+            "Tipp das Hütchen mit der Hand an, ohne es umzuwerfen.",
+            "Dein Blick bleibt beim Netz, nicht bei deinen Füßen."
+          ],
+          "intensity": 6,
+          "animation": {
+            "view": "half",
+            "noNet": true,
+            "actors": [
+              {
+                "id": "L1",
+                "team": "A",
+                "g": "f",
+                "label": "1",
+                "pos": [
+                  -4.3,
+                  8.7
+                ],
+                "face": 0
+              },
+              {
+                "id": "R1",
+                "team": "A",
+                "g": "m",
+                "label": "1",
+                "pos": [
+                  4.3,
+                  8.7
+                ],
+                "face": 0
+              },
+              {
+                "id": "L2",
+                "team": "A",
+                "g": "m",
+                "label": "2",
+                "pos": [
+                  -4.3,
+                  6.0
+                ],
+                "face": 0
+              },
+              {
+                "id": "R2",
+                "team": "A",
+                "g": "f",
+                "label": "2",
+                "pos": [
+                  4.3,
+                  6.0
+                ],
+                "face": 0
+              },
+              {
+                "id": "L3",
+                "team": "A",
+                "g": "f",
+                "label": "3",
+                "pos": [
+                  -4.3,
+                  3.3
+                ],
+                "face": 0
+              },
+              {
+                "id": "R3",
+                "team": "A",
+                "g": "m",
+                "label": "3",
+                "pos": [
+                  4.3,
+                  3.3
+                ],
+                "face": 0
+              }
+            ],
+            "objects": [
+              {
+                "kind": "cone",
+                "pos": [
+                  0,
+                  8.7
+                ]
+              },
+              {
+                "kind": "cone",
+                "pos": [
+                  0,
+                  6.0
+                ]
+              },
+              {
+                "kind": "cone",
+                "pos": [
+                  0,
+                  3.3
+                ]
+              }
+            ],
+            "moves": [
+              {
+                "a": "L1",
+                "t": 0.5,
+                "to": [
+                  -0.6,
+                  8.7
+                ],
+                "style": "shuffle",
+                "d": 1.8
+              },
+              {
+                "a": "L1",
+                "t": 3.0,
+                "to": [
+                  -4.3,
+                  8.7
+                ],
+                "style": "shuffle",
+                "d": 1.8
+              },
+              {
+                "a": "L1",
+                "t": 5.5,
+                "to": [
+                  -0.6,
+                  8.7
+                ],
+                "style": "shuffle",
+                "d": 1.8
+              },
+              {
+                "a": "L1",
+                "t": 8.0,
+                "to": [
+                  -4.3,
+                  8.7
+                ],
+                "style": "shuffle",
+                "d": 1.8
+              },
+              {
+                "a": "R1",
+                "t": 0.5,
+                "to": [
+                  0.6,
+                  8.7
+                ],
+                "style": "shuffle",
+                "d": 1.8
+              },
+              {
+                "a": "R1",
+                "t": 3.0,
+                "to": [
+                  4.3,
+                  8.7
+                ],
+                "style": "shuffle",
+                "d": 1.8
+              },
+              {
+                "a": "R1",
+                "t": 5.5,
+                "to": [
+                  0.6,
+                  8.7
+                ],
+                "style": "shuffle",
+                "d": 1.8
+              },
+              {
+                "a": "R1",
+                "t": 8.0,
+                "to": [
+                  4.3,
+                  8.7
+                ],
+                "style": "shuffle",
+                "d": 1.8
+              },
+              {
+                "a": "L2",
+                "t": 0.5,
+                "to": [
+                  -0.6,
+                  6.0
+                ],
+                "style": "shuffle",
+                "d": 1.8
+              },
+              {
+                "a": "L2",
+                "t": 3.0,
+                "to": [
+                  -4.3,
+                  6.0
+                ],
+                "style": "shuffle",
+                "d": 1.8
+              },
+              {
+                "a": "L2",
+                "t": 5.5,
+                "to": [
+                  -0.6,
+                  6.0
+                ],
+                "style": "shuffle",
+                "d": 1.8
+              },
+              {
+                "a": "L2",
+                "t": 8.0,
+                "to": [
+                  -4.3,
+                  6.0
+                ],
+                "style": "shuffle",
+                "d": 1.8
+              },
+              {
+                "a": "R2",
+                "t": 0.5,
+                "to": [
+                  0.6,
+                  6.0
+                ],
+                "style": "shuffle",
+                "d": 1.8
+              },
+              {
+                "a": "R2",
+                "t": 3.0,
+                "to": [
+                  4.3,
+                  6.0
+                ],
+                "style": "shuffle",
+                "d": 1.8
+              },
+              {
+                "a": "R2",
+                "t": 5.5,
+                "to": [
+                  0.6,
+                  6.0
+                ],
+                "style": "shuffle",
+                "d": 1.8
+              },
+              {
+                "a": "R2",
+                "t": 8.0,
+                "to": [
+                  4.3,
+                  6.0
+                ],
+                "style": "shuffle",
+                "d": 1.8
+              },
+              {
+                "a": "L3",
+                "t": 0.5,
+                "to": [
+                  -0.6,
+                  3.3
+                ],
+                "style": "shuffle",
+                "d": 1.8
+              },
+              {
+                "a": "L3",
+                "t": 3.0,
+                "to": [
+                  -4.3,
+                  3.3
+                ],
+                "style": "shuffle",
+                "d": 1.8
+              },
+              {
+                "a": "L3",
+                "t": 5.5,
+                "to": [
+                  -0.6,
+                  3.3
+                ],
+                "style": "shuffle",
+                "d": 1.8
+              },
+              {
+                "a": "L3",
+                "t": 8.0,
+                "to": [
+                  -4.3,
+                  3.3
+                ],
+                "style": "shuffle",
+                "d": 1.8
+              },
+              {
+                "a": "R3",
+                "t": 0.5,
+                "to": [
+                  0.6,
+                  3.3
+                ],
+                "style": "shuffle",
+                "d": 1.8
+              },
+              {
+                "a": "R3",
+                "t": 3.0,
+                "to": [
+                  4.3,
+                  3.3
+                ],
+                "style": "shuffle",
+                "d": 1.8
+              },
+              {
+                "a": "R3",
+                "t": 5.5,
+                "to": [
+                  0.6,
+                  3.3
+                ],
+                "style": "shuffle",
+                "d": 1.8
+              },
+              {
+                "a": "R3",
+                "t": 8.0,
+                "to": [
+                  4.3,
+                  3.3
+                ],
+                "style": "shuffle",
+                "d": 1.8
+              }
+            ],
+            "touches": [],
+            "poses": [
+              {
+                "t": 2.4,
+                "a": "L1",
+                "pose": "squat",
+                "d": 0.5
+              },
+              {
+                "t": 4.9,
+                "a": "L1",
+                "pose": "squat",
+                "d": 0.5
+              },
+              {
+                "t": 7.4,
+                "a": "L1",
+                "pose": "squat",
+                "d": 0.5
+              },
+              {
+                "t": 9.9,
+                "a": "L1",
+                "pose": "squat",
+                "d": 0.5
+              },
+              {
+                "t": 2.4,
+                "a": "R1",
+                "pose": "squat",
+                "d": 0.5
+              },
+              {
+                "t": 4.9,
+                "a": "R1",
+                "pose": "squat",
+                "d": 0.5
+              },
+              {
+                "t": 7.4,
+                "a": "R1",
+                "pose": "squat",
+                "d": 0.5
+              },
+              {
+                "t": 9.9,
+                "a": "R1",
+                "pose": "squat",
+                "d": 0.5
+              },
+              {
+                "t": 2.4,
+                "a": "L2",
+                "pose": "squat",
+                "d": 0.5
+              },
+              {
+                "t": 4.9,
+                "a": "L2",
+                "pose": "squat",
+                "d": 0.5
+              },
+              {
+                "t": 7.4,
+                "a": "L2",
+                "pose": "squat",
+                "d": 0.5
+              },
+              {
+                "t": 9.9,
+                "a": "L2",
+                "pose": "squat",
+                "d": 0.5
+              },
+              {
+                "t": 2.4,
+                "a": "R2",
+                "pose": "squat",
+                "d": 0.5
+              },
+              {
+                "t": 4.9,
+                "a": "R2",
+                "pose": "squat",
+                "d": 0.5
+              },
+              {
+                "t": 7.4,
+                "a": "R2",
+                "pose": "squat",
+                "d": 0.5
+              },
+              {
+                "t": 9.9,
+                "a": "R2",
+                "pose": "squat",
+                "d": 0.5
+              },
+              {
+                "t": 2.4,
+                "a": "L3",
+                "pose": "squat",
+                "d": 0.5
+              },
+              {
+                "t": 4.9,
+                "a": "L3",
+                "pose": "squat",
+                "d": 0.5
+              },
+              {
+                "t": 7.4,
+                "a": "L3",
+                "pose": "squat",
+                "d": 0.5
+              },
+              {
+                "t": 9.9,
+                "a": "L3",
+                "pose": "squat",
+                "d": 0.5
+              },
+              {
+                "t": 2.4,
+                "a": "R3",
+                "pose": "squat",
+                "d": 0.5
+              },
+              {
+                "t": 4.9,
+                "a": "R3",
+                "pose": "squat",
+                "d": 0.5
+              },
+              {
+                "t": 7.4,
+                "a": "R3",
+                "pose": "squat",
+                "d": 0.5
+              },
+              {
+                "t": 9.9,
+                "a": "R3",
+                "pose": "squat",
+                "d": 0.5
+              }
+            ],
+            "cues": [
+              {
+                "t": 0.8,
+                "d": 1.3,
+                "cp": 0,
+                "a": "L2"
+              },
+              {
+                "t": 2.4,
+                "d": 1.2,
+                "cp": 1,
+                "a": "R1"
+              },
+              {
+                "t": 3.4,
+                "d": 1.4,
+                "cp": 2,
+                "a": "L3"
+              }
+            ],
+            "marks": [
+              {
+                "t": 2.4,
+                "label": "Hütchen antippen"
+              },
+              {
+                "t": 4.9,
+                "label": "Seitenlinie antippen"
+              }
+            ]
+          }
+        },
+        {
+          "level": "mittel",
+          "name": "Ganze Breite mit Abwehr-Stopps",
+          "description": "Fünf Bahnen quer über das Feld, Startseite im Wechsel links und rechts. Sidestep über die ganze Breite (9 m) mit zwei Abwehr-Stopps bei 3 m und 6 m: kurz tief stehen, Boden antippen, weiter. An der Seitenlinie antippen, Rückweg im Kreuzschritt mit Blick nach vorne. 45 s, so viele Bahnen wie möglich.",
+          "progression": "Der Trainer klatscht, wann gestoppt wird – die Stopps sind nicht mehr vorhersehbar.",
+          "regression": "Nur ein Stopp in der Mitte; Rückweg locker laufen.",
+          "constraints": [
+            "Zwei Stopps pro Bahn",
+            "Rückweg im Kreuzschritt",
+            "Startseiten wechseln je Bahn"
+          ],
+          "coachingPoints": [
+            "Stopp so, dass du sofort einen Ball nach vorne spielen könntest.",
+            "Tipp den Boden vor deinen Füßen an, nicht neben dir.",
+            "Im Kreuzschritt zeigen Brust und Blick zum Netz."
+          ],
+          "intensity": 7,
+          "animation": {
+            "view": "half",
+            "noNet": true,
+            "actors": [
+              {
+                "id": "P1",
+                "team": "A",
+                "g": "m",
+                "label": "1",
+                "pos": [
+                  -4.3,
+                  8.7
+                ],
+                "face": 0
+              },
+              {
+                "id": "P2",
+                "team": "A",
+                "g": "f",
+                "label": "2",
+                "pos": [
+                  4.3,
+                  7.3
+                ],
+                "face": 0
+              },
+              {
+                "id": "P3",
+                "team": "A",
+                "g": "m",
+                "label": "3",
+                "pos": [
+                  -4.3,
+                  5.9
+                ],
+                "face": 0
+              },
+              {
+                "id": "P4",
+                "team": "A",
+                "g": "f",
+                "label": "4",
+                "pos": [
+                  4.3,
+                  4.5
+                ],
+                "face": 0
+              },
+              {
+                "id": "P5",
+                "team": "A",
+                "g": "f",
+                "label": "5",
+                "pos": [
+                  -4.3,
+                  3.1
+                ],
+                "face": 0
+              }
+            ],
+            "objects": [
+              {
+                "kind": "line",
+                "from": [
+                  -1.5,
+                  2.6
+                ],
+                "to": [
+                  -1.5,
+                  9.2
+                ]
+              },
+              {
+                "kind": "line",
+                "from": [
+                  1.5,
+                  2.6
+                ],
+                "to": [
+                  1.5,
+                  9.2
+                ]
+              }
+            ],
+            "moves": [
+              {
+                "a": "P1",
+                "t": 0.4,
+                "to": [
+                  -1.5,
+                  8.7
+                ],
+                "style": "shuffle",
+                "d": 1.3
+              },
+              {
+                "a": "P1",
+                "t": 2.3,
+                "to": [
+                  1.5,
+                  8.7
+                ],
+                "style": "shuffle",
+                "d": 1.4
+              },
+              {
+                "a": "P1",
+                "t": 4.3,
+                "to": [
+                  4.3,
+                  8.7
+                ],
+                "style": "shuffle",
+                "d": 1.3
+              },
+              {
+                "a": "P1",
+                "t": 6.3,
+                "to": [
+                  -4.3,
+                  8.7
+                ],
+                "style": "crossover",
+                "d": 2.7
+              },
+              {
+                "a": "P2",
+                "t": 0.4,
+                "to": [
+                  1.5,
+                  7.3
+                ],
+                "style": "shuffle",
+                "d": 1.3
+              },
+              {
+                "a": "P2",
+                "t": 2.3,
+                "to": [
+                  -1.5,
+                  7.3
+                ],
+                "style": "shuffle",
+                "d": 1.4
+              },
+              {
+                "a": "P2",
+                "t": 4.3,
+                "to": [
+                  -4.3,
+                  7.3
+                ],
+                "style": "shuffle",
+                "d": 1.3
+              },
+              {
+                "a": "P2",
+                "t": 6.3,
+                "to": [
+                  4.3,
+                  7.3
+                ],
+                "style": "crossover",
+                "d": 2.7
+              },
+              {
+                "a": "P3",
+                "t": 0.4,
+                "to": [
+                  -1.5,
+                  5.9
+                ],
+                "style": "shuffle",
+                "d": 1.3
+              },
+              {
+                "a": "P3",
+                "t": 2.3,
+                "to": [
+                  1.5,
+                  5.9
+                ],
+                "style": "shuffle",
+                "d": 1.4
+              },
+              {
+                "a": "P3",
+                "t": 4.3,
+                "to": [
+                  4.3,
+                  5.9
+                ],
+                "style": "shuffle",
+                "d": 1.3
+              },
+              {
+                "a": "P3",
+                "t": 6.3,
+                "to": [
+                  -4.3,
+                  5.9
+                ],
+                "style": "crossover",
+                "d": 2.7
+              },
+              {
+                "a": "P4",
+                "t": 0.4,
+                "to": [
+                  1.5,
+                  4.5
+                ],
+                "style": "shuffle",
+                "d": 1.3
+              },
+              {
+                "a": "P4",
+                "t": 2.3,
+                "to": [
+                  -1.5,
+                  4.5
+                ],
+                "style": "shuffle",
+                "d": 1.4
+              },
+              {
+                "a": "P4",
+                "t": 4.3,
+                "to": [
+                  -4.3,
+                  4.5
+                ],
+                "style": "shuffle",
+                "d": 1.3
+              },
+              {
+                "a": "P4",
+                "t": 6.3,
+                "to": [
+                  4.3,
+                  4.5
+                ],
+                "style": "crossover",
+                "d": 2.7
+              },
+              {
+                "a": "P5",
+                "t": 0.4,
+                "to": [
+                  -1.5,
+                  3.1
+                ],
+                "style": "shuffle",
+                "d": 1.3
+              },
+              {
+                "a": "P5",
+                "t": 2.3,
+                "to": [
+                  1.5,
+                  3.1
+                ],
+                "style": "shuffle",
+                "d": 1.4
+              },
+              {
+                "a": "P5",
+                "t": 4.3,
+                "to": [
+                  4.3,
+                  3.1
+                ],
+                "style": "shuffle",
+                "d": 1.3
+              },
+              {
+                "a": "P5",
+                "t": 6.3,
+                "to": [
+                  -4.3,
+                  3.1
+                ],
+                "style": "crossover",
+                "d": 2.7
+              }
+            ],
+            "touches": [],
+            "poses": [
+              {
+                "t": 1.8,
+                "a": "P1",
+                "pose": "squat",
+                "d": 0.4
+              },
+              {
+                "t": 3.8,
+                "a": "P1",
+                "pose": "squat",
+                "d": 0.4
+              },
+              {
+                "t": 5.7,
+                "a": "P1",
+                "pose": "squat",
+                "d": 0.5
+              },
+              {
+                "t": 9.1,
+                "a": "P1",
+                "pose": "ready",
+                "d": 0.6
+              },
+              {
+                "t": 1.8,
+                "a": "P2",
+                "pose": "squat",
+                "d": 0.4
+              },
+              {
+                "t": 3.8,
+                "a": "P2",
+                "pose": "squat",
+                "d": 0.4
+              },
+              {
+                "t": 5.7,
+                "a": "P2",
+                "pose": "squat",
+                "d": 0.5
+              },
+              {
+                "t": 9.1,
+                "a": "P2",
+                "pose": "ready",
+                "d": 0.6
+              },
+              {
+                "t": 1.8,
+                "a": "P3",
+                "pose": "squat",
+                "d": 0.4
+              },
+              {
+                "t": 3.8,
+                "a": "P3",
+                "pose": "squat",
+                "d": 0.4
+              },
+              {
+                "t": 5.7,
+                "a": "P3",
+                "pose": "squat",
+                "d": 0.5
+              },
+              {
+                "t": 9.1,
+                "a": "P3",
+                "pose": "ready",
+                "d": 0.6
+              },
+              {
+                "t": 1.8,
+                "a": "P4",
+                "pose": "squat",
+                "d": 0.4
+              },
+              {
+                "t": 3.8,
+                "a": "P4",
+                "pose": "squat",
+                "d": 0.4
+              },
+              {
+                "t": 5.7,
+                "a": "P4",
+                "pose": "squat",
+                "d": 0.5
+              },
+              {
+                "t": 9.1,
+                "a": "P4",
+                "pose": "ready",
+                "d": 0.6
+              },
+              {
+                "t": 1.8,
+                "a": "P5",
+                "pose": "squat",
+                "d": 0.4
+              },
+              {
+                "t": 3.8,
+                "a": "P5",
+                "pose": "squat",
+                "d": 0.4
+              },
+              {
+                "t": 5.7,
+                "a": "P5",
+                "pose": "squat",
+                "d": 0.5
+              },
+              {
+                "t": 9.1,
+                "a": "P5",
+                "pose": "ready",
+                "d": 0.6
+              }
+            ],
+            "cues": [
+              {
+                "t": 0.6,
+                "d": 1.3,
+                "cp": 0,
+                "a": "P3"
+              },
+              {
+                "t": 1.8,
+                "d": 1.2,
+                "cp": 1,
+                "a": "P2"
+              },
+              {
+                "t": 6.4,
+                "d": 1.6,
+                "cp": 2,
+                "a": "P1"
+              }
+            ],
+            "marks": [
+              {
+                "t": 1.8,
+                "label": "Abwehr-Stopp 1"
+              },
+              {
+                "t": 3.8,
+                "label": "Abwehr-Stopp 2"
+              },
+              {
+                "t": 6.3,
+                "label": "Rückweg Kreuzschritt"
+              }
+            ]
+          }
+        },
+        {
+          "level": "schwer",
+          "name": "Linien-Duell zu zweit",
+          "description": "Partner laufen nebeneinander (0,8 m Abstand) auf zwei Bahnen. Gemeinsamer Start an der linken Seitenlinie: Sidestep über die ganze Breite, Linie antippen, Kreuzschritt zurück, Linie antippen, wieder Sidestep. Wer zuerst die vierte Seitenlinie berührt, gewinnt die Runde. 2 Duelle à 15–20 s mit 10 s Pause, danach Partner wechseln.",
+          "progression": "Nach jeder Linie wechselt die Laufform auf Zuruf (Sidestep, Kreuzschritt, rückwärts).",
+          "regression": "Kein Duell, sondern eigene Bahn mit Zielzeit; nur Sidestep.",
+          "constraints": [
+            "Duell auf parallelen Bahnen",
+            "Jede Seitenlinie berühren",
+            "Sidestep hin, Kreuzschritt zurück"
+          ],
+          "coachingPoints": [
+            "Gewinnen wirst du durch schnelles Abbremsen an der Linie, nicht durch das Tempo dazwischen.",
+            "Die Hand berührt die Linie, nicht die Luft darüber.",
+            "Brust zum Netz, auch wenn du deinen Partner überholen willst."
+          ],
+          "intensity": 9,
+          "animation": {
+            "view": "half",
+            "noNet": true,
+            "actors": [
+              {
+                "id": "S1",
+                "team": "A",
+                "g": "f",
+                "label": "1",
+                "pos": [
+                  -4.3,
+                  8.6
+                ],
+                "face": 0
+              },
+              {
+                "id": "T1",
+                "team": "A",
+                "g": "m",
+                "label": "1",
+                "pos": [
+                  -4.3,
+                  7.8
+                ],
+                "face": 0
+              },
+              {
+                "id": "S2",
+                "team": "A",
+                "g": "m",
+                "label": "2",
+                "pos": [
+                  -4.3,
+                  6.4
+                ],
+                "face": 0
+              },
+              {
+                "id": "T2",
+                "team": "A",
+                "g": "f",
+                "label": "2",
+                "pos": [
+                  -4.3,
+                  5.6
+                ],
+                "face": 0
+              },
+              {
+                "id": "S3",
+                "team": "A",
+                "g": "f",
+                "label": "3",
+                "pos": [
+                  -4.3,
+                  4.2
+                ],
+                "face": 0
+              },
+              {
+                "id": "T3",
+                "team": "A",
+                "g": "m",
+                "label": "3",
+                "pos": [
+                  -4.3,
+                  3.4
+                ],
+                "face": 0
+              }
+            ],
+            "objects": [],
+            "moves": [
+              {
+                "a": "S1",
+                "t": 0.5,
+                "to": [
+                  4.3,
+                  8.6
+                ],
+                "style": "shuffle",
+                "d": 3.0
+              },
+              {
+                "a": "S1",
+                "t": 4.1,
+                "to": [
+                  -4.3,
+                  8.6
+                ],
+                "style": "crossover",
+                "d": 2.4
+              },
+              {
+                "a": "S1",
+                "t": 7.1,
+                "to": [
+                  4.3,
+                  8.6
+                ],
+                "style": "shuffle",
+                "d": 3.0
+              },
+              {
+                "a": "T1",
+                "t": 0.5,
+                "to": [
+                  4.3,
+                  7.8
+                ],
+                "style": "shuffle",
+                "d": 3.3
+              },
+              {
+                "a": "T1",
+                "t": 4.4,
+                "to": [
+                  -4.3,
+                  7.8
+                ],
+                "style": "crossover",
+                "d": 2.6
+              },
+              {
+                "a": "T1",
+                "t": 7.6,
+                "to": [
+                  4.3,
+                  7.8
+                ],
+                "style": "shuffle",
+                "d": 3.3
+              },
+              {
+                "a": "T2",
+                "t": 0.5,
+                "to": [
+                  4.3,
+                  5.6
+                ],
+                "style": "shuffle",
+                "d": 3.0
+              },
+              {
+                "a": "T2",
+                "t": 4.1,
+                "to": [
+                  -4.3,
+                  5.6
+                ],
+                "style": "crossover",
+                "d": 2.4
+              },
+              {
+                "a": "T2",
+                "t": 7.1,
+                "to": [
+                  4.3,
+                  5.6
+                ],
+                "style": "shuffle",
+                "d": 3.0
+              },
+              {
+                "a": "S2",
+                "t": 0.5,
+                "to": [
+                  4.3,
+                  6.4
+                ],
+                "style": "shuffle",
+                "d": 3.3
+              },
+              {
+                "a": "S2",
+                "t": 4.4,
+                "to": [
+                  -4.3,
+                  6.4
+                ],
+                "style": "crossover",
+                "d": 2.6
+              },
+              {
+                "a": "S2",
+                "t": 7.6,
+                "to": [
+                  4.3,
+                  6.4
+                ],
+                "style": "shuffle",
+                "d": 3.3
+              },
+              {
+                "a": "S3",
+                "t": 0.5,
+                "to": [
+                  4.3,
+                  4.2
+                ],
+                "style": "shuffle",
+                "d": 3.0
+              },
+              {
+                "a": "S3",
+                "t": 4.1,
+                "to": [
+                  -4.3,
+                  4.2
+                ],
+                "style": "crossover",
+                "d": 2.4
+              },
+              {
+                "a": "S3",
+                "t": 7.1,
+                "to": [
+                  4.3,
+                  4.2
+                ],
+                "style": "shuffle",
+                "d": 3.0
+              },
+              {
+                "a": "T3",
+                "t": 0.5,
+                "to": [
+                  4.3,
+                  3.4
+                ],
+                "style": "shuffle",
+                "d": 3.3
+              },
+              {
+                "a": "T3",
+                "t": 4.4,
+                "to": [
+                  -4.3,
+                  3.4
+                ],
+                "style": "crossover",
+                "d": 2.6
+              },
+              {
+                "a": "T3",
+                "t": 7.6,
+                "to": [
+                  4.3,
+                  3.4
+                ],
+                "style": "shuffle",
+                "d": 3.3
+              }
+            ],
+            "touches": [],
+            "poses": [
+              {
+                "t": 3.6,
+                "a": "S1",
+                "pose": "squat",
+                "d": 0.4
+              },
+              {
+                "t": 6.6,
+                "a": "S1",
+                "pose": "squat",
+                "d": 0.4
+              },
+              {
+                "t": 10.2,
+                "a": "S1",
+                "pose": "squat",
+                "d": 0.4
+              },
+              {
+                "t": 10.7,
+                "a": "S1",
+                "pose": "celebrate",
+                "d": 1.0
+              },
+              {
+                "t": 3.9,
+                "a": "T1",
+                "pose": "squat",
+                "d": 0.4
+              },
+              {
+                "t": 7.1,
+                "a": "T1",
+                "pose": "squat",
+                "d": 0.4
+              },
+              {
+                "t": 11.0,
+                "a": "T1",
+                "pose": "squat",
+                "d": 0.4
+              },
+              {
+                "t": 3.6,
+                "a": "T2",
+                "pose": "squat",
+                "d": 0.4
+              },
+              {
+                "t": 6.6,
+                "a": "T2",
+                "pose": "squat",
+                "d": 0.4
+              },
+              {
+                "t": 10.2,
+                "a": "T2",
+                "pose": "squat",
+                "d": 0.4
+              },
+              {
+                "t": 10.7,
+                "a": "T2",
+                "pose": "celebrate",
+                "d": 1.0
+              },
+              {
+                "t": 3.9,
+                "a": "S2",
+                "pose": "squat",
+                "d": 0.4
+              },
+              {
+                "t": 7.1,
+                "a": "S2",
+                "pose": "squat",
+                "d": 0.4
+              },
+              {
+                "t": 11.0,
+                "a": "S2",
+                "pose": "squat",
+                "d": 0.4
+              },
+              {
+                "t": 3.6,
+                "a": "S3",
+                "pose": "squat",
+                "d": 0.4
+              },
+              {
+                "t": 6.6,
+                "a": "S3",
+                "pose": "squat",
+                "d": 0.4
+              },
+              {
+                "t": 10.2,
+                "a": "S3",
+                "pose": "squat",
+                "d": 0.4
+              },
+              {
+                "t": 10.7,
+                "a": "S3",
+                "pose": "celebrate",
+                "d": 1.0
+              },
+              {
+                "t": 3.9,
+                "a": "T3",
+                "pose": "squat",
+                "d": 0.4
+              },
+              {
+                "t": 7.1,
+                "a": "T3",
+                "pose": "squat",
+                "d": 0.4
+              },
+              {
+                "t": 11.0,
+                "a": "T3",
+                "pose": "squat",
+                "d": 0.4
+              }
+            ],
+            "cues": [
+              {
+                "t": 1.0,
+                "d": 1.4,
+                "cp": 0,
+                "a": "S1"
+              },
+              {
+                "t": 3.6,
+                "d": 1.2,
+                "cp": 1,
+                "a": "T1"
+              },
+              {
+                "t": 4.8,
+                "d": 1.4,
+                "cp": 2,
+                "a": "S3"
+              }
+            ],
+            "marks": [
+              {
+                "t": 3.6,
+                "label": "Seitenlinie rechts"
+              },
+              {
+                "t": 6.6,
+                "label": "Seitenlinie links"
+              },
+              {
+                "t": 10.7,
+                "label": "Duell entschieden"
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "zw-farbstart-linien",
+      "title": "Farbstart: Reaktionslauf zu den Feldlinien",
+      "summary": "Der Trainer zeigt ein farbiges Leibchen, alle sprinten zur zugeordneten Feldlinie und zurück in die Mitte – Wahlreaktion statt fester Startrichtung, in der schweren Stufe mit Gegenregel.",
+      "goal": "Nach langen Erklärungen oder Wartezeiten Wachheit und Puls wieder herstellen: visuelles Signal erkennen, richtige Richtung wählen und explosiv starten.",
+      "rationale": "Im Spiel startet niemand auf einen Pfiff, sondern nach einer Wahrnehmung und Entscheidung. Die Zuordnung Farbe – Linie verlangt eine Wahlreaktion, die Gegenregel zusätzlich Hemmung der ersten Impulse – das holt die Aufmerksamkeit spürbar zurück. Weil die Ziele ganze Linien sind, laufen alle gleichzeitig ohne Gedränge; Unterschied zu den Antrittsserien der Athletik ist die Dauerbelastung von 30–45 s und der Entscheidungsanteil.",
+      "category": "zwischenuebung",
+      "focus": [
+        {
+          "focus": "athletik",
+          "weight": 3
+        },
+        {
+          "focus": "spielverstaendnis",
+          "weight": 1
+        }
+      ],
+      "levels": [
+        "einsteiger",
+        "freizeit",
+        "mixedliga",
+        "ambitioniert"
+      ],
+      "durationMin": 1.5,
+      "players": {
+        "min": 4,
+        "max": 16
+      },
+      "courts": 0,
+      "material": [
+        "leibchen"
+      ],
+      "intensity": 7,
+      "character": "dynamisch",
+      "contactsPerMin": 0,
+      "waitPct": 10,
+      "interval": {
+        "work": 30,
+        "rest": 15,
+        "rounds": 2
+      },
+      "errors": [
+        {
+          "error": "Spieler schauen auf die Mitspieler statt auf den Trainer und starten als Letzte.",
+          "correction": "Blick auf die Hand des Trainers, nicht auf die Nachbarn – wer wartet, bis andere laufen, ist im Spiel zu spät."
+        },
+        {
+          "error": "Start aus aufrechtem Stand mit Ausholschritt nach hinten.",
+          "correction": "Aus der Bereitschaftsstellung mit leicht gebeugten Knien starten, der erste Schritt geht direkt in Laufrichtung."
+        },
+        {
+          "error": "Zurück in die Mitte wird geschlendert, das nächste Signal kommt unvorbereitet.",
+          "correction": "Zügig zurück und vor dem nächsten Signal wieder in Bereitschaftsstellung stehen."
+        }
+      ],
+      "questions": [
+        "Wohin schaust du, um als Erste oder Erster loszulaufen?",
+        "Was hilft dir, bei der Gegenregel nicht in die falsche Richtung zu starten?"
+      ],
+      "mixedHints": [
+        "Die Wege zu den Linien sind je nach Startplatz unterschiedlich lang: Schnelle Spieler starten bewusst weiter weg von den Linien, so sind alle ähnlich lange unterwegs.",
+        "Wer bei der Gegenregel häufiger falsch startet, bekommt keine Strafe, sondern läuft einfach weiter – Ziel ist Aufmerksamkeit, nicht Auslese."
+      ],
+      "safety": [
+        "Vorher absprechen: Auf dem Rückweg zur Mitte wird nicht gesprintet, damit sich niemand frontal begegnet.",
+        "Abstand zu Wänden und Geräten hinter den Linien mind. 2 m; an der Grundlinie abbremsen, nicht dahinter auslaufen.",
+        "Herumliegende Bälle vorher in den Ballwagen."
+      ],
+      "tags": [
+        "Kreislauf",
+        "Reaktion",
+        "Wahrnehmung",
+        "Aufmerksamkeit",
+        "Farbsignal"
+      ],
+      "variants": [
+        {
+          "level": "leicht",
+          "name": "Zwei Farben: vor oder zurück",
+          "description": "Alle stehen verteilt in der Mitte der Feldhälfte in Bereitschaftsstellung. Der Trainer steht seitlich und hält ein rotes oder blaues Leibchen hoch. Rot = vorwärts zur Angriffslinie, Blau = umdrehen und zur Grundlinie. Linie antippen, im Trab zurück in die Mitte. Etwa alle 4–5 s ein neues Signal, 2 × 30 s.",
+          "progression": "Signale in kürzeren Abständen; zusätzlich die Seitenlinien mit Gelb und Grün einführen.",
+          "regression": "Der Trainer ruft die Farbe zusätzlich laut; nur gehend zurück.",
+          "constraints": [
+            "Nur Rot und Blau",
+            "Linie antippen",
+            "Zurück in die Mitte vor dem nächsten Signal"
+          ],
+          "coachingPoints": [
+            "Schau auf die Hand des Trainers, nicht auf die anderen.",
+            "Der erste Schritt zeigt sofort zur richtigen Linie.",
+            "Tipp die Linie an und komm zügig zurück in die Mitte."
+          ],
+          "intensity": 6,
+          "animation": {
+            "view": "half",
+            "noNet": true,
+            "actors": [
+              {
+                "id": "P1",
+                "team": "A",
+                "g": "f",
+                "pos": [
+                  -2.0,
+                  5.6
+                ]
+              },
+              {
+                "id": "P2",
+                "team": "A",
+                "g": "m",
+                "pos": [
+                  0.0,
+                  6.4
+                ]
+              },
+              {
+                "id": "P3",
+                "team": "A",
+                "g": "f",
+                "pos": [
+                  2.0,
+                  5.6
+                ]
+              },
+              {
+                "id": "P4",
+                "team": "A",
+                "g": "m",
+                "pos": [
+                  -1.2,
+                  7.2
+                ]
+              },
+              {
+                "id": "P5",
+                "team": "A",
+                "g": "f",
+                "pos": [
+                  1.2,
+                  7.2
+                ]
+              },
+              {
+                "id": "T",
+                "team": "C",
+                "g": "m",
+                "label": "T",
+                "pos": [
+                  6.0,
+                  6.0
+                ]
+              }
+            ],
+            "objects": [
+              {
+                "kind": "zone",
+                "rect": [
+                  -4.5,
+                  2.8,
+                  4.5,
+                  3.2
+                ],
+                "label": "Rot",
+                "color": "red"
+              },
+              {
+                "kind": "zone",
+                "rect": [
+                  -4.5,
+                  8.8,
+                  4.5,
+                  9.2
+                ],
+                "label": "Blau",
+                "color": "blue"
+              }
+            ],
+            "moves": [
+              {
+                "a": "P1",
+                "t": 1.25,
+                "to": [
+                  -2.0,
+                  3.3
+                ],
+                "style": "run",
+                "d": 0.84
+              },
+              {
+                "a": "P1",
+                "t": 2.74,
+                "to": [
+                  -2.0,
+                  5.6
+                ],
+                "style": "jog",
+                "d": 1.08
+              },
+              {
+                "a": "P1",
+                "t": 5.65,
+                "to": [
+                  -2.0,
+                  8.7
+                ],
+                "style": "run",
+                "d": 1.06
+              },
+              {
+                "a": "P1",
+                "t": 7.36,
+                "to": [
+                  -2.0,
+                  5.6
+                ],
+                "style": "jog",
+                "d": 1.39
+              },
+              {
+                "a": "P2",
+                "t": 1.25,
+                "to": [
+                  0.0,
+                  3.3
+                ],
+                "style": "run",
+                "d": 1.06
+              },
+              {
+                "a": "P2",
+                "t": 2.96,
+                "to": [
+                  0.0,
+                  6.4
+                ],
+                "style": "jog",
+                "d": 1.39
+              },
+              {
+                "a": "P2",
+                "t": 5.65,
+                "to": [
+                  0.0,
+                  8.7
+                ],
+                "style": "run",
+                "d": 0.84
+              },
+              {
+                "a": "P2",
+                "t": 7.14,
+                "to": [
+                  0.0,
+                  6.4
+                ],
+                "style": "jog",
+                "d": 1.08
+              },
+              {
+                "a": "P3",
+                "t": 1.25,
+                "to": [
+                  2.0,
+                  3.3
+                ],
+                "style": "run",
+                "d": 0.84
+              },
+              {
+                "a": "P3",
+                "t": 2.74,
+                "to": [
+                  2.0,
+                  5.6
+                ],
+                "style": "jog",
+                "d": 1.08
+              },
+              {
+                "a": "P3",
+                "t": 5.65,
+                "to": [
+                  2.0,
+                  8.7
+                ],
+                "style": "run",
+                "d": 1.06
+              },
+              {
+                "a": "P3",
+                "t": 7.36,
+                "to": [
+                  2.0,
+                  5.6
+                ],
+                "style": "jog",
+                "d": 1.39
+              },
+              {
+                "a": "P4",
+                "t": 1.25,
+                "to": [
+                  -1.2,
+                  3.3
+                ],
+                "style": "run",
+                "d": 1.28
+              },
+              {
+                "a": "P4",
+                "t": 3.18,
+                "to": [
+                  -1.2,
+                  7.2
+                ],
+                "style": "jog",
+                "d": 1.7
+              },
+              {
+                "a": "P4",
+                "t": 5.65,
+                "to": [
+                  -1.2,
+                  8.7
+                ],
+                "style": "run",
+                "d": 0.62
+              },
+              {
+                "a": "P4",
+                "t": 6.92,
+                "to": [
+                  -1.2,
+                  7.2
+                ],
+                "style": "jog",
+                "d": 0.78
+              },
+              {
+                "a": "P5",
+                "t": 1.25,
+                "to": [
+                  1.2,
+                  3.3
+                ],
+                "style": "run",
+                "d": 1.28
+              },
+              {
+                "a": "P5",
+                "t": 3.18,
+                "to": [
+                  1.2,
+                  7.2
+                ],
+                "style": "jog",
+                "d": 1.7
+              },
+              {
+                "a": "P5",
+                "t": 5.65,
+                "to": [
+                  1.2,
+                  8.7
+                ],
+                "style": "run",
+                "d": 0.62
+              },
+              {
+                "a": "P5",
+                "t": 6.92,
+                "to": [
+                  1.2,
+                  7.2
+                ],
+                "style": "jog",
+                "d": 0.78
+              }
+            ],
+            "touches": [],
+            "poses": [
+              {
+                "t": 0.2,
+                "a": "P1",
+                "pose": "ready",
+                "d": 0.7
+              },
+              {
+                "t": 2.14,
+                "a": "P1",
+                "pose": "squat",
+                "d": 0.5
+              },
+              {
+                "t": 6.76,
+                "a": "P1",
+                "pose": "squat",
+                "d": 0.5
+              },
+              {
+                "t": 0.2,
+                "a": "P2",
+                "pose": "ready",
+                "d": 0.7
+              },
+              {
+                "t": 2.36,
+                "a": "P2",
+                "pose": "squat",
+                "d": 0.5
+              },
+              {
+                "t": 6.54,
+                "a": "P2",
+                "pose": "squat",
+                "d": 0.5
+              },
+              {
+                "t": 0.2,
+                "a": "P3",
+                "pose": "ready",
+                "d": 0.7
+              },
+              {
+                "t": 2.14,
+                "a": "P3",
+                "pose": "squat",
+                "d": 0.5
+              },
+              {
+                "t": 6.76,
+                "a": "P3",
+                "pose": "squat",
+                "d": 0.5
+              },
+              {
+                "t": 0.2,
+                "a": "P4",
+                "pose": "ready",
+                "d": 0.7
+              },
+              {
+                "t": 2.58,
+                "a": "P4",
+                "pose": "squat",
+                "d": 0.5
+              },
+              {
+                "t": 6.32,
+                "a": "P4",
+                "pose": "squat",
+                "d": 0.5
+              },
+              {
+                "t": 0.2,
+                "a": "P5",
+                "pose": "ready",
+                "d": 0.7
+              },
+              {
+                "t": 2.58,
+                "a": "P5",
+                "pose": "squat",
+                "d": 0.5
+              },
+              {
+                "t": 6.32,
+                "a": "P5",
+                "pose": "squat",
+                "d": 0.5
+              },
+              {
+                "t": 1.0,
+                "a": "T",
+                "pose": "point",
+                "d": 0.8
+              },
+              {
+                "t": 5.4,
+                "a": "T",
+                "pose": "point",
+                "d": 0.8
+              }
+            ],
+            "cues": [
+              {
+                "t": 0.2,
+                "d": 1.0,
+                "cp": 0,
+                "a": "P2"
+              },
+              {
+                "t": 1.4,
+                "d": 1.3,
+                "cp": 1,
+                "a": "P1"
+              },
+              {
+                "t": 2.6,
+                "d": 1.4,
+                "cp": 2,
+                "a": "P3"
+              }
+            ],
+            "marks": [
+              {
+                "t": 1.0,
+                "label": "Trainer zeigt Rot"
+              },
+              {
+                "t": 5.4,
+                "label": "Trainer zeigt Blau"
+              }
+            ]
+          }
+        },
+        {
+          "level": "mittel",
+          "name": "Vier Farben, vier Linien",
+          "description": "Wie leicht, aber mit vier Farben: Rot = Angriffslinie, Blau = Grundlinie, Gelb = linke Seitenlinie, Grün = rechte Seitenlinie (aus Sicht zum Netz). Sprint zur Linie, tief antippen, zurück in die Mitte. Signale alle 3–4 s, 2 × 30 s.",
+          "progression": "Der Trainer zeigt zwei Leibchen nacheinander – beide Linien werden in dieser Reihenfolge angelaufen.",
+          "regression": "Nur drei Farben; Pause von 2 s in der Mitte vor dem nächsten Signal.",
+          "constraints": [
+            "Vier Farben",
+            "Sprint hin, Trab zurück",
+            "Tiefes Antippen der Linie"
+          ],
+          "coachingPoints": [
+            "Bereit sein, bevor das Leibchen hochgeht – Gewicht auf den Fußballen.",
+            "Seitlich startest du mit einem Drehschritt in Laufrichtung.",
+            "Bremse vor der Linie tief ab, als wolltest du einen Ball spielen."
+          ],
+          "intensity": 7,
+          "animation": {
+            "view": "half",
+            "noNet": true,
+            "actors": [
+              {
+                "id": "P1",
+                "team": "A",
+                "g": "m",
+                "pos": [
+                  -1.8,
+                  5.2
+                ]
+              },
+              {
+                "id": "P2",
+                "team": "A",
+                "g": "f",
+                "pos": [
+                  0.0,
+                  5.8
+                ]
+              },
+              {
+                "id": "P3",
+                "team": "A",
+                "g": "m",
+                "pos": [
+                  1.8,
+                  5.2
+                ]
+              },
+              {
+                "id": "P4",
+                "team": "A",
+                "g": "f",
+                "pos": [
+                  -1.6,
+                  7.0
+                ]
+              },
+              {
+                "id": "P5",
+                "team": "A",
+                "g": "m",
+                "pos": [
+                  0.4,
+                  7.4
+                ]
+              },
+              {
+                "id": "P6",
+                "team": "A",
+                "g": "f",
+                "pos": [
+                  1.8,
+                  6.8
+                ]
+              },
+              {
+                "id": "T",
+                "team": "C",
+                "g": "f",
+                "label": "T",
+                "pos": [
+                  6.0,
+                  6.0
+                ]
+              }
+            ],
+            "objects": [
+              {
+                "kind": "zone",
+                "rect": [
+                  -4.5,
+                  2.8,
+                  4.5,
+                  3.2
+                ],
+                "label": "Rot",
+                "color": "red"
+              },
+              {
+                "kind": "zone",
+                "rect": [
+                  -4.5,
+                  8.8,
+                  4.5,
+                  9.2
+                ],
+                "label": "Blau",
+                "color": "blue"
+              },
+              {
+                "kind": "zone",
+                "rect": [
+                  -4.7,
+                  3.3,
+                  -4.3,
+                  8.7
+                ],
+                "label": "Gelb",
+                "color": "yellow"
+              },
+              {
+                "kind": "zone",
+                "rect": [
+                  4.3,
+                  3.3,
+                  4.7,
+                  8.7
+                ],
+                "label": "Grün",
+                "color": "green"
+              }
+            ],
+            "moves": [
+              {
+                "a": "P1",
+                "t": 1.15,
+                "to": [
+                  -4.2,
+                  5.2
+                ],
+                "style": "sprint",
+                "d": 0.64
+              },
+              {
+                "a": "P1",
+                "t": 2.44,
+                "to": [
+                  -1.8,
+                  5.2
+                ],
+                "style": "jog",
+                "d": 1.12
+              },
+              {
+                "a": "P1",
+                "t": 5.65,
+                "to": [
+                  -1.8,
+                  3.3
+                ],
+                "style": "sprint",
+                "d": 0.55
+              },
+              {
+                "a": "P1",
+                "t": 6.85,
+                "to": [
+                  -1.8,
+                  5.2
+                ],
+                "style": "jog",
+                "d": 0.93
+              },
+              {
+                "a": "P1",
+                "t": 9.45,
+                "to": [
+                  4.2,
+                  5.2
+                ],
+                "style": "sprint",
+                "d": 1.29
+              },
+              {
+                "a": "P1",
+                "t": 11.39,
+                "to": [
+                  -1.8,
+                  5.2
+                ],
+                "style": "jog",
+                "d": 2.51
+              },
+              {
+                "a": "P2",
+                "t": 1.15,
+                "to": [
+                  -4.2,
+                  5.8
+                ],
+                "style": "sprint",
+                "d": 0.96
+              },
+              {
+                "a": "P2",
+                "t": 2.76,
+                "to": [
+                  0.0,
+                  5.8
+                ],
+                "style": "jog",
+                "d": 1.82
+              },
+              {
+                "a": "P2",
+                "t": 5.65,
+                "to": [
+                  0.0,
+                  3.3
+                ],
+                "style": "sprint",
+                "d": 0.65
+              },
+              {
+                "a": "P2",
+                "t": 6.95,
+                "to": [
+                  0.0,
+                  5.8
+                ],
+                "style": "jog",
+                "d": 1.16
+              },
+              {
+                "a": "P2",
+                "t": 9.45,
+                "to": [
+                  4.2,
+                  5.8
+                ],
+                "style": "sprint",
+                "d": 0.96
+              },
+              {
+                "a": "P2",
+                "t": 11.06,
+                "to": [
+                  0.0,
+                  5.8
+                ],
+                "style": "jog",
+                "d": 1.82
+              },
+              {
+                "a": "P3",
+                "t": 1.15,
+                "to": [
+                  -4.2,
+                  5.2
+                ],
+                "style": "sprint",
+                "d": 1.29
+              },
+              {
+                "a": "P3",
+                "t": 3.09,
+                "to": [
+                  1.8,
+                  5.2
+                ],
+                "style": "jog",
+                "d": 2.51
+              },
+              {
+                "a": "P3",
+                "t": 5.65,
+                "to": [
+                  1.8,
+                  3.3
+                ],
+                "style": "sprint",
+                "d": 0.55
+              },
+              {
+                "a": "P3",
+                "t": 6.85,
+                "to": [
+                  1.8,
+                  5.2
+                ],
+                "style": "jog",
+                "d": 0.93
+              },
+              {
+                "a": "P3",
+                "t": 9.45,
+                "to": [
+                  4.2,
+                  5.2
+                ],
+                "style": "sprint",
+                "d": 0.64
+              },
+              {
+                "a": "P3",
+                "t": 10.74,
+                "to": [
+                  1.8,
+                  5.2
+                ],
+                "style": "jog",
+                "d": 1.12
+              },
+              {
+                "a": "P4",
+                "t": 1.15,
+                "to": [
+                  -4.2,
+                  7.0
+                ],
+                "style": "sprint",
+                "d": 0.67
+              },
+              {
+                "a": "P4",
+                "t": 2.47,
+                "to": [
+                  -1.6,
+                  7.0
+                ],
+                "style": "jog",
+                "d": 1.2
+              },
+              {
+                "a": "P4",
+                "t": 5.65,
+                "to": [
+                  -1.6,
+                  3.3
+                ],
+                "style": "sprint",
+                "d": 0.87
+              },
+              {
+                "a": "P4",
+                "t": 7.17,
+                "to": [
+                  -1.6,
+                  7.0
+                ],
+                "style": "jog",
+                "d": 1.62
+              },
+              {
+                "a": "P4",
+                "t": 9.45,
+                "to": [
+                  4.2,
+                  7.0
+                ],
+                "style": "sprint",
+                "d": 1.25
+              },
+              {
+                "a": "P4",
+                "t": 11.35,
+                "to": [
+                  -1.6,
+                  7.0
+                ],
+                "style": "jog",
+                "d": 2.43
+              },
+              {
+                "a": "P5",
+                "t": 1.15,
+                "to": [
+                  -4.2,
+                  7.4
+                ],
+                "style": "sprint",
+                "d": 1.04
+              },
+              {
+                "a": "P5",
+                "t": 2.84,
+                "to": [
+                  0.4,
+                  7.4
+                ],
+                "style": "jog",
+                "d": 1.97
+              },
+              {
+                "a": "P5",
+                "t": 5.65,
+                "to": [
+                  0.4,
+                  3.3
+                ],
+                "style": "sprint",
+                "d": 0.95
+              },
+              {
+                "a": "P5",
+                "t": 7.25,
+                "to": [
+                  0.4,
+                  7.4
+                ],
+                "style": "jog",
+                "d": 1.78
+              },
+              {
+                "a": "P5",
+                "t": 9.45,
+                "to": [
+                  4.2,
+                  7.4
+                ],
+                "style": "sprint",
+                "d": 0.89
+              },
+              {
+                "a": "P5",
+                "t": 10.99,
+                "to": [
+                  0.4,
+                  7.4
+                ],
+                "style": "jog",
+                "d": 1.66
+              },
+              {
+                "a": "P6",
+                "t": 1.15,
+                "to": [
+                  -4.2,
+                  6.8
+                ],
+                "style": "sprint",
+                "d": 1.29
+              },
+              {
+                "a": "P6",
+                "t": 3.09,
+                "to": [
+                  1.8,
+                  6.8
+                ],
+                "style": "jog",
+                "d": 2.51
+              },
+              {
+                "a": "P6",
+                "t": 5.65,
+                "to": [
+                  1.8,
+                  3.3
+                ],
+                "style": "sprint",
+                "d": 0.84
+              },
+              {
+                "a": "P6",
+                "t": 7.14,
+                "to": [
+                  1.8,
+                  6.8
+                ],
+                "style": "jog",
+                "d": 1.55
+              },
+              {
+                "a": "P6",
+                "t": 9.45,
+                "to": [
+                  4.2,
+                  6.8
+                ],
+                "style": "sprint",
+                "d": 0.64
+              },
+              {
+                "a": "P6",
+                "t": 10.74,
+                "to": [
+                  1.8,
+                  6.8
+                ],
+                "style": "jog",
+                "d": 1.12
+              }
+            ],
+            "touches": [],
+            "poses": [
+              {
+                "t": 0.2,
+                "a": "P1",
+                "pose": "ready",
+                "d": 0.7
+              },
+              {
+                "t": 1.84,
+                "a": "P1",
+                "pose": "squat",
+                "d": 0.5
+              },
+              {
+                "t": 6.25,
+                "a": "P1",
+                "pose": "squat",
+                "d": 0.5
+              },
+              {
+                "t": 10.79,
+                "a": "P1",
+                "pose": "squat",
+                "d": 0.5
+              },
+              {
+                "t": 0.2,
+                "a": "P2",
+                "pose": "ready",
+                "d": 0.7
+              },
+              {
+                "t": 2.16,
+                "a": "P2",
+                "pose": "squat",
+                "d": 0.5
+              },
+              {
+                "t": 6.35,
+                "a": "P2",
+                "pose": "squat",
+                "d": 0.5
+              },
+              {
+                "t": 10.46,
+                "a": "P2",
+                "pose": "squat",
+                "d": 0.5
+              },
+              {
+                "t": 0.2,
+                "a": "P3",
+                "pose": "ready",
+                "d": 0.7
+              },
+              {
+                "t": 2.49,
+                "a": "P3",
+                "pose": "squat",
+                "d": 0.5
+              },
+              {
+                "t": 6.25,
+                "a": "P3",
+                "pose": "squat",
+                "d": 0.5
+              },
+              {
+                "t": 10.14,
+                "a": "P3",
+                "pose": "squat",
+                "d": 0.5
+              },
+              {
+                "t": 0.2,
+                "a": "P4",
+                "pose": "ready",
+                "d": 0.7
+              },
+              {
+                "t": 1.87,
+                "a": "P4",
+                "pose": "squat",
+                "d": 0.5
+              },
+              {
+                "t": 6.57,
+                "a": "P4",
+                "pose": "squat",
+                "d": 0.5
+              },
+              {
+                "t": 10.75,
+                "a": "P4",
+                "pose": "squat",
+                "d": 0.5
+              },
+              {
+                "t": 0.2,
+                "a": "P5",
+                "pose": "ready",
+                "d": 0.7
+              },
+              {
+                "t": 2.24,
+                "a": "P5",
+                "pose": "squat",
+                "d": 0.5
+              },
+              {
+                "t": 6.65,
+                "a": "P5",
+                "pose": "squat",
+                "d": 0.5
+              },
+              {
+                "t": 10.39,
+                "a": "P5",
+                "pose": "squat",
+                "d": 0.5
+              },
+              {
+                "t": 0.2,
+                "a": "P6",
+                "pose": "ready",
+                "d": 0.7
+              },
+              {
+                "t": 2.49,
+                "a": "P6",
+                "pose": "squat",
+                "d": 0.5
+              },
+              {
+                "t": 6.54,
+                "a": "P6",
+                "pose": "squat",
+                "d": 0.5
+              },
+              {
+                "t": 10.14,
+                "a": "P6",
+                "pose": "squat",
+                "d": 0.5
+              },
+              {
+                "t": 0.9,
+                "a": "T",
+                "pose": "point",
+                "d": 0.8
+              },
+              {
+                "t": 5.4,
+                "a": "T",
+                "pose": "point",
+                "d": 0.8
+              },
+              {
+                "t": 9.2,
+                "a": "T",
+                "pose": "point",
+                "d": 0.8
+              }
+            ],
+            "cues": [
+              {
+                "t": 0.2,
+                "d": 0.9,
+                "cp": 0,
+                "a": "P2"
+              },
+              {
+                "t": 1.3,
+                "d": 1.3,
+                "cp": 1,
+                "a": "P4"
+              },
+              {
+                "t": 6.0,
+                "d": 1.3,
+                "cp": 2,
+                "a": "P5"
+              }
+            ],
+            "marks": [
+              {
+                "t": 0.9,
+                "label": "Gelb: Seitenlinie links"
+              },
+              {
+                "t": 5.4,
+                "label": "Rot: Angriffslinie"
+              },
+              {
+                "t": 9.2,
+                "label": "Grün: Seitenlinie rechts"
+              }
+            ]
+          }
+        },
+        {
+          "level": "schwer",
+          "name": "Gegenregel: zur gegenüberliegenden Linie",
+          "description": "Vier Farben wie mittel, aber es gilt die Gegenlinie: Rot gezeigt = zur Grundlinie, Gelb gezeigt = zur rechten Seitenlinie usw. Der Trainer variiert das Tempo und täuscht gelegentlich an (Leibchen halb heben). Sprint, antippen, zurück. 2 × 30 s.",
+          "progression": "Der Trainer ruft eine Farbe und zeigt eine andere – es gilt immer das gezeigte Leibchen, gelaufen wird zur Gegenlinie.",
+          "regression": "Gegenregel nur für Rot und Blau, Seitenlinien normal.",
+          "constraints": [
+            "Gegenlinie zur gezeigten Farbe",
+            "Antäuschen erlaubt",
+            "Sprint hin, Trab zurück"
+          ],
+          "coachingPoints": [
+            "Erst die Farbe lesen, dann übersetzen, dann starten – der Start bleibt trotzdem explosiv.",
+            "Bleib in Bereitschaftsstellung, auch wenn der Trainer antäuscht.",
+            "Tipp die Linie tief an und schau sofort wieder zum Trainer."
+          ],
+          "intensity": 8,
+          "animation": {
+            "view": "half",
+            "noNet": true,
+            "actors": [
+              {
+                "id": "P1",
+                "team": "A",
+                "g": "f",
+                "pos": [
+                  -1.8,
+                  5.2
+                ]
+              },
+              {
+                "id": "P2",
+                "team": "A",
+                "g": "m",
+                "pos": [
+                  0.0,
+                  5.8
+                ]
+              },
+              {
+                "id": "P3",
+                "team": "A",
+                "g": "f",
+                "pos": [
+                  1.8,
+                  5.2
+                ]
+              },
+              {
+                "id": "P4",
+                "team": "A",
+                "g": "m",
+                "pos": [
+                  -1.6,
+                  7.0
+                ]
+              },
+              {
+                "id": "P5",
+                "team": "A",
+                "g": "f",
+                "pos": [
+                  0.4,
+                  7.4
+                ]
+              },
+              {
+                "id": "P6",
+                "team": "A",
+                "g": "m",
+                "pos": [
+                  1.8,
+                  6.8
+                ]
+              },
+              {
+                "id": "T",
+                "team": "C",
+                "g": "m",
+                "label": "T",
+                "pos": [
+                  6.0,
+                  6.0
+                ]
+              }
+            ],
+            "objects": [
+              {
+                "kind": "zone",
+                "rect": [
+                  -4.5,
+                  2.8,
+                  4.5,
+                  3.2
+                ],
+                "label": "Rot",
+                "color": "red"
+              },
+              {
+                "kind": "zone",
+                "rect": [
+                  -4.5,
+                  8.8,
+                  4.5,
+                  9.2
+                ],
+                "label": "Blau",
+                "color": "blue"
+              },
+              {
+                "kind": "zone",
+                "rect": [
+                  -4.7,
+                  3.3,
+                  -4.3,
+                  8.7
+                ],
+                "label": "Gelb",
+                "color": "yellow"
+              },
+              {
+                "kind": "zone",
+                "rect": [
+                  4.3,
+                  3.3,
+                  4.7,
+                  8.7
+                ],
+                "label": "Grün",
+                "color": "green"
+              }
+            ],
+            "moves": [
+              {
+                "a": "P1",
+                "t": 1.15,
+                "to": [
+                  -1.8,
+                  8.7
+                ],
+                "style": "sprint",
+                "d": 0.84
+              },
+              {
+                "a": "P1",
+                "t": 2.64,
+                "to": [
+                  -1.8,
+                  5.2
+                ],
+                "style": "jog",
+                "d": 1.55
+              },
+              {
+                "a": "P1",
+                "t": 5.15,
+                "to": [
+                  4.2,
+                  5.2
+                ],
+                "style": "sprint",
+                "d": 1.29
+              },
+              {
+                "a": "P1",
+                "t": 7.09,
+                "to": [
+                  -1.8,
+                  5.2
+                ],
+                "style": "jog",
+                "d": 2.51
+              },
+              {
+                "a": "P2",
+                "t": 1.15,
+                "to": [
+                  0.0,
+                  8.7
+                ],
+                "style": "sprint",
+                "d": 0.73
+              },
+              {
+                "a": "P2",
+                "t": 2.53,
+                "to": [
+                  0.0,
+                  5.8
+                ],
+                "style": "jog",
+                "d": 1.32
+              },
+              {
+                "a": "P2",
+                "t": 5.15,
+                "to": [
+                  4.2,
+                  5.8
+                ],
+                "style": "sprint",
+                "d": 0.96
+              },
+              {
+                "a": "P2",
+                "t": 6.76,
+                "to": [
+                  0.0,
+                  5.8
+                ],
+                "style": "jog",
+                "d": 1.82
+              },
+              {
+                "a": "P3",
+                "t": 1.15,
+                "to": [
+                  1.8,
+                  8.7
+                ],
+                "style": "sprint",
+                "d": 0.84
+              },
+              {
+                "a": "P3",
+                "t": 2.64,
+                "to": [
+                  1.8,
+                  5.2
+                ],
+                "style": "jog",
+                "d": 1.55
+              },
+              {
+                "a": "P3",
+                "t": 5.15,
+                "to": [
+                  4.2,
+                  5.2
+                ],
+                "style": "sprint",
+                "d": 0.64
+              },
+              {
+                "a": "P3",
+                "t": 6.44,
+                "to": [
+                  1.8,
+                  5.2
+                ],
+                "style": "jog",
+                "d": 1.12
+              },
+              {
+                "a": "P4",
+                "t": 1.15,
+                "to": [
+                  -1.6,
+                  8.7
+                ],
+                "style": "sprint",
+                "d": 0.51
+              },
+              {
+                "a": "P4",
+                "t": 2.31,
+                "to": [
+                  -1.6,
+                  7.0
+                ],
+                "style": "jog",
+                "d": 0.85
+              },
+              {
+                "a": "P4",
+                "t": 5.15,
+                "to": [
+                  4.2,
+                  7.0
+                ],
+                "style": "sprint",
+                "d": 1.25
+              },
+              {
+                "a": "P4",
+                "t": 7.05,
+                "to": [
+                  -1.6,
+                  7.0
+                ],
+                "style": "jog",
+                "d": 2.43
+              },
+              {
+                "a": "P5",
+                "t": 1.15,
+                "to": [
+                  0.4,
+                  8.7
+                ],
+                "style": "sprint",
+                "d": 0.44
+              },
+              {
+                "a": "P5",
+                "t": 2.24,
+                "to": [
+                  0.4,
+                  7.4
+                ],
+                "style": "jog",
+                "d": 0.7
+              },
+              {
+                "a": "P5",
+                "t": 5.15,
+                "to": [
+                  4.2,
+                  7.4
+                ],
+                "style": "sprint",
+                "d": 0.89
+              },
+              {
+                "a": "P5",
+                "t": 6.69,
+                "to": [
+                  0.4,
+                  7.4
+                ],
+                "style": "jog",
+                "d": 1.66
+              },
+              {
+                "a": "P6",
+                "t": 1.15,
+                "to": [
+                  1.8,
+                  8.7
+                ],
+                "style": "sprint",
+                "d": 0.55
+              },
+              {
+                "a": "P6",
+                "t": 2.35,
+                "to": [
+                  1.8,
+                  6.8
+                ],
+                "style": "jog",
+                "d": 0.93
+              },
+              {
+                "a": "P6",
+                "t": 5.15,
+                "to": [
+                  4.2,
+                  6.8
+                ],
+                "style": "sprint",
+                "d": 0.64
+              },
+              {
+                "a": "P6",
+                "t": 6.44,
+                "to": [
+                  1.8,
+                  6.8
+                ],
+                "style": "jog",
+                "d": 1.12
+              }
+            ],
+            "touches": [],
+            "poses": [
+              {
+                "t": 0.2,
+                "a": "P1",
+                "pose": "ready",
+                "d": 0.7
+              },
+              {
+                "t": 2.04,
+                "a": "P1",
+                "pose": "squat",
+                "d": 0.5
+              },
+              {
+                "t": 6.49,
+                "a": "P1",
+                "pose": "squat",
+                "d": 0.5
+              },
+              {
+                "t": 0.2,
+                "a": "P2",
+                "pose": "ready",
+                "d": 0.7
+              },
+              {
+                "t": 1.93,
+                "a": "P2",
+                "pose": "squat",
+                "d": 0.5
+              },
+              {
+                "t": 6.16,
+                "a": "P2",
+                "pose": "squat",
+                "d": 0.5
+              },
+              {
+                "t": 0.2,
+                "a": "P3",
+                "pose": "ready",
+                "d": 0.7
+              },
+              {
+                "t": 2.04,
+                "a": "P3",
+                "pose": "squat",
+                "d": 0.5
+              },
+              {
+                "t": 5.84,
+                "a": "P3",
+                "pose": "squat",
+                "d": 0.5
+              },
+              {
+                "t": 0.2,
+                "a": "P4",
+                "pose": "ready",
+                "d": 0.7
+              },
+              {
+                "t": 1.71,
+                "a": "P4",
+                "pose": "squat",
+                "d": 0.5
+              },
+              {
+                "t": 6.45,
+                "a": "P4",
+                "pose": "squat",
+                "d": 0.5
+              },
+              {
+                "t": 0.2,
+                "a": "P5",
+                "pose": "ready",
+                "d": 0.7
+              },
+              {
+                "t": 1.64,
+                "a": "P5",
+                "pose": "squat",
+                "d": 0.5
+              },
+              {
+                "t": 6.09,
+                "a": "P5",
+                "pose": "squat",
+                "d": 0.5
+              },
+              {
+                "t": 0.2,
+                "a": "P6",
+                "pose": "ready",
+                "d": 0.7
+              },
+              {
+                "t": 1.75,
+                "a": "P6",
+                "pose": "squat",
+                "d": 0.5
+              },
+              {
+                "t": 5.84,
+                "a": "P6",
+                "pose": "squat",
+                "d": 0.5
+              },
+              {
+                "t": 0.9,
+                "a": "T",
+                "pose": "point",
+                "d": 0.8
+              },
+              {
+                "t": 4.9,
+                "a": "T",
+                "pose": "point",
+                "d": 0.8
+              }
+            ],
+            "cues": [
+              {
+                "t": 0.2,
+                "d": 0.9,
+                "cp": 0,
+                "a": "P2"
+              },
+              {
+                "t": 1.4,
+                "d": 1.4,
+                "cp": 1,
+                "a": "P4"
+              },
+              {
+                "t": 5.4,
+                "d": 1.4,
+                "cp": 2,
+                "a": "P6"
+              }
+            ],
+            "marks": [
+              {
+                "t": 0.9,
+                "label": "Rot gezeigt → Lauf zu Blau"
+              },
+              {
+                "t": 4.9,
+                "label": "Gelb gezeigt → Lauf zu Grün"
+              }
+            ],
+            "wrong": {
+              "label": "Falsch: zur gezeigten statt zur Gegenfarbe gelaufen",
+              "moves": [
+                {
+                  "a": "P1",
+                  "t": 1.15,
+                  "to": [
+                    -1.8,
+                    3.3
+                  ],
+                  "style": "sprint",
+                  "d": 0.55
+                },
+                {
+                  "a": "P1",
+                  "t": 2.35,
+                  "to": [
+                    -1.8,
+                    5.2
+                  ],
+                  "style": "jog",
+                  "d": 0.93
+                },
+                {
+                  "a": "P1",
+                  "t": 5.15,
+                  "to": [
+                    -4.2,
+                    5.2
+                  ],
+                  "style": "sprint",
+                  "d": 0.64
+                },
+                {
+                  "a": "P1",
+                  "t": 6.44,
+                  "to": [
+                    -1.8,
+                    5.2
+                  ],
+                  "style": "jog",
+                  "d": 1.12
+                },
+                {
+                  "a": "P2",
+                  "t": 1.15,
+                  "to": [
+                    0.0,
+                    3.3
+                  ],
+                  "style": "sprint",
+                  "d": 0.65
+                },
+                {
+                  "a": "P2",
+                  "t": 2.45,
+                  "to": [
+                    0.0,
+                    5.8
+                  ],
+                  "style": "jog",
+                  "d": 1.16
+                },
+                {
+                  "a": "P2",
+                  "t": 5.15,
+                  "to": [
+                    -4.2,
+                    5.8
+                  ],
+                  "style": "sprint",
+                  "d": 0.96
+                },
+                {
+                  "a": "P2",
+                  "t": 6.76,
+                  "to": [
+                    0.0,
+                    5.8
+                  ],
+                  "style": "jog",
+                  "d": 1.82
+                },
+                {
+                  "a": "P3",
+                  "t": 1.15,
+                  "to": [
+                    1.8,
+                    3.3
+                  ],
+                  "style": "sprint",
+                  "d": 0.55
+                },
+                {
+                  "a": "P3",
+                  "t": 2.35,
+                  "to": [
+                    1.8,
+                    5.2
+                  ],
+                  "style": "jog",
+                  "d": 0.93
+                },
+                {
+                  "a": "P3",
+                  "t": 5.15,
+                  "to": [
+                    -4.2,
+                    5.2
+                  ],
+                  "style": "sprint",
+                  "d": 1.29
+                },
+                {
+                  "a": "P3",
+                  "t": 7.09,
+                  "to": [
+                    1.8,
+                    5.2
+                  ],
+                  "style": "jog",
+                  "d": 2.51
+                },
+                {
+                  "a": "P4",
+                  "t": 1.15,
+                  "to": [
+                    -1.6,
+                    3.3
+                  ],
+                  "style": "sprint",
+                  "d": 0.87
+                },
+                {
+                  "a": "P4",
+                  "t": 2.67,
+                  "to": [
+                    -1.6,
+                    7.0
+                  ],
+                  "style": "jog",
+                  "d": 1.62
+                },
+                {
+                  "a": "P4",
+                  "t": 5.15,
+                  "to": [
+                    -4.2,
+                    7.0
+                  ],
+                  "style": "sprint",
+                  "d": 0.67
+                },
+                {
+                  "a": "P4",
+                  "t": 6.47,
+                  "to": [
+                    -1.6,
+                    7.0
+                  ],
+                  "style": "jog",
+                  "d": 1.2
+                },
+                {
+                  "a": "P5",
+                  "t": 1.15,
+                  "to": [
+                    0.4,
+                    3.3
+                  ],
+                  "style": "sprint",
+                  "d": 0.95
+                },
+                {
+                  "a": "P5",
+                  "t": 2.75,
+                  "to": [
+                    0.4,
+                    7.4
+                  ],
+                  "style": "jog",
+                  "d": 1.78
+                },
+                {
+                  "a": "P5",
+                  "t": 5.15,
+                  "to": [
+                    -4.2,
+                    7.4
+                  ],
+                  "style": "sprint",
+                  "d": 1.04
+                },
+                {
+                  "a": "P5",
+                  "t": 6.84,
+                  "to": [
+                    0.4,
+                    7.4
+                  ],
+                  "style": "jog",
+                  "d": 1.97
+                },
+                {
+                  "a": "P6",
+                  "t": 1.15,
+                  "to": [
+                    1.8,
+                    3.3
+                  ],
+                  "style": "sprint",
+                  "d": 0.84
+                },
+                {
+                  "a": "P6",
+                  "t": 2.64,
+                  "to": [
+                    1.8,
+                    6.8
+                  ],
+                  "style": "jog",
+                  "d": 1.55
+                },
+                {
+                  "a": "P6",
+                  "t": 5.15,
+                  "to": [
+                    -4.2,
+                    6.8
+                  ],
+                  "style": "sprint",
+                  "d": 1.29
+                },
+                {
+                  "a": "P6",
+                  "t": 7.09,
+                  "to": [
+                    1.8,
+                    6.8
+                  ],
+                  "style": "jog",
+                  "d": 2.51
+                }
+              ],
+              "cues": [
+                {
+                  "t": 1.4,
+                  "d": 1.8,
+                  "text": "Rot gezeigt – aber die Regel heißt: Gegenlinie! Erst denken, dann starten."
+                }
+              ]
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "zw-hampelmann-block",
+      "title": "Hampelmann-Block-Kombination",
+      "summary": "Hampelmänner im Rhythmus, unterbrochen von Blocksprüngen, Sidesteps und Abwehrstellung – am Platz, ohne Netz und Material, in der schweren Stufe auf Zuruf.",
+      "goal": "In 60 s am Platz den Puls deutlich anheben, Arme und Schultern aktivieren und die Blockbewegung (Hände nach oben vorne) in den Rhythmus einbauen.",
+      "rationale": "Hampelmänner sind sofort ohne Aufbau startbar und bringen über den großen Muskeleinsatz von Armen und Beinen den Kreislauf schnell hoch. Die eingestreuten Blocksprünge machen daraus eine volleyballnahe Bewegung, die Zurufe in der schweren Stufe fordern Aufmerksamkeit und schnelles Umschalten. Die geringe Sprunghöhe der Hampelmänner hält die Belastung für Sehnen und Gelenke niedrig.",
+      "category": "zwischenuebung",
+      "focus": [
+        {
+          "focus": "athletik",
+          "weight": 3
+        },
+        {
+          "focus": "block",
+          "weight": 1
+        }
+      ],
+      "levels": [
+        "einsteiger",
+        "freizeit",
+        "mixedliga",
+        "ambitioniert"
+      ],
+      "durationMin": 1,
+      "players": {
+        "min": 2,
+        "max": 16
+      },
+      "courts": 0,
+      "material": [],
+      "intensity": 7,
+      "character": "dynamisch",
+      "contactsPerMin": 0,
+      "waitPct": 5,
+      "interval": {
+        "work": 20,
+        "rest": 10,
+        "rounds": 2
+      },
+      "errors": [
+        {
+          "error": "Hampelmänner mit durchgestreckten Knien und harter Landung auf der Ferse.",
+          "correction": "Leise auf dem Vorfuß landen, Knie bleiben weich – man soll die Gruppe kaum hören."
+        },
+        {
+          "error": "Beim Blocksprung gehen die Arme seitlich statt nach vorne oben.",
+          "correction": "Hände starten vor der Brust und schieben nach oben vorne, als läge dort die Netzkante."
+        },
+        {
+          "error": "Nach dem Sidestep wird aus der Bewegung schräg gesprungen.",
+          "correction": "Erst Füße parallel stellen, dann senkrecht springen."
+        }
+      ],
+      "questions": [
+        "Wie leise kannst du landen, ohne langsamer zu werden?",
+        "Wohin zeigen deine Hände beim Blocksprung?"
+      ],
+      "mixedHints": [
+        "Wer Knie- oder Sprunggelenksbeschwerden hat, macht Hampelmänner als Schrittvariante (seitlicher Ausfallschritt im Wechsel) und ersetzt den Blocksprung durch Strecken auf die Zehenspitzen.",
+        "Sprungstarke Spieler betonen die Landung, nicht die Höhe – alle springen im selben Rhythmus, damit niemand den Takt verliert."
+      ],
+      "safety": [
+        "Mind. 2 m Abstand in alle Richtungen, damit Arme und Sidesteps niemanden treffen.",
+        "Nur nach vorherigem Aufwärmen; bei Schmerz an Knie oder Achillessehne auf die Schrittvariante wechseln."
+      ],
+      "tags": [
+        "Kreislauf",
+        "Hampelmann",
+        "Blocksprung",
+        "ohne Material",
+        "am Platz"
+      ],
+      "variants": [
+        {
+          "level": "leicht",
+          "name": "4 Hampelmänner + 1 Strecksprung",
+          "description": "Alle stehen verteilt in zwei Reihen mit Blick in dieselbe Richtung. Vier Hampelmänner im ruhigen Takt, danach ein beidbeiniger Strecksprung mit beiden Armen nach oben, leise landen. 20 s Belastung, 10 s Pause, 2 Runden. Wer nicht springen möchte, geht beim Strecksprung nur auf die Zehenspitzen.",
+          "progression": "Den Strecksprung als Blocksprung ausführen (Hände vor der Brust starten und nach oben vorne schieben).",
+          "regression": "Hampelmänner ohne Sprung als seitliches Antippen der Füße mit Armkreis.",
+          "constraints": [
+            "Fester Takt 4 + 1",
+            "Leise Landung",
+            "Schrittvariante jederzeit erlaubt"
+          ],
+          "coachingPoints": [
+            "Lande so leise, dass du die Hallenmusik weiter hörst.",
+            "Beim Strecksprung zeigen deine Fingerspitzen zur Hallendecke.",
+            "Ohne Sprung: auf die Zehenspitzen und ganz lang machen."
+          ],
+          "intensity": 6,
+          "animation": {
+            "view": "half",
+            "noNet": true,
+            "actors": [
+              {
+                "id": "P1",
+                "team": "A",
+                "g": "f",
+                "label": "1",
+                "pos": [
+                  -3,
+                  4.0
+                ],
+                "face": 0
+              },
+              {
+                "id": "P2",
+                "team": "A",
+                "g": "m",
+                "label": "2",
+                "pos": [
+                  0,
+                  4.0
+                ],
+                "face": 0
+              },
+              {
+                "id": "P3",
+                "team": "A",
+                "g": "f",
+                "label": "3",
+                "pos": [
+                  3,
+                  4.0
+                ],
+                "face": 0
+              },
+              {
+                "id": "P4",
+                "team": "A",
+                "g": "m",
+                "label": "4",
+                "pos": [
+                  -3,
+                  6.5
+                ],
+                "face": 0
+              },
+              {
+                "id": "P5",
+                "team": "A",
+                "g": "f",
+                "label": "5",
+                "pos": [
+                  0,
+                  6.5
+                ],
+                "face": 0
+              },
+              {
+                "id": "P6",
+                "team": "A",
+                "g": "m",
+                "label": "6",
+                "pos": [
+                  3,
+                  6.5
+                ],
+                "face": 0
+              }
+            ],
+            "objects": [],
+            "moves": [],
+            "touches": [],
+            "poses": [
+              {
+                "t": 0.3,
+                "a": "P1",
+                "pose": "jumpjack",
+                "d": 3.2,
+                "reps": 4
+              },
+              {
+                "t": 3.6,
+                "a": "P1",
+                "pose": "jump",
+                "d": 0.8
+              },
+              {
+                "t": 4.6,
+                "a": "P1",
+                "pose": "jumpjack",
+                "d": 3.2,
+                "reps": 4
+              },
+              {
+                "t": 7.9,
+                "a": "P1",
+                "pose": "jump",
+                "d": 0.8
+              },
+              {
+                "t": 0.3,
+                "a": "P2",
+                "pose": "jumpjack",
+                "d": 3.2,
+                "reps": 4
+              },
+              {
+                "t": 3.6,
+                "a": "P2",
+                "pose": "jump",
+                "d": 0.8
+              },
+              {
+                "t": 4.6,
+                "a": "P2",
+                "pose": "jumpjack",
+                "d": 3.2,
+                "reps": 4
+              },
+              {
+                "t": 7.9,
+                "a": "P2",
+                "pose": "jump",
+                "d": 0.8
+              },
+              {
+                "t": 0.3,
+                "a": "P3",
+                "pose": "jumpjack",
+                "d": 3.2,
+                "reps": 4
+              },
+              {
+                "t": 3.6,
+                "a": "P3",
+                "pose": "jump",
+                "d": 0.8
+              },
+              {
+                "t": 4.6,
+                "a": "P3",
+                "pose": "jumpjack",
+                "d": 3.2,
+                "reps": 4
+              },
+              {
+                "t": 7.9,
+                "a": "P3",
+                "pose": "jump",
+                "d": 0.8
+              },
+              {
+                "t": 0.3,
+                "a": "P4",
+                "pose": "jumpjack",
+                "d": 3.2,
+                "reps": 4
+              },
+              {
+                "t": 3.6,
+                "a": "P4",
+                "pose": "jump",
+                "d": 0.8
+              },
+              {
+                "t": 4.6,
+                "a": "P4",
+                "pose": "jumpjack",
+                "d": 3.2,
+                "reps": 4
+              },
+              {
+                "t": 7.9,
+                "a": "P4",
+                "pose": "jump",
+                "d": 0.8
+              },
+              {
+                "t": 0.3,
+                "a": "P5",
+                "pose": "jumpjack",
+                "d": 3.2,
+                "reps": 4
+              },
+              {
+                "t": 3.6,
+                "a": "P5",
+                "pose": "jump",
+                "d": 0.8
+              },
+              {
+                "t": 4.6,
+                "a": "P5",
+                "pose": "jumpjack",
+                "d": 3.2,
+                "reps": 4
+              },
+              {
+                "t": 7.9,
+                "a": "P5",
+                "pose": "jump",
+                "d": 0.8
+              },
+              {
+                "t": 0.3,
+                "a": "P6",
+                "pose": "jumpjack",
+                "d": 3.2,
+                "reps": 4
+              },
+              {
+                "t": 3.6,
+                "a": "P6",
+                "pose": "stretchup",
+                "d": 0.8
+              },
+              {
+                "t": 4.6,
+                "a": "P6",
+                "pose": "jumpjack",
+                "d": 3.2,
+                "reps": 4
+              },
+              {
+                "t": 7.9,
+                "a": "P6",
+                "pose": "stretchup",
+                "d": 0.8
+              }
+            ],
+            "cues": [
+              {
+                "t": 0.6,
+                "d": 1.4,
+                "cp": 0,
+                "a": "P2"
+              },
+              {
+                "t": 3.4,
+                "d": 1.2,
+                "cp": 1,
+                "a": "P1"
+              },
+              {
+                "t": 3.8,
+                "d": 1.4,
+                "cp": 2,
+                "a": "P6"
+              }
+            ],
+            "marks": [
+              {
+                "t": 3.6,
+                "label": "Strecksprung"
+              },
+              {
+                "t": 7.9,
+                "label": "Strecksprung"
+              }
+            ]
+          }
+        },
+        {
+          "level": "mittel",
+          "name": "Hampelmann, Sidestep, Blockpaar",
+          "description": "Drei Hampelmänner, dann ein Sidestep (ca. 1,2 m) nach links mit Blocksprung, Sidestep zurück mit zweitem Blocksprung. Nächster Durchgang mit Sidestep nach rechts. 2 × 20 s, Pause 10 s.",
+          "progression": "Zwei Sidesteps pro Seite (2,5 m) mit Kreuzschritt; Tempo der Hampelmänner erhöhen.",
+          "regression": "Nur ein Blocksprung pro Durchgang, Rückweg ohne Sprung.",
+          "constraints": [
+            "3 Hampelmänner pro Block",
+            "Sidestep links und rechts im Wechsel",
+            "Zwei Blocksprünge pro Durchgang"
+          ],
+          "coachingPoints": [
+            "Bleib im Takt – der Hampelmann geht ohne Pause in den Sidestep über.",
+            "Schieb die Hände beim Block nach oben vorne über eine gedachte Netzkante.",
+            "Landung dort, wo du abgesprungen bist."
+          ],
+          "intensity": 7,
+          "animation": {
+            "view": "half",
+            "noNet": true,
+            "actors": [
+              {
+                "id": "P1",
+                "team": "A",
+                "g": "m",
+                "label": "1",
+                "pos": [
+                  -3,
+                  4.0
+                ],
+                "face": 0
+              },
+              {
+                "id": "P2",
+                "team": "A",
+                "g": "f",
+                "label": "2",
+                "pos": [
+                  0,
+                  4.0
+                ],
+                "face": 0
+              },
+              {
+                "id": "P3",
+                "team": "A",
+                "g": "m",
+                "label": "3",
+                "pos": [
+                  3,
+                  4.0
+                ],
+                "face": 0
+              },
+              {
+                "id": "P4",
+                "team": "A",
+                "g": "f",
+                "label": "4",
+                "pos": [
+                  -3,
+                  6.5
+                ],
+                "face": 0
+              },
+              {
+                "id": "P5",
+                "team": "A",
+                "g": "m",
+                "label": "5",
+                "pos": [
+                  0,
+                  6.5
+                ],
+                "face": 0
+              },
+              {
+                "id": "P6",
+                "team": "A",
+                "g": "f",
+                "label": "6",
+                "pos": [
+                  3,
+                  6.5
+                ],
+                "face": 0
+              }
+            ],
+            "objects": [],
+            "moves": [
+              {
+                "a": "P1",
+                "t": 2.8,
+                "to": [
+                  -4.2,
+                  4.0
+                ],
+                "style": "shuffle",
+                "d": 0.6
+              },
+              {
+                "a": "P1",
+                "t": 4.4,
+                "to": [
+                  -3,
+                  4.0
+                ],
+                "style": "shuffle",
+                "d": 0.6
+              },
+              {
+                "a": "P1",
+                "t": 8.5,
+                "to": [
+                  -1.8,
+                  4.0
+                ],
+                "style": "shuffle",
+                "d": 0.6
+              },
+              {
+                "a": "P1",
+                "t": 10.1,
+                "to": [
+                  -3,
+                  4.0
+                ],
+                "style": "shuffle",
+                "d": 0.6
+              },
+              {
+                "a": "P2",
+                "t": 2.8,
+                "to": [
+                  -1.2,
+                  4.0
+                ],
+                "style": "shuffle",
+                "d": 0.6
+              },
+              {
+                "a": "P2",
+                "t": 4.4,
+                "to": [
+                  0,
+                  4.0
+                ],
+                "style": "shuffle",
+                "d": 0.6
+              },
+              {
+                "a": "P2",
+                "t": 8.5,
+                "to": [
+                  1.2,
+                  4.0
+                ],
+                "style": "shuffle",
+                "d": 0.6
+              },
+              {
+                "a": "P2",
+                "t": 10.1,
+                "to": [
+                  0,
+                  4.0
+                ],
+                "style": "shuffle",
+                "d": 0.6
+              },
+              {
+                "a": "P3",
+                "t": 2.8,
+                "to": [
+                  1.8,
+                  4.0
+                ],
+                "style": "shuffle",
+                "d": 0.6
+              },
+              {
+                "a": "P3",
+                "t": 4.4,
+                "to": [
+                  3,
+                  4.0
+                ],
+                "style": "shuffle",
+                "d": 0.6
+              },
+              {
+                "a": "P3",
+                "t": 8.5,
+                "to": [
+                  4.2,
+                  4.0
+                ],
+                "style": "shuffle",
+                "d": 0.6
+              },
+              {
+                "a": "P3",
+                "t": 10.1,
+                "to": [
+                  3,
+                  4.0
+                ],
+                "style": "shuffle",
+                "d": 0.6
+              },
+              {
+                "a": "P4",
+                "t": 2.8,
+                "to": [
+                  -4.2,
+                  6.5
+                ],
+                "style": "shuffle",
+                "d": 0.6
+              },
+              {
+                "a": "P4",
+                "t": 4.4,
+                "to": [
+                  -3,
+                  6.5
+                ],
+                "style": "shuffle",
+                "d": 0.6
+              },
+              {
+                "a": "P4",
+                "t": 8.5,
+                "to": [
+                  -1.8,
+                  6.5
+                ],
+                "style": "shuffle",
+                "d": 0.6
+              },
+              {
+                "a": "P4",
+                "t": 10.1,
+                "to": [
+                  -3,
+                  6.5
+                ],
+                "style": "shuffle",
+                "d": 0.6
+              },
+              {
+                "a": "P5",
+                "t": 2.8,
+                "to": [
+                  -1.2,
+                  6.5
+                ],
+                "style": "shuffle",
+                "d": 0.6
+              },
+              {
+                "a": "P5",
+                "t": 4.4,
+                "to": [
+                  0,
+                  6.5
+                ],
+                "style": "shuffle",
+                "d": 0.6
+              },
+              {
+                "a": "P5",
+                "t": 8.5,
+                "to": [
+                  1.2,
+                  6.5
+                ],
+                "style": "shuffle",
+                "d": 0.6
+              },
+              {
+                "a": "P5",
+                "t": 10.1,
+                "to": [
+                  0,
+                  6.5
+                ],
+                "style": "shuffle",
+                "d": 0.6
+              },
+              {
+                "a": "P6",
+                "t": 2.8,
+                "to": [
+                  1.8,
+                  6.5
+                ],
+                "style": "shuffle",
+                "d": 0.6
+              },
+              {
+                "a": "P6",
+                "t": 4.4,
+                "to": [
+                  3,
+                  6.5
+                ],
+                "style": "shuffle",
+                "d": 0.6
+              },
+              {
+                "a": "P6",
+                "t": 8.5,
+                "to": [
+                  4.2,
+                  6.5
+                ],
+                "style": "shuffle",
+                "d": 0.6
+              },
+              {
+                "a": "P6",
+                "t": 10.1,
+                "to": [
+                  3,
+                  6.5
+                ],
+                "style": "shuffle",
+                "d": 0.6
+              }
+            ],
+            "touches": [],
+            "poses": [
+              {
+                "t": 0.3,
+                "a": "P1",
+                "pose": "jumpjack",
+                "d": 2.4,
+                "reps": 3
+              },
+              {
+                "t": 3.5,
+                "a": "P1",
+                "pose": "jump",
+                "d": 0.8
+              },
+              {
+                "t": 5.1,
+                "a": "P1",
+                "pose": "jump",
+                "d": 0.8
+              },
+              {
+                "t": 6.0,
+                "a": "P1",
+                "pose": "jumpjack",
+                "d": 2.4,
+                "reps": 3
+              },
+              {
+                "t": 9.2,
+                "a": "P1",
+                "pose": "jump",
+                "d": 0.8
+              },
+              {
+                "t": 10.8,
+                "a": "P1",
+                "pose": "jump",
+                "d": 0.8
+              },
+              {
+                "t": 0.3,
+                "a": "P2",
+                "pose": "jumpjack",
+                "d": 2.4,
+                "reps": 3
+              },
+              {
+                "t": 3.5,
+                "a": "P2",
+                "pose": "jump",
+                "d": 0.8
+              },
+              {
+                "t": 5.1,
+                "a": "P2",
+                "pose": "jump",
+                "d": 0.8
+              },
+              {
+                "t": 6.0,
+                "a": "P2",
+                "pose": "jumpjack",
+                "d": 2.4,
+                "reps": 3
+              },
+              {
+                "t": 9.2,
+                "a": "P2",
+                "pose": "jump",
+                "d": 0.8
+              },
+              {
+                "t": 10.8,
+                "a": "P2",
+                "pose": "jump",
+                "d": 0.8
+              },
+              {
+                "t": 0.3,
+                "a": "P3",
+                "pose": "jumpjack",
+                "d": 2.4,
+                "reps": 3
+              },
+              {
+                "t": 3.5,
+                "a": "P3",
+                "pose": "jump",
+                "d": 0.8
+              },
+              {
+                "t": 5.1,
+                "a": "P3",
+                "pose": "jump",
+                "d": 0.8
+              },
+              {
+                "t": 6.0,
+                "a": "P3",
+                "pose": "jumpjack",
+                "d": 2.4,
+                "reps": 3
+              },
+              {
+                "t": 9.2,
+                "a": "P3",
+                "pose": "jump",
+                "d": 0.8
+              },
+              {
+                "t": 10.8,
+                "a": "P3",
+                "pose": "jump",
+                "d": 0.8
+              },
+              {
+                "t": 0.3,
+                "a": "P4",
+                "pose": "jumpjack",
+                "d": 2.4,
+                "reps": 3
+              },
+              {
+                "t": 3.5,
+                "a": "P4",
+                "pose": "jump",
+                "d": 0.8
+              },
+              {
+                "t": 5.1,
+                "a": "P4",
+                "pose": "jump",
+                "d": 0.8
+              },
+              {
+                "t": 6.0,
+                "a": "P4",
+                "pose": "jumpjack",
+                "d": 2.4,
+                "reps": 3
+              },
+              {
+                "t": 9.2,
+                "a": "P4",
+                "pose": "jump",
+                "d": 0.8
+              },
+              {
+                "t": 10.8,
+                "a": "P4",
+                "pose": "jump",
+                "d": 0.8
+              },
+              {
+                "t": 0.3,
+                "a": "P5",
+                "pose": "jumpjack",
+                "d": 2.4,
+                "reps": 3
+              },
+              {
+                "t": 3.5,
+                "a": "P5",
+                "pose": "jump",
+                "d": 0.8
+              },
+              {
+                "t": 5.1,
+                "a": "P5",
+                "pose": "jump",
+                "d": 0.8
+              },
+              {
+                "t": 6.0,
+                "a": "P5",
+                "pose": "jumpjack",
+                "d": 2.4,
+                "reps": 3
+              },
+              {
+                "t": 9.2,
+                "a": "P5",
+                "pose": "jump",
+                "d": 0.8
+              },
+              {
+                "t": 10.8,
+                "a": "P5",
+                "pose": "jump",
+                "d": 0.8
+              },
+              {
+                "t": 0.3,
+                "a": "P6",
+                "pose": "jumpjack",
+                "d": 2.4,
+                "reps": 3
+              },
+              {
+                "t": 3.5,
+                "a": "P6",
+                "pose": "jump",
+                "d": 0.8
+              },
+              {
+                "t": 5.1,
+                "a": "P6",
+                "pose": "jump",
+                "d": 0.8
+              },
+              {
+                "t": 6.0,
+                "a": "P6",
+                "pose": "jumpjack",
+                "d": 2.4,
+                "reps": 3
+              },
+              {
+                "t": 9.2,
+                "a": "P6",
+                "pose": "jump",
+                "d": 0.8
+              },
+              {
+                "t": 10.8,
+                "a": "P6",
+                "pose": "jump",
+                "d": 0.8
+              }
+            ],
+            "cues": [
+              {
+                "t": 0.6,
+                "d": 1.4,
+                "cp": 0,
+                "a": "P5"
+              },
+              {
+                "t": 3.3,
+                "d": 1.3,
+                "cp": 1,
+                "a": "P2"
+              },
+              {
+                "t": 4.6,
+                "d": 1.3,
+                "cp": 2,
+                "a": "P4"
+              }
+            ],
+            "marks": [
+              {
+                "t": 3.5,
+                "label": "Block links"
+              },
+              {
+                "t": 5.1,
+                "label": "Block Mitte"
+              },
+              {
+                "t": 9.2,
+                "label": "Block rechts"
+              }
+            ]
+          }
+        },
+        {
+          "level": "schwer",
+          "name": "Hampelmann auf Zuruf",
+          "description": "Alle machen Hampelmänner im eigenen Takt. Der Trainer ruft unregelmäßig: „Block!“ = sofort ein Blocksprung, „Abwehr!“ = tiefe Abwehrstellung und Boden antippen, „Doppelblock!“ = zwei Blocksprünge direkt hintereinander. Danach sofort zurück in die Hampelmänner. 2 × 20 s oder 1 × 45 s.",
+          "progression": "Zusätzliche Kommandos („Links!“/„Rechts!“ = Sidestep mit Block) oder Zurufe durch einen Mitspieler statt Trainer.",
+          "regression": "Nur zwei Kommandos und feste Abstände zwischen den Zurufen.",
+          "constraints": [
+            "Reaktion auf Zuruf",
+            "Drei Kommandos",
+            "Sofort zurück in den Hampelmann"
+          ],
+          "coachingPoints": [
+            "Reagiere auf das erste Wort – nicht erst, wenn die anderen springen.",
+            "Block: Hände sofort nach oben vorne, auch wenn du mitten im Hampelmann warst.",
+            "Abwehr: so tief, dass deine Hand den Boden vor den Füßen berührt."
+          ],
+          "intensity": 8,
+          "animation": {
+            "view": "half",
+            "noNet": true,
+            "actors": [
+              {
+                "id": "P1",
+                "team": "A",
+                "g": "f",
+                "label": "1",
+                "pos": [
+                  -3.4,
+                  4.0
+                ],
+                "face": 0
+              },
+              {
+                "id": "P2",
+                "team": "A",
+                "g": "m",
+                "label": "2",
+                "pos": [
+                  -1.1,
+                  4.0
+                ],
+                "face": 0
+              },
+              {
+                "id": "P3",
+                "team": "A",
+                "g": "f",
+                "label": "3",
+                "pos": [
+                  1.1,
+                  4.0
+                ],
+                "face": 0
+              },
+              {
+                "id": "P4",
+                "team": "A",
+                "g": "m",
+                "label": "4",
+                "pos": [
+                  3.4,
+                  4.0
+                ],
+                "face": 0
+              },
+              {
+                "id": "P5",
+                "team": "A",
+                "g": "m",
+                "label": "5",
+                "pos": [
+                  -3.4,
+                  6.5
+                ],
+                "face": 0
+              },
+              {
+                "id": "P6",
+                "team": "A",
+                "g": "f",
+                "label": "6",
+                "pos": [
+                  -1.1,
+                  6.5
+                ],
+                "face": 0
+              },
+              {
+                "id": "P7",
+                "team": "A",
+                "g": "m",
+                "label": "7",
+                "pos": [
+                  1.1,
+                  6.5
+                ],
+                "face": 0
+              },
+              {
+                "id": "P8",
+                "team": "A",
+                "g": "f",
+                "label": "8",
+                "pos": [
+                  3.4,
+                  6.5
+                ],
+                "face": 0
+              },
+              {
+                "id": "T",
+                "team": "C",
+                "g": "m",
+                "label": "T",
+                "pos": [
+                  0,
+                  1.8
+                ],
+                "face": 180
+              }
+            ],
+            "objects": [],
+            "moves": [],
+            "touches": [],
+            "poses": [
+              {
+                "t": 0.3,
+                "a": "P1",
+                "pose": "jumpjack",
+                "d": 2.1,
+                "reps": 3
+              },
+              {
+                "t": 2.6,
+                "a": "P1",
+                "pose": "jump",
+                "d": 0.8
+              },
+              {
+                "t": 3.5,
+                "a": "P1",
+                "pose": "jumpjack",
+                "d": 1.4,
+                "reps": 2
+              },
+              {
+                "t": 5.1,
+                "a": "P1",
+                "pose": "squat",
+                "d": 0.7
+              },
+              {
+                "t": 5.9,
+                "a": "P1",
+                "pose": "jumpjack",
+                "d": 2.1,
+                "reps": 3
+              },
+              {
+                "t": 8.2,
+                "a": "P1",
+                "pose": "jump",
+                "d": 0.8
+              },
+              {
+                "t": 9.1,
+                "a": "P1",
+                "pose": "jump",
+                "d": 0.8
+              },
+              {
+                "t": 0.3,
+                "a": "P2",
+                "pose": "jumpjack",
+                "d": 2.1,
+                "reps": 3
+              },
+              {
+                "t": 2.6,
+                "a": "P2",
+                "pose": "jump",
+                "d": 0.8
+              },
+              {
+                "t": 3.5,
+                "a": "P2",
+                "pose": "jumpjack",
+                "d": 1.4,
+                "reps": 2
+              },
+              {
+                "t": 5.1,
+                "a": "P2",
+                "pose": "squat",
+                "d": 0.7
+              },
+              {
+                "t": 5.9,
+                "a": "P2",
+                "pose": "jumpjack",
+                "d": 2.1,
+                "reps": 3
+              },
+              {
+                "t": 8.2,
+                "a": "P2",
+                "pose": "jump",
+                "d": 0.8
+              },
+              {
+                "t": 9.1,
+                "a": "P2",
+                "pose": "jump",
+                "d": 0.8
+              },
+              {
+                "t": 0.3,
+                "a": "P3",
+                "pose": "jumpjack",
+                "d": 2.1,
+                "reps": 3
+              },
+              {
+                "t": 2.6,
+                "a": "P3",
+                "pose": "jump",
+                "d": 0.8
+              },
+              {
+                "t": 3.5,
+                "a": "P3",
+                "pose": "jumpjack",
+                "d": 1.4,
+                "reps": 2
+              },
+              {
+                "t": 5.1,
+                "a": "P3",
+                "pose": "squat",
+                "d": 0.7
+              },
+              {
+                "t": 5.9,
+                "a": "P3",
+                "pose": "jumpjack",
+                "d": 2.1,
+                "reps": 3
+              },
+              {
+                "t": 8.2,
+                "a": "P3",
+                "pose": "jump",
+                "d": 0.8
+              },
+              {
+                "t": 9.1,
+                "a": "P3",
+                "pose": "jump",
+                "d": 0.8
+              },
+              {
+                "t": 0.3,
+                "a": "P4",
+                "pose": "jumpjack",
+                "d": 2.1,
+                "reps": 3
+              },
+              {
+                "t": 2.6,
+                "a": "P4",
+                "pose": "jump",
+                "d": 0.8
+              },
+              {
+                "t": 3.5,
+                "a": "P4",
+                "pose": "jumpjack",
+                "d": 1.4,
+                "reps": 2
+              },
+              {
+                "t": 5.1,
+                "a": "P4",
+                "pose": "squat",
+                "d": 0.7
+              },
+              {
+                "t": 5.9,
+                "a": "P4",
+                "pose": "jumpjack",
+                "d": 2.1,
+                "reps": 3
+              },
+              {
+                "t": 8.2,
+                "a": "P4",
+                "pose": "jump",
+                "d": 0.8
+              },
+              {
+                "t": 9.1,
+                "a": "P4",
+                "pose": "jump",
+                "d": 0.8
+              },
+              {
+                "t": 0.3,
+                "a": "P5",
+                "pose": "jumpjack",
+                "d": 2.1,
+                "reps": 3
+              },
+              {
+                "t": 2.6,
+                "a": "P5",
+                "pose": "jump",
+                "d": 0.8
+              },
+              {
+                "t": 3.5,
+                "a": "P5",
+                "pose": "jumpjack",
+                "d": 1.4,
+                "reps": 2
+              },
+              {
+                "t": 5.1,
+                "a": "P5",
+                "pose": "squat",
+                "d": 0.7
+              },
+              {
+                "t": 5.9,
+                "a": "P5",
+                "pose": "jumpjack",
+                "d": 2.1,
+                "reps": 3
+              },
+              {
+                "t": 8.2,
+                "a": "P5",
+                "pose": "jump",
+                "d": 0.8
+              },
+              {
+                "t": 9.1,
+                "a": "P5",
+                "pose": "jump",
+                "d": 0.8
+              },
+              {
+                "t": 0.3,
+                "a": "P6",
+                "pose": "jumpjack",
+                "d": 2.1,
+                "reps": 3
+              },
+              {
+                "t": 2.6,
+                "a": "P6",
+                "pose": "jump",
+                "d": 0.8
+              },
+              {
+                "t": 3.5,
+                "a": "P6",
+                "pose": "jumpjack",
+                "d": 1.4,
+                "reps": 2
+              },
+              {
+                "t": 5.1,
+                "a": "P6",
+                "pose": "squat",
+                "d": 0.7
+              },
+              {
+                "t": 5.9,
+                "a": "P6",
+                "pose": "jumpjack",
+                "d": 2.1,
+                "reps": 3
+              },
+              {
+                "t": 8.2,
+                "a": "P6",
+                "pose": "jump",
+                "d": 0.8
+              },
+              {
+                "t": 9.1,
+                "a": "P6",
+                "pose": "jump",
+                "d": 0.8
+              },
+              {
+                "t": 0.3,
+                "a": "P7",
+                "pose": "jumpjack",
+                "d": 2.1,
+                "reps": 3
+              },
+              {
+                "t": 2.6,
+                "a": "P7",
+                "pose": "jump",
+                "d": 0.8
+              },
+              {
+                "t": 3.5,
+                "a": "P7",
+                "pose": "jumpjack",
+                "d": 1.4,
+                "reps": 2
+              },
+              {
+                "t": 5.1,
+                "a": "P7",
+                "pose": "squat",
+                "d": 0.7
+              },
+              {
+                "t": 5.9,
+                "a": "P7",
+                "pose": "jumpjack",
+                "d": 2.1,
+                "reps": 3
+              },
+              {
+                "t": 8.2,
+                "a": "P7",
+                "pose": "jump",
+                "d": 0.8
+              },
+              {
+                "t": 9.1,
+                "a": "P7",
+                "pose": "jump",
+                "d": 0.8
+              },
+              {
+                "t": 0.3,
+                "a": "P8",
+                "pose": "jumpjack",
+                "d": 2.1,
+                "reps": 3
+              },
+              {
+                "t": 2.6,
+                "a": "P8",
+                "pose": "jump",
+                "d": 0.8
+              },
+              {
+                "t": 3.5,
+                "a": "P8",
+                "pose": "jumpjack",
+                "d": 1.4,
+                "reps": 2
+              },
+              {
+                "t": 5.1,
+                "a": "P8",
+                "pose": "squat",
+                "d": 0.7
+              },
+              {
+                "t": 5.9,
+                "a": "P8",
+                "pose": "jumpjack",
+                "d": 2.1,
+                "reps": 3
+              },
+              {
+                "t": 8.2,
+                "a": "P8",
+                "pose": "jump",
+                "d": 0.8
+              },
+              {
+                "t": 9.1,
+                "a": "P8",
+                "pose": "jump",
+                "d": 0.8
+              },
+              {
+                "t": 2.3,
+                "a": "T",
+                "pose": "point",
+                "d": 0.6
+              },
+              {
+                "t": 4.8,
+                "a": "T",
+                "pose": "point",
+                "d": 0.6
+              },
+              {
+                "t": 7.9,
+                "a": "T",
+                "pose": "point",
+                "d": 0.6
+              }
+            ],
+            "cues": [
+              {
+                "t": 0.4,
+                "d": 1.6,
+                "cp": 0,
+                "a": "P2"
+              },
+              {
+                "t": 2.4,
+                "d": 1.4,
+                "cp": 1,
+                "a": "P6"
+              },
+              {
+                "t": 5.0,
+                "d": 1.4,
+                "cp": 2,
+                "a": "P3"
+              }
+            ],
+            "marks": [
+              {
+                "t": 2.3,
+                "label": "„Block!“"
+              },
+              {
+                "t": 4.8,
+                "label": "„Abwehr!“"
+              },
+              {
+                "t": 7.9,
+                "label": "„Doppelblock!“"
+              }
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}

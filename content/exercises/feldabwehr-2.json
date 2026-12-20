@@ -1,0 +1,622 @@
+{
+  "exercises": [
+    {
+      "id": "abw-hoch-feldmitte",
+      "title": "Abwehr hoch in die Feldmitte: Zeit gewinnen statt Netz treffen",
+      "summary": "Abgewehrte Bälle fliegen hoch in eine Zielzone in der Feldmitte statt flach ans Netz – das verschafft der Zuspielerin Zeit, sich vom Netz zu lösen, und verhindert direkte Rückgaben zum Gegner.",
+      "goal": "Abwehrbälle landen hoch (über Antennenhöhe) in einer Zone etwa 2–4,5 m vom Netz in der Feldmitte – auch bei harten Schlägen und bei Bällen außerhalb der direkten Reichweite.",
+      "rationale": "Im Amateurbereich gehen viele Abwehrbälle flach Richtung Netz und fliegen direkt zum Gegner zurück oder ins Netz. Ein hoher Ball in die Feldmitte ist fehlertoleranter: Er lässt der Zuspielerin, die oft gerade aus dem Block kommt, Zeit und kann notfalls von jedem gestellt werden. Die Zielzone gibt eine klare externe Rückmeldung; mit steigender Schwierigkeit wird die Abwehr aus Bewegung und mit Anschlusshandlung gefordert.",
+      "category": "technik",
+      "focus": [
+        { "focus": "feldabwehr", "weight": 3 },
+        { "focus": "spielverstaendnis", "weight": 1 },
+        { "focus": "zuspiel", "weight": 1 }
+      ],
+      "levels": ["einsteiger", "freizeit", "mixedliga", "ambitioniert"],
+      "durationMin": 15,
+      "players": { "min": 4, "max": 12 },
+      "courts": 1,
+      "material": ["baelle", "netz", "kasten", "huetchen"],
+      "intensity": 5,
+      "character": "dynamisch",
+      "contactsPerMin": 2.5,
+      "waitPct": 40,
+      "errors": [
+        { "error": "Die Plattform zeigt zum Netz, der Ball fliegt flach zum Gegner zurück.", "correction": "Plattform zur Feldmitte drehen und den Ball steil nach oben abprallen lassen – Ziel ist Höhe, nicht Weite." },
+        { "error": "Bei harten Bällen werden die Arme aktiv nach oben geschwungen, der Ball fliegt ins Aus hinter die Grundlinie.", "correction": "Harte Bälle nur hinhalten und leicht nachgeben – sie bekommen ihre Höhe aus dem Schlag." },
+        { "error": "Bälle außerhalb der Reichweite werden mit einem Arm weggeschlagen.", "correction": "Mit großem Schritt unter den Ball kommen, beide Arme zusammen und den Ball vor dem Körper nach oben spielen." }
+      ],
+      "questions": [
+        "Warum ist ein hoher Ball in die Mitte besser als ein flacher Ball genau zur Zuspielerin?",
+        "Wie viel Zeit hat eure Zuspielerin, wenn sie gerade aus dem Block landet?",
+        "Was ändert sich an deiner Plattform, wenn du den Ball von der Seitenlinie in die Mitte spielen musst?"
+      ],
+      "mixedHints": [
+        "Der Trainer dosiert die Schlaghärte individuell: Erfahrene bekommen harte, flache Schläge, Neue platzierte Bälle mit mehr Flugzeit – das Ziel Feldmitte bleibt für alle gleich.",
+        "Wer eine kleinere Reichweite hat, startet in der schweren Variante 0,5 m näher an der Ballzone; gewertet wird nur, ob der Ball hoch in die Zone kommt."
+      ],
+      "safety": [
+        "Zwischen den Abwehrspielern mindestens 3 m Abstand; wer nicht dran ist, wartet hinter der Grundlinie, nicht im Feld.",
+        "Bälle, die in der Zielzone liegen bleiben, sofort aus dem Feld rollen – Umknickgefahr für nachrückende Spieler.",
+        "Kasten standfest am Netz, Trainer schlägt erst, wenn die Abwehrspielerin bereit steht."
+      ],
+      "tags": ["Feldabwehr", "Zielzone", "Feldmitte", "Übergang"],
+      "variants": [
+        {
+          "level": "leicht",
+          "name": "Dosierter Trainerschlag, Ball landet in der Zone",
+          "description": "Der Trainer steht auf dem Kasten gegenüber Position 3 und schlägt mit etwa halber Kraft abwechselnd auf zwei Abwehrspieler (Positionen 5 und 1). In der Feldmitte ist mit Hütchen eine 3 × 2,5-m-Zone markiert (2–4,5 m vom Netz). Die Abwehr soll hoch in die Zone fallen; niemand fängt. Jeder zählt seine Treffer, nach 6 Bällen wechseln zwei neue Abwehrspieler ein.",
+          "progression": "Trainer schlägt fester; Zone auf 2 × 2 m verkleinern.",
+          "regression": "Ball von unten zuwerfen statt schlagen; Zone 4 × 3 m.",
+          "constraints": ["Schlag mit etwa halber Kraft", "Ball muss höher als die Antennenspitze steigen", "Punkt nur bei Landung in der Zone"],
+          "coachingPoints": [
+            "Schick den Ball höher als die Antennenspitze in die Feldmitte.",
+            "Dreh die Plattform zur Zone, nicht zum Netz."
+          ],
+          "animation": {
+            "view": "full",
+            "actors": [
+              { "id": "T", "team": "C", "g": "m", "label": "T", "pos": [0, -1.5] },
+              { "id": "D5", "team": "A", "g": "f", "label": "D", "pos": [-2.8, 6.0] },
+              { "id": "D1", "team": "A", "g": "m", "label": "D", "pos": [2.8, 6.0] }
+            ],
+            "objects": [
+              { "kind": "box", "pos": [0, -1.5] },
+              { "kind": "zone", "rect": [-1.5, 2.0, 1.5, 4.5], "label": "Feldmitte", "color": "green" }
+            ],
+            "moves": [
+              { "a": "D5", "t": 0.6, "to": [-2.5, 6.0], "style": "shuffle", "d": 0.35 },
+              { "a": "D1", "t": 3.6, "to": [2.5, 6.2], "style": "shuffle", "d": 0.35 }
+            ],
+            "touches": [
+              { "t": 1.2, "a": "T", "act": "hit", "b": "b1" },
+              { "t": 2.25, "a": "D5", "act": "dig", "b": "b1", "to": [-0.2, 3.2], "d": 1.7 },
+              { "t": 4.2, "a": "T", "act": "hit", "b": "b2" },
+              { "t": 5.25, "a": "D1", "act": "dig", "b": "b2", "to": [0.3, 3.4], "d": 1.7 }
+            ],
+            "cues": [
+              { "t": 1.0, "d": 1.2, "cp": 1, "a": "D5" },
+              { "t": 2.3, "d": 1.6, "cp": 0, "a": "D5" }
+            ],
+            "marks": [{ "t": 3.0, "label": "Scheitel über Antennenhöhe" }],
+            "wrong": {
+              "label": "Plattform zum Netz: Ball fliegt flach ans Netz",
+              "touches": [
+                { "t": 1.2, "a": "T", "act": "hit", "b": "b1" },
+                { "t": 2.25, "a": "D5", "act": "dig", "b": "b1", "to": [0.6, 0.4], "d": 1.0 },
+                { "t": 4.2, "a": "T", "act": "hit", "b": "b2" },
+                { "t": 5.25, "a": "D1", "act": "dig", "b": "b2", "to": [0.3, 3.4], "d": 1.7 }
+              ],
+              "cues": [{ "t": 2.3, "d": 1.6, "text": "Flach ans Netz: Die Zuspielerin hat keine Zeit, der Ball geht oft direkt zum Gegner.", "a": "D5" }]
+            }
+          }
+        },
+        {
+          "level": "mittel",
+          "name": "Drei Abwehrspieler, Zuspielerin löst sich vom Netz",
+          "description": "Drei Abwehrspieler auf den Positionen 5, 6 und 1. Die Zuspielerin startet in Blockposition auf Position 2. Der Trainer schlägt vom Kasten wechselnd hart oder platziert auf einen der drei. Mit dem Schlag löst sich die Zuspielerin in die Zone Feldmitte; die Abwehr spielt hoch dorthin, die Zuspielerin stellt hoch auf Position 4, wo ein Spieler fängt. Nach 6 Bällen rotieren die Abwehrspieler.",
+          "progression": "Angreifer auf Position 4 schließt mit Angriff ab; Trainer mischt Lobs hinter die Zuspielerin.",
+          "regression": "Zuspielerin startet bereits in der Zone; nur zwei Abwehrspieler.",
+          "constraints": ["Zuspielerin startet am Netz", "Abwehr in die Zone Feldmitte", "Zuspiel nur hoch nach außen"],
+          "coachingPoints": [
+            "Die Zone in der Feldmitte ist dein Ziel – die Zuspielerin kommt dorthin.",
+            "Ein hoher Ball schenkt Zeit: Die Zuspielerin soll vor dem Ball in der Zone stehen.",
+            "Zuspielerin: Lauf los, sobald die Hand des Trainers den Ball trifft."
+          ],
+          "animation": {
+            "view": "full",
+            "actors": [
+              { "id": "T", "team": "C", "g": "m", "label": "T", "pos": [0, -1.5] },
+              { "id": "D5", "team": "A", "g": "f", "label": "D", "pos": [-3.0, 6.0] },
+              { "id": "D6", "team": "A", "g": "m", "label": "D", "pos": [0, 7.0] },
+              { "id": "D1", "team": "A", "g": "f", "label": "D", "pos": [3.0, 6.0] },
+              { "id": "Z", "team": "A", "g": "f", "label": "Z", "pos": [3.0, 0.5] },
+              { "id": "A4", "team": "A", "g": "m", "label": "H", "pos": [-3.3, 1.5] }
+            ],
+            "objects": [
+              { "kind": "box", "pos": [0, -1.5] },
+              { "kind": "zone", "rect": [-1.5, 2.0, 1.5, 4.5], "label": "Feldmitte", "color": "green" }
+            ],
+            "moves": [
+              { "a": "D6", "t": 0.9, "to": [0.4, 7.0], "style": "shuffle", "d": 0.35 },
+              { "a": "Z", "t": 1.55, "to": [0.6, 2.8], "style": "run", "d": 0.85 }
+            ],
+            "touches": [
+              { "t": 1.5, "a": "T", "act": "hit" },
+              { "t": 2.55, "a": "D6", "act": "dig" },
+              { "t": 4.15, "a": "Z", "act": "set" },
+              { "t": 5.55, "a": "A4", "act": "catch" }
+            ],
+            "cues": [
+              { "t": 1.5, "d": 1.2, "cp": 2, "a": "Z" },
+              { "t": 2.6, "d": 1.4, "cp": 0, "a": "D6" },
+              { "t": 3.3, "d": 1.2, "cp": 1, "a": "Z" }
+            ],
+            "marks": [
+              { "t": 1.5, "label": "Schlag: Zuspielerin löst sich" },
+              { "t": 4.15, "label": "Zuspiel aus der Feldmitte" }
+            ]
+          }
+        },
+        {
+          "level": "schwer",
+          "name": "Bälle außerhalb der Reichweite hoch retten",
+          "description": "Der Trainer schlägt vom Kasten Bälle 2–3 m neben die Abwehrspieler oder kurz vor sie. Die Abwehr muss mit Kreuzschritt oder Sprint hin, den Ball aus der Bewegung hoch in die Feldmitte spielen und, wenn nötig, abrollen (Fallschule vorausgesetzt). Die Zuspielerin stellt aus der Zone hoch nach außen. Punkt nur, wenn der Ball in der Zone spielbar ist. Serien à 4 Bälle, dann Wechsel.",
+          "progression": "Trainer schlägt ohne Pause zwei Bälle in entgegengesetzte Richtungen; Zone auf 2 × 2 m.",
+          "regression": "Bälle nur 1,5 m neben die Abwehrspieler; Abrollen ist freigestellt.",
+          "constraints": ["Ball 2–3 m neben oder vor dem Abwehrspieler", "Abwehr aus der Bewegung hoch in die Zone", "Nur zählen, wenn der Ball in der Zone spielbar ist"],
+          "coachingPoints": [
+            "Erst die Füße unter den Ball, dann die Arme – beide Arme zusammen nach oben.",
+            "Spiel den Ball höher, je weiter du von der Zone entfernt bist.",
+            "Kurze Bälle: Lauf durch den Ball hindurch und spiel ihn steil nach oben."
+          ],
+          "animation": {
+            "view": "full",
+            "actors": [
+              { "id": "T", "team": "C", "g": "m", "label": "T", "pos": [0, -1.5] },
+              { "id": "D5", "team": "A", "g": "f", "label": "D", "pos": [-3.0, 6.3] },
+              { "id": "D1", "team": "A", "g": "m", "label": "D", "pos": [2.8, 6.5] },
+              { "id": "Z", "team": "A", "g": "m", "label": "Z", "pos": [1.0, 2.6] },
+              { "id": "A4", "team": "A", "g": "f", "label": "H", "pos": [-3.3, 1.5] }
+            ],
+            "objects": [
+              { "kind": "box", "pos": [0, -1.5] },
+              { "kind": "zone", "rect": [-1.5, 2.0, 1.5, 4.5], "label": "Feldmitte", "color": "green" }
+            ],
+            "moves": [
+              { "a": "D5", "t": 1.55, "to": [-1.2, 6.2], "style": "crossover", "d": 0.6 },
+              { "a": "Z", "t": 2.3, "to": [0.3, 3.0], "style": "shuffle", "d": 0.4 },
+              { "a": "D1", "t": 5.6, "to": [2.2, 4.0], "style": "sprint", "d": 0.55 }
+            ],
+            "touches": [
+              { "t": 1.5, "a": "T", "act": "hit", "b": "b1" },
+              { "t": 2.55, "a": "D5", "act": "dig", "b": "b1" },
+              { "t": 4.25, "a": "Z", "act": "set", "b": "b1" },
+              { "t": 5.65, "a": "A4", "act": "catch", "b": "b1" },
+              { "t": 5.5, "a": "T", "act": "hit", "b": "b2" },
+              { "t": 6.5, "a": "D1", "act": "dig", "b": "b2", "to": [0.4, 3.4], "d": 1.8 }
+            ],
+            "poses": [
+              { "t": 2.9, "a": "D5", "pose": "sit", "d": 0.5 },
+              { "t": 3.4, "a": "D5", "pose": "kneel", "d": 0.5 }
+            ],
+            "cues": [
+              { "t": 1.6, "d": 1.2, "cp": 0, "a": "D5" },
+              { "t": 2.6, "d": 1.4, "cp": 1, "a": "D5" },
+              { "t": 5.6, "d": 1.4, "cp": 2, "a": "D1" }
+            ],
+            "marks": [
+              { "t": 1.5, "label": "Ball 2 m neben die Abwehr" },
+              { "t": 5.5, "label": "Kurzer Ball" }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "abw-lob-finte-laeufer",
+      "title": "Lob und Finte erlaufen: der Läufer hinter dem Block",
+      "summary": "Ein Abwehrspieler übernimmt die Rolle des Läufers: Er erkennt Lob und Finte an der Schlagbewegung, startet früh nach vorn hinter den Block und spielt den Ball hoch in die Feldmitte – harte Schläge lässt er den anderen.",
+      "goal": "Der Läufer unterscheidet harten Schlag und Lob/Finte vor dem Ballkontakt des Angreifers, erreicht kurze Bälle hinter dem Block vor dem Boden und spielt sie kontrolliert hoch.",
+      "rationale": "Lobs hinter den Block sind im Mixed-Amateurspiel eine der häufigsten Punktquellen, weil der Block steht, die Abwehr aber tief wartet. Der Läufer braucht zwei Dinge: das frühe Erkennen der weichen Schlagbewegung und einen konsequenten Start. Die Übung trainiert beides gekoppelt, zuerst gegen den Trainer mit deutlicher Bewegung, dann gegen echte Angreifer mit freier Wahl, zuletzt mit geteilten Zuständigkeiten.",
+      "category": "technik",
+      "focus": [
+        { "focus": "feldabwehr", "weight": 3 },
+        { "focus": "stellungsspiel", "weight": 2 },
+        { "focus": "spielverstaendnis", "weight": 1 }
+      ],
+      "levels": ["freizeit", "mixedliga", "ambitioniert"],
+      "durationMin": 15,
+      "players": { "min": 6, "max": 12 },
+      "courts": 1,
+      "material": ["baelle", "netz", "kasten", "huetchen"],
+      "intensity": 5,
+      "character": "dynamisch",
+      "contactsPerMin": 2,
+      "waitPct": 45,
+      "errors": [
+        { "error": "Der Läufer wartet, bis der Ball über dem Netz ist, und kommt zu spät.", "correction": "Start schon bei der Schlagbewegung: Wird der Arm langsam oder öffnet sich die Hand, sofort nach vorn." },
+        { "error": "Der Läufer stoppt unter dem Ball und spielt ihn hinter dem Körper oder über Kopf nach hinten.", "correction": "Auf den Ball zulaufen und ihn vor dem Körper treffen; im letzten Schritt tief werden." },
+        { "error": "Der Läufer startet bei jedem Schlag nach vorn und fehlt dann bei harten Bällen auf der Linie.", "correction": "Erst lesen, dann laufen: Bei schneller Armbewegung stehen bleiben und die Linie sichern." },
+        { "error": "Der Ball wird hinter dem Block flach zurück übers Netz gespielt.", "correction": "Hoch in die Feldmitte spielen – der Block landet gerade und braucht Zeit zum Mitspielen." }
+      ],
+      "questions": [
+        "Woran hast du gesehen, dass ein Lob kommt?",
+        "Wo landet ein Lob meistens, wenn der Block steht?",
+        "Wer übernimmt bei euch den kurzen Ball in der Mitte – und wie sagt ihr das an?"
+      ],
+      "mixedHints": [
+        "Lobs werden in Mixed-Teams von allen Angreifern genutzt, unabhängig vom Geschlecht; der Läufer liest die Schlagbewegung, nicht die Person.",
+        "Die Läuferrolle passt zu schnellen, antrittsstarken Spielern; wer weniger antrittsstark ist, startet in der leichten Variante 1 m weiter vorn."
+      ],
+      "safety": [
+        "Der Läufer läuft auf den Ball, nicht ins Netz: spätestens 1 m vor dem Netz abbremsen, Blockspieler landen dort.",
+        "Abstimmung Läufer und Blockspieler: Der Block bleibt nach der Landung stehen, damit es keine Zusammenstöße gibt.",
+        "Bei harten Schlägen nur mit etwa 70 % schlagen, solange der Läufer noch lernt, stehen zu bleiben."
+      ],
+      "tags": ["Feldabwehr", "Lob", "Finte", "Läufer", "Antizipation"],
+      "variants": [
+        {
+          "level": "leicht",
+          "name": "Trainer mischt Lob und Schlag",
+          "description": "Der Trainer steht auf dem Kasten gegenüber unserer Position 2; dort steht unsere Zuspielerin im Block. Der Läufer startet in halber Tiefe hinter dem Block (5 m), eine zweite Abwehrspielerin steht auf Position 5. Der Trainer spielt deutlich erkennbar entweder einen Lob hinter den Block oder einen harten Schlag in die Diagonale. Lob: Der Läufer startet und spielt hoch in die Feldmitte. Schlag: Der Läufer bleibt stehen, die Diagonale wehrt ab. 8 Bälle, dann Rollenwechsel.",
+          "progression": "Läufer startet tiefer (6,5 m); Trainer macht die Lobbewegung später erkennbar.",
+          "regression": "Trainer ruft „kurz“ beim Lob; nur Lobs, kein harter Schlag.",
+          "constraints": ["Läufer startet in 5 m Tiefe hinter dem Block", "Lob muss vor dem Boden hoch gespielt werden", "Bei hartem Schlag bleibt der Läufer stehen"],
+          "coachingPoints": [
+            "Wird der Arm des Trainers langsam, startest du nach vorn.",
+            "Spiel den Lob hoch in die Feldmitte, nicht zurück übers Netz.",
+            "Kommt der Ball hart, bleibst du stehen und sicherst die Linie."
+          ],
+          "animation": {
+            "view": "full",
+            "actors": [
+              { "id": "T", "team": "C", "g": "m", "label": "T", "pos": [3.0, -1.5] },
+              { "id": "Z", "team": "A", "g": "f", "label": "B", "pos": [3.0, 0.5] },
+              { "id": "L", "team": "A", "g": "m", "label": "L", "pos": [2.6, 5.0] },
+              { "id": "D5", "team": "A", "g": "f", "label": "D", "pos": [-2.8, 6.0] }
+            ],
+            "objects": [
+              { "kind": "box", "pos": [3.0, -1.5] },
+              { "kind": "zone", "rect": [1.2, 1.5, 4.0, 3.8], "label": "Lobzone", "color": "yellow" },
+              { "kind": "zone", "rect": [-1.5, 2.0, 1.0, 4.5], "label": "Feldmitte", "color": "green" }
+            ],
+            "moves": [
+              { "a": "L", "t": 1.55, "to": [2.4, 3.0], "style": "run", "d": 0.75 },
+              { "a": "L", "t": 3.4, "to": [2.6, 5.0], "style": "back", "d": 1.0 }
+            ],
+            "poses": [
+              { "t": 1.2, "a": "Z", "pose": "jump", "d": 0.6 },
+              { "t": 4.8, "a": "Z", "pose": "jump", "d": 0.6 }
+            ],
+            "touches": [
+              { "t": 1.4, "a": "T", "act": "hit", "b": "b1" },
+              { "t": 2.6, "a": "L", "act": "pass", "b": "b1", "to": [-0.3, 3.2], "d": 1.6 },
+              { "t": 5.0, "a": "T", "act": "hit", "b": "b2" },
+              { "t": 6.05, "a": "D5", "act": "dig", "b": "b2", "to": [-0.3, 3.4], "d": 1.7 }
+            ],
+            "cues": [
+              { "t": 1.1, "d": 1.2, "cp": 0, "a": "L" },
+              { "t": 2.6, "d": 1.4, "cp": 1, "a": "L" },
+              { "t": 5.0, "d": 1.4, "cp": 2, "a": "L" }
+            ],
+            "marks": [
+              { "t": 1.4, "label": "Lob hinter den Block" },
+              { "t": 5.0, "label": "Harter Schlag: Läufer bleibt" }
+            ],
+            "wrong": {
+              "label": "Läufer wartet ab – der Lob fällt hinter dem Block",
+              "moves": [],
+              "touches": [
+                { "t": 1.4, "a": "T", "act": "hit", "b": "b1", "to": [2.4, 2.6], "d": 1.2 },
+                { "t": 5.0, "a": "T", "act": "hit", "b": "b2" },
+                { "t": 6.05, "a": "D5", "act": "dig", "b": "b2", "to": [-0.3, 3.4], "d": 1.7 }
+              ],
+              "cues": [{ "t": 1.6, "d": 1.6, "text": "Der Läufer wartet auf den harten Schlag – der Lob fällt frei hinter dem Block.", "a": "L" }]
+            }
+          }
+        },
+        {
+          "level": "mittel",
+          "name": "Echter Angreifer mit Finte gegen Einerblock",
+          "description": "Gegenüber stellt eine Zuspielerin hoch auf deren Position 4. Der Angreifer wählt frei zwischen Finte hinter den Block und hartem Diagonalschlag. Unsere Zuspielerin blockt auf Position 2, der Läufer startet von Position 1 (6,5 m), eine Abwehrspielerin steht auf Position 5. Der Läufer ruft „Ich“, sobald er startet. Abwehrseite punktet bei hoch gespieltem Ball, Angreifer bei Ball am Boden. Nach 8 Angriffen wechseln Angreifer und Läufer.",
+          "progression": "Zweiter Angreifer auf deren Position 2, Läufer muss je nach Angreifer die Seite wechseln.",
+          "regression": "Angreifer kündigt vor dem Anlauf an, ob er fintet; Läufer startet in 5 m Tiefe.",
+          "constraints": ["Angreifer wählt frei Finte oder harten Schlag", "Läufer startet von Position 1", "Ruf „Ich“ beim Start"],
+          "coachingPoints": [
+            "Schau auf die Schlaghand: Offene, weiche Finger heißen Finte.",
+            "Lauf auf den Ball zu und triff ihn vor deinem Körper.",
+            "Ruf „Ich“, sobald du losläufst."
+          ],
+          "animation": {
+            "view": "full",
+            "actors": [
+              { "id": "ZB", "team": "B", "g": "f", "label": "Z", "pos": [-1.5, -0.8] },
+              { "id": "H", "team": "B", "g": "m", "label": "H", "pos": [4.0, -3.5] },
+              { "id": "Z", "team": "A", "g": "f", "label": "B", "pos": [3.0, 0.5] },
+              { "id": "L", "team": "A", "g": "m", "label": "L", "pos": [3.2, 6.5] },
+              { "id": "D5", "team": "A", "g": "f", "label": "D", "pos": [-3.0, 6.0] }
+            ],
+            "objects": [
+              { "kind": "zone", "rect": [1.2, 1.5, 4.0, 3.8], "label": "Lobzone", "color": "yellow" }
+            ],
+            "moves": [
+              { "a": "H", "t": 1.3, "to": [3.3, -0.9], "style": "approach", "d": 0.9 },
+              { "a": "L", "t": 2.3, "to": [2.1, 3.1], "style": "sprint", "d": 0.75 },
+              { "a": "H", "t": 3.0, "to": [4.0, -3.5], "style": "back", "d": 1.5 },
+              { "a": "L", "t": 4.0, "to": [3.2, 6.5], "style": "back", "d": 1.7 },
+              { "a": "H", "t": 5.2, "to": [3.3, -0.9], "style": "approach", "d": 0.9 }
+            ],
+            "poses": [
+              { "t": 2.2, "a": "Z", "pose": "jump", "d": 0.6 },
+              { "t": 6.1, "a": "Z", "pose": "jump", "d": 0.6 }
+            ],
+            "touches": [
+              { "t": 0.95, "a": "ZB", "act": "set", "b": "b1" },
+              { "t": 2.4, "a": "H", "act": "tip", "b": "b1" },
+              { "t": 3.5, "a": "L", "act": "pass", "b": "b1", "to": [-0.3, 3.2], "d": 1.6 },
+              { "t": 4.85, "a": "ZB", "act": "set", "b": "b2" },
+              { "t": 6.3, "a": "H", "act": "attack", "b": "b2" },
+              { "t": 6.95, "a": "D5", "act": "dig", "b": "b2", "to": [-0.3, 3.4], "d": 1.7 }
+            ],
+            "cues": [
+              { "t": 1.9, "d": 1.2, "cp": 0, "a": "L" },
+              { "t": 2.4, "d": 1.0, "cp": 2, "a": "L" },
+              { "t": 3.2, "d": 1.4, "cp": 1, "a": "L" }
+            ],
+            "marks": [
+              { "t": 2.4, "label": "Finte hinter den Block" },
+              { "t": 6.3, "label": "Harter Schlag in die Diagonale" }
+            ]
+          }
+        },
+        {
+          "level": "schwer",
+          "name": "Zuständigkeiten teilen: Läufer und abgesetzte Position 4",
+          "description": "Wie mittel, zusätzlich setzt sich unser Spieler auf Position 4 vom Netz ab und übernimmt kurze Bälle in die Mitte und die kurze Diagonale; der Läufer übernimmt alles hinter dem Block. Der Angreifer wählt frei zwischen hartem Schlag, Finte hinter den Block und Finte in die Mitte. Wer den Ball nimmt, ruft. Gezählt wird bis 10; jeder Lob am Boden ist ein Punkt für die Angreiferseite.",
+          "progression": "Angreifer variieren zusätzlich mit gelegtem Ball über den Block nach hinten (Pos. 6 muss reagieren).",
+          "regression": "Nur Finten, kein harter Schlag; Zuständigkeiten mit Hütchen am Boden markiert.",
+          "constraints": ["Drei Optionen für den Angreifer", "Feste Zuständigkeiten: Läufer hinter dem Block, Position 4 Mitte und kurze Diagonale", "Ruf vor jedem Ballkontakt"],
+          "coachingPoints": [
+            "Läufer: Alles hinter dem Block gehört dir.",
+            "Position 4: Kurze Bälle in die Mitte nimmst du – ruf früh.",
+            "Spielt der andere den Ball, schau sofort, wohin du als Nächstes musst."
+          ],
+          "animation": {
+            "view": "full",
+            "actors": [
+              { "id": "ZB", "team": "B", "g": "f", "label": "Z", "pos": [-1.5, -0.8] },
+              { "id": "H", "team": "B", "g": "m", "label": "H", "pos": [4.0, -3.5] },
+              { "id": "Z", "team": "A", "g": "f", "label": "B", "pos": [3.0, 0.5] },
+              { "id": "A4", "team": "A", "g": "m", "label": "4", "pos": [-3.0, 0.8] },
+              { "id": "L", "team": "A", "g": "f", "label": "L", "pos": [3.2, 6.5] },
+              { "id": "D5", "team": "A", "g": "m", "label": "D", "pos": [-3.0, 6.0] }
+            ],
+            "objects": [
+              { "kind": "zone", "rect": [1.2, 1.5, 4.0, 3.8], "label": "Läufer", "color": "yellow" },
+              { "kind": "zone", "rect": [-2.5, 1.5, 1.0, 3.8], "label": "Position 4", "color": "blue" }
+            ],
+            "moves": [
+              { "a": "A4", "t": 0.9, "to": [-2.4, 3.4], "style": "back", "d": 1.2 },
+              { "a": "H", "t": 1.3, "to": [3.3, -0.9], "style": "approach", "d": 0.9 },
+              { "a": "A4", "t": 2.5, "to": [-0.8, 2.8], "style": "run", "d": 0.6 },
+              { "a": "H", "t": 3.0, "to": [4.0, -3.5], "style": "back", "d": 1.5 },
+              { "a": "A4", "t": 4.0, "to": [-2.4, 3.4], "style": "jog", "d": 0.8 },
+              { "a": "H", "t": 5.2, "to": [3.3, -0.9], "style": "approach", "d": 0.9 },
+              { "a": "L", "t": 6.2, "to": [2.1, 3.1], "style": "sprint", "d": 0.75 }
+            ],
+            "poses": [
+              { "t": 2.2, "a": "Z", "pose": "jump", "d": 0.6 },
+              { "t": 6.1, "a": "Z", "pose": "jump", "d": 0.6 }
+            ],
+            "touches": [
+              { "t": 0.95, "a": "ZB", "act": "set", "b": "b1" },
+              { "t": 2.4, "a": "H", "act": "tip", "b": "b1" },
+              { "t": 3.4, "a": "A4", "act": "pass", "b": "b1", "to": [0.2, 3.6], "d": 1.6 },
+              { "t": 4.85, "a": "ZB", "act": "set", "b": "b2" },
+              { "t": 6.3, "a": "H", "act": "tip", "b": "b2" },
+              { "t": 7.4, "a": "L", "act": "pass", "b": "b2", "to": [-0.3, 3.2], "d": 1.6 }
+            ],
+            "cues": [
+              { "t": 2.4, "d": 1.4, "cp": 1, "a": "A4" },
+              { "t": 6.2, "d": 1.4, "cp": 0, "a": "L" },
+              { "t": 7.5, "d": 1.4, "cp": 2, "a": "A4" }
+            ],
+            "marks": [
+              { "t": 2.4, "label": "Finte Mitte: Position 4" },
+              { "t": 6.3, "label": "Finte hinter Block: Läufer" }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "abw-schlaghaerte-mixed",
+      "title": "Abwehr gegen unterschiedliche Schlaghärte: Tiefe anpassen",
+      "summary": "Angriffe kommen im Mixed mit sehr unterschiedlicher Härte. Die Abwehr wählt ihre Ausgangstiefe nach dem Angreifer und passt den Ballkontakt an: harte Bälle abprallen lassen, platzierte Bälle aktiv spielen.",
+      "goal": "Die Abwehrspieler wählen vor dem Schlag eine zum Angreifer passende Tiefe (ca. 5 m bei platzierten, ca. 7 m bei harten Schlägen) und spielen beide Balltypen kontrolliert hoch zur Zuspielerin.",
+      "rationale": "In Mixed-Teams wechseln innerhalb eines Ballwechsels Angreifer mit sehr unterschiedlicher Schlaghärte und Reichhöhe. Eine starre Abwehrposition ist gegen den einen zu weit vorn, gegen den anderen zu tief. Die Übung macht das Anpassen der Tiefe zur bewussten Entscheidung vor dem Schlag und koppelt sie an den passenden Ballkontakt (abprallen vs. aktiv spielen). Durch den Wechsel der Angreifer entsteht Variabilität statt Gewöhnung an einen Schlagtyp.",
+      "category": "technik",
+      "focus": [
+        { "focus": "feldabwehr", "weight": 3 },
+        { "focus": "spielverstaendnis", "weight": 2 }
+      ],
+      "levels": ["freizeit", "mixedliga", "ambitioniert"],
+      "durationMin": 15,
+      "players": { "min": 6, "max": 12 },
+      "courts": 1,
+      "material": ["baelle", "netz", "kasten", "huetchen"],
+      "intensity": 5,
+      "character": "dynamisch",
+      "contactsPerMin": 2,
+      "waitPct": 45,
+      "errors": [
+        { "error": "Gegen harte Schläger steht die Abwehr zu weit vorn, der Ball springt hinter ihr ins Aus oder an den Körper.", "correction": "Vor dem Schlag einen Schritt zurück – der harte Ball soll vor dem Körper ankommen." },
+        { "error": "Gegen platzierte Bälle bleibt die Abwehr tief stehen, der Ball fällt vor ihr auf den Boden.", "correction": "Gegen platzierte Angreifer weiter vorn starten (ca. 5 m) und den Ball aktiv mit den Beinen zur Zuspielerin spielen." },
+        { "error": "Harte Bälle werden mit schwingenden Armen gespielt und fliegen über die Grundlinie.", "correction": "Plattform nur hinhalten und leicht nachgeben – der Ball bekommt seine Höhe aus dem Schlag." }
+      ],
+      "questions": [
+        "Woran entscheidest du, wie tief du stehst?",
+        "Was machen deine Arme anders bei einem harten und einem platzierten Ball?",
+        "Welcher Angreifer im eigenen Team ist für dich am schwersten abzuwehren – und warum?"
+      ],
+      "mixedHints": [
+        "Die Tiefe richtet sich nach dem Schlagprofil des Angreifers (Schlaghärte, Reichhöhe, Vorlieben), nicht nach dem Geschlecht – auch Frauen schlagen hart, auch Männer legen platziert.",
+        "Harte Schläger dosieren in der leichten Variante auf etwa 70 %, damit weniger erfahrene Abwehrspieler die Anpassung überhaupt umsetzen können."
+      ],
+      "safety": [
+        "Harte Schläge nur auf Abwehrspieler, die bereit stehen; kein Schlag auf Kopfhöhe von Spielern ohne sichere Abwehrstellung.",
+        "Angreifer und Zuspieler gegenüber sammeln Bälle nur in Pausen ein; liegen gebliebene Bälle auf unserer Seite sofort aus dem Feld rollen.",
+        "Bei der Abwehr nach vorn rechtzeitig abbremsen – mindestens 2 m Abstand zum Netz."
+      ],
+      "tags": ["Feldabwehr", "Mixed", "Schlaghärte", "Abwehrtiefe"],
+      "variants": [
+        {
+          "level": "leicht",
+          "name": "Zwei Schläger, zwei Tiefen",
+          "description": "Auf der Gegenseite stehen zwei Schläger: einer auf dem Kasten gegenüber unserer Position 2 (schlägt hart), einer am Boden gegenüber unserer Position 4 (schlägt platziert mit Bogen). Mit Hütchen sind zwei Starttiefen markiert (5 m und 7 m). Die Abwehrspielerin auf Position 6 sieht, wer den Ball hat, wählt die Tiefe und spielt zur Zuspielerin. Die Schläger wechseln sich ab, nach 8 Bällen Wechsel der Abwehr.",
+          "progression": "Schläger entscheiden erst kurz vor dem Schlag, wer schlägt; beide auf dem Kasten.",
+          "regression": "Nur ein Schläger pro Serie; Tiefe wird vorher angesagt.",
+          "constraints": ["Zwei markierte Starttiefen", "Tiefe vor dem Schlag einnehmen", "Abwehr zur Zuspielerin"],
+          "coachingPoints": [
+            "Harter Schläger: Schritt zurück, der Ball soll vor dir ankommen.",
+            "Platzierter Ball: Schritt nach vorn und aktiv zur Zuspielerin spielen.",
+            "Bei harten Bällen nur hinhalten – der Ball bekommt seine Höhe von selbst."
+          ],
+          "animation": {
+            "view": "full",
+            "actors": [
+              { "id": "T1", "team": "C", "g": "m", "label": "T", "pos": [3.0, -1.5] },
+              { "id": "T2", "team": "C", "g": "f", "label": "T", "pos": [-3.0, -1.8] },
+              { "id": "D", "team": "A", "g": "f", "label": "D", "pos": [0, 6.0] },
+              { "id": "Z", "team": "A", "g": "m", "label": "Z", "pos": [1.5, 0.8] }
+            ],
+            "objects": [
+              { "kind": "box", "pos": [3.0, -1.5] },
+              { "kind": "cone", "pos": [-1.0, 5.0] },
+              { "kind": "cone", "pos": [1.0, 5.0] },
+              { "kind": "cone", "pos": [-1.0, 7.0] },
+              { "kind": "cone", "pos": [1.0, 7.0] }
+            ],
+            "moves": [
+              { "a": "D", "t": 0.7, "to": [0.3, 7.0], "style": "back", "d": 0.6 },
+              { "a": "D", "t": 4.0, "to": [-0.5, 5.0], "style": "run", "d": 0.7 }
+            ],
+            "touches": [
+              { "t": 1.5, "a": "T1", "act": "hit", "b": "b1" },
+              { "t": 2.5, "a": "D", "act": "dig", "b": "b1" },
+              { "t": 4.0, "a": "Z", "act": "set", "b": "b1", "to": [-3.2, 1.2], "d": 1.4 },
+              { "t": 4.8, "a": "T2", "act": "hit", "b": "b2" },
+              { "t": 6.2, "a": "D", "act": "pass", "b": "b2" },
+              { "t": 7.7, "a": "Z", "act": "set", "b": "b2", "to": [-3.2, 1.2], "d": 1.4 }
+            ],
+            "cues": [
+              { "t": 0.6, "d": 1.3, "cp": 0, "a": "D" },
+              { "t": 2.5, "d": 1.3, "cp": 2, "a": "D" },
+              { "t": 4.2, "d": 1.4, "cp": 1, "a": "D" }
+            ],
+            "marks": [
+              { "t": 0.7, "label": "Harter Schläger: 7 m" },
+              { "t": 4.0, "label": "Platzierter Ball: 5 m" }
+            ],
+            "wrong": {
+              "label": "Abwehr bleibt immer gleich tief stehen",
+              "moves": [],
+              "touches": [
+                { "t": 1.5, "a": "T1", "act": "hit", "b": "b1" },
+                { "t": 2.5, "a": "D", "act": "dig", "b": "b1", "to": [1.5, 9.6], "d": 1.0 },
+                { "t": 4.8, "a": "T2", "act": "hit", "b": "b2", "to": [-0.5, 4.8], "d": 1.4 }
+              ],
+              "cues": [{ "t": 2.3, "d": 2.0, "text": "Mittlere Tiefe gegen beide: Der harte Ball springt weg, der platzierte fällt vor der Abwehr auf den Boden.", "a": "D" }]
+            }
+          }
+        },
+        {
+          "level": "mittel",
+          "name": "Angreifer mit verschiedenen Profilen",
+          "description": "Gegenüber stellt eine Zuspielerin abwechselnd auf zwei Angreifer mit unterschiedlichem Profil (z. B. platzierter Angriff von deren Position 4, harter Angriff von deren Position 2). Unsere Abwehrspieler auf den Positionen 5 und 1 passen ihre Tiefe an, sobald klar ist, wer den Ball bekommt: gegen den platzierten Angreifer vorn (5 m), gegen den harten tief (7 m). Abwehr zur Zuspielerin, die nach außen weiterspielt. Nach 10 Angriffen wechseln die Rollen.",
+          "progression": "Dritter Angreifer über die Mitte; Angreifer dürfen ihren Schlagtyp gelegentlich wechseln.",
+          "regression": "Angriffe aus dem Stand nach Zuwurf; nur ein Angreiferprofil pro Serie.",
+          "constraints": ["Tiefe anpassen, sobald das Zuspiel in der Luft ist", "Angreifer bleiben bei ihrem Schlagtyp", "Abwehr zur Zuspielerin"],
+          "coachingPoints": [
+            "Wer greift an? Starttiefe wählen, solange das Zuspiel noch steigt.",
+            "Gegen harte Schläger: tief stehen, Ball vor dem Körper abprallen lassen.",
+            "Gegen platzierte Bälle: weiter vorn stehen und den Ball aktiv zur Zuspielerin spielen."
+          ],
+          "animation": {
+            "view": "full",
+            "actors": [
+              { "id": "ZB", "team": "B", "g": "m", "label": "Z", "pos": [-1.5, -0.8] },
+              { "id": "H1", "team": "B", "g": "f", "label": "H", "pos": [4.0, -3.5] },
+              { "id": "H2", "team": "B", "g": "m", "label": "H", "pos": [-4.0, -3.5] },
+              { "id": "D5", "team": "A", "g": "f", "label": "D", "pos": [-3.0, 6.0] },
+              { "id": "D1", "team": "A", "g": "m", "label": "D", "pos": [3.0, 6.0] },
+              { "id": "Z", "team": "A", "g": "f", "label": "Z", "pos": [1.5, 0.8] }
+            ],
+            "objects": [
+              { "kind": "cone", "pos": [-3.8, 5.0] },
+              { "kind": "cone", "pos": [3.8, 7.0] }
+            ],
+            "moves": [
+              { "a": "H1", "t": 1.25, "to": [3.3, -0.9], "style": "approach", "d": 0.9 },
+              { "a": "D5", "t": 1.2, "to": [-2.8, 5.0], "style": "run", "d": 0.5 },
+              { "a": "D5", "t": 3.6, "to": [-3.0, 6.0], "style": "back", "d": 0.6 },
+              { "a": "H2", "t": 4.7, "to": [-3.3, -0.9], "style": "approach", "d": 0.9 },
+              { "a": "D1", "t": 4.8, "to": [3.0, 7.2], "style": "back", "d": 0.7 }
+            ],
+            "touches": [
+              { "t": 0.9, "a": "ZB", "act": "set", "b": "b1" },
+              { "t": 2.35, "a": "H1", "act": "attack", "b": "b1" },
+              { "t": 3.2, "a": "D5", "act": "pass", "b": "b1" },
+              { "t": 4.7, "a": "Z", "act": "set", "b": "b1", "to": [-3.2, 1.2], "d": 1.4 },
+              { "t": 4.5, "a": "ZB", "act": "set", "b": "b2" },
+              { "t": 5.75, "a": "H2", "act": "attack", "b": "b2" },
+              { "t": 6.35, "a": "D1", "act": "dig", "b": "b2" },
+              { "t": 7.85, "a": "Z", "act": "set", "b": "b2", "to": [-3.2, 1.2], "d": 1.4 }
+            ],
+            "cues": [
+              { "t": 1.0, "d": 1.2, "cp": 0, "a": "D5" },
+              { "t": 2.4, "d": 1.3, "cp": 2, "a": "D5" },
+              { "t": 5.2, "d": 1.4, "cp": 1, "a": "D1" }
+            ],
+            "marks": [
+              { "t": 0.9, "label": "Zuspiel zum platzierten Angreifer" },
+              { "t": 4.5, "label": "Zuspiel zum harten Angreifer" }
+            ]
+          }
+        },
+        {
+          "level": "schwer",
+          "name": "Drei Angriffspositionen, drei Abwehrspieler",
+          "description": "Gegenüber greifen drei Angreifer mit unterschiedlichen Profilen an (Position 4, Mitte mit schnellem Ball, Position 2); die Zuspielerin verteilt frei. Unsere drei Abwehrspieler (Positionen 5, 6, 1) passen Tiefe und Seite an Angreifer und Zuspiel an. Wer nicht abwehrt, rückt zur Sicherung. Wertung: Abwehrseite punktet bei hoch zur Zuspielerin gespielter Abwehr, Angreiferseite bei direktem Punkt. Satz bis 15.",
+          "progression": "Ein Doppelblock kommt hinzu, die Abwehr stellt sich um den Blockschatten.",
+          "regression": "Nur zwei Angriffspositionen; Zuspielerin gegenüber sagt die Angriffsposition an.",
+          "constraints": ["Zuspielerin gegenüber verteilt frei", "Abwehr passt Tiefe an Angreifer und Tempo an", "Satz bis 15, Punkt bei hoher Abwehr zur Zuspielerin"],
+          "coachingPoints": [
+            "Schneller Ball über die Mitte: Bleib tief, für Anpassung ist keine Zeit.",
+            "Hohes Zuspiel nach außen: Nutze die Flugzeit, um deine Tiefe zu korrigieren.",
+            "Harte Bälle in die Feldmitte dämpfen, nicht zurückschlagen."
+          ],
+          "animation": {
+            "view": "full",
+            "actors": [
+              { "id": "ZB", "team": "B", "g": "f", "label": "Z", "pos": [-1.5, -0.8] },
+              { "id": "HM", "team": "B", "g": "m", "label": "M", "pos": [-0.6, -3.0] },
+              { "id": "H4", "team": "B", "g": "f", "label": "H", "pos": [4.0, -3.5] },
+              { "id": "D5", "team": "A", "g": "m", "label": "D", "pos": [-3.0, 6.3] },
+              { "id": "D6", "team": "A", "g": "f", "label": "D", "pos": [0, 7.3] },
+              { "id": "D1", "team": "A", "g": "m", "label": "D", "pos": [3.0, 6.3] },
+              { "id": "Z", "team": "A", "g": "f", "label": "Z", "pos": [1.5, 0.8] }
+            ],
+            "moves": [
+              { "a": "HM", "t": 0.5, "to": [-0.3, -0.8], "style": "approach", "d": 0.75 },
+              { "a": "D6", "t": 1.1, "to": [0.4, 3.6], "style": "run", "d": 1.0 },
+              { "a": "D6", "t": 3.0, "to": [0, 7.3], "style": "back", "d": 1.5 },
+              { "a": "H4", "t": 4.75, "to": [3.3, -0.9], "style": "approach", "d": 0.9 },
+              { "a": "D5", "t": 5.0, "to": [-2.5, 4.8], "style": "run", "d": 0.6 }
+            ],
+            "touches": [
+              { "t": 0.8, "a": "ZB", "act": "set", "b": "b1" },
+              { "t": 1.4, "a": "HM", "act": "attack", "b": "b1" },
+              { "t": 1.95, "a": "D1", "act": "dig", "b": "b1" },
+              { "t": 3.45, "a": "Z", "act": "set", "b": "b1", "to": [-3.2, 1.2], "d": 1.4 },
+              { "t": 4.4, "a": "ZB", "act": "set", "b": "b2" },
+              { "t": 5.85, "a": "H4", "act": "attack", "b": "b2" },
+              { "t": 6.75, "a": "D5", "act": "pass", "b": "b2" },
+              { "t": 8.25, "a": "Z", "act": "set", "b": "b2", "to": [-3.2, 1.2], "d": 1.4 }
+            ],
+            "cues": [
+              { "t": 0.6, "d": 1.2, "cp": 0, "a": "D1" },
+              { "t": 2.0, "d": 1.3, "cp": 2, "a": "D1" },
+              { "t": 4.6, "d": 1.4, "cp": 1, "a": "D5" }
+            ],
+            "marks": [
+              { "t": 1.4, "label": "Schnell Mitte: hart" },
+              { "t": 5.85, "label": "Außen platziert" }
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,2347 @@
+{
+  "exercises": [
+    {
+      "id": "ste-mixed-rotationsrunde",
+      "title": "Rotationsrunde Mixed: Annahmeaufstellung und Wechsel (3-Frauen-Regel)",
+      "summary": "Das Team stellt sich in allen sechs Rotationen regelgerecht zur Annahme auf, läuft mit dem Aufschlag auf die Spielpositionen und übt Einzel- und Doppelwechsel so, dass immer mindestens drei Frauen spielen.",
+      "goal": "Alle Spieler finden in jeder Rotation ohne Hilfe ihren Annahmeplatz ohne Positionsfehler, starten erst mit dem Aufschlagschlag und setzen nach einem Wechsel die neue Aufstellung in wenigen Sekunden um – die 3-Frauen-Regel wird dabei aktiv mitgeprüft.",
+      "rationale": "Positionsfehler und Wechselchaos kosten im Mixed-Spielbetrieb Punkte, ohne dass eine einzige Technik falsch war. Die Aufstellungen werden nicht an der Tafel, sondern gegen einen echten Ball über das Netz eingeübt, weil erst der Abwurf bzw. Aufschlag den Startzeitpunkt für Laufwege und Rollenwechsel im 4-2 liefert. Durch die Rotation nach jedem Ball bzw. Sideout erlebt jeder Spieler alle sechs Aufstellungen; die Wechselaufgaben machen die Mixed-Regel (mind. 3 Damen, Aufstellung nicht geschlechtsgebunden) praktisch erfahrbar.",
+      "category": "komplex",
+      "focus": [
+        {
+          "focus": "stellungsspiel",
+          "weight": 3
+        },
+        {
+          "focus": "kommunikation",
+          "weight": 2
+        },
+        {
+          "focus": "spielverstaendnis",
+          "weight": 1
+        },
+        {
+          "focus": "annahme",
+          "weight": 1
+        }
+      ],
+      "levels": [
+        "einsteiger",
+        "freizeit",
+        "mixedliga"
+      ],
+      "durationMin": 15,
+      "players": {
+        "min": 8,
+        "max": 14
+      },
+      "courts": 1,
+      "material": [
+        "baelle",
+        "netz",
+        "leibchen",
+        "huetchen"
+      ],
+      "intensity": 4,
+      "character": "statisch",
+      "contactsPerMin": 1.2,
+      "waitPct": 50,
+      "errors": [
+        {
+          "error": "Vorder- und Hinterspieler derselben Spalte stehen beim Aufschlag gleich weit vorn, der Hinterspieler mit beiden Füßen vor dem Vorderspieler – Positionsfehler.",
+          "correction": "Vor jedem Aufschlag kurzer Blick zum Partner in der eigenen Spalte (4–5, 3–6, 2–1) und zu den Nachbarn in der Reihe; erst nach dem Aufschlagschlag loslaufen."
+        },
+        {
+          "error": "Der vordere Zuspieler startet schon beim Aufwurf des Gegners zur Zuspielposition.",
+          "correction": "Startsignal ist nach dem Regeltext der Schlag des Aufschlägers – bis dahin bleibt jeder auf seiner erlaubten Seite."
+        },
+        {
+          "error": "Beim Wechsel achtet niemand auf die Frauenzahl; nach dem Wechsel stehen nur zwei Frauen auf dem Feld.",
+          "correction": "Kapitänin oder Kapitän zählt vor dem Wechselantrag laut „Drei“ und meldet Einzel- oder Doppelwechsel an."
+        },
+        {
+          "error": "Eingewechselte stellen sich auf den Annahmeplatz ihrer Vorgängerin statt auf den Platz, der zur Rotationsposition passt.",
+          "correction": "Eingewechselte übernehmen die Rotationsposition; den Annahmeplatz sagt der Nachbar an („Du stehst hinter mir“)."
+        }
+      ],
+      "questions": [
+        "Wer ist in dieser Rotation dein Vorder- bzw. Hintermann, und wer steht links und rechts neben dir?",
+        "Warum ändert sich die Zahl der Frauen beim Rotieren nie – und in welchem Moment müsst ihr trotzdem darauf achten?",
+        "In welcher Rotation habt ihr die längsten Laufwege, und wie könnt ihr sie mit der Annahmeaufstellung verkürzen?"
+      ],
+      "mixedHints": [
+        "Die Zahl der Frauen auf dem Feld ändert sich nur durch Wechsel, nicht durch Rotation. Laut Mixed-Ordnung Mittelfranken (Ziff. 5.5) ist die Aufstellung nicht geschlechtsspezifisch: Bei einem Doppelwechsel dürfen Damen und Herren die Positionen tauschen, solange danach mindestens drei Damen spielen.",
+        "Verteilt Annahme- und Angriffsstärken so in der Aufstellung, dass jede Rotation mindestens zwei sichere Annehmende und vorn einen Angreifer mit hoher Schlagkraft oder großer Reichhöhe hat – unabhängig vom Geschlecht.",
+        "Wie ein Doppelwechsel im Detail abgewickelt wird, beschreibt die Mixed-Ordnung nicht (nach internationalen Regeln sind es zwei Wechsel in einem Antrag); klärt Zweifel vor dem Spieltag mit Schiedsgericht oder Staffelleitung."
+      ],
+      "safety": [
+        "Ein- und Auswechselnde gehen außen um die Annahmeaufstellung herum, nicht quer durch das Feld, solange Bälle im Spiel sind.",
+        "Wartende stehen seitlich im Bereich der Angriffslinie (Wechselzone), nicht hinter der Grundlinie im Aufschlagbereich."
+      ],
+      "tags": [
+        "Rotation",
+        "Positionsregeln",
+        "3-Frauen-Regel",
+        "Doppelwechsel",
+        "4-2",
+        "Mixed"
+      ],
+      "variants": [
+        {
+          "level": "leicht",
+          "name": "Aufstellen, prüfen, Freeball",
+          "description": "Team A (6 Spieler) stellt sich in der aktuellen Rotation zur Annahme auf. Ein wartender Spieler prüft als „Schiri“ die Spalten (4–5, 3–6, 2–1) und die Reihen von links nach rechts und gibt frei. Der Trainer wirft von der Gegenseite einen hohen Ball über das Netz; mit dem Abwurf laufen alle auf ihre Spielpositionen, der Ball wird angenommen, der vordere Zuspieler stellt hoch nach Position 4, dort wird gefangen. Danach rotiert das Team; nach sechs Rotationen wechselt der „Schiri“. Die Animation zeigt die schwierigste Rotation: Zuspielerin vorn auf Position 4.",
+          "progression": "Prüfzeit auf 5 s nach Ansage der Rotation begrenzen, dann echter Aufschlag – Variante mittel.",
+          "regression": "Aufstellungskarte mit allen sechs Rotationen am Pfosten; der Ball wird erst geworfen, wenn alle stehen; der Zuspieler fängt.",
+          "constraints": [
+            "Nur die annehmende Mannschaft muss in Rotationsordnung stehen",
+            "Loslaufen erst mit dem Abwurf",
+            "Rotieren nach jedem Ball"
+          ],
+          "coachingPoints": [
+            "Such dir vor dem Ball deine Spalte: Wer steht vor dir, wer hinter dir?",
+            "Der Abwurf ist dein Startsignal – vorher bleibst du auf deinem Platz.",
+            "Lauf auf dem kürzesten Weg an deine Spielposition, bevor die Annahme ankommt."
+          ],
+          "animation": {
+            "view": "full",
+            "actors": [
+              {
+                "id": "T",
+                "team": "C",
+                "g": "m",
+                "label": "T",
+                "pos": [
+                  0,
+                  -5.0
+                ]
+              },
+              {
+                "id": "SR",
+                "team": "C",
+                "g": "x",
+                "label": "SR",
+                "pos": [
+                  5.3,
+                  3.5
+                ]
+              },
+              {
+                "id": "Z2",
+                "team": "A",
+                "g": "f",
+                "label": "Z",
+                "pos": [
+                  -0.8,
+                  1.0
+                ]
+              },
+              {
+                "id": "M1",
+                "team": "A",
+                "g": "m",
+                "label": "M",
+                "pos": [
+                  3.3,
+                  1.8
+                ]
+              },
+              {
+                "id": "H",
+                "team": "A",
+                "g": "m",
+                "label": "H",
+                "pos": [
+                  0.2,
+                  4.6
+                ]
+              },
+              {
+                "id": "M2",
+                "team": "A",
+                "g": "f",
+                "label": "M",
+                "pos": [
+                  -2.6,
+                  5.0
+                ]
+              },
+              {
+                "id": "R6",
+                "team": "A",
+                "g": "f",
+                "label": "A",
+                "pos": [
+                  -1.2,
+                  7.2
+                ]
+              },
+              {
+                "id": "Z1",
+                "team": "A",
+                "g": "m",
+                "label": "Z",
+                "pos": [
+                  2.5,
+                  6.6
+                ]
+              }
+            ],
+            "objects": [
+              {
+                "kind": "zone",
+                "rect": [
+                  1.0,
+                  0.2,
+                  3.0,
+                  2.0
+                ],
+                "label": "Zuspielzone",
+                "color": "green"
+              }
+            ],
+            "moves": [
+              {
+                "a": "Z2",
+                "t": 1.0,
+                "to": [
+                  1.8,
+                  0.8
+                ],
+                "style": "run"
+              },
+              {
+                "a": "M1",
+                "t": 1.0,
+                "to": [
+                  0.6,
+                  3.0
+                ],
+                "style": "jog"
+              },
+              {
+                "a": "H",
+                "t": 2.0,
+                "to": [
+                  -3.0,
+                  2.8
+                ],
+                "style": "jog"
+              }
+            ],
+            "touches": [
+              {
+                "t": 1.0,
+                "a": "T",
+                "act": "throw"
+              },
+              {
+                "t": 2.6,
+                "a": "R6",
+                "act": "pass"
+              },
+              {
+                "t": 4.2,
+                "a": "Z2",
+                "act": "set"
+              },
+              {
+                "t": 5.6,
+                "a": "H",
+                "act": "catch"
+              }
+            ],
+            "poses": [
+              {
+                "t": 0.1,
+                "a": "SR",
+                "pose": "point",
+                "d": 0.8
+              }
+            ],
+            "cues": [
+              {
+                "t": 0.1,
+                "d": 1.0,
+                "cp": 0,
+                "a": "H"
+              },
+              {
+                "t": 0.9,
+                "d": 1.2,
+                "cp": 1,
+                "a": "Z2"
+              },
+              {
+                "t": 2.2,
+                "d": 1.3,
+                "cp": 2,
+                "a": "H"
+              }
+            ],
+            "marks": [
+              {
+                "t": 0.1,
+                "label": "Schiri prüft Spalten und Reihen"
+              },
+              {
+                "t": 1.0,
+                "label": "Abwurf: alle laufen los"
+              }
+            ]
+          }
+        },
+        {
+          "level": "mittel",
+          "name": "Sideout-Runde gegen Aufschlag",
+          "description": "Team A (6) gegen Team B (3–6). B schlägt von der Grundlinie auf, A spielt den Ballwechsel aus. Nur nach gewonnenem Sideout rotiert A eine Position weiter, ein Positionsfehler zählt wie im Spiel als Punkt für B. Ziel: alle sechs Rotationen mit möglichst wenigen Aufschlägen durchlaufen; die Zahl wird notiert und in der nächsten Runde unterboten. Die Animation zeigt die Rotation mit der Zuspielerin auf Position 3 und der Außenangreiferin, die nach der Annahme von Position 2 nach 4 läuft.",
+          "progression": "B schlägt gezielt auf die Spieler mit den längsten Laufwegen; A muss jede Rotation zweimal in Folge gewinnen.",
+          "regression": "Aufschlag von unten aus 6–7 m; nach einem Positionsfehler darf sich A einmal korrigieren.",
+          "constraints": [
+            "Rotation nur nach gewonnenem Sideout",
+            "Positionsfehler = Punkt für B",
+            "Aufschläge bis zur sechsten Rotation zählen"
+          ],
+          "coachingPoints": [
+            "Mit dem Aufschlagschlag zwei Schritte nach rechts – dort ist deine Zuspielzone.",
+            "Ruf deinen Weg laut, sobald die Annahme gespielt ist: „Ich geh vier!“",
+            "Spiel die Annahme in die Zone zwischen 2 und 3 – dort steht die Zuspielerin nach zwei Schritten."
+          ],
+          "animation": {
+            "view": "full",
+            "actors": [
+              {
+                "id": "S",
+                "team": "B",
+                "g": "m",
+                "label": "S",
+                "pos": [
+                  -2,
+                  -9.8
+                ]
+              },
+              {
+                "id": "Z2",
+                "team": "A",
+                "g": "f",
+                "label": "Z",
+                "pos": [
+                  0.6,
+                  1.0
+                ]
+              },
+              {
+                "id": "M2",
+                "team": "A",
+                "g": "m",
+                "label": "M",
+                "pos": [
+                  -2.8,
+                  1.8
+                ]
+              },
+              {
+                "id": "H",
+                "team": "A",
+                "g": "f",
+                "label": "H",
+                "pos": [
+                  1.6,
+                  5.0
+                ]
+              },
+              {
+                "id": "R5",
+                "team": "A",
+                "g": "m",
+                "label": "A",
+                "pos": [
+                  -2.6,
+                  5.4
+                ]
+              },
+              {
+                "id": "Z1",
+                "team": "A",
+                "g": "f",
+                "label": "Z",
+                "pos": [
+                  -0.6,
+                  6.6
+                ]
+              },
+              {
+                "id": "M1",
+                "team": "A",
+                "g": "m",
+                "label": "M",
+                "pos": [
+                  3.0,
+                  7.0
+                ]
+              }
+            ],
+            "objects": [
+              {
+                "kind": "zone",
+                "rect": [
+                  1.0,
+                  0.2,
+                  3.0,
+                  2.0
+                ],
+                "label": "Zuspielzone",
+                "color": "green"
+              }
+            ],
+            "moves": [
+              {
+                "a": "Z2",
+                "t": 1.0,
+                "to": [
+                  1.8,
+                  0.8
+                ],
+                "style": "shuffle",
+                "d": 0.6
+              },
+              {
+                "a": "R5",
+                "t": 1.3,
+                "to": [
+                  -2.2,
+                  5.3
+                ],
+                "style": "shuffle",
+                "d": 0.4
+              },
+              {
+                "a": "M2",
+                "t": 1.2,
+                "to": [
+                  0.6,
+                  3.0
+                ],
+                "style": "jog"
+              },
+              {
+                "a": "H",
+                "t": 2.6,
+                "to": [
+                  -4.0,
+                  3.5
+                ],
+                "style": "run",
+                "d": 1.7
+              },
+              {
+                "a": "M2",
+                "t": 4.3,
+                "to": [
+                  0.3,
+                  0.8
+                ],
+                "style": "approach",
+                "d": 0.8
+              },
+              {
+                "a": "H",
+                "t": 4.6,
+                "to": [
+                  -3.3,
+                  0.9
+                ],
+                "style": "approach",
+                "d": 0.9
+              }
+            ],
+            "touches": [
+              {
+                "t": 1.0,
+                "a": "S",
+                "act": "serve"
+              },
+              {
+                "t": 2.5,
+                "a": "R5",
+                "act": "pass"
+              },
+              {
+                "t": 4.1,
+                "a": "Z2",
+                "act": "set"
+              },
+              {
+                "t": 5.6,
+                "a": "H",
+                "act": "attack",
+                "to": [
+                  1.5,
+                  -6.5
+                ]
+              }
+            ],
+            "cues": [
+              {
+                "t": 0.4,
+                "d": 1.4,
+                "cp": 0,
+                "a": "Z2"
+              },
+              {
+                "t": 1.9,
+                "d": 1.2,
+                "cp": 2,
+                "a": "R5"
+              },
+              {
+                "t": 2.6,
+                "d": 1.4,
+                "cp": 1,
+                "a": "H"
+              }
+            ],
+            "marks": [
+              {
+                "t": 1.0,
+                "label": "Aufschlagschlag = Start"
+              },
+              {
+                "t": 2.6,
+                "label": "Ruf: Ich geh vier!"
+              }
+            ]
+          }
+        },
+        {
+          "level": "schwer",
+          "name": "Doppelwechsel vor dem Aufschlag",
+          "description": "Wie mittel, zusätzlich ruft der Trainer vor einzelnen Aufschlägen einen Wechsel aus: Einzelwechsel (Frau für Frau, Mann für Mann) oder Doppelwechsel (eine Frau kommt für einen Mann, ein Mann für eine Frau). Die Wechselnden kommen über die Wechselzone, die Kapitänin bzw. der Kapitän bestätigt laut „Drei“, dann muss die neue Annahmeaufstellung stehen, bevor der Trainer den Aufschlag freigibt (Ziel: unter 15 s). Danach wird der Ballwechsel ausgespielt; der eingewechselte Spieler auf Position 4 übernimmt Annahme und Angriff.",
+          "progression": "Wechselaufruf erst, wenn B den Ball schon in der Hand hat; zwei Wechselaufträge in derselben Unterbrechung.",
+          "regression": "Nur Einzelwechsel; die Wechselnden bekommen ihre Annahmeposition vom Trainer gezeigt.",
+          "constraints": [
+            "Nach jedem Wechsel mind. 3 Frauen auf dem Feld",
+            "Wechsel nur über die Wechselzone",
+            "Aufstellung steht vor der Aufschlagfreigabe"
+          ],
+          "coachingPoints": [
+            "Zähl die Frauen auf dem Feld laut, bevor der Wechsel angezeigt wird: „Drei!“",
+            "Übernimm die Rotationsposition, nicht den Annahmeplatz deiner Vorgängerin – frag deinen Nachbarn.",
+            "Erst wenn alle stehen, geht euer Blick zum Aufschläger."
+          ],
+          "animation": {
+            "view": "full",
+            "actors": [
+              {
+                "id": "S",
+                "team": "B",
+                "g": "f",
+                "label": "S",
+                "pos": [
+                  -2,
+                  -9.8
+                ]
+              },
+              {
+                "id": "Z1",
+                "team": "A",
+                "g": "f",
+                "label": "Z",
+                "pos": [
+                  2.8,
+                  1.0
+                ]
+              },
+              {
+                "id": "M1",
+                "team": "A",
+                "g": "m",
+                "label": "M",
+                "pos": [
+                  0.2,
+                  1.8
+                ]
+              },
+              {
+                "id": "A1",
+                "team": "A",
+                "g": "f",
+                "label": "A",
+                "pos": [
+                  -2.8,
+                  4.8
+                ]
+              },
+              {
+                "id": "Z2",
+                "team": "A",
+                "g": "m",
+                "label": "Z",
+                "pos": [
+                  -1.6,
+                  7.4
+                ]
+              },
+              {
+                "id": "M2",
+                "team": "A",
+                "g": "f",
+                "label": "M",
+                "pos": [
+                  0.0,
+                  5.8
+                ]
+              },
+              {
+                "id": "A2",
+                "team": "A",
+                "g": "m",
+                "label": "A",
+                "pos": [
+                  2.6,
+                  5.2
+                ]
+              },
+              {
+                "id": "W1",
+                "team": "A",
+                "g": "f",
+                "label": "W",
+                "pos": [
+                  5.5,
+                  1.6
+                ]
+              },
+              {
+                "id": "W2",
+                "team": "A",
+                "g": "m",
+                "label": "W",
+                "pos": [
+                  5.5,
+                  2.4
+                ]
+              }
+            ],
+            "moves": [
+              {
+                "a": "A2",
+                "t": 0.5,
+                "to": [
+                  5.5,
+                  3.2
+                ],
+                "style": "jog"
+              },
+              {
+                "a": "A1",
+                "t": 0.5,
+                "to": [
+                  5.3,
+                  2.0
+                ],
+                "style": "jog"
+              },
+              {
+                "a": "W2",
+                "t": 1.0,
+                "to": [
+                  -2.8,
+                  4.8
+                ],
+                "style": "jog"
+              },
+              {
+                "a": "W1",
+                "t": 2.2,
+                "to": [
+                  2.6,
+                  5.2
+                ],
+                "style": "jog"
+              },
+              {
+                "a": "Z1",
+                "t": 6.0,
+                "to": [
+                  2.5,
+                  0.8
+                ],
+                "style": "shuffle",
+                "d": 0.4
+              },
+              {
+                "a": "W2",
+                "t": 6.3,
+                "to": [
+                  -2.4,
+                  5.0
+                ],
+                "style": "shuffle",
+                "d": 0.4
+              },
+              {
+                "a": "W2",
+                "t": 7.7,
+                "to": [
+                  -4.0,
+                  3.5
+                ],
+                "style": "run"
+              },
+              {
+                "a": "W2",
+                "t": 9.5,
+                "to": [
+                  -3.3,
+                  0.9
+                ],
+                "style": "approach",
+                "d": 0.9
+              }
+            ],
+            "touches": [
+              {
+                "t": 6.0,
+                "a": "S",
+                "act": "serve"
+              },
+              {
+                "t": 7.5,
+                "a": "W2",
+                "act": "pass"
+              },
+              {
+                "t": 9.0,
+                "a": "Z1",
+                "act": "set"
+              },
+              {
+                "t": 10.5,
+                "a": "W2",
+                "act": "attack",
+                "to": [
+                  1.5,
+                  -6.0
+                ]
+              }
+            ],
+            "poses": [
+              {
+                "t": 4.8,
+                "a": "M1",
+                "pose": "point",
+                "d": 0.9
+              }
+            ],
+            "cues": [
+              {
+                "t": 4.5,
+                "d": 1.4,
+                "cp": 0,
+                "a": "M1"
+              },
+              {
+                "t": 2.4,
+                "d": 1.4,
+                "cp": 1,
+                "a": "W1"
+              },
+              {
+                "t": 5.2,
+                "d": 1.0,
+                "cp": 2,
+                "a": "W2"
+              }
+            ],
+            "marks": [
+              {
+                "t": 0.3,
+                "label": "Trainer: Doppelwechsel!"
+              },
+              {
+                "t": 4.8,
+                "label": "„Drei!“ – Aufstellung steht"
+              },
+              {
+                "t": 6.0,
+                "label": "Aufschlag"
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "ste-annahmeformationen",
+      "title": "Annahmeformationen W, 4er- und 3er-Riegel",
+      "summary": "Das Team nimmt je nach gegnerischem Aufschlag und eigenen Annahmeprofilen im W, im 4er- oder im 3er-Riegel an und klärt in jeder Formation die Zuständigkeiten.",
+      "goal": "Die Spieler stellen die drei Annahmeformationen regelgerecht auf und wählen bewusst: mehr Annehmende für mehr Flächensicherheit oder weniger Annehmende für weniger Nähte und mehr freie Angreifer.",
+      "rationale": "Welche Formation passt, hängt vom gegnerischen Aufschlag und den eigenen Annahmeprofilen ab – das lässt sich nur gegen echte Aufschläge erleben. Das W verteilt die Fläche auf fünf Spieler und eignet sich gegen weiche Aufschläge oder unsichere Annehmende, erzeugt aber viele Nähte; Riegel mit drei oder vier Spielern haben weniger Nähte, verlangen größere Flächen pro Person und geben Mitte bzw. Außenangreifern den Kopf frei für den Anlauf. Die Varianten bauen vom W zum situativen Umstellen auf, damit das Team im Spiel wechseln kann.",
+      "category": "komplex",
+      "focus": [
+        {
+          "focus": "stellungsspiel",
+          "weight": 3
+        },
+        {
+          "focus": "annahme",
+          "weight": 2
+        },
+        {
+          "focus": "kommunikation",
+          "weight": 1
+        },
+        {
+          "focus": "zuspiel",
+          "weight": 1
+        }
+      ],
+      "levels": [
+        "einsteiger",
+        "freizeit",
+        "mixedliga",
+        "ambitioniert"
+      ],
+      "durationMin": 15,
+      "players": {
+        "min": 8,
+        "max": 14
+      },
+      "courts": 1,
+      "material": [
+        "baelle",
+        "netz",
+        "huetchen"
+      ],
+      "intensity": 5,
+      "character": "dynamisch",
+      "contactsPerMin": 1.5,
+      "waitPct": 45,
+      "errors": [
+        {
+          "error": "Im W laufen zwei Annehmende zu einem Ball in der Naht und behindern sich.",
+          "correction": "Vorher eine feste Regel vereinbaren, z. B.: Bälle zwischen vorderem und hinterem Spieler nimmt der hintere, weil er Ball und Mitspieler vor sich sieht – und immer rufen."
+        },
+        {
+          "error": "Im Riegel stehen alle auf einer Linie, kurze Aufschläge fallen davor auf den Boden.",
+          "correction": "Leicht versetzter Halbkreis 5–6 m vom Netz; bei kurzen Bällen geht der erste Schritt nach vorn."
+        },
+        {
+          "error": "Der freigestellte Angreifer steht beim Aufschlag mitten im Annahmeraum und stört.",
+          "correction": "Wer nicht annimmt, steht netznah oder an der Seitenlinie und startet erst nach der Annahme in den Anlauf."
+        },
+        {
+          "error": "Beim Umstellen der Formation entsteht ein Positionsfehler.",
+          "correction": "Formation so verschieben, dass Spalten (4–5, 3–6, 2–1) und die Reihenfolge links–rechts erhalten bleiben; im Zweifel den Nachbarn fragen."
+        }
+      ],
+      "questions": [
+        "Wie viele Annehmende braucht ihr gegen diesen Aufschläger – und wer sollte dann nicht annehmen?",
+        "Welche Naht ist in eurer Formation die gefährlichste, und wer ist dort zuständig?",
+        "Was gewinnt euer Angriff, wenn ihr vom W in den 3er-Riegel wechselt – und was riskiert ihr?"
+      ],
+      "mixedHints": [
+        "Die Formation folgt den Annahmeprofilen: Wer sicher annimmt, deckt im Riegel eine größere Fläche; wer weniger Annahmeerfahrung hat oder als Angreifer mit hoher Schlagkraft frei bleiben soll, steht außerhalb der Annahme.",
+        "Gegen harte Flatter- oder Sprungaufschläge eher W oder 4er-Riegel, gegen viele weiche Aufschläge eher 3er-Riegel, damit mehr Angreifer frei anlaufen."
+      ],
+      "safety": [
+        "In den Nähten kollidieren Annehmende leicht – ohne Ruf kein Schritt in den Partner und kein Hechtsprung.",
+        "Liegende Bälle aus dem Annahmeraum rollen, bevor der nächste Aufschlag kommt."
+      ],
+      "tags": [
+        "Annahmeformation",
+        "W-Formation",
+        "4er-Riegel",
+        "3er-Riegel",
+        "Positionsregeln",
+        "4-2"
+      ],
+      "variants": [
+        {
+          "level": "leicht",
+          "name": "W-Formation gegen Aufschlag von unten",
+          "description": "Fünf Annehmende stehen im W: drei vorn etwa 4,5 m vom Netz, zwei hinten in den Lücken etwa 7 m vom Netz; die Zuspielerin wartet auf Position 2. Von der Gegenseite kommen Aufschläge von unten aus 6–7 m Entfernung zum Netz. Vor dem Start legt das Team die Zuständigkeiten für die Nähte fest; vor jeder Annahme wird gerufen, die Zuspielerin fängt. Nach 5 Aufschlägen rotieren die Annehmenden im Uhrzeigersinn durch das W.",
+          "progression": "Aufschlag von der Grundlinie; die Zuspielerin stellt hoch nach Position 4 zum Angriff – dann Variante mittel.",
+          "regression": "Aufschlag als hoher Wurf über das Netz; nur die vorderen drei Plätze besetzt, hinten fängt der Trainer lange Bälle.",
+          "constraints": [
+            "Fünf Annehmende im W",
+            "Ruf vor jeder Annahme",
+            "Zuspielerin fängt"
+          ],
+          "coachingPoints": [
+            "Ball zwischen vorn und hinten: Der hintere Spieler ruft „Ich“ und kommt nach vorn.",
+            "Wer nicht annimmt, öffnet die Lücke und dreht sich zum Ball.",
+            "Spiel die Annahme hoch in die Hände der Zuspielerin."
+          ],
+          "animation": {
+            "view": "full",
+            "actors": [
+              {
+                "id": "S",
+                "team": "B",
+                "g": "m",
+                "label": "S",
+                "pos": [
+                  -1.0,
+                  -6.5
+                ]
+              },
+              {
+                "id": "Z",
+                "team": "A",
+                "g": "f",
+                "label": "Z",
+                "pos": [
+                  2.8,
+                  1.0
+                ]
+              },
+              {
+                "id": "R4",
+                "team": "A",
+                "g": "m",
+                "label": "A",
+                "pos": [
+                  -3.0,
+                  4.6
+                ]
+              },
+              {
+                "id": "R3",
+                "team": "A",
+                "g": "f",
+                "label": "A",
+                "pos": [
+                  0.0,
+                  4.4
+                ]
+              },
+              {
+                "id": "R1",
+                "team": "A",
+                "g": "m",
+                "label": "A",
+                "pos": [
+                  3.0,
+                  4.8
+                ]
+              },
+              {
+                "id": "R5",
+                "team": "A",
+                "g": "f",
+                "label": "A",
+                "pos": [
+                  -1.6,
+                  7.2
+                ]
+              },
+              {
+                "id": "R6",
+                "team": "A",
+                "g": "m",
+                "label": "A",
+                "pos": [
+                  1.6,
+                  7.2
+                ]
+              }
+            ],
+            "objects": [
+              {
+                "kind": "zone",
+                "rect": [
+                  1.0,
+                  0.2,
+                  3.0,
+                  2.0
+                ],
+                "label": "Zuspielzone",
+                "color": "green"
+              }
+            ],
+            "moves": [
+              {
+                "a": "Z",
+                "t": 1.0,
+                "to": [
+                  2.5,
+                  0.8
+                ],
+                "style": "shuffle",
+                "d": 0.4
+              },
+              {
+                "a": "R6",
+                "t": 1.3,
+                "to": [
+                  0.9,
+                  6.1
+                ],
+                "style": "run",
+                "d": 0.7
+              },
+              {
+                "a": "R3",
+                "t": 1.4,
+                "to": [
+                  -0.6,
+                  4.2
+                ],
+                "style": "shuffle",
+                "d": 0.4
+              }
+            ],
+            "touches": [
+              {
+                "t": 1.0,
+                "a": "S",
+                "act": "underserve"
+              },
+              {
+                "t": 2.8,
+                "a": "R6",
+                "act": "pass"
+              },
+              {
+                "t": 4.3,
+                "a": "Z",
+                "act": "catch"
+              }
+            ],
+            "cues": [
+              {
+                "t": 1.4,
+                "d": 1.3,
+                "cp": 0,
+                "a": "R6"
+              },
+              {
+                "t": 2.0,
+                "d": 1.0,
+                "cp": 1,
+                "a": "R3"
+              },
+              {
+                "t": 3.0,
+                "d": 1.3,
+                "cp": 2,
+                "a": "R6"
+              }
+            ],
+            "marks": [
+              {
+                "t": 1.0,
+                "label": "Aufschlag in die Naht"
+              },
+              {
+                "t": 2.0,
+                "label": "Ruf „Ich“ vom hinteren Spieler"
+              }
+            ],
+            "wrong": {
+              "label": "Keine Absprache: Beide gehen in die Naht und behindern sich",
+              "moves": [
+                {
+                  "a": "Z",
+                  "t": 1.0,
+                  "to": [
+                    2.5,
+                    0.8
+                  ],
+                  "style": "shuffle",
+                  "d": 0.4
+                },
+                {
+                  "a": "R6",
+                  "t": 1.3,
+                  "to": [
+                    0.9,
+                    6.1
+                  ],
+                  "style": "run",
+                  "d": 0.7
+                },
+                {
+                  "a": "R3",
+                  "t": 1.4,
+                  "to": [
+                    0.6,
+                    5.5
+                  ],
+                  "style": "back",
+                  "d": 0.8
+                }
+              ],
+              "cues": [
+                {
+                  "t": 2.0,
+                  "d": 1.6,
+                  "text": "Zwei Spieler, ein Ball: Ohne Ruf stören sie sich gegenseitig."
+                }
+              ]
+            }
+          }
+        },
+        {
+          "level": "mittel",
+          "name": "4er-Riegel: Mitte frei für den Angriff",
+          "description": "Vier Annehmende stehen in einem flachen Halbkreis 5–6 m vom Netz; der Mittelangreifer bleibt netznah und ist von der Annahme befreit, die Zuspielerin steht auf Position 2. Aufschlag von der Grundlinie. Zuspiel hoch auf Position 4, die Außenangreiferin läuft aus der Annahme an und schlägt, die Mitte läuft als Täuschung mit an. Nach jedem Sideout rotiert das Team und baut den Riegel in der neuen Rotation regelgerecht wieder auf.",
+          "progression": "Die Zuspielerin darf die Mitte schnell anspielen; Aufschläger zielen auf die Nähte des Riegels.",
+          "regression": "Aufschlag von unten aus 7 m; die Angreiferin fängt das Zuspiel.",
+          "constraints": [
+            "Vier Annehmende",
+            "Mitte nimmt nicht an",
+            "Abschluss mit Angriff über Position 4"
+          ],
+          "coachingPoints": [
+            "Steh so, dass du die Lücke zu deinem Nachbarn mit einem Schritt schließt.",
+            "Ruf „Ich“, sobald der Ball über die Netzkante fliegt.",
+            "Nach deiner Annahme gehst du auf dem kürzesten Weg nach außen in den Anlauf."
+          ],
+          "animation": {
+            "view": "full",
+            "actors": [
+              {
+                "id": "S",
+                "team": "B",
+                "g": "f",
+                "label": "S",
+                "pos": [
+                  2.5,
+                  -9.8
+                ]
+              },
+              {
+                "id": "Z",
+                "team": "A",
+                "g": "f",
+                "label": "Z",
+                "pos": [
+                  2.8,
+                  1.0
+                ]
+              },
+              {
+                "id": "M",
+                "team": "A",
+                "g": "m",
+                "label": "M",
+                "pos": [
+                  0.2,
+                  1.6
+                ]
+              },
+              {
+                "id": "R4",
+                "team": "A",
+                "g": "f",
+                "label": "A",
+                "pos": [
+                  -3.2,
+                  5.2
+                ]
+              },
+              {
+                "id": "R5",
+                "team": "A",
+                "g": "m",
+                "label": "A",
+                "pos": [
+                  -1.1,
+                  5.9
+                ]
+              },
+              {
+                "id": "R6",
+                "team": "A",
+                "g": "f",
+                "label": "A",
+                "pos": [
+                  1.1,
+                  5.9
+                ]
+              },
+              {
+                "id": "R1",
+                "team": "A",
+                "g": "m",
+                "label": "A",
+                "pos": [
+                  3.2,
+                  5.2
+                ]
+              }
+            ],
+            "objects": [
+              {
+                "kind": "zone",
+                "rect": [
+                  1.0,
+                  0.2,
+                  3.0,
+                  2.0
+                ],
+                "label": "Zuspielzone",
+                "color": "green"
+              }
+            ],
+            "moves": [
+              {
+                "a": "Z",
+                "t": 1.0,
+                "to": [
+                  2.5,
+                  0.8
+                ],
+                "style": "shuffle",
+                "d": 0.4
+              },
+              {
+                "a": "R5",
+                "t": 1.4,
+                "to": [
+                  -0.6,
+                  5.7
+                ],
+                "style": "shuffle",
+                "d": 0.4
+              },
+              {
+                "a": "R4",
+                "t": 2.5,
+                "to": [
+                  -4.0,
+                  3.5
+                ],
+                "style": "run"
+              },
+              {
+                "a": "M",
+                "t": 2.5,
+                "to": [
+                  0.6,
+                  3.0
+                ],
+                "style": "back",
+                "d": 0.8
+              },
+              {
+                "a": "M",
+                "t": 3.6,
+                "to": [
+                  0.3,
+                  0.8
+                ],
+                "style": "approach",
+                "d": 0.8
+              },
+              {
+                "a": "R4",
+                "t": 4.4,
+                "to": [
+                  -3.3,
+                  0.9
+                ],
+                "style": "approach",
+                "d": 0.9
+              }
+            ],
+            "touches": [
+              {
+                "t": 1.0,
+                "a": "S",
+                "act": "serve"
+              },
+              {
+                "t": 2.45,
+                "a": "R5",
+                "act": "pass"
+              },
+              {
+                "t": 4.0,
+                "a": "Z",
+                "act": "set"
+              },
+              {
+                "t": 5.45,
+                "a": "R4",
+                "act": "attack",
+                "to": [
+                  1.5,
+                  -6.5
+                ]
+              }
+            ],
+            "poses": [
+              {
+                "t": 4.4,
+                "a": "M",
+                "pose": "jump",
+                "d": 0.6
+              }
+            ],
+            "cues": [
+              {
+                "t": 0.3,
+                "d": 1.2,
+                "cp": 0,
+                "a": "R5"
+              },
+              {
+                "t": 1.6,
+                "d": 1.0,
+                "cp": 1,
+                "a": "R5"
+              },
+              {
+                "t": 2.6,
+                "d": 1.4,
+                "cp": 2,
+                "a": "R4"
+              }
+            ],
+            "marks": [
+              {
+                "t": 1.0,
+                "label": "Aufschlag: Mitte bleibt am Netz"
+              },
+              {
+                "t": 4.0,
+                "label": "Hoch auf Position 4"
+              }
+            ]
+          }
+        },
+        {
+          "level": "schwer",
+          "name": "3er-Riegel und Formationswahl",
+          "description": "Drei Annehmende decken die ganze Feldbreite in einer leicht gebogenen Linie etwa 6 m vom Netz; Außenangreifer und Mitte bleiben frei. Vor jeder Rotation entscheidet das Team in 5 s, ob es im 3er-Riegel, 4er-Riegel oder W annimmt – abhängig vom Aufschläger und der eigenen Annahmequote. Aufschläge frei (Flatter, kurz, lang); die Zuspielerin wählt zwischen schnellem Ball in die Mitte und hohem Ball nach außen. Punkt für das Annahmeteam nur bei erfolgreichem Erstangriff.",
+          "progression": "Sprungaufschlag oder Flatter aus der Tiefe; nach drei Fehlannahmen in Folge muss das Team die Formation wechseln.",
+          "regression": "Aufschläger kündigen die Aufschlagart an; der Trainer gibt die Formation vor.",
+          "constraints": [
+            "Formationswahl vor jeder Rotation",
+            "Drei Annehmende im Riegel",
+            "Punkt nur für erfolgreichen Erstangriff"
+          ],
+          "coachingPoints": [
+            "Im Riegel gehört dir die Breite bis zur Mitte deines Nachbarn.",
+            "Lies den Aufschläger: harter Aufschlag – ein Schritt nach hinten, weicher – ein Schritt nach vorn.",
+            "Mitte: Starte deinen Anlauf, wenn die Annahme die Arme der Annehmenden verlässt."
+          ],
+          "animation": {
+            "view": "full",
+            "actors": [
+              {
+                "id": "S",
+                "team": "B",
+                "g": "m",
+                "label": "S",
+                "pos": [
+                  -2.5,
+                  -9.8
+                ]
+              },
+              {
+                "id": "Z",
+                "team": "A",
+                "g": "f",
+                "label": "Z",
+                "pos": [
+                  2.8,
+                  1.0
+                ]
+              },
+              {
+                "id": "M",
+                "team": "A",
+                "g": "m",
+                "label": "M",
+                "pos": [
+                  0.2,
+                  1.4
+                ]
+              },
+              {
+                "id": "H",
+                "team": "A",
+                "g": "m",
+                "label": "H",
+                "pos": [
+                  -3.4,
+                  2.0
+                ]
+              },
+              {
+                "id": "R5",
+                "team": "A",
+                "g": "f",
+                "label": "A",
+                "pos": [
+                  -2.6,
+                  5.8
+                ]
+              },
+              {
+                "id": "R6",
+                "team": "A",
+                "g": "f",
+                "label": "A",
+                "pos": [
+                  0.0,
+                  6.2
+                ]
+              },
+              {
+                "id": "R1",
+                "team": "A",
+                "g": "m",
+                "label": "A",
+                "pos": [
+                  2.6,
+                  5.8
+                ]
+              }
+            ],
+            "objects": [
+              {
+                "kind": "zone",
+                "rect": [
+                  1.0,
+                  0.2,
+                  3.0,
+                  2.0
+                ],
+                "label": "Zuspielzone",
+                "color": "green"
+              },
+              {
+                "kind": "zone",
+                "rect": [
+                  -4.5,
+                  5.0,
+                  4.5,
+                  7.2
+                ],
+                "label": "3er-Riegel",
+                "color": "yellow"
+              }
+            ],
+            "moves": [
+              {
+                "a": "Z",
+                "t": 1.0,
+                "to": [
+                  2.5,
+                  0.8
+                ],
+                "style": "shuffle",
+                "d": 0.4
+              },
+              {
+                "a": "R6",
+                "t": 1.3,
+                "to": [
+                  -0.6,
+                  6.4
+                ],
+                "style": "shuffle",
+                "d": 0.4
+              },
+              {
+                "a": "M",
+                "t": 2.2,
+                "to": [
+                  0.6,
+                  3.0
+                ],
+                "style": "back",
+                "d": 0.9
+              },
+              {
+                "a": "H",
+                "t": 2.4,
+                "to": [
+                  -4.0,
+                  3.5
+                ],
+                "style": "jog",
+                "d": 0.8
+              },
+              {
+                "a": "M",
+                "t": 3.5,
+                "to": [
+                  0.3,
+                  0.8
+                ],
+                "style": "approach",
+                "d": 0.9
+              },
+              {
+                "a": "H",
+                "t": 3.6,
+                "to": [
+                  -3.3,
+                  0.9
+                ],
+                "style": "approach",
+                "d": 0.9
+              }
+            ],
+            "touches": [
+              {
+                "t": 1.0,
+                "a": "S",
+                "act": "serve"
+              },
+              {
+                "t": 2.4,
+                "a": "R6",
+                "act": "pass"
+              },
+              {
+                "t": 4.0,
+                "a": "Z",
+                "act": "set"
+              },
+              {
+                "t": 4.6,
+                "a": "M",
+                "act": "attack",
+                "to": [
+                  -2.0,
+                  -6.0
+                ]
+              }
+            ],
+            "cues": [
+              {
+                "t": 0.3,
+                "d": 1.2,
+                "cp": 0,
+                "a": "R6"
+              },
+              {
+                "t": 0.6,
+                "d": 1.3,
+                "cp": 1,
+                "a": "R5"
+              },
+              {
+                "t": 2.3,
+                "d": 1.3,
+                "cp": 2,
+                "a": "M"
+              }
+            ],
+            "marks": [
+              {
+                "t": 0.3,
+                "label": "Formation: 3er-Riegel"
+              },
+              {
+                "t": 4.0,
+                "label": "Schnell in die Mitte"
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "ste-abwehrsystem-ansage",
+      "title": "Abwehrsystem ansagen: Mitte vorgezogen oder Mitte hinten",
+      "summary": "Position 6 sagt vor jedem gegnerischen Angriff das Abwehrsystem an – vorgezogen hinter den Block gegen Lobs oder tief an der Grundlinie gegen harte Schläge – und das Team verschiebt mit festen Rufregeln.",
+      "goal": "Die Abwehr steht beim gegnerischen Angriff in einem gemeinsam angesagten System; Lobs, harte Schläge und Bälle ins Aus werden durch feste Rufe eindeutig zugeordnet.",
+      "rationale": "In Amateur-Mixedteams entstehen viele Gegenpunkte nicht durch harte Angriffe, sondern durch Lobs hinter den Block und ungeklärte Zuständigkeiten. Mitte vorgezogen deckt den Raum hinter dem Block, Mitte hinten sichert die Tiefe – beide Systeme haben bekannte Lücken, die das Team kennen muss. Weil Wahrnehmung (Angreifer, Zuspiel, Block) und Entscheidung gekoppelt sind, wird gegen Angriffe mit freier Wahl trainiert; feste Ansagen reduzieren die Entscheidung im entscheidenden Moment auf ein Signal.",
+      "category": "komplex",
+      "focus": [
+        {
+          "focus": "kommunikation",
+          "weight": 3
+        },
+        {
+          "focus": "stellungsspiel",
+          "weight": 2
+        },
+        {
+          "focus": "feldabwehr",
+          "weight": 2
+        },
+        {
+          "focus": "block",
+          "weight": 1
+        }
+      ],
+      "levels": [
+        "freizeit",
+        "mixedliga",
+        "ambitioniert"
+      ],
+      "durationMin": 15,
+      "players": {
+        "min": 8,
+        "max": 14
+      },
+      "courts": 1,
+      "material": [
+        "baelle",
+        "netz",
+        "kasten",
+        "huetchen"
+      ],
+      "intensity": 5,
+      "character": "dynamisch",
+      "contactsPerMin": 1.2,
+      "waitPct": 50,
+      "errors": [
+        {
+          "error": "Niemand sagt das System an, Position 6 steht mal vorn, mal hinten.",
+          "correction": "Position 6 ruft spätestens beim gegnerischen Zuspiel laut „Vorne“ oder „Hinten“ – alle anderen richten sich danach."
+        },
+        {
+          "error": "Bei „Vorne“ rücken auch Position 5 und 1 nach vorn, die Tiefe ist leer.",
+          "correction": "Mit „Vorne“ bleiben 5 und 1 tief an den Seitenlinien; nur die Mitte geht hinter den Block."
+        },
+        {
+          "error": "Beim Lob rufen zwei Spieler oder keiner.",
+          "correction": "Feste Regel: Bei „Vorne“ gehört der Lob hinter dem Block der Mitte, bei „Hinten“ dem nicht blockenden Vorderspieler bzw. Position 1 – mit lautem „Meiner“."
+        },
+        {
+          "error": "Bälle knapp hinter die Grundlinie werden noch gespielt.",
+          "correction": "Wer nicht am Ball ist, beobachtet die Linie und ruft früh „Aus“ oder „Gut“."
+        }
+      ],
+      "questions": [
+        "Welcher gegnerische Angreifer legt oft hinter den Block – und welches System passt gegen ihn?",
+        "Wo ist bei „Mitte vorgezogen“ die Lücke, und wer schließt sie notfalls?",
+        "Wann ist der späteste Zeitpunkt für die Ansage, damit noch alle verschieben können?"
+      ],
+      "mixedHints": [
+        "Die Systemwahl richtet sich nach dem gegnerischen Angreifer, nicht nach dem Geschlecht: Gegen Angreifer mit großer Reichhöhe und hoher Schlaghärte eher „Hinten“, gegen Angreifer, die oft legen oder gefühlvoll platzieren, eher „Vorne“.",
+        "Die Position hinter dem Block verlangt schnelle erste Schritte und Übersicht – besetzt sie nach dem Aufschlag mit dem antrittsschnellsten Hinterspieler, nicht automatisch mit der Person auf Position 6."
+      ],
+      "safety": [
+        "Läufer hinter dem Block und landende Blockspieler bewegen sich auf denselben Raum zu: Der Läufer ruft früh, der Blockspieler bleibt nach der Landung kurz stehen.",
+        "Kasten standsicher aufstellen und mit Matten sichern; niemand läuft unter dem schlagenden Trainer hindurch."
+      ],
+      "tags": [
+        "Abwehrsystem",
+        "Mitte vorgezogen",
+        "Läufer",
+        "Kommunikation",
+        "Lob",
+        "Feldabwehr"
+      ],
+      "variants": [
+        {
+          "level": "leicht",
+          "name": "Mitte vorgezogen gegen Trainer vom Kasten",
+          "description": "Der Trainer steht gegenüber unserer Position 2 auf dem Kasten. Ein Blockspieler auf Position 2, dahinter die vorgezogene Mitte (etwa 1 m hinter der Angriffslinie), Position 5 und 1 tief an den Seitenlinien. Position 6 ruft vor jedem Ball „Vorne“. Der Trainer wechselt zwischen Lob hinter den Block und hartem Schlag in die Diagonale. Abgewehrt wird hoch in die markierte Zuspielzone. 8 Bälle, dann rotieren die Abwehrspieler.",
+          "progression": "Der Trainer schlägt zusätzlich lang in die Ecke hinter der Mitte; per Handzeichen des Trainers wechselt Position 6 zwischen „Vorne“ und „Hinten“.",
+          "regression": "Der Trainer wirft statt zu schlagen; nur Lobs auf die vorgezogene Mitte.",
+          "constraints": [
+            "Ansage „Vorne“ vor jedem Ball",
+            "Lob gehört der Mitte",
+            "Abwehr in die Zuspielzone"
+          ],
+          "coachingPoints": [
+            "Ruf „Vorne“, sobald der Trainer zum Schlag ausholt.",
+            "Steh hinter dem Block so, dass du die Hände des Blockers schräg vor dir siehst.",
+            "Lob: „Meiner“ rufen und den Ball hoch in die Zuspielzone spielen."
+          ],
+          "animation": {
+            "view": "full",
+            "actors": [
+              {
+                "id": "T",
+                "team": "C",
+                "g": "m",
+                "label": "T",
+                "pos": [
+                  3.0,
+                  -1.6
+                ]
+              },
+              {
+                "id": "BL",
+                "team": "A",
+                "g": "f",
+                "label": "B",
+                "pos": [
+                  3.0,
+                  0.5
+                ]
+              },
+              {
+                "id": "D6",
+                "team": "A",
+                "g": "m",
+                "label": "6",
+                "pos": [
+                  0.2,
+                  6.0
+                ]
+              },
+              {
+                "id": "D5",
+                "team": "A",
+                "g": "f",
+                "label": "5",
+                "pos": [
+                  -3.0,
+                  6.5
+                ]
+              },
+              {
+                "id": "D1",
+                "team": "A",
+                "g": "m",
+                "label": "1",
+                "pos": [
+                  3.6,
+                  6.8
+                ]
+              }
+            ],
+            "objects": [
+              {
+                "kind": "box",
+                "pos": [
+                  3.0,
+                  -1.6
+                ]
+              },
+              {
+                "kind": "zone",
+                "rect": [
+                  0.5,
+                  0.3,
+                  2.5,
+                  2.0
+                ],
+                "label": "Zuspielzone",
+                "color": "green"
+              }
+            ],
+            "moves": [
+              {
+                "a": "D6",
+                "t": 0.6,
+                "to": [
+                  2.0,
+                  3.8
+                ],
+                "style": "run"
+              }
+            ],
+            "touches": [
+              {
+                "t": 2.0,
+                "a": "T",
+                "act": "tip"
+              },
+              {
+                "t": 3.1,
+                "a": "D6",
+                "act": "pass",
+                "to": [
+                  1.4,
+                  1.2
+                ],
+                "d": 1.5
+              },
+              {
+                "t": 6.0,
+                "a": "T",
+                "act": "hit",
+                "b": "b2"
+              },
+              {
+                "t": 6.65,
+                "a": "D5",
+                "act": "dig",
+                "b": "b2",
+                "to": [
+                  1.6,
+                  1.0
+                ],
+                "d": 1.5
+              }
+            ],
+            "poses": [
+              {
+                "t": 1.8,
+                "a": "BL",
+                "pose": "jump",
+                "d": 0.7
+              },
+              {
+                "t": 5.8,
+                "a": "BL",
+                "pose": "jump",
+                "d": 0.7
+              }
+            ],
+            "cues": [
+              {
+                "t": 0.2,
+                "d": 1.2,
+                "cp": 0,
+                "a": "D6"
+              },
+              {
+                "t": 1.6,
+                "d": 1.2,
+                "cp": 1,
+                "a": "D6"
+              },
+              {
+                "t": 2.8,
+                "d": 1.4,
+                "cp": 2,
+                "a": "D6"
+              }
+            ],
+            "marks": [
+              {
+                "t": 0.2,
+                "label": "Ansage: Vorne"
+              },
+              {
+                "t": 2.0,
+                "label": "Lob hinter den Block"
+              },
+              {
+                "t": 6.0,
+                "label": "Harter Schlag diagonal"
+              }
+            ],
+            "wrong": {
+              "label": "Ohne Ruf: Mitte und Position 1 laufen beide zum Lob",
+              "moves": [
+                {
+                  "a": "D6",
+                  "t": 0.6,
+                  "to": [
+                    2.0,
+                    3.8
+                  ],
+                  "style": "run"
+                },
+                {
+                  "a": "D1",
+                  "t": 2.0,
+                  "to": [
+                    2.4,
+                    4.4
+                  ],
+                  "style": "run",
+                  "d": 0.9
+                }
+              ],
+              "cues": [
+                {
+                  "t": 2.4,
+                  "d": 1.6,
+                  "text": "Kein Ruf: Zwei Spieler am Ball, die Tiefe ist offen."
+                }
+              ]
+            }
+          }
+        },
+        {
+          "level": "mittel",
+          "name": "Mitte hinten gegen echten Angreifer",
+          "description": "Gegenüber stellt ein Zuspieler nach Trainerzuwurf hoch auf deren Position 4, der Angreifer schlägt frei. Unsere Blockspielerin auf Position 2 ruft beim Zuspiel „Außen“, Position 6 sagt „Hinten“ an und steht tief an der Grundlinie, 5 und 1 etwa 6 m vom Netz an den Seiten, der Vorderspieler auf Position 4 löst sich zur Angriffslinie und übernimmt kurze Bälle. Punkt für die Abwehrseite bei Abwehr in die Zuspielzone oder richtigem „Aus“-Ruf.",
+          "progression": "Der Angreifer darf auch legen; die Abwehrseite spielt den Konter zu Ende.",
+          "regression": "Angreifer schlägt aus dem Stand mit halber Kraft; der Trainer übernimmt die Ansage.",
+          "constraints": [
+            "Blockspieler ruft das Ziel des Zuspiels",
+            "Position 6 sagt das System an",
+            "Richtiger Aus-Ruf zählt als Punkt"
+          ],
+          "coachingPoints": [
+            "Blockspielerin: Ruf „Außen“, sobald der Ball die Hände des Zuspielers verlässt.",
+            "Mitte hinten: Deine Fersen stehen fast auf der Grundlinie, dein Blick geht zur Schlaghand.",
+            "Wer nicht spielt, schaut auf die Linie und ruft „Aus“ oder „Gut“."
+          ],
+          "animation": {
+            "view": "full",
+            "actors": [
+              {
+                "id": "T",
+                "team": "C",
+                "g": "x",
+                "label": "T",
+                "pos": [
+                  0.0,
+                  -6.0
+                ]
+              },
+              {
+                "id": "ZB",
+                "team": "B",
+                "g": "f",
+                "label": "Z",
+                "pos": [
+                  -1.5,
+                  -0.8
+                ]
+              },
+              {
+                "id": "HB",
+                "team": "B",
+                "g": "m",
+                "label": "H",
+                "pos": [
+                  4.0,
+                  -3.5
+                ]
+              },
+              {
+                "id": "BL",
+                "team": "A",
+                "g": "f",
+                "label": "B",
+                "pos": [
+                  3.0,
+                  0.5
+                ]
+              },
+              {
+                "id": "A4",
+                "team": "A",
+                "g": "m",
+                "label": "4",
+                "pos": [
+                  -3.0,
+                  1.0
+                ]
+              },
+              {
+                "id": "D6",
+                "team": "A",
+                "g": "f",
+                "label": "6",
+                "pos": [
+                  0.0,
+                  6.5
+                ]
+              },
+              {
+                "id": "D5",
+                "team": "A",
+                "g": "m",
+                "label": "5",
+                "pos": [
+                  -3.0,
+                  6.0
+                ]
+              },
+              {
+                "id": "D1",
+                "team": "A",
+                "g": "f",
+                "label": "1",
+                "pos": [
+                  3.4,
+                  6.0
+                ]
+              }
+            ],
+            "objects": [
+              {
+                "kind": "zone",
+                "rect": [
+                  0.5,
+                  0.3,
+                  2.5,
+                  2.0
+                ],
+                "label": "Zuspielzone",
+                "color": "green"
+              }
+            ],
+            "moves": [
+              {
+                "a": "D6",
+                "t": 1.0,
+                "to": [
+                  0.0,
+                  8.3
+                ],
+                "style": "back",
+                "d": 1.0
+              },
+              {
+                "a": "A4",
+                "t": 1.4,
+                "to": [
+                  -2.6,
+                  3.4
+                ],
+                "style": "back",
+                "d": 1.2
+              },
+              {
+                "a": "HB",
+                "t": 2.3,
+                "to": [
+                  3.3,
+                  -0.9
+                ],
+                "style": "approach",
+                "d": 0.9
+              }
+            ],
+            "touches": [
+              {
+                "t": 0.8,
+                "a": "T",
+                "act": "toss"
+              },
+              {
+                "t": 1.9,
+                "a": "ZB",
+                "act": "set"
+              },
+              {
+                "t": 3.4,
+                "a": "HB",
+                "act": "attack"
+              },
+              {
+                "t": 4.1,
+                "a": "D6",
+                "act": "dig",
+                "to": [
+                  1.4,
+                  1.2
+                ],
+                "d": 1.5
+              }
+            ],
+            "poses": [
+              {
+                "t": 3.25,
+                "a": "BL",
+                "pose": "jump",
+                "d": 0.7
+              }
+            ],
+            "cues": [
+              {
+                "t": 1.9,
+                "d": 1.3,
+                "cp": 0,
+                "a": "BL"
+              },
+              {
+                "t": 2.2,
+                "d": 1.3,
+                "cp": 1,
+                "a": "D6"
+              },
+              {
+                "t": 4.2,
+                "d": 1.4,
+                "cp": 2,
+                "a": "D5"
+              }
+            ],
+            "marks": [
+              {
+                "t": 1.0,
+                "label": "Ansage: Hinten"
+              },
+              {
+                "t": 1.9,
+                "label": "Zuspiel: Ruf „Außen“"
+              }
+            ]
+          }
+        },
+        {
+          "level": "schwer",
+          "name": "Systemwechsel gegen zwei Angreifer",
+          "description": "Gegenüber stehen ein Zuspieler und zwei Angreifer (deren Position 4 und 2); einer schlägt vor allem hart, der andere legt oft. Unser Team verteidigt mit sechs Spielern. Position 6 entscheidet mit dem gegnerischen Zuspiel, welches System gilt: „Vorne“ gegen den Leger, „Hinten“ gegen den harten Angreifer. Nach der Abwehr ruft die Zuspielerin „Hier“ und der Konter wird zu Ende gespielt. Bonuspunkt für jede Abwehr nach einem Lob.",
+          "progression": "Der Gegner darf zusätzlich über die Mitte angreifen; Rollen der beiden Angreifer werden geheim getauscht.",
+          "regression": "Der Gegner kündigt vor dem Zuspiel an, welcher Angreifer angespielt wird.",
+          "constraints": [
+            "Systemansage mit dem gegnerischen Zuspiel",
+            "Konter wird ausgespielt",
+            "Bonuspunkt für Lob-Abwehr"
+          ],
+          "coachingPoints": [
+            "Lies, wohin der Zuspieler stellt – dann ruf das System für genau diesen Angreifer.",
+            "Lauf hinter den Block, bis du schräg hinter der Schulter der Blockspielerin stehst.",
+            "Zuspielerin: Ruf „Hier“, sobald die Abwehr gespielt ist."
+          ],
+          "animation": {
+            "view": "full",
+            "actors": [
+              {
+                "id": "T",
+                "team": "C",
+                "g": "x",
+                "label": "T",
+                "pos": [
+                  0.0,
+                  -6.0
+                ]
+              },
+              {
+                "id": "ZB",
+                "team": "B",
+                "g": "m",
+                "label": "Z",
+                "pos": [
+                  -1.0,
+                  -0.8
+                ]
+              },
+              {
+                "id": "H4",
+                "team": "B",
+                "g": "f",
+                "label": "H",
+                "pos": [
+                  4.0,
+                  -3.5
+                ]
+              },
+              {
+                "id": "H2",
+                "team": "B",
+                "g": "m",
+                "label": "H",
+                "pos": [
+                  -4.0,
+                  -3.5
+                ]
+              },
+              {
+                "id": "Z",
+                "team": "A",
+                "g": "f",
+                "label": "Z",
+                "pos": [
+                  3.0,
+                  0.5
+                ]
+              },
+              {
+                "id": "M",
+                "team": "A",
+                "g": "m",
+                "label": "M",
+                "pos": [
+                  0.0,
+                  0.5
+                ]
+              },
+              {
+                "id": "A4",
+                "team": "A",
+                "g": "f",
+                "label": "4",
+                "pos": [
+                  -3.0,
+                  0.5
+                ]
+              },
+              {
+                "id": "D5",
+                "team": "A",
+                "g": "m",
+                "label": "5",
+                "pos": [
+                  -3.0,
+                  6.5
+                ]
+              },
+              {
+                "id": "D6",
+                "team": "A",
+                "g": "f",
+                "label": "6",
+                "pos": [
+                  0.0,
+                  6.5
+                ]
+              },
+              {
+                "id": "D1",
+                "team": "A",
+                "g": "m",
+                "label": "1",
+                "pos": [
+                  3.2,
+                  6.5
+                ]
+              }
+            ],
+            "moves": [
+              {
+                "a": "M",
+                "t": 2.0,
+                "to": [
+                  -2.2,
+                  0.5
+                ],
+                "style": "shuffle",
+                "d": 0.8
+              },
+              {
+                "a": "D6",
+                "t": 2.2,
+                "to": [
+                  -2.0,
+                  3.8
+                ],
+                "style": "run"
+              },
+              {
+                "a": "H2",
+                "t": 2.3,
+                "to": [
+                  -3.3,
+                  -0.9
+                ],
+                "style": "approach",
+                "d": 0.9
+              },
+              {
+                "a": "H4",
+                "t": 2.3,
+                "to": [
+                  3.3,
+                  -0.9
+                ],
+                "style": "approach",
+                "d": 0.9
+              },
+              {
+                "a": "Z",
+                "t": 3.0,
+                "to": [
+                  2.0,
+                  0.8
+                ],
+                "style": "shuffle",
+                "d": 0.6
+              },
+              {
+                "a": "A4",
+                "t": 4.0,
+                "to": [
+                  -4.0,
+                  3.5
+                ],
+                "style": "back",
+                "d": 1.7
+              },
+              {
+                "a": "A4",
+                "t": 6.6,
+                "to": [
+                  -3.3,
+                  0.9
+                ],
+                "style": "approach",
+                "d": 0.9
+              }
+            ],
+            "touches": [
+              {
+                "t": 0.8,
+                "a": "T",
+                "act": "toss"
+              },
+              {
+                "t": 2.0,
+                "a": "ZB",
+                "act": "set"
+              },
+              {
+                "t": 3.5,
+                "a": "H2",
+                "act": "tip"
+              },
+              {
+                "t": 4.6,
+                "a": "D6",
+                "act": "pass"
+              },
+              {
+                "t": 6.1,
+                "a": "Z",
+                "act": "set"
+              },
+              {
+                "t": 7.6,
+                "a": "A4",
+                "act": "attack",
+                "to": [
+                  1.5,
+                  -6.0
+                ]
+              }
+            ],
+            "poses": [
+              {
+                "t": 3.3,
+                "a": "A4",
+                "pose": "jump",
+                "d": 0.7
+              },
+              {
+                "t": 3.3,
+                "a": "M",
+                "pose": "jump",
+                "d": 0.7
+              }
+            ],
+            "cues": [
+              {
+                "t": 2.0,
+                "d": 1.3,
+                "cp": 0,
+                "a": "D6"
+              },
+              {
+                "t": 2.6,
+                "d": 1.3,
+                "cp": 1,
+                "a": "D6"
+              },
+              {
+                "t": 4.5,
+                "d": 1.3,
+                "cp": 2,
+                "a": "Z"
+              }
+            ],
+            "marks": [
+              {
+                "t": 2.0,
+                "label": "Zuspiel auf deren 2: Ansage „Vorne“"
+              },
+              {
+                "t": 3.5,
+                "label": "Lob hinter den Block"
+              },
+              {
+                "t": 7.6,
+                "label": "Konter"
+              }
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}

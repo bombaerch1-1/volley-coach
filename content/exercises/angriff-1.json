@@ -1,0 +1,1888 @@
+{
+  "exercises": [
+    {
+      "id": "ang-anlauf-rhythmus",
+      "title": "Anlaufschule: Rhythmus, Stemmschritt, Absprung",
+      "summary": "Angriffsanlauf mit hörbarem Rhythmus: erst über Markierungen gegen hohen Anwurf, dann nach Zuspiel mit wechselndem Startpunkt und zuletzt mit wechselnder Zuspielhöhe.",
+      "goal": "Die Angreifenden starten im passenden Moment, beschleunigen in den letzten beiden Schritten und springen so ab, dass sie den Ball vor der Schlagschulter am höchsten erreichbaren Punkt treffen.",
+      "rationale": "Im Amateurbereich scheitert der Angriff häufiger am Timing des Anlaufs als an der Schlagbewegung. Statt Fußstellungen zu erklären, lenken Rhythmus-Bild („ta … ta-tamm“) und Landezone die Aufmerksamkeit nach außen. Von Anfang an kommt ein echter Ball, später ein Zuspiel mit wechselnder Höhe, damit der Startzeitpunkt an der Flugkurve abgelesen wird statt auswendig gelernt.",
+      "category": "technik",
+      "focus": [
+        {
+          "focus": "angriff",
+          "weight": 3
+        },
+        {
+          "focus": "athletik",
+          "weight": 1
+        },
+        {
+          "focus": "zuspiel",
+          "weight": 1
+        }
+      ],
+      "levels": [
+        "einsteiger",
+        "freizeit",
+        "mixedliga"
+      ],
+      "durationMin": 12,
+      "players": {
+        "min": 6,
+        "max": 14
+      },
+      "courts": 1,
+      "material": [
+        "baelle",
+        "netz",
+        "huetchen",
+        "reifen"
+      ],
+      "intensity": 5,
+      "character": "dynamisch",
+      "contactsPerMin": 2,
+      "waitPct": 40,
+      "errors": [
+        {
+          "error": "Start zu früh: Die Angreiferin steht unter dem Ball und springt fast aus dem Stand.",
+          "correction": "Bei hohem Zuspiel erst loslaufen, wenn der Ball den höchsten Punkt erreicht; im Zweifel einen Schritt weiter hinten starten."
+        },
+        {
+          "error": "Gleichmäßig langsamer Anlauf ohne Beschleunigung – der Sprung bleibt flach.",
+          "correction": "Rhythmus hörbar machen: langsam – schnell-schnell („ta … ta-tamm“); die letzten beiden Schritte sind die schnellsten und lautesten."
+        },
+        {
+          "error": "Absprung nach vorn Richtung Netz, Landung im Netz oder auf der Mittellinie.",
+          "correction": "Letzten Schritt als Bremsschritt setzen und in der Landezone 0,5–1 m vor dem Netz landen; Treffpunkt vor statt über dem Kopf."
+        }
+      ],
+      "questions": [
+        "Woran erkennst du an der Flugkurve des Zuspiels, wann du losläufst?",
+        "Wo landest du – vor, auf oder hinter deinem Absprungpunkt? Was sagt dir das über deinen Anlauf?",
+        "Was änderst du, wenn das Zuspiel schneller und flacher kommt?"
+      ],
+      "mixedHints": [
+        "Anlauflänge nach Sprungerfahrung wählen, nicht nach Geschlecht: Wer wenig Sprungerfahrung hat, beginnt mit einem 2-Schritt-Anlauf, Erfahrene nutzen 3–4 Schritte – beide Gruppen laufen parallel an zwei Bällen.",
+        "Linkshänder laufen spiegelverkehrt an (rechts – links – rechts) und bekommen eigene Markierungen; für sie ist Position 2 die natürliche Angriffsseite."
+      ],
+      "safety": [
+        "Beidbeinig landen, Knie zeigen in Richtung Fußspitzen; die Landezone ist frei von Bällen – Ballholer räumen nach jedem Schlag.",
+        "Absprung so setzen, dass die Landung vor der Mittellinie erfolgt; Netzpfosten und Schiedsrichterstuhl gepolstert bzw. entfernt."
+      ],
+      "tags": [
+        "Angriff",
+        "Anlauf",
+        "Timing",
+        "Landung",
+        "Externer Fokus"
+      ],
+      "variants": [
+        {
+          "level": "leicht",
+          "name": "Anlauf über Markierungen gegen hohen Anwurf",
+          "description": "Drei flache Hütchen markieren die letzten Schritte vor dem Absprungpunkt auf Position 4, ein Reifen bzw. eine Zone die Landestelle. Der Trainer steht am Netz zwischen Position 3 und 4 und wirft den Ball hoch über den Absprungpunkt. Die Angreiferin läuft über die Markierungen an, springt beidbeinig ab und schlägt den Ball in die gegnerische Hälfte. Auf Position 2 wirft eine zweite Person, sodass zwei Reihen parallel laufen; jede Person holt ihren Ball selbst.",
+          "progression": "Markierungen entfernen; Anwurf etwas tiefer oder weiter vom Netz, damit der Anlauf angepasst werden muss.",
+          "regression": "Anlauf ohne Ball mit Sprung und Landung im Reifen; danach 2-Schritt-Anlauf mit Anwurf.",
+          "constraints": [
+            "Anwurf hoch über den Absprungpunkt",
+            "Rhythmus laut mitsprechen: ta … ta-tamm",
+            "Landung in der Landezone vor dem Netz"
+          ],
+          "coachingPoints": [
+            "Mach die letzten zwei Schritte laut und schnell: ta … ta-tamm.",
+            "Lande in der Landezone – nicht weiter vorn als dort, wo du abgesprungen bist.",
+            "Triff den Ball vor dir, bevor er wieder fällt."
+          ],
+          "intensity": 4,
+          "animation": {
+            "view": "full",
+            "actors": [
+              {
+                "id": "T",
+                "team": "C",
+                "g": "m",
+                "label": "T",
+                "pos": [
+                  -2.2,
+                  0.6
+                ]
+              },
+              {
+                "id": "H",
+                "team": "A",
+                "g": "f",
+                "label": "H",
+                "pos": [
+                  -4.0,
+                  3.5
+                ]
+              }
+            ],
+            "objects": [
+              {
+                "kind": "cone",
+                "pos": [
+                  -3.75,
+                  2.6
+                ]
+              },
+              {
+                "kind": "cone",
+                "pos": [
+                  -3.55,
+                  1.8
+                ]
+              },
+              {
+                "kind": "cone",
+                "pos": [
+                  -3.4,
+                  1.3
+                ]
+              },
+              {
+                "kind": "zone",
+                "rect": [
+                  -3.9,
+                  0.4,
+                  -2.7,
+                  1.4
+                ],
+                "label": "Landezone",
+                "color": "yellow"
+              },
+              {
+                "kind": "zone",
+                "rect": [
+                  -4.5,
+                  -9,
+                  4.5,
+                  -3.5
+                ],
+                "label": "Zielfeld",
+                "color": "green"
+              }
+            ],
+            "moves": [
+              {
+                "a": "H",
+                "t": 1.1,
+                "to": [
+                  -3.3,
+                  0.9
+                ],
+                "style": "approach",
+                "d": 0.9
+              },
+              {
+                "a": "H",
+                "t": 2.9,
+                "to": [
+                  -4.0,
+                  3.5
+                ],
+                "style": "jog"
+              }
+            ],
+            "touches": [
+              {
+                "t": 1.0,
+                "a": "T",
+                "act": "toss"
+              },
+              {
+                "t": 2.2,
+                "a": "H",
+                "act": "attack",
+                "to": [
+                  1.8,
+                  -6.0
+                ],
+                "d": 0.65
+              }
+            ],
+            "cues": [
+              {
+                "t": 0.9,
+                "d": 0.9,
+                "cp": 0,
+                "a": "H"
+              },
+              {
+                "t": 1.9,
+                "d": 0.7,
+                "cp": 2,
+                "a": "H"
+              },
+              {
+                "t": 2.7,
+                "d": 1.3,
+                "cp": 1,
+                "a": "H"
+              }
+            ],
+            "marks": [
+              {
+                "t": 1.1,
+                "label": "Ball steigt: Anlauf starten"
+              },
+              {
+                "t": 2.2,
+                "label": "Treffpunkt vor der Schulter"
+              }
+            ],
+            "wrong": {
+              "label": "Zu früh gestartet: unter dem Ball, Sprung fast aus dem Stand",
+              "moves": [
+                {
+                  "a": "H",
+                  "t": 0.4,
+                  "to": [
+                    -3.3,
+                    0.9
+                  ],
+                  "style": "approach",
+                  "d": 0.9
+                },
+                {
+                  "a": "H",
+                  "t": 2.9,
+                  "to": [
+                    -4.0,
+                    3.5
+                  ],
+                  "style": "jog"
+                }
+              ],
+              "cues": [
+                {
+                  "t": 1.4,
+                  "d": 1.6,
+                  "text": "Steht 0,8 s unter dem Ball – der Schwung aus dem Anlauf ist verpufft."
+                }
+              ]
+            }
+          }
+        },
+        {
+          "level": "mittel",
+          "name": "Nach Zuspiel: drei Startpunkte",
+          "description": "Die Zuspielerin steht in der Zone zwischen Position 2 und 3, eine Anwerferin auf Position 6 wirft ihr die Bälle zu. Sie stellt hoch auf Position 4. Die Angreifenden starten im Wechsel von drei Hütchen: weit außen, tief an der 3-m-Linie und nah am Netz (von dort zuerst absetzen). Der Anlauf muss jedes Mal so angepasst werden, dass der Absprung am selben Punkt 1 m innerhalb der Antenne erfolgt.",
+          "progression": "Startpunkt wird erst beim Zuspiel angesagt; die Zuspielerin variiert die Entfernung zum Netz um ±0,5 m.",
+          "regression": "Nur ein Startpunkt; die Zuspielerin fängt und wirft den Ball hoch statt zu pritschen.",
+          "constraints": [
+            "Startpunkt wechselt bei jedem Ball",
+            "Absprung 1 m innerhalb der Antenne",
+            "Ballholer auf der Gegenseite"
+          ],
+          "coachingPoints": [
+            "Lauf los, wenn der Ball am höchsten Punkt ist – vom weiten Hütchen einen Tick früher.",
+            "Lauf so, dass der Ball vor deiner Schlagschulter herunterkommt.",
+            "Lande auf derselben Stelle, an der du abgesprungen bist."
+          ],
+          "animation": {
+            "view": "full",
+            "actors": [
+              {
+                "id": "W",
+                "team": "A",
+                "g": "m",
+                "label": "W",
+                "pos": [
+                  0.5,
+                  5.5
+                ]
+              },
+              {
+                "id": "Z",
+                "team": "A",
+                "g": "f",
+                "label": "Z",
+                "pos": [
+                  1.5,
+                  0.8
+                ]
+              },
+              {
+                "id": "H1",
+                "team": "A",
+                "g": "m",
+                "label": "H",
+                "pos": [
+                  -4.3,
+                  4.2
+                ]
+              },
+              {
+                "id": "H2",
+                "team": "A",
+                "g": "f",
+                "label": "H",
+                "pos": [
+                  -2.6,
+                  3.4
+                ]
+              }
+            ],
+            "objects": [
+              {
+                "kind": "cone",
+                "pos": [
+                  -4.3,
+                  4.2
+                ]
+              },
+              {
+                "kind": "cone",
+                "pos": [
+                  -2.6,
+                  3.4
+                ]
+              },
+              {
+                "kind": "cone",
+                "pos": [
+                  -3.0,
+                  1.7
+                ]
+              },
+              {
+                "kind": "zone",
+                "rect": [
+                  0.5,
+                  0.2,
+                  2.5,
+                  2.2
+                ],
+                "label": "Zuspielzone",
+                "color": "green"
+              },
+              {
+                "kind": "zone",
+                "rect": [
+                  -3.9,
+                  0.4,
+                  -2.7,
+                  1.4
+                ],
+                "label": "Landezone",
+                "color": "yellow"
+              }
+            ],
+            "moves": [
+              {
+                "a": "H1",
+                "t": 1.8,
+                "to": [
+                  -3.3,
+                  0.9
+                ],
+                "style": "approach",
+                "d": 1.1
+              },
+              {
+                "a": "H1",
+                "t": 3.8,
+                "to": [
+                  -4.3,
+                  4.2
+                ],
+                "style": "jog"
+              },
+              {
+                "a": "H2",
+                "t": 5.55,
+                "to": [
+                  -3.3,
+                  0.9
+                ],
+                "style": "approach",
+                "d": 0.85
+              },
+              {
+                "a": "H2",
+                "t": 7.3,
+                "to": [
+                  -2.6,
+                  3.4
+                ],
+                "style": "jog"
+              }
+            ],
+            "touches": [
+              {
+                "t": 0.5,
+                "a": "W",
+                "act": "toss"
+              },
+              {
+                "t": 1.6,
+                "a": "Z",
+                "act": "set"
+              },
+              {
+                "t": 3.1,
+                "a": "H1",
+                "act": "attack",
+                "to": [
+                  2.0,
+                  -6.5
+                ],
+                "d": 0.65
+              },
+              {
+                "t": 4.0,
+                "a": "W",
+                "act": "toss",
+                "b": "b2"
+              },
+              {
+                "t": 5.1,
+                "a": "Z",
+                "act": "set",
+                "b": "b2"
+              },
+              {
+                "t": 6.6,
+                "a": "H2",
+                "act": "attack",
+                "b": "b2",
+                "to": [
+                  -3.4,
+                  -7.2
+                ],
+                "d": 0.7
+              }
+            ],
+            "cues": [
+              {
+                "t": 1.8,
+                "d": 1.1,
+                "cp": 0,
+                "a": "H1"
+              },
+              {
+                "t": 5.5,
+                "d": 1.0,
+                "cp": 1,
+                "a": "H2"
+              },
+              {
+                "t": 6.8,
+                "d": 1.2,
+                "cp": 2,
+                "a": "H2"
+              }
+            ],
+            "marks": [
+              {
+                "t": 1.6,
+                "label": "Zuspiel – Start vom weiten Hütchen"
+              },
+              {
+                "t": 5.1,
+                "label": "Zuspiel – Start vom tiefen Hütchen"
+              }
+            ]
+          }
+        },
+        {
+          "level": "schwer",
+          "name": "Hohes und halbhohes Zuspiel im Wechsel",
+          "description": "Die Zuspielerin entscheidet frei und ohne Ansage: hohes Zuspiel (Scheitel etwa 2 m über der Netzkante) oder halbhohes, schnelleres Zuspiel nach 4. Die Angreiferin wartet am Startpunkt, bis sie die Flugkurve erkennt, und passt den Startzeitpunkt an. Nach dem Schlag läuft sie sofort zurück; Serien von 6 Bällen, dann Wechsel. Die Angreiferin bewertet selbst, ob sie den Ball vor der Schulter getroffen hat.",
+          "progression": "Zusätzlich ein Einerblock auf der Gegenseite; die Zuspielerin darf auch bewusst etwas zu hoch oder zu niedrig stellen.",
+          "regression": "Zuspielhöhe vor dem Ball ansagen; nur hohe Bälle mit unterschiedlicher Entfernung zum Netz.",
+          "constraints": [
+            "Zuspielhöhe frei gewählt, nicht angesagt",
+            "Nach dem Schlag sofort zurück zum Startpunkt",
+            "Selbstbewertung: Treffpunkt vor der Schulter ja/nein"
+          ],
+          "coachingPoints": [
+            "Hoher Ball: Lauf los, wenn er am höchsten Punkt ist.",
+            "Halbhoher Ball: Lauf los, sobald er die Hände der Zuspielerin verlässt.",
+            "Lande in der Landezone und dreh dich sofort zum nächsten Ball."
+          ],
+          "intensity": 6,
+          "animation": {
+            "view": "full",
+            "actors": [
+              {
+                "id": "W",
+                "team": "A",
+                "g": "f",
+                "label": "W",
+                "pos": [
+                  0.5,
+                  5.5
+                ]
+              },
+              {
+                "id": "Z",
+                "team": "A",
+                "g": "f",
+                "label": "Z",
+                "pos": [
+                  1.5,
+                  0.8
+                ]
+              },
+              {
+                "id": "H",
+                "team": "A",
+                "g": "m",
+                "label": "H",
+                "pos": [
+                  -4.0,
+                  3.5
+                ]
+              }
+            ],
+            "objects": [
+              {
+                "kind": "zone",
+                "rect": [
+                  0.5,
+                  0.2,
+                  2.5,
+                  2.2
+                ],
+                "label": "Zuspielzone",
+                "color": "green"
+              },
+              {
+                "kind": "zone",
+                "rect": [
+                  -3.9,
+                  0.4,
+                  -2.7,
+                  1.4
+                ],
+                "label": "Landezone",
+                "color": "yellow"
+              }
+            ],
+            "moves": [
+              {
+                "a": "H",
+                "t": 2.1,
+                "to": [
+                  -3.3,
+                  0.9
+                ],
+                "style": "approach",
+                "d": 0.9
+              },
+              {
+                "a": "H",
+                "t": 3.9,
+                "to": [
+                  -4.0,
+                  3.5
+                ],
+                "style": "jog"
+              },
+              {
+                "a": "H",
+                "t": 6.0,
+                "to": [
+                  -3.3,
+                  0.9
+                ],
+                "style": "approach",
+                "d": 0.9
+              }
+            ],
+            "touches": [
+              {
+                "t": 0.5,
+                "a": "W",
+                "act": "toss"
+              },
+              {
+                "t": 1.6,
+                "a": "Z",
+                "act": "set"
+              },
+              {
+                "t": 3.2,
+                "a": "H",
+                "act": "attack",
+                "to": [
+                  -3.6,
+                  -7.0
+                ],
+                "d": 0.7
+              },
+              {
+                "t": 4.9,
+                "a": "W",
+                "act": "toss",
+                "b": "b2"
+              },
+              {
+                "t": 6.0,
+                "a": "Z",
+                "act": "set",
+                "b": "b2"
+              },
+              {
+                "t": 7.1,
+                "a": "H",
+                "act": "attack",
+                "b": "b2",
+                "to": [
+                  2.2,
+                  -5.5
+                ],
+                "d": 0.6
+              }
+            ],
+            "cues": [
+              {
+                "t": 1.9,
+                "d": 1.2,
+                "cp": 0,
+                "a": "H"
+              },
+              {
+                "t": 5.7,
+                "d": 1.2,
+                "cp": 1,
+                "a": "H"
+              },
+              {
+                "t": 7.4,
+                "d": 1.2,
+                "cp": 2,
+                "a": "H"
+              }
+            ],
+            "marks": [
+              {
+                "t": 2.1,
+                "label": "Hoch: Start am Scheitelpunkt"
+              },
+              {
+                "t": 6.0,
+                "label": "Halbhoch: Start mit dem Zuspiel"
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "ang-standschlag-sprungschlag",
+      "title": "Schlagarm und Treffpunkt: vom Standschlag zum Sprungschlag",
+      "summary": "Schlagtechnik ohne Anlauf-Stress: Standschlag mit Vorwärtsdrall zum Partner über das Netz, dann Zwei-Schritt-Sprungschlag nach Anwurf, zuletzt voller Anlauf gegen Zuspiele mit wechselnder Ballposition.",
+      "goal": "Der Ball wird vor der Schlagschulter mit gestrecktem Arm und der ganzen Hand getroffen und fliegt mit Vorwärtsdrall nach unten ins gegnerische Feld.",
+      "rationale": "Einsteigende sollen beim Angriff oft Anlauf, Sprung und Schlag gleichzeitig lernen und überfordern sich dabei. Der Standschlag reduziert die Komplexität, ohne Netz und Ziel wegzunehmen – die Rückmeldung kommt über Ballflug und Drall. Sprung und Zuspiel kommen schrittweise dazu; die wechselnde Ballposition in der schweren Variante verhindert, dass ein starres Muster eingeschliffen wird, das im Spiel nicht passt.",
+      "category": "technik",
+      "focus": [
+        {
+          "focus": "angriff",
+          "weight": 3
+        },
+        {
+          "focus": "aufschlag",
+          "weight": 1
+        }
+      ],
+      "levels": [
+        "einsteiger",
+        "freizeit"
+      ],
+      "durationMin": 12,
+      "players": {
+        "min": 4,
+        "max": 16
+      },
+      "courts": 1,
+      "material": [
+        "baelle",
+        "netz",
+        "reifen",
+        "zielfeld"
+      ],
+      "intensity": 4,
+      "character": "dynamisch",
+      "contactsPerMin": 4,
+      "waitPct": 25,
+      "errors": [
+        {
+          "error": "Der Ball wird hinter dem Kopf oder mit gebeugtem Arm getroffen – er steigt und fliegt lang ins Aus.",
+          "correction": "Ball vor der Schlagschulter treffen: Anwurf bzw. Zuspiel leicht vor den Körper; Ziel ist der Boden 3–5 m hinter dem Netz."
+        },
+        {
+          "error": "Der Ball wird mit der Handfläche geschoben, er dreht sich nicht.",
+          "correction": "Mit der ganzen offenen Hand oben-hinten auf den Ball und ihn nach vorn-unten „überrollen“ – der Ball soll sich sichtbar vorwärts drehen."
+        },
+        {
+          "error": "Ohne Ausholbewegung: Der Arm startet vor dem Gesicht, der Schlag bleibt kraftlos.",
+          "correction": "Ausholen wie bei einem weiten Wurf: Ellbogen hoch und hinten, dann peitschenartig nach vorn."
+        }
+      ],
+      "questions": [
+        "Wann dreht sich der Ball vorwärts – und was macht er dann hinter dem Netz?",
+        "Wo musst du stehen, damit du den Ball vor dir statt über dir triffst?",
+        "Was ändert sich an deinem Treffpunkt, wenn du springst?"
+      ],
+      "mixedHints": [
+        "Wer eine geringere Reichhöhe hat, schlägt im Stand aus 4–5 m Netzabstand, damit der Ball sicher über 2,35 m kommt; wer groß ist oder hart schlägt, steht näher und zielt in eine kleinere Zone.",
+        "Paare nach ähnlichem Schlagtempo bilden, damit das Fangen gelingt – oder die fangende Person nimmt den Ball nach einem Aufsetzer."
+      ],
+      "safety": [
+        "Paare mit mindestens 3 m seitlichem Abstand; alle schlagen parallel zur Seitenlinie, niemand quer über das Feld.",
+        "Nicht schlagen, solange im Zielbereich noch jemand Bälle einsammelt; Bälle am Boden sofort an den Rand rollen."
+      ],
+      "tags": [
+        "Angriff",
+        "Schlagtechnik",
+        "Einsteiger",
+        "Topspin"
+      ],
+      "variants": [
+        {
+          "level": "leicht",
+          "name": "Standschlag zum Partner über das Netz",
+          "description": "Paare über das Netz, beide etwa 4 m vom Netz entfernt. A wirft sich den Ball mit der Nicht-Schlaghand hoch vor die Schlagschulter und schlägt ihn aus dem Stand mit Vorwärtsdrall über das Netz zu B. B fängt und schlägt auf die gleiche Weise zurück. Mehrere Paare nebeneinander am Netz; nach 2 Minuten neue Partner.",
+          "progression": "Abstand zum Netz verringern; vor B liegt ein Reifen, in dem der Ball vor dem Fangen aufsetzen soll.",
+          "regression": "Ohne Netz auf den Boden schlagen, sodass der Ball hochspringt und der Partner ihn fängt.",
+          "constraints": [
+            "Abstand je 4 m zum Netz",
+            "Schlag aus dem Stand in Schrittstellung",
+            "Ball mit sichtbarem Vorwärtsdrall"
+          ],
+          "coachingPoints": [
+            "Wirf den Ball so, dass er vor deiner Schlagschulter fällt.",
+            "Lass den Ball nach vorn rollen – die Naht dreht sich auf dich zu und dann weg.",
+            "Ziel ist dein Partner: Der Ball fällt hinter dem Netz nach unten."
+          ],
+          "intensity": 3,
+          "animation": {
+            "view": "full",
+            "actors": [
+              {
+                "id": "A1",
+                "team": "A",
+                "g": "f",
+                "label": "1",
+                "pos": [
+                  -1.8,
+                  4.0
+                ]
+              },
+              {
+                "id": "B1",
+                "team": "B",
+                "g": "m",
+                "label": "2",
+                "pos": [
+                  -1.8,
+                  -4.0
+                ]
+              },
+              {
+                "id": "A2",
+                "team": "A",
+                "g": "m",
+                "label": "1",
+                "pos": [
+                  2.2,
+                  4.0
+                ]
+              },
+              {
+                "id": "B2",
+                "team": "B",
+                "g": "f",
+                "label": "2",
+                "pos": [
+                  2.2,
+                  -4.0
+                ]
+              }
+            ],
+            "objects": [
+              {
+                "kind": "hoop",
+                "pos": [
+                  -1.8,
+                  -3.0
+                ]
+              },
+              {
+                "kind": "hoop",
+                "pos": [
+                  2.2,
+                  -3.0
+                ]
+              }
+            ],
+            "touches": [
+              {
+                "t": 1.0,
+                "a": "A1",
+                "act": "standattack"
+              },
+              {
+                "t": 2.0,
+                "a": "B1",
+                "act": "catch"
+              },
+              {
+                "t": 3.5,
+                "a": "B1",
+                "act": "standattack"
+              },
+              {
+                "t": 4.5,
+                "a": "A1",
+                "act": "catch"
+              },
+              {
+                "t": 1.6,
+                "a": "A2",
+                "act": "standattack",
+                "b": "b2"
+              },
+              {
+                "t": 2.6,
+                "a": "B2",
+                "act": "catch",
+                "b": "b2"
+              },
+              {
+                "t": 4.1,
+                "a": "B2",
+                "act": "standattack",
+                "b": "b2"
+              },
+              {
+                "t": 5.1,
+                "a": "A2",
+                "act": "catch",
+                "b": "b2"
+              }
+            ],
+            "cues": [
+              {
+                "t": 0.3,
+                "d": 1.0,
+                "cp": 0,
+                "a": "A1"
+              },
+              {
+                "t": 1.1,
+                "d": 1.3,
+                "cp": 1,
+                "a": "A1"
+              },
+              {
+                "t": 3.6,
+                "d": 1.3,
+                "cp": 2,
+                "a": "B1"
+              }
+            ],
+            "marks": [
+              {
+                "t": 1.0,
+                "label": "Standschlag mit Vorwärtsdrall"
+              }
+            ],
+            "wrong": {
+              "label": "Treffpunkt hinter dem Kopf: Ball steigt und fliegt lang ins Aus",
+              "touches": [
+                {
+                  "t": 1.0,
+                  "a": "A1",
+                  "act": "standattack",
+                  "to": [
+                    -1.8,
+                    -10.5
+                  ],
+                  "d": 1.4
+                },
+                {
+                  "t": 1.6,
+                  "a": "A2",
+                  "act": "standattack",
+                  "b": "b2"
+                },
+                {
+                  "t": 2.6,
+                  "a": "B2",
+                  "act": "catch",
+                  "b": "b2"
+                },
+                {
+                  "t": 4.1,
+                  "a": "B2",
+                  "act": "standattack",
+                  "b": "b2"
+                },
+                {
+                  "t": 5.1,
+                  "a": "A2",
+                  "act": "catch",
+                  "b": "b2"
+                }
+              ],
+              "cues": [
+                {
+                  "t": 1.3,
+                  "d": 1.8,
+                  "text": "Ball über bzw. hinter dem Kopf getroffen – kein Drall, er fliegt ins Aus."
+                }
+              ]
+            }
+          }
+        },
+        {
+          "level": "mittel",
+          "name": "Zwei-Schritt-Sprungschlag nach Anwurf",
+          "description": "Der Anwerfer steht am Netz in der Mitte und wirft den Ball im Wechsel hoch vor Position 4 und vor Position 2, etwa 1 m vom Netz entfernt. Die Angreifenden stehen 2 m vom Netz, machen nur die letzten zwei Schritte (Stemmschritt), springen ab und schlagen in das Zielfeld hinter der gegnerischen 3-m-Linie. Zwei Reihen, Ballholer auf der Gegenseite.",
+          "progression": "Drei-Schritt-Anlauf; Zielfeld auf die hintere Feldhälfte verkleinern.",
+          "regression": "Sprung aus dem Stand ohne Anlauf; Anwurf höher und langsamer.",
+          "constraints": [
+            "Nur zwei Anlaufschritte",
+            "Anwurf hoch und 1 m vom Netz",
+            "Ziel: hinter der gegnerischen 3-m-Linie"
+          ],
+          "coachingPoints": [
+            "Triff den Ball dort, wo du ihn vor dir siehst, ohne den Kopf in den Nacken zu legen.",
+            "Schlag den Ball auf den Boden hinter der 3-m-Linie.",
+            "Lande dort, wo du abgesprungen bist."
+          ],
+          "animation": {
+            "view": "full",
+            "actors": [
+              {
+                "id": "T",
+                "team": "C",
+                "g": "m",
+                "label": "T",
+                "pos": [
+                  0,
+                  0.6
+                ]
+              },
+              {
+                "id": "H",
+                "team": "A",
+                "g": "f",
+                "label": "H",
+                "pos": [
+                  -3.0,
+                  2.6
+                ]
+              },
+              {
+                "id": "H2",
+                "team": "A",
+                "g": "m",
+                "label": "H",
+                "pos": [
+                  3.0,
+                  2.6
+                ]
+              }
+            ],
+            "objects": [
+              {
+                "kind": "zone",
+                "rect": [
+                  -4.5,
+                  -9,
+                  4.5,
+                  -3
+                ],
+                "label": "Zielfeld",
+                "color": "green"
+              }
+            ],
+            "moves": [
+              {
+                "a": "H",
+                "t": 1.25,
+                "to": [
+                  -3.0,
+                  1.0
+                ],
+                "style": "approach",
+                "d": 0.55
+              },
+              {
+                "a": "H",
+                "t": 2.8,
+                "to": [
+                  -3.0,
+                  2.6
+                ],
+                "style": "walk"
+              },
+              {
+                "a": "H2",
+                "t": 3.65,
+                "to": [
+                  3.0,
+                  1.0
+                ],
+                "style": "approach",
+                "d": 0.55
+              },
+              {
+                "a": "H2",
+                "t": 5.2,
+                "to": [
+                  3.0,
+                  2.6
+                ],
+                "style": "walk"
+              }
+            ],
+            "touches": [
+              {
+                "t": 0.8,
+                "a": "T",
+                "act": "toss"
+              },
+              {
+                "t": 2.0,
+                "a": "H",
+                "act": "attack",
+                "to": [
+                  -1.0,
+                  -6.0
+                ],
+                "d": 0.65
+              },
+              {
+                "t": 3.2,
+                "a": "T",
+                "act": "toss",
+                "b": "b2"
+              },
+              {
+                "t": 4.4,
+                "a": "H2",
+                "act": "attack",
+                "b": "b2",
+                "to": [
+                  1.5,
+                  -6.5
+                ],
+                "d": 0.65
+              }
+            ],
+            "cues": [
+              {
+                "t": 1.4,
+                "d": 1.0,
+                "cp": 0,
+                "a": "H"
+              },
+              {
+                "t": 2.1,
+                "d": 1.2,
+                "cp": 1,
+                "a": "H"
+              },
+              {
+                "t": 4.5,
+                "d": 1.2,
+                "cp": 2,
+                "a": "H2"
+              }
+            ],
+            "marks": [
+              {
+                "t": 1.25,
+                "label": "Zwei Schritte: ta-tamm"
+              },
+              {
+                "t": 3.65,
+                "label": "Zwei Schritte: ta-tamm"
+              }
+            ]
+          }
+        },
+        {
+          "level": "schwer",
+          "name": "Voller Anlauf, wechselnde Ballposition",
+          "description": "Eine Anwerferin auf Position 6 wirft zur Zuspielerin, die bewusst variabel nach 4 stellt: mal knapp am Netz, mal 1,5–2 m weg, mal etwas zur Antenne hin. Die Angreiferin läuft voll an und wählt den Absprungpunkt so, dass der Ball wieder vor der Schlagschulter liegt. Die Ballposition wird nicht angekündigt; Ziel ist eine Zone tief im gegnerischen Feld. Netznahe Bälle werden kontrolliert über die Kante gespielt statt mit voller Härte.",
+          "progression": "Zusätzlich ruft der Trainer im Anlauf „Linie“ oder „Diagonale“.",
+          "regression": "Die Zuspielerin variiert nur die Entfernung zum Netz, nicht die Seite.",
+          "constraints": [
+            "Ballposition variiert und wird nicht angekündigt",
+            "Voller Anlauf",
+            "Ziel: Zone 6–9 m hinter dem Netz"
+          ],
+          "coachingPoints": [
+            "Lies die Flugkurve: Wo fällt der Ball herunter? Einen halben Schritt dahinter springst du ab.",
+            "Ball weit vom Netz: Schlag ihn mit Bogen lang in die Zone.",
+            "Ball knapp am Netz: kontrolliert über die Kante spielen."
+          ],
+          "intensity": 5,
+          "animation": {
+            "view": "full",
+            "actors": [
+              {
+                "id": "W",
+                "team": "A",
+                "g": "f",
+                "label": "W",
+                "pos": [
+                  0.5,
+                  5.5
+                ]
+              },
+              {
+                "id": "Z",
+                "team": "A",
+                "g": "f",
+                "label": "Z",
+                "pos": [
+                  1.5,
+                  0.8
+                ]
+              },
+              {
+                "id": "H",
+                "team": "A",
+                "g": "m",
+                "label": "H",
+                "pos": [
+                  -4.0,
+                  3.5
+                ]
+              }
+            ],
+            "objects": [
+              {
+                "kind": "zone",
+                "rect": [
+                  0.5,
+                  0.2,
+                  2.5,
+                  2.2
+                ],
+                "label": "Zuspielzone",
+                "color": "green"
+              },
+              {
+                "kind": "zone",
+                "rect": [
+                  -4.5,
+                  -9,
+                  4.5,
+                  -6
+                ],
+                "label": "Zielzone tief",
+                "color": "green"
+              }
+            ],
+            "moves": [
+              {
+                "a": "H",
+                "t": 2.05,
+                "to": [
+                  -3.2,
+                  0.75
+                ],
+                "style": "approach",
+                "d": 0.85
+              },
+              {
+                "a": "H",
+                "t": 3.8,
+                "to": [
+                  -4.0,
+                  3.5
+                ],
+                "style": "jog"
+              },
+              {
+                "a": "H",
+                "t": 6.4,
+                "to": [
+                  -3.0,
+                  2.0
+                ],
+                "style": "approach",
+                "d": 0.6
+              }
+            ],
+            "touches": [
+              {
+                "t": 0.5,
+                "a": "W",
+                "act": "toss"
+              },
+              {
+                "t": 1.6,
+                "a": "Z",
+                "act": "set"
+              },
+              {
+                "t": 3.1,
+                "a": "H",
+                "act": "attack",
+                "to": [
+                  -1.5,
+                  -6.8
+                ],
+                "d": 0.6
+              },
+              {
+                "t": 4.6,
+                "a": "W",
+                "act": "toss",
+                "b": "b2"
+              },
+              {
+                "t": 5.7,
+                "a": "Z",
+                "act": "set",
+                "b": "b2"
+              },
+              {
+                "t": 7.2,
+                "a": "H",
+                "act": "attack",
+                "b": "b2",
+                "to": [
+                  0,
+                  -7.6
+                ],
+                "d": 0.8
+              }
+            ],
+            "cues": [
+              {
+                "t": 2.0,
+                "d": 1.1,
+                "cp": 0,
+                "a": "H"
+              },
+              {
+                "t": 3.2,
+                "d": 1.2,
+                "cp": 2,
+                "a": "H"
+              },
+              {
+                "t": 6.5,
+                "d": 1.3,
+                "cp": 1,
+                "a": "H"
+              }
+            ],
+            "marks": [
+              {
+                "t": 1.6,
+                "label": "Zuspiel knapp am Netz"
+              },
+              {
+                "t": 5.7,
+                "label": "Zuspiel 2 m vom Netz"
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "ang-platzierung-zonen",
+      "title": "Platzieren statt prügeln: Angriff in Zielzonen bei 2,35 m",
+      "summary": "Angriff in angesagte Zielzonen – lange Linie, lange Diagonale, kurze Diagonale: erst gegen Anwurf, dann mit später Richtungsansage, zuletzt gegen drei verschiebende Abwehrspieler.",
+      "goal": "Die Angreifenden treffen gewählte Zonen sicher und wählen nach der Abwehrstellung den freien Raum statt maximaler Härte.",
+      "rationale": "Bei 2,35 m Netzhöhe kommen viele Angreifende hoch genug über das Netz, um hart zu schlagen – Punkte entstehen im Mixed-Amateurbereich aber oft durch Platzierung und weniger Eigenfehler. Zielzonen liefern eine eindeutige externe Rückmeldung ohne Trainerkommentar. Späte Ansage und echte Abwehr koppeln die Zielwahl an Wahrnehmung, wie im Spiel.",
+      "category": "technik",
+      "focus": [
+        {
+          "focus": "angriff",
+          "weight": 3
+        },
+        {
+          "focus": "spielverstaendnis",
+          "weight": 2
+        },
+        {
+          "focus": "feldabwehr",
+          "weight": 1
+        }
+      ],
+      "levels": [
+        "freizeit",
+        "mixedliga",
+        "ambitioniert"
+      ],
+      "durationMin": 15,
+      "players": {
+        "min": 6,
+        "max": 12
+      },
+      "courts": 1,
+      "material": [
+        "baelle",
+        "netz",
+        "huetchen",
+        "zielfeld",
+        "matten"
+      ],
+      "intensity": 5,
+      "character": "dynamisch",
+      "contactsPerMin": 1.5,
+      "waitPct": 45,
+      "errors": [
+        {
+          "error": "Jeder Ball wird mit voller Härte in die Feldmitte geschlagen.",
+          "correction": "Zonen mit Punktwerten, Fehler kosten doppelt: Ein platzierter Ball mit 70 % Härte ist mehr wert als 100 % ins Aus."
+        },
+        {
+          "error": "Die Schlagrichtung ist schon im Anlauf erkennbar.",
+          "correction": "Anlauf für alle Richtungen gleich; die Richtung entscheidet sich erst im Treffpunkt über Schulterdrehung und Handstellung."
+        },
+        {
+          "error": "Die lange Linie landet im Seitenaus.",
+          "correction": "Ziel 1 m innerhalb der Seitenlinie wählen; die Linie mit etwas weniger Tempo und mehr Bogen spielen."
+        }
+      ],
+      "questions": [
+        "Wo steht die Abwehr – und wo ist der größte freie Raum?",
+        "Wann lohnt sich der harte Schlag, wann der platzierte Ball?",
+        "Welche Zone triffst du am sichersten – und was heißt das für einen engen Spielstand?"
+      ],
+      "mixedHints": [
+        "Differenzierung über die Zonengröße: Wer hart schlägt oder eine große Reichhöhe hat, punktet nur in den kleinen Zonen (Matten); wer an der Sicherheit arbeitet, zählt jeden Ball in der großen Zonenhälfte.",
+        "Angreifende mit geringerer Reichhöhe bekommen das Zuspiel etwa 0,5 m weiter vom Netz – so bleibt die kurze Diagonale spielbar, ohne ins Netz zu schlagen."
+      ],
+      "safety": [
+        "Matten flach und rutschfest auslegen; in der leichten und mittleren Variante steht niemand in den Zielzonen.",
+        "In der schweren Variante schlagen die Angreifenden höchstens mit 80 % Härte; Abwehrspieler stehen mindestens 5 m vom Netz entfernt."
+      ],
+      "tags": [
+        "Angriff",
+        "Platzierung",
+        "Zielzonen",
+        "Schlagrichtung",
+        "Mixed"
+      ],
+      "variants": [
+        {
+          "level": "leicht",
+          "name": "Drei Zonen gegen Anwurf",
+          "description": "Auf der Gegenseite liegen drei Zielzonen: lange Linie, lange Diagonale und kurze Diagonale an der 3-m-Linie. Der Trainer wirft vom Netz aus hoch auf Position 4. Die Angreiferin sagt vor dem Anlauf ihre Zone an. Treffer in der angesagten Zone zählt 2 Punkte, in einer anderen Zone 1 Punkt, Fehler 0. Serie von 6 Bällen, dann Wechsel; gezählt wird die persönliche Bestleistung.",
+          "progression": "Die Ansage erfolgt erst beim Anwurf; Zonen verkleinern.",
+          "regression": "Nur zwei große Zonen (Linie, Diagonale); Anwurf höher und weiter vom Netz.",
+          "constraints": [
+            "Zone vor dem Anlauf ansagen",
+            "Angesagt 2 Punkte, andere Zone 1, Fehler 0",
+            "Serie von 6 Bällen"
+          ],
+          "coachingPoints": [
+            "Schau vor dem Anlauf auf deine Zone – dorthin fliegt der Ball.",
+            "Lange Linie: Der Ball fliegt parallel zur Seitenlinie, 1 m innen.",
+            "Kurze Diagonale: Der Ball fällt hinter dem Netz steil ins Feld."
+          ],
+          "intensity": 4,
+          "animation": {
+            "view": "full",
+            "actors": [
+              {
+                "id": "T",
+                "team": "C",
+                "g": "m",
+                "label": "T",
+                "pos": [
+                  -2.2,
+                  0.6
+                ]
+              },
+              {
+                "id": "H",
+                "team": "A",
+                "g": "f",
+                "label": "H",
+                "pos": [
+                  -4.0,
+                  3.5
+                ]
+              }
+            ],
+            "objects": [
+              {
+                "kind": "zone",
+                "rect": [
+                  -4.5,
+                  -9,
+                  -2.5,
+                  -5.5
+                ],
+                "label": "Linie",
+                "color": "blue"
+              },
+              {
+                "kind": "zone",
+                "rect": [
+                  1.5,
+                  -9,
+                  4.5,
+                  -5.5
+                ],
+                "label": "Diagonale",
+                "color": "green"
+              },
+              {
+                "kind": "zone",
+                "rect": [
+                  2.0,
+                  -3.5,
+                  4.5,
+                  -1.2
+                ],
+                "label": "kurze Diagonale",
+                "color": "yellow"
+              }
+            ],
+            "moves": [
+              {
+                "a": "H",
+                "t": 0.9,
+                "to": [
+                  -3.3,
+                  0.9
+                ],
+                "style": "approach",
+                "d": 0.9
+              },
+              {
+                "a": "H",
+                "t": 2.8,
+                "to": [
+                  -4.0,
+                  3.5
+                ],
+                "style": "jog"
+              },
+              {
+                "a": "H",
+                "t": 4.7,
+                "to": [
+                  -3.3,
+                  0.9
+                ],
+                "style": "approach",
+                "d": 0.9
+              }
+            ],
+            "touches": [
+              {
+                "t": 0.8,
+                "a": "T",
+                "act": "toss"
+              },
+              {
+                "t": 2.0,
+                "a": "H",
+                "act": "attack",
+                "to": [
+                  -3.5,
+                  -7.5
+                ],
+                "d": 0.7
+              },
+              {
+                "t": 4.6,
+                "a": "T",
+                "act": "toss",
+                "b": "b2"
+              },
+              {
+                "t": 5.8,
+                "a": "H",
+                "act": "attack",
+                "b": "b2",
+                "to": [
+                  3.2,
+                  -2.5
+                ],
+                "d": 0.75
+              }
+            ],
+            "cues": [
+              {
+                "t": 0.2,
+                "d": 1.0,
+                "cp": 0,
+                "a": "H"
+              },
+              {
+                "t": 2.1,
+                "d": 1.1,
+                "cp": 1,
+                "a": "H"
+              },
+              {
+                "t": 5.9,
+                "d": 1.2,
+                "cp": 2,
+                "a": "H"
+              }
+            ],
+            "marks": [
+              {
+                "t": 0.4,
+                "label": "Ansage: Linie"
+              },
+              {
+                "t": 4.2,
+                "label": "Ansage: kurze Diagonale"
+              }
+            ]
+          }
+        },
+        {
+          "level": "mittel",
+          "name": "Späte Richtungsansage",
+          "description": "Eine Anwerferin auf Position 6 wirft zur Zuspielerin, die hoch nach 4 stellt. Der Trainer steht hinter der gegnerischen Grundlinie und zeigt erst während des Anlaufs mit dem Arm „Linie“ oder „Diagonale“. Die Angreiferin setzt die Richtung im Sprung um. Wertung wie in der leichten Variante.",
+          "progression": "Der Trainer zeigt erst beim Absprung; zusätzlich darf er „kurz“ zeigen (kurze Diagonale oder Lob).",
+          "regression": "Ansage beim Zuspiel statt im Anlauf.",
+          "constraints": [
+            "Richtung wird erst im Anlauf gezeigt",
+            "Gleicher Anlauf für beide Richtungen",
+            "Zuspiel immer hoch nach 4"
+          ],
+          "coachingPoints": [
+            "Lauf immer gleich an – der Arm des Trainers entscheidet, nicht dein Anlauf.",
+            "Linie: Ball an der Antenne vorbei geradeaus.",
+            "Diagonale: Ball quer in die gegenüberliegende Ecke."
+          ],
+          "animation": {
+            "view": "full",
+            "actors": [
+              {
+                "id": "W",
+                "team": "A",
+                "g": "m",
+                "label": "W",
+                "pos": [
+                  0.5,
+                  5.5
+                ]
+              },
+              {
+                "id": "Z",
+                "team": "A",
+                "g": "f",
+                "label": "Z",
+                "pos": [
+                  1.5,
+                  0.8
+                ]
+              },
+              {
+                "id": "H",
+                "team": "A",
+                "g": "m",
+                "label": "H",
+                "pos": [
+                  -4.0,
+                  3.5
+                ]
+              },
+              {
+                "id": "T",
+                "team": "C",
+                "g": "m",
+                "label": "T",
+                "pos": [
+                  -0.5,
+                  -9.8
+                ]
+              }
+            ],
+            "objects": [
+              {
+                "kind": "zone",
+                "rect": [
+                  -4.5,
+                  -9,
+                  -2.5,
+                  -5.5
+                ],
+                "label": "Linie",
+                "color": "blue"
+              },
+              {
+                "kind": "zone",
+                "rect": [
+                  1.5,
+                  -9,
+                  4.5,
+                  -5.5
+                ],
+                "label": "Diagonale",
+                "color": "green"
+              },
+              {
+                "kind": "zone",
+                "rect": [
+                  0.5,
+                  0.2,
+                  2.5,
+                  2.2
+                ],
+                "label": "Zuspielzone",
+                "color": "green"
+              }
+            ],
+            "moves": [
+              {
+                "a": "H",
+                "t": 2.0,
+                "to": [
+                  -3.3,
+                  0.9
+                ],
+                "style": "approach",
+                "d": 0.9
+              }
+            ],
+            "touches": [
+              {
+                "t": 0.5,
+                "a": "W",
+                "act": "toss"
+              },
+              {
+                "t": 1.6,
+                "a": "Z",
+                "act": "set"
+              },
+              {
+                "t": 3.1,
+                "a": "H",
+                "act": "attack",
+                "to": [
+                  3.0,
+                  -7.4
+                ],
+                "d": 0.7
+              }
+            ],
+            "poses": [
+              {
+                "t": 2.2,
+                "a": "T",
+                "pose": "point",
+                "d": 0.9
+              }
+            ],
+            "cues": [
+              {
+                "t": 1.9,
+                "d": 1.0,
+                "cp": 0,
+                "a": "H"
+              },
+              {
+                "t": 3.2,
+                "d": 1.3,
+                "cp": 2,
+                "a": "H"
+              }
+            ],
+            "marks": [
+              {
+                "t": 2.3,
+                "label": "Trainer zeigt: Diagonale"
+              }
+            ]
+          }
+        },
+        {
+          "level": "schwer",
+          "name": "Gegen drei Abwehrspieler in die Lücke",
+          "description": "Auf der Gegenseite stehen drei Abwehrspieler auf den Positionen 1, 6 und 5 und verschieben vor jedem Zuspiel frei – zum Beispiel zwei in die Diagonale, die Linie bleibt offen. Die Angreiferin schaut im Anlauf über das Netz und schlägt in die Lücke. Punkt für den Angriff, wenn der Ball nicht kontrolliert abgewehrt wird; Punkt für die Abwehr bei kontrollierter Abwehr zur Zielperson am Netz. Nach 6 Angriffen wechseln Angriff und Abwehr.",
+          "progression": "Zusätzlich ein Einerblock; die Abwehr darf noch während des Zuspiels verschieben.",
+          "regression": "Nur zwei Abwehrspieler, die vor dem Zuspiel stehen bleiben.",
+          "constraints": [
+            "Abwehr verschiebt vor dem Zuspiel",
+            "Angriff höchstens 80 % Härte",
+            "Punkt nur, wenn die Abwehr den Ball nicht kontrolliert"
+          ],
+          "coachingPoints": [
+            "Ein kurzer Blick über das Netz im Anlauf: Wo ist der größte freie Raum?",
+            "Spiel den Ball dorthin, wo niemand steht – nicht dorthin, wo du am härtesten schlagen kannst."
+          ],
+          "intensity": 6,
+          "animation": {
+            "view": "full",
+            "actors": [
+              {
+                "id": "W",
+                "team": "A",
+                "g": "f",
+                "label": "W",
+                "pos": [
+                  0.5,
+                  5.5
+                ]
+              },
+              {
+                "id": "Z",
+                "team": "A",
+                "g": "f",
+                "label": "Z",
+                "pos": [
+                  1.5,
+                  0.8
+                ]
+              },
+              {
+                "id": "H",
+                "team": "A",
+                "g": "f",
+                "label": "H",
+                "pos": [
+                  -4.0,
+                  3.5
+                ]
+              },
+              {
+                "id": "D1",
+                "team": "B",
+                "g": "m",
+                "label": "D",
+                "pos": [
+                  -3.0,
+                  -7.0
+                ]
+              },
+              {
+                "id": "D6",
+                "team": "B",
+                "g": "f",
+                "label": "D",
+                "pos": [
+                  0,
+                  -7.0
+                ]
+              },
+              {
+                "id": "D5",
+                "team": "B",
+                "g": "m",
+                "label": "D",
+                "pos": [
+                  3.0,
+                  -7.0
+                ]
+              }
+            ],
+            "objects": [
+              {
+                "kind": "zone",
+                "rect": [
+                  0.5,
+                  0.2,
+                  2.5,
+                  2.2
+                ],
+                "label": "Zuspielzone",
+                "color": "green"
+              }
+            ],
+            "moves": [
+              {
+                "a": "D1",
+                "t": 0.8,
+                "to": [
+                  -1.4,
+                  -6.6
+                ],
+                "style": "shuffle",
+                "d": 0.8
+              },
+              {
+                "a": "D6",
+                "t": 0.8,
+                "to": [
+                  1.0,
+                  -7.4
+                ],
+                "style": "shuffle",
+                "d": 0.6
+              },
+              {
+                "a": "H",
+                "t": 2.0,
+                "to": [
+                  -3.3,
+                  0.9
+                ],
+                "style": "approach",
+                "d": 0.9
+              },
+              {
+                "a": "D1",
+                "t": 3.3,
+                "to": [
+                  -2.2,
+                  -7.0
+                ],
+                "style": "shuffle",
+                "d": 0.5
+              }
+            ],
+            "touches": [
+              {
+                "t": 0.5,
+                "a": "W",
+                "act": "toss"
+              },
+              {
+                "t": 1.6,
+                "a": "Z",
+                "act": "set"
+              },
+              {
+                "t": 3.1,
+                "a": "H",
+                "act": "attack",
+                "to": [
+                  -3.7,
+                  -7.8
+                ],
+                "d": 0.7
+              }
+            ],
+            "cues": [
+              {
+                "t": 2.0,
+                "d": 1.1,
+                "cp": 0,
+                "a": "H"
+              },
+              {
+                "t": 3.2,
+                "d": 1.3,
+                "cp": 1,
+                "a": "H"
+              }
+            ],
+            "marks": [
+              {
+                "t": 0.9,
+                "label": "Abwehr verschiebt: Linie offen"
+              }
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}

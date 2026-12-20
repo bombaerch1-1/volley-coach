@@ -1,0 +1,2081 @@
+{
+  "exercises": [
+    {
+      "id": "ang-hinterfeldangriff",
+      "title": "Hinterfeldangriff von Position 6 und 1",
+      "summary": "Angriff aus dem Hinterfeld: Absprung hinter der 3-m-Linie, Treffpunkt vor dem Körper, Landung im Vorderfeld – vom Anwurf über das Zuspiel bis zur dritten Option nach der Annahme.",
+      "goal": "Hinterspielerinnen und Hinterspieler greifen regelgerecht mit Absprung hinter der Angriffslinie an und schlagen mit Vorwärtsdrall tief ins gegnerische Feld.",
+      "rationale": "Im 4-2 mit Zuspiel von Position 2 stehen vorn oft nur zwei Angreifende; ein Hinterfeldangriff schafft bei guter Annahme eine dritte Option. Weil der Treffpunkt weit vom Netz liegt, muss der Ball mit Drall steil genug fallen – Zielzonen tief im Feld melden das zurück. Die Regel (Absprung hinter der Linie) wird von Beginn an mit Linienkontrolle geübt.",
+      "category": "technik",
+      "focus": [
+        {
+          "focus": "angriff",
+          "weight": 3
+        },
+        {
+          "focus": "zuspiel",
+          "weight": 1
+        },
+        {
+          "focus": "spielverstaendnis",
+          "weight": 1
+        }
+      ],
+      "levels": [
+        "mixedliga",
+        "ambitioniert"
+      ],
+      "durationMin": 15,
+      "players": {
+        "min": 6,
+        "max": 12
+      },
+      "courts": 1,
+      "material": [
+        "baelle",
+        "netz",
+        "huetchen",
+        "zielfeld"
+      ],
+      "intensity": 6,
+      "character": "dynamisch",
+      "contactsPerMin": 1.2,
+      "waitPct": 45,
+      "errors": [
+        {
+          "error": "Absprung auf oder vor der 3-m-Linie – Angriffsfehler.",
+          "correction": "Startpunkt einen Meter weiter zurück verlegen; eine Partnerin beobachtet den Absprungfuß und meldet „Linie“."
+        },
+        {
+          "error": "Der Ball wird weit unter dem höchsten Punkt getroffen und geht ins Netz.",
+          "correction": "Zuspiel höher und 1–1,5 m hinter die Linie; leicht nach vorn abspringen, Ball vor der Schlagschulter treffen."
+        },
+        {
+          "error": "Der Ball fliegt lang ins Aus.",
+          "correction": "Mit Vorwärtsdrall schlagen; Ziel 6–8 m hinter dem Netz, nicht die Grundlinie."
+        }
+      ],
+      "questions": [
+        "Wo stand dein Absprungfuß – vor oder hinter der Linie?",
+        "Bei welcher Annahme lohnt sich der Hinterfeldangriff, bei welcher nicht?",
+        "Wohin muss der Ball, damit er trotz großem Abstand zum Netz noch im Feld landet?"
+      ],
+      "mixedHints": [
+        "Ob jemand den Hinterfeldangriff übt, hängt von Sprungkraft und Treffpunkt ab, nicht vom Geschlecht: Wer den Ball über 2,35 m sicher mit Drall nach unten bringt, übt ihn; alle anderen spielen aus dem Hinterfeld einen kontrollierten Sprungschlag tief ins Feld, der ebenfalls zählt.",
+        "Mögliche Sonderregeln der Mixed-Spielordnung zum Angriff von Hinterspielern sind hier nicht verifiziert – vor dem Einsatz im Wettkampf die aktuelle Spielordnung der Spielrunde prüfen."
+      ],
+      "safety": [
+        "Die Landung erfolgt nach vorn ins Vorderfeld: Raum zwischen 3-m-Linie und Netz frei halten, keine Bälle am Boden.",
+        "Vorwärtssprung beidbeinig abfangen, Knie in Fußrichtung; höchstens 8–10 Sprünge pro Serie."
+      ],
+      "tags": [
+        "Angriff",
+        "Hinterfeldangriff",
+        "Pipe",
+        "4-2",
+        "Regel"
+      ],
+      "variants": [
+        {
+          "level": "leicht",
+          "name": "Anwurf hinter die 3-m-Linie",
+          "description": "Ein Hütchenband markiert 1 m hinter der 3-m-Linie die Absprungzone. Der Trainer steht seitlich am Netz und wirft den Ball hoch über die Absprungzone. Die Angreifenden laufen im Wechsel von Position 6 und Position 1 an, springen hinter der Linie ab und schlagen in die Zielzone tief im gegnerischen Feld. Eine Partnerin kontrolliert den Absprungfuß.",
+          "progression": "Anwurf variieren (näher an die Linie, weiter weg); Zielzone verkleinern.",
+          "regression": "Absprung aus dem Stand hinter der Linie; Zielfeld ist die ganze gegnerische Hälfte.",
+          "constraints": [
+            "Absprung hinter der 3-m-Linie",
+            "Ziel: Zone 6–9 m hinter dem Netz",
+            "Partnerin kontrolliert die Linie"
+          ],
+          "coachingPoints": [
+            "Spring hinter der Linie ab – die Linie ist deine Wand.",
+            "Schlag den Ball tief in die Zone – er dreht sich nach vorn und fällt.",
+            "Lande ruhig im Vorderfeld."
+          ],
+          "intensity": 5,
+          "animation": {
+            "view": "full",
+            "actors": [
+              {
+                "id": "T",
+                "team": "C",
+                "g": "m",
+                "label": "T",
+                "pos": [
+                  1.5,
+                  1.2
+                ]
+              },
+              {
+                "id": "H",
+                "team": "A",
+                "g": "m",
+                "label": "H",
+                "pos": [
+                  0.6,
+                  7.0
+                ]
+              },
+              {
+                "id": "H2",
+                "team": "A",
+                "g": "f",
+                "label": "H",
+                "pos": [
+                  2.8,
+                  7.0
+                ]
+              }
+            ],
+            "objects": [
+              {
+                "kind": "zone",
+                "rect": [
+                  -1.0,
+                  3.1,
+                  3.3,
+                  4.6
+                ],
+                "label": "Absprungzone",
+                "color": "yellow"
+              },
+              {
+                "kind": "zone",
+                "rect": [
+                  -4.5,
+                  -9,
+                  4.5,
+                  -6
+                ],
+                "label": "Zielzone tief",
+                "color": "green"
+              }
+            ],
+            "moves": [
+              {
+                "a": "H",
+                "t": 0.85,
+                "to": [
+                  0,
+                  4.0
+                ],
+                "style": "approach",
+                "d": 0.95
+              },
+              {
+                "a": "H",
+                "t": 2.7,
+                "to": [
+                  0.6,
+                  7.0
+                ],
+                "style": "jog"
+              },
+              {
+                "a": "H2",
+                "t": 4.05,
+                "to": [
+                  2.2,
+                  4.0
+                ],
+                "style": "approach",
+                "d": 0.95
+              },
+              {
+                "a": "H2",
+                "t": 5.9,
+                "to": [
+                  2.8,
+                  7.0
+                ],
+                "style": "jog"
+              }
+            ],
+            "touches": [
+              {
+                "t": 0.8,
+                "a": "T",
+                "act": "toss"
+              },
+              {
+                "t": 2.0,
+                "a": "H",
+                "act": "attack",
+                "to": [
+                  0.5,
+                  -7.5
+                ],
+                "d": 0.85
+              },
+              {
+                "t": 4.0,
+                "a": "T",
+                "act": "toss",
+                "b": "b2"
+              },
+              {
+                "t": 5.2,
+                "a": "H2",
+                "act": "attack",
+                "b": "b2",
+                "to": [
+                  -3.0,
+                  -7.5
+                ],
+                "d": 0.85
+              }
+            ],
+            "cues": [
+              {
+                "t": 0.8,
+                "d": 1.1,
+                "cp": 0,
+                "a": "H"
+              },
+              {
+                "t": 2.1,
+                "d": 1.2,
+                "cp": 1,
+                "a": "H"
+              },
+              {
+                "t": 5.3,
+                "d": 1.2,
+                "cp": 2,
+                "a": "H2"
+              }
+            ],
+            "marks": [
+              {
+                "t": 2.0,
+                "label": "Absprung hinter der Linie"
+              },
+              {
+                "t": 5.2,
+                "label": "Hinterfeld Position 1"
+              }
+            ],
+            "wrong": {
+              "label": "Absprung auf der Linie: Angriffsfehler",
+              "moves": [
+                {
+                  "a": "H",
+                  "t": 0.85,
+                  "to": [
+                    0,
+                    3.0
+                  ],
+                  "style": "approach",
+                  "d": 0.95
+                },
+                {
+                  "a": "H",
+                  "t": 2.7,
+                  "to": [
+                    0.6,
+                    7.0
+                  ],
+                  "style": "jog"
+                },
+                {
+                  "a": "H2",
+                  "t": 4.05,
+                  "to": [
+                    2.2,
+                    4.0
+                  ],
+                  "style": "approach",
+                  "d": 0.95
+                },
+                {
+                  "a": "H2",
+                  "t": 5.9,
+                  "to": [
+                    2.8,
+                    7.0
+                  ],
+                  "style": "jog"
+                }
+              ],
+              "cues": [
+                {
+                  "t": 1.6,
+                  "d": 1.8,
+                  "text": "Absprungfuß auf der Linie – Angriffsfehler, Punkt für den Gegner."
+                }
+              ]
+            }
+          }
+        },
+        {
+          "level": "mittel",
+          "name": "Nach Zuspiel: Pipe aus Position 6",
+          "description": "Eine Anwerferin auf Position 5 wirft zur Zuspielerin in der Zone. Die Zuspielerin stellt hoch und etwa 1 m hinter die 3-m-Linie in die Feldmitte („Pipe“). Gleichzeitig läuft die Außenangreiferin auf 4 an, damit der gegnerische Block gebunden wird. Die Hinterspielerin von Position 6 schlägt tief in die Lücke zwischen den Abwehrspielern.",
+          "progression": "Zuspielerin wählt frei zwischen Position 4 und Pipe; beide laufen bei jedem Ball an.",
+          "regression": "Höheres, langsameres Zuspiel; ohne Scheinanlauf auf Position 4.",
+          "constraints": [
+            "Zuspiel 1 m hinter die 3-m-Linie",
+            "Außen läuft immer mit an",
+            "Ziel: hinteres Drittel"
+          ],
+          "coachingPoints": [
+            "Starte, wenn die Zuspielerin den Ball berührt – du hast den längsten Weg.",
+            "Spring nach vorn-oben ab und triff den Ball vor dir.",
+            "Ziel: das hintere Drittel zwischen den Abwehrspielern."
+          ],
+          "animation": {
+            "view": "full",
+            "actors": [
+              {
+                "id": "W",
+                "team": "A",
+                "g": "f",
+                "label": "W",
+                "pos": [
+                  -2.0,
+                  5.5
+                ]
+              },
+              {
+                "id": "Z",
+                "team": "A",
+                "g": "f",
+                "label": "Z",
+                "pos": [
+                  1.5,
+                  0.8
+                ]
+              },
+              {
+                "id": "HB",
+                "team": "A",
+                "g": "m",
+                "label": "6",
+                "pos": [
+                  0.6,
+                  7.2
+                ]
+              },
+              {
+                "id": "H4",
+                "team": "A",
+                "g": "f",
+                "label": "H",
+                "pos": [
+                  -4.0,
+                  3.5
+                ]
+              },
+              {
+                "id": "D1",
+                "team": "B",
+                "g": "m",
+                "label": "D",
+                "pos": [
+                  -3.0,
+                  -7.0
+                ]
+              },
+              {
+                "id": "D5",
+                "team": "B",
+                "g": "f",
+                "label": "D",
+                "pos": [
+                  3.0,
+                  -7.0
+                ]
+              }
+            ],
+            "objects": [
+              {
+                "kind": "zone",
+                "rect": [
+                  0.5,
+                  0.2,
+                  2.5,
+                  2.2
+                ],
+                "label": "Zuspielzone",
+                "color": "green"
+              }
+            ],
+            "moves": [
+              {
+                "a": "HB",
+                "t": 1.75,
+                "to": [
+                  0.2,
+                  4.1
+                ],
+                "style": "approach",
+                "d": 0.95
+              },
+              {
+                "a": "H4",
+                "t": 1.85,
+                "to": [
+                  -3.3,
+                  0.9
+                ],
+                "style": "approach",
+                "d": 0.9
+              }
+            ],
+            "touches": [
+              {
+                "t": 0.5,
+                "a": "W",
+                "act": "toss"
+              },
+              {
+                "t": 1.6,
+                "a": "Z",
+                "act": "set"
+              },
+              {
+                "t": 2.9,
+                "a": "HB",
+                "act": "attack",
+                "to": [
+                  0.2,
+                  -7.6
+                ],
+                "d": 0.85
+              }
+            ],
+            "cues": [
+              {
+                "t": 1.5,
+                "d": 1.1,
+                "cp": 0,
+                "a": "HB"
+              },
+              {
+                "t": 2.7,
+                "d": 1.0,
+                "cp": 1,
+                "a": "HB"
+              },
+              {
+                "t": 3.6,
+                "d": 1.2,
+                "cp": 2,
+                "a": "HB"
+              }
+            ],
+            "marks": [
+              {
+                "t": 1.6,
+                "label": "Zuspiel – Start der Hinterspielerin"
+              },
+              {
+                "t": 2.9,
+                "label": "Pipe"
+              }
+            ]
+          }
+        },
+        {
+          "level": "schwer",
+          "name": "Aus der Annahme: Hinterfeld als dritte Option",
+          "description": "Aufschlag von oben auf drei Annehmende. Die Zuspielerin läuft von Position 2 in die Zone und wählt: hoch nach 4 oder – nur bei Annahme in der Zone – Rückpass zur Hinterspielerin von Position 1. Beide Angreifende laufen bei jedem Ball an. Gegenüber stehen ein Einerblock und zwei Abwehrspieler. Punkt für das Annahmeteam bei verwertetem Angriff.",
+          "progression": "Doppelblock auf der Gegenseite; Zuspielerin darf auch die Pipe aus Position 6 wählen.",
+          "regression": "Aufschlag von unten; Zuspielerin sagt die Option vor dem Aufschlag an.",
+          "constraints": [
+            "Hinterfeldangriff nur bei Annahme in der Zone",
+            "Beide Angreifende laufen immer an",
+            "Gegen Einerblock und zwei Abwehrspieler"
+          ],
+          "coachingPoints": [
+            "Zuspielerin: Annahme in der Zone? Dann ist das Hinterfeld frei.",
+            "Hinterfeld: Lauf bei jeder Annahme an – auch wenn der Ball nicht zu dir kommt.",
+            "Schlag in den Raum hinter dem Block, tief ins Feld."
+          ],
+          "intensity": 6,
+          "animation": {
+            "view": "full",
+            "actors": [
+              {
+                "id": "S",
+                "team": "B",
+                "g": "m",
+                "label": "S",
+                "pos": [
+                  -2.0,
+                  -9.8
+                ]
+              },
+              {
+                "id": "R",
+                "team": "A",
+                "g": "f",
+                "label": "A",
+                "pos": [
+                  -2.5,
+                  6.3
+                ]
+              },
+              {
+                "id": "Z",
+                "team": "A",
+                "g": "f",
+                "label": "Z",
+                "pos": [
+                  3.0,
+                  1.2
+                ]
+              },
+              {
+                "id": "HB",
+                "team": "A",
+                "g": "m",
+                "label": "1",
+                "pos": [
+                  3.0,
+                  7.0
+                ]
+              },
+              {
+                "id": "H4",
+                "team": "A",
+                "g": "m",
+                "label": "H",
+                "pos": [
+                  -4.0,
+                  3.5
+                ]
+              },
+              {
+                "id": "BL",
+                "team": "B",
+                "g": "f",
+                "label": "B",
+                "pos": [
+                  -3.0,
+                  -0.5
+                ]
+              },
+              {
+                "id": "D1",
+                "team": "B",
+                "g": "m",
+                "label": "D",
+                "pos": [
+                  -3.0,
+                  -7.0
+                ]
+              },
+              {
+                "id": "D5",
+                "team": "B",
+                "g": "f",
+                "label": "D",
+                "pos": [
+                  3.0,
+                  -7.0
+                ]
+              }
+            ],
+            "objects": [
+              {
+                "kind": "zone",
+                "rect": [
+                  0.5,
+                  0.2,
+                  2.5,
+                  2.2
+                ],
+                "label": "Zuspielzone",
+                "color": "green"
+              }
+            ],
+            "moves": [
+              {
+                "a": "Z",
+                "t": 1.2,
+                "to": [
+                  1.5,
+                  0.8
+                ],
+                "style": "run",
+                "d": 0.7
+              },
+              {
+                "a": "HB",
+                "t": 4.3,
+                "to": [
+                  2.4,
+                  4.2
+                ],
+                "style": "approach",
+                "d": 0.9
+              },
+              {
+                "a": "H4",
+                "t": 4.3,
+                "to": [
+                  -3.3,
+                  0.9
+                ],
+                "style": "approach",
+                "d": 0.9
+              },
+              {
+                "a": "BL",
+                "t": 4.4,
+                "to": [
+                  -2.6,
+                  -0.5
+                ],
+                "style": "shuffle",
+                "d": 0.4
+              }
+            ],
+            "touches": [
+              {
+                "t": 1.0,
+                "a": "S",
+                "act": "serve"
+              },
+              {
+                "t": 2.5,
+                "a": "R",
+                "act": "pass"
+              },
+              {
+                "t": 4.1,
+                "a": "Z",
+                "act": "set"
+              },
+              {
+                "t": 5.4,
+                "a": "HB",
+                "act": "attack",
+                "to": [
+                  -2.5,
+                  -7.5
+                ],
+                "d": 0.9
+              }
+            ],
+            "poses": [
+              {
+                "t": 5.2,
+                "a": "BL",
+                "pose": "jump",
+                "d": 0.6
+              }
+            ],
+            "cues": [
+              {
+                "t": 3.0,
+                "d": 1.2,
+                "cp": 0,
+                "a": "Z"
+              },
+              {
+                "t": 4.3,
+                "d": 1.0,
+                "cp": 1,
+                "a": "HB"
+              },
+              {
+                "t": 5.5,
+                "d": 1.2,
+                "cp": 2,
+                "a": "HB"
+              }
+            ],
+            "marks": [
+              {
+                "t": 2.5,
+                "label": "Annahme in der Zone"
+              },
+              {
+                "t": 4.1,
+                "label": "Rückpass zum Hinterfeld"
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "ang-annahme-angriff",
+      "title": "Annehmen und angreifen: vom Bagger in den Anlauf",
+      "summary": "Im 4-2 ohne Libero nehmen die Außenangreifenden selbst an. Die Übung verbindet Annahme, Lösen nach außen und vollständigen Anlauf auf Position 4 – Zuspiel von Position 2.",
+      "goal": "Annehmende Angreifende spielen den Ball in die Zuspielzone, lösen sich sofort nach außen hinter die 3-m-Linie und kommen rechtzeitig in einen vollständigen Anlauf.",
+      "rationale": "Wer annimmt, greift im Mixed-Amateurspiel meist auch an – oft ohne Anlauf, weil der Weg nach der Annahme nie geübt wurde. Die Übung koppelt beide Aktionen in der Spielreihenfolge mit echtem Ball über das Netz. Die Steigerung vom Wurf zum Aufschlag von oben erhöht den Zeitdruck schrittweise; der Blick bleibt beim Angreifer, nicht beim Zuspieler.",
+      "category": "komplex",
+      "focus": [
+        {
+          "focus": "angriff",
+          "weight": 3
+        },
+        {
+          "focus": "annahme",
+          "weight": 2
+        },
+        {
+          "focus": "zuspiel",
+          "weight": 1
+        }
+      ],
+      "levels": [
+        "einsteiger",
+        "freizeit",
+        "mixedliga"
+      ],
+      "durationMin": 15,
+      "players": {
+        "min": 6,
+        "max": 12
+      },
+      "courts": 1,
+      "material": [
+        "baelle",
+        "netz",
+        "huetchen"
+      ],
+      "intensity": 6,
+      "character": "dynamisch",
+      "contactsPerMin": 1.5,
+      "waitPct": 40,
+      "errors": [
+        {
+          "error": "Nach der Annahme bleibt die Angreiferin stehen und schaut dem Ball nach.",
+          "correction": "Annahme spielen und sofort nach außen-hinten lösen (Richtung Seitenlinie, hinter die 3-m-Linie), dann umdrehen und den Ball über die Zuspielerin verfolgen."
+        },
+        {
+          "error": "Der Anlauf beginnt zu nah am Netz, nur ein Schritt ist möglich.",
+          "correction": "Lösen bis auf etwa 3,5–4 m Netzabstand; ein Hütchen markiert den Startpunkt."
+        },
+        {
+          "error": "Die Annahme geht zu nah ans Netz – die Zuspielerin hat keine Zeit.",
+          "correction": "Ziel ist 1–1,5 m vor dem Netz zwischen Position 2 und 3 – lieber etwas zu weit im Feld als am Netz."
+        }
+      ],
+      "questions": [
+        "Wohin gehst du direkt nach deiner Annahme?",
+        "Wie viel Zeit bleibt dir zwischen Annahme und Zuspiel – und wie nutzt du sie?",
+        "Was änderst du, wenn der Aufschlag kurz kommt?"
+      ],
+      "mixedHints": [
+        "Annahmefläche nach Annahmesicherheit verteilen: Wer sicher annimmt, aber weniger hart schlägt, übernimmt mehr Fläche; Hauptangreifende mit starkem Schlag bekommen einen kleineren Bereich – unabhängig vom Geschlecht.",
+        "Aufschlaghärte in der schweren Variante an die Annehmenden anpassen: Aufschlag von unten oder von oben, je nach Paarung."
+      ],
+      "safety": [
+        "Annehmende lösen sich nach außen-hinten, die Zuspielerin läuft vorn in die Zone – die Laufwege kreuzen sich nicht.",
+        "Ballholer rollen Bälle nur zwischen den Durchgängen zurück; liegende Bälle im Anlaufbereich sofort entfernen."
+      ],
+      "tags": [
+        "Angriff",
+        "Annahme",
+        "Komplex",
+        "4-2",
+        "Lösen"
+      ],
+      "variants": [
+        {
+          "level": "leicht",
+          "name": "Wurf über das Netz, Lösen zum Hütchen",
+          "description": "Der Trainer wirft von der Gegenseite hoch über das Netz zur Angreiferin, die auf der Annahmeposition links hinten steht. Sie baggert in die Zuspielzone, läuft sofort zum Hütchen außen an der 3-m-Linie, dreht sich und läuft an. Die Zuspielerin stellt hoch nach 4, die Angreiferin schlägt ins Feld. 5 Durchgänge, dann Wechsel; die zweite Zuspielerin übernimmt nach jeder Serie.",
+          "progression": "Würfe variieren (kurz, lang, seitlich); Hütchen entfernen.",
+          "regression": "Angreiferin fängt den Ball nach dem Zuspiel im Sprung statt zu schlagen; Wurf direkt auf die Annehmende.",
+          "constraints": [
+            "Wurf hoch über das Netz",
+            "Nach der Annahme zum Hütchen",
+            "Voller Anlauf vom Hütchen"
+          ],
+          "coachingPoints": [
+            "Spiel den Ball hoch in die Zone – dann sofort zum Hütchen.",
+            "Am Hütchen umdrehen: Ball und Zuspielerin im Blick.",
+            "Lauf an, wenn das Zuspiel am höchsten Punkt ist."
+          ],
+          "intensity": 5,
+          "animation": {
+            "view": "full",
+            "actors": [
+              {
+                "id": "T",
+                "team": "C",
+                "g": "m",
+                "label": "T",
+                "pos": [
+                  -1.0,
+                  -4.0
+                ]
+              },
+              {
+                "id": "H",
+                "team": "A",
+                "g": "f",
+                "label": "H",
+                "pos": [
+                  -2.5,
+                  5.8
+                ]
+              },
+              {
+                "id": "Z",
+                "team": "A",
+                "g": "f",
+                "label": "Z",
+                "pos": [
+                  1.5,
+                  0.8
+                ]
+              }
+            ],
+            "objects": [
+              {
+                "kind": "zone",
+                "rect": [
+                  0.5,
+                  0.2,
+                  2.5,
+                  2.2
+                ],
+                "label": "Zuspielzone",
+                "color": "green"
+              },
+              {
+                "kind": "cone",
+                "pos": [
+                  -4.0,
+                  4.0
+                ]
+              }
+            ],
+            "moves": [
+              {
+                "a": "H",
+                "t": 2.7,
+                "to": [
+                  -4.0,
+                  4.0
+                ],
+                "style": "run",
+                "d": 0.7
+              },
+              {
+                "a": "H",
+                "t": 4.4,
+                "to": [
+                  -3.3,
+                  0.9
+                ],
+                "style": "approach",
+                "d": 0.9
+              }
+            ],
+            "touches": [
+              {
+                "t": 0.8,
+                "a": "T",
+                "act": "throw"
+              },
+              {
+                "t": 2.4,
+                "a": "H",
+                "act": "pass"
+              },
+              {
+                "t": 4.0,
+                "a": "Z",
+                "act": "set"
+              },
+              {
+                "t": 5.5,
+                "a": "H",
+                "act": "attack",
+                "to": [
+                  1.5,
+                  -6.5
+                ],
+                "d": 0.65
+              }
+            ],
+            "cues": [
+              {
+                "t": 2.2,
+                "d": 1.2,
+                "cp": 0,
+                "a": "H"
+              },
+              {
+                "t": 3.5,
+                "d": 1.0,
+                "cp": 1,
+                "a": "H"
+              },
+              {
+                "t": 4.5,
+                "d": 1.0,
+                "cp": 2,
+                "a": "H"
+              }
+            ],
+            "marks": [
+              {
+                "t": 2.4,
+                "label": "Annahme"
+              },
+              {
+                "t": 2.7,
+                "label": "Lösen zum Hütchen"
+              },
+              {
+                "t": 4.0,
+                "label": "Zuspiel"
+              }
+            ],
+            "wrong": {
+              "label": "Nach der Annahme stehen geblieben: Angriff ohne Anlauf",
+              "moves": [
+                {
+                  "a": "H",
+                  "t": 3.6,
+                  "to": [
+                    -3.3,
+                    1.4
+                  ],
+                  "style": "walk",
+                  "d": 1.6
+                }
+              ],
+              "cues": [
+                {
+                  "t": 3.0,
+                  "d": 2.0,
+                  "text": "Kein Lösen – nur ein Schritt Anlauf, der Ball wird aus dem Stand geschoben."
+                }
+              ]
+            }
+          }
+        },
+        {
+          "level": "mittel",
+          "name": "Aufschlag von unten, Ruf und Lösen",
+          "description": "Aufschlag von unten von der Gegenseite auf zwei Annehmende (links hinten die Außenangreiferin, Mitte hinten eine weitere Spielerin). Wer annimmt, ruft „Ich“. Nimmt die Außenangreiferin an, löst sie sich zum Hütchen und greift an; nimmt die Mitspielerin an, läuft die Außenangreiferin direkt an. Die Zuspielerin stellt immer nach 4. Rotation nach 5 Aufschlägen.",
+          "progression": "Aufschläger zielen gezielt auf die Außenangreiferin; Einerblock auf der Gegenseite.",
+          "regression": "Aufschlag aus 6 m Entfernung; Angreiferin fängt nach dem Zuspiel.",
+          "constraints": [
+            "Ruf „Ich“ vor jeder Annahme",
+            "Zuspiel immer nach 4",
+            "Rotation nach 5 Aufschlägen"
+          ],
+          "coachingPoints": [
+            "Ruf „Ich“ und spiel den Ball in die Zone.",
+            "Nach dem Bagger raus nach außen – bis hinter die 3-m-Linie.",
+            "Schau über die Zuspielerin: Von dort kommt dein Ball."
+          ],
+          "animation": {
+            "view": "full",
+            "actors": [
+              {
+                "id": "S",
+                "team": "B",
+                "g": "m",
+                "label": "S",
+                "pos": [
+                  0,
+                  -9.8
+                ]
+              },
+              {
+                "id": "H",
+                "team": "A",
+                "g": "f",
+                "label": "H",
+                "pos": [
+                  -2.5,
+                  6.0
+                ]
+              },
+              {
+                "id": "R",
+                "team": "A",
+                "g": "m",
+                "label": "A",
+                "pos": [
+                  0.8,
+                  6.4
+                ]
+              },
+              {
+                "id": "Z",
+                "team": "A",
+                "g": "m",
+                "label": "Z",
+                "pos": [
+                  1.5,
+                  0.8
+                ]
+              }
+            ],
+            "objects": [
+              {
+                "kind": "zone",
+                "rect": [
+                  0.5,
+                  0.2,
+                  2.5,
+                  2.2
+                ],
+                "label": "Zuspielzone",
+                "color": "green"
+              },
+              {
+                "kind": "cone",
+                "pos": [
+                  -4.0,
+                  4.0
+                ]
+              }
+            ],
+            "moves": [
+              {
+                "a": "H",
+                "t": 3.1,
+                "to": [
+                  -4.0,
+                  4.0
+                ],
+                "style": "run",
+                "d": 0.7
+              },
+              {
+                "a": "H",
+                "t": 4.8,
+                "to": [
+                  -3.3,
+                  0.9
+                ],
+                "style": "approach",
+                "d": 0.9
+              }
+            ],
+            "touches": [
+              {
+                "t": 1.0,
+                "a": "S",
+                "act": "underserve"
+              },
+              {
+                "t": 2.8,
+                "a": "H",
+                "act": "pass"
+              },
+              {
+                "t": 4.4,
+                "a": "Z",
+                "act": "set"
+              },
+              {
+                "t": 5.9,
+                "a": "H",
+                "act": "attack",
+                "to": [
+                  2.0,
+                  -6.5
+                ],
+                "d": 0.65
+              }
+            ],
+            "cues": [
+              {
+                "t": 1.9,
+                "d": 1.0,
+                "cp": 0,
+                "a": "H"
+              },
+              {
+                "t": 3.1,
+                "d": 1.2,
+                "cp": 1,
+                "a": "H"
+              },
+              {
+                "t": 4.5,
+                "d": 1.0,
+                "cp": 2,
+                "a": "H"
+              }
+            ],
+            "marks": [
+              {
+                "t": 2.0,
+                "label": "Ruf: Ich"
+              },
+              {
+                "t": 3.1,
+                "label": "Lösen"
+              }
+            ]
+          }
+        },
+        {
+          "level": "schwer",
+          "name": "Aufschlag von oben, Angriff gegen Block",
+          "description": "Aufschlag von oben auf drei Annehmende. Die Zuspielerin läuft von Position 2 in die Zone und wählt zwischen Position 4 und Mitte; die Mitte läuft bei jedem Ball an. Wer auf 4 angenommen hat, muss sich trotzdem vollständig lösen. Gegenüber stehen ein Einerblock und zwei Abwehrspieler. Punkt für das Annahmeteam nur bei Angriffspunkt; nach 3 Punkten rotieren alle eine Position weiter.",
+          "progression": "Aufschläger wählen frei zwischen kurz und lang; Doppelblock auf der Gegenseite.",
+          "regression": "Ohne Block; Zuspiel immer nach 4.",
+          "constraints": [
+            "Aufschlag von oben",
+            "Zuspielerin wählt 4 oder Mitte",
+            "Gegen Einerblock und zwei Abwehrspieler"
+          ],
+          "coachingPoints": [
+            "Spiel die Annahme sicher hoch in die Zone – erst dann bist du Angreiferin.",
+            "Löse dich so weit, dass du einen vollen Anlauf hast.",
+            "Schau im Anlauf kurz zum Block und schlag am Block vorbei."
+          ],
+          "intensity": 7,
+          "animation": {
+            "view": "full",
+            "actors": [
+              {
+                "id": "S",
+                "team": "B",
+                "g": "f",
+                "label": "S",
+                "pos": [
+                  2.0,
+                  -9.8
+                ]
+              },
+              {
+                "id": "H",
+                "team": "A",
+                "g": "m",
+                "label": "H",
+                "pos": [
+                  -2.5,
+                  5.8
+                ]
+              },
+              {
+                "id": "R6",
+                "team": "A",
+                "g": "f",
+                "label": "A",
+                "pos": [
+                  0.3,
+                  6.8
+                ]
+              },
+              {
+                "id": "R1",
+                "team": "A",
+                "g": "m",
+                "label": "A",
+                "pos": [
+                  2.8,
+                  6.0
+                ]
+              },
+              {
+                "id": "Z",
+                "team": "A",
+                "g": "f",
+                "label": "Z",
+                "pos": [
+                  3.0,
+                  1.2
+                ]
+              },
+              {
+                "id": "M",
+                "team": "A",
+                "g": "f",
+                "label": "M",
+                "pos": [
+                  0.6,
+                  3.0
+                ]
+              },
+              {
+                "id": "BL",
+                "team": "B",
+                "g": "m",
+                "label": "B",
+                "pos": [
+                  -2.0,
+                  -0.5
+                ]
+              },
+              {
+                "id": "D1",
+                "team": "B",
+                "g": "f",
+                "label": "D",
+                "pos": [
+                  -3.0,
+                  -7.0
+                ]
+              },
+              {
+                "id": "D5",
+                "team": "B",
+                "g": "m",
+                "label": "D",
+                "pos": [
+                  3.0,
+                  -7.0
+                ]
+              }
+            ],
+            "objects": [
+              {
+                "kind": "zone",
+                "rect": [
+                  0.5,
+                  0.2,
+                  2.5,
+                  2.2
+                ],
+                "label": "Zuspielzone",
+                "color": "green"
+              }
+            ],
+            "moves": [
+              {
+                "a": "Z",
+                "t": 1.2,
+                "to": [
+                  1.5,
+                  0.8
+                ],
+                "style": "run",
+                "d": 0.7
+              },
+              {
+                "a": "H",
+                "t": 2.7,
+                "to": [
+                  -4.0,
+                  4.0
+                ],
+                "style": "run",
+                "d": 0.7
+              },
+              {
+                "a": "M",
+                "t": 3.8,
+                "to": [
+                  0.3,
+                  0.8
+                ],
+                "style": "approach",
+                "d": 0.7
+              },
+              {
+                "a": "H",
+                "t": 4.4,
+                "to": [
+                  -3.3,
+                  0.9
+                ],
+                "style": "approach",
+                "d": 0.9
+              },
+              {
+                "a": "BL",
+                "t": 4.4,
+                "to": [
+                  -3.3,
+                  -0.5
+                ],
+                "style": "shuffle",
+                "d": 0.6
+              }
+            ],
+            "touches": [
+              {
+                "t": 1.0,
+                "a": "S",
+                "act": "serve"
+              },
+              {
+                "t": 2.4,
+                "a": "H",
+                "act": "pass"
+              },
+              {
+                "t": 4.0,
+                "a": "Z",
+                "act": "set"
+              },
+              {
+                "t": 5.5,
+                "a": "H",
+                "act": "attack",
+                "to": [
+                  2.5,
+                  -6.0
+                ],
+                "d": 0.6
+              }
+            ],
+            "poses": [
+              {
+                "t": 5.3,
+                "a": "BL",
+                "pose": "jump",
+                "d": 0.6
+              }
+            ],
+            "cues": [
+              {
+                "t": 1.8,
+                "d": 1.0,
+                "cp": 0,
+                "a": "H"
+              },
+              {
+                "t": 2.8,
+                "d": 1.2,
+                "cp": 1,
+                "a": "H"
+              },
+              {
+                "t": 4.6,
+                "d": 1.2,
+                "cp": 2,
+                "a": "H"
+              }
+            ],
+            "marks": [
+              {
+                "t": 2.4,
+                "label": "Annahme"
+              },
+              {
+                "t": 4.0,
+                "label": "Zuspiel nach 4 – Mitte läuft mit"
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "ang-ueber-position-2",
+      "title": "Angriff über Position 2: Anlaufwinkel und Rückpass",
+      "summary": "Angriff über rechts im 4-2: Der Ball kommt als kurzer Rückpass von der Zuspielerin. Anlaufwinkel von außen, Treffpunkt bei Ball von links-hinten, Schlagrichtungen Diagonale und Linie.",
+      "goal": "Angreifende auf Position 2 laufen so an, dass der Rückpass vor der Schlagschulter ankommt, und schlagen sicher in die lange Diagonale und die Linie.",
+      "rationale": "Im 4-2 mit Zuspiel von Position 2 bleibt rechts wenig Raum: Der Rückpass ist kurz und kommt für die Angreifenden von links-hinten. Für Rechtshänder kreuzt der Ball den Körper spät; ein Anlauf von außen schräg nach innen statt parallel zum Netz schafft die nötige Ballposition. Zielzonen und später eine echte Abwehr bzw. ein Block koppeln die Richtungswahl an die Wahrnehmung.",
+      "category": "technik",
+      "focus": [
+        {
+          "focus": "angriff",
+          "weight": 3
+        },
+        {
+          "focus": "zuspiel",
+          "weight": 1
+        },
+        {
+          "focus": "spielverstaendnis",
+          "weight": 1
+        }
+      ],
+      "levels": [
+        "freizeit",
+        "mixedliga",
+        "ambitioniert"
+      ],
+      "durationMin": 15,
+      "players": {
+        "min": 6,
+        "max": 12
+      },
+      "courts": 1,
+      "material": [
+        "baelle",
+        "netz",
+        "huetchen",
+        "zielfeld"
+      ],
+      "intensity": 5,
+      "character": "dynamisch",
+      "contactsPerMin": 1.5,
+      "waitPct": 45,
+      "errors": [
+        {
+          "error": "Anlauf parallel zum Netz von innen – der Ball ist am Ende neben oder hinter dem Kopf.",
+          "correction": "Anlauf von außen (nahe der Seitenlinie, hinter der 3-m-Linie) schräg nach innen; der Ball soll vor dir auftauchen, nicht neben dir."
+        },
+        {
+          "error": "Rechtshänder schlagen nur Linie, weil der Ball zu weit links ist.",
+          "correction": "Absprung etwas rechts vom Ball, damit er vor der Schlagschulter liegt; dann ist die lange Diagonale offen."
+        },
+        {
+          "error": "Rückpass zu nah an die Antenne, der Angriff geht ins Antennen-Aus.",
+          "correction": "Zuspielerin zielt 1 m innerhalb der Antenne; Angreifende melden „weiter rein“ oder „passt“ zurück."
+        }
+      ],
+      "questions": [
+        "Von wo musst du starten, damit der Ball vor dir ist?",
+        "Welche Richtung ist für dich auf Position 2 leichter – und warum?",
+        "Was rufst du der Zuspielerin zu, damit sie weiß, dass du kommst?"
+      ],
+      "mixedHints": [
+        "Linkshänder sind auf Position 2 im Vorteil, weil der Ball ohne Kreuzen vor ihrer Schlagschulter liegt – das bei der Rollenverteilung berücksichtigen.",
+        "Wer eine geringere Reichhöhe hat, bekommt den Rückpass etwas höher und 0,5 m weiter vom Netz, um die Diagonale sicher über die Netzkante zu bringen."
+      ],
+      "safety": [
+        "Zuspielerin und Angreifende kommen sich nah: Absprung mindestens 1,5 m rechts von der Zuspielerin, außerhalb der Zuspielzone.",
+        "Beidbeinig vor dem Netz landen; Antenne und Pfosten bleiben frei, Pfostenpolster prüfen."
+      ],
+      "tags": [
+        "Angriff",
+        "Position 2",
+        "Rückpass",
+        "4-2",
+        "Linkshänder"
+      ],
+      "variants": [
+        {
+          "level": "leicht",
+          "name": "Rückpass nach Anwurf, zwei Zielzonen",
+          "description": "Eine Anwerferin auf Position 1 wirft zur Zuspielerin in der Zone. Die Zuspielerin stellt hoch zurück auf Position 2, 1 m innerhalb der Antenne. Die Angreifenden starten außen hinter der 3-m-Linie, laufen schräg nach innen an und schlagen im Wechsel in die lange Diagonale und in die Linie. Treffer in der angesagten Zone zählen.",
+          "progression": "Richtung wird erst beim Zuspiel angesagt; Zonen verkleinern.",
+          "regression": "Anwurf direkt vom Trainer an der Netzkante auf Position 2 statt Rückpass.",
+          "constraints": [
+            "Start außen hinter der 3-m-Linie",
+            "Rückpass 1 m innerhalb der Antenne",
+            "Diagonale und Linie im Wechsel"
+          ],
+          "coachingPoints": [
+            "Starte außen hinter der 3-m-Linie – du läufst schräg zum Netz hinein.",
+            "Der Ball taucht vor dir auf, nicht neben deinem Kopf.",
+            "Diagonale: Ziel ist die gegenüberliegende Ecke."
+          ],
+          "intensity": 4,
+          "animation": {
+            "view": "full",
+            "actors": [
+              {
+                "id": "W",
+                "team": "A",
+                "g": "m",
+                "label": "W",
+                "pos": [
+                  1.0,
+                  5.5
+                ]
+              },
+              {
+                "id": "Z",
+                "team": "A",
+                "g": "f",
+                "label": "Z",
+                "pos": [
+                  1.5,
+                  0.8
+                ]
+              },
+              {
+                "id": "H",
+                "team": "A",
+                "g": "f",
+                "label": "H",
+                "pos": [
+                  4.2,
+                  3.8
+                ]
+              }
+            ],
+            "objects": [
+              {
+                "kind": "zone",
+                "rect": [
+                  0.5,
+                  0.2,
+                  2.5,
+                  2.2
+                ],
+                "label": "Zuspielzone",
+                "color": "green"
+              },
+              {
+                "kind": "zone",
+                "rect": [
+                  -4.5,
+                  -9,
+                  -1.5,
+                  -5.5
+                ],
+                "label": "Diagonale",
+                "color": "green"
+              },
+              {
+                "kind": "zone",
+                "rect": [
+                  2.5,
+                  -9,
+                  4.5,
+                  -5.5
+                ],
+                "label": "Linie",
+                "color": "blue"
+              },
+              {
+                "kind": "cone",
+                "pos": [
+                  4.2,
+                  3.8
+                ]
+              }
+            ],
+            "moves": [
+              {
+                "a": "H",
+                "t": 1.75,
+                "to": [
+                  3.3,
+                  0.9
+                ],
+                "style": "approach",
+                "d": 0.95
+              },
+              {
+                "a": "H",
+                "t": 3.6,
+                "to": [
+                  4.2,
+                  3.8
+                ],
+                "style": "jog"
+              },
+              {
+                "a": "H",
+                "t": 5.65,
+                "to": [
+                  3.3,
+                  0.9
+                ],
+                "style": "approach",
+                "d": 0.95
+              }
+            ],
+            "touches": [
+              {
+                "t": 0.5,
+                "a": "W",
+                "act": "toss"
+              },
+              {
+                "t": 1.6,
+                "a": "Z",
+                "act": "set"
+              },
+              {
+                "t": 2.9,
+                "a": "H",
+                "act": "attack",
+                "to": [
+                  -3.0,
+                  -7.0
+                ],
+                "d": 0.7
+              },
+              {
+                "t": 4.4,
+                "a": "W",
+                "act": "toss",
+                "b": "b2"
+              },
+              {
+                "t": 5.5,
+                "a": "Z",
+                "act": "set",
+                "b": "b2"
+              },
+              {
+                "t": 6.8,
+                "a": "H",
+                "act": "attack",
+                "b": "b2",
+                "to": [
+                  3.6,
+                  -7.5
+                ],
+                "d": 0.7
+              }
+            ],
+            "cues": [
+              {
+                "t": 1.5,
+                "d": 1.1,
+                "cp": 0,
+                "a": "H"
+              },
+              {
+                "t": 2.6,
+                "d": 0.9,
+                "cp": 1,
+                "a": "H"
+              },
+              {
+                "t": 3.0,
+                "d": 1.3,
+                "cp": 2,
+                "a": "H"
+              }
+            ],
+            "marks": [
+              {
+                "t": 1.75,
+                "label": "Anlauf schräg von außen"
+              },
+              {
+                "t": 6.8,
+                "label": "Linie"
+              }
+            ],
+            "wrong": {
+              "label": "Start zu nah am Netz: kein Anlaufwinkel, Ball neben dem Kopf",
+              "moves": [
+                {
+                  "a": "H",
+                  "t": 0.3,
+                  "to": [
+                    3.7,
+                    1.8
+                  ],
+                  "style": "walk",
+                  "d": 1.5
+                },
+                {
+                  "a": "H",
+                  "t": 2.3,
+                  "to": [
+                    3.3,
+                    0.9
+                  ],
+                  "style": "approach",
+                  "d": 0.4
+                },
+                {
+                  "a": "H",
+                  "t": 3.6,
+                  "to": [
+                    4.2,
+                    3.8
+                  ],
+                  "style": "jog"
+                },
+                {
+                  "a": "H",
+                  "t": 5.65,
+                  "to": [
+                    3.3,
+                    0.9
+                  ],
+                  "style": "approach",
+                  "d": 0.95
+                }
+              ],
+              "cues": [
+                {
+                  "t": 2.0,
+                  "d": 1.8,
+                  "text": "Ohne Anlaufwinkel kommt der Ball neben dem Kopf – nur ein Schieben über das Netz."
+                }
+              ]
+            }
+          }
+        },
+        {
+          "level": "mittel",
+          "name": "Rückpass aus der Annahme gegen Abwehr",
+          "description": "Der Trainer wirft von der Gegenseite über das Netz zu einer Annehmenden auf Position 6. Die Zuspielerin stellt den Rückpass nach 2. Auf der Gegenseite stehen zwei Abwehrspieler, die vor dem Zuspiel Linie oder Diagonale besetzen. Die Angreiferin schaut im Anlauf über das Netz und schlägt in die freie Richtung. Punkt bei Ball auf den Boden oder nicht kontrollierter Abwehr.",
+          "progression": "Abwehr darf noch während des Zuspiels verschieben; zusätzlich ein Einerblock.",
+          "regression": "Abwehr steht fest; Richtung wird angesagt.",
+          "constraints": [
+            "Annahme von einem Wurf über das Netz",
+            "Abwehr besetzt Linie oder Diagonale",
+            "Gleicher Anlauf für beide Richtungen"
+          ],
+          "coachingPoints": [
+            "Schau im Anlauf, wo die Abwehr steht: Linie oder Diagonale frei?",
+            "Linie: Ball an der Antenne vorbei, 1 m innerhalb der Seitenlinie.",
+            "Gleicher Anlauf für beide Richtungen."
+          ],
+          "animation": {
+            "view": "full",
+            "actors": [
+              {
+                "id": "T",
+                "team": "C",
+                "g": "m",
+                "label": "T",
+                "pos": [
+                  0,
+                  -4.5
+                ]
+              },
+              {
+                "id": "R",
+                "team": "A",
+                "g": "m",
+                "label": "A",
+                "pos": [
+                  0,
+                  6.0
+                ]
+              },
+              {
+                "id": "Z",
+                "team": "A",
+                "g": "f",
+                "label": "Z",
+                "pos": [
+                  1.5,
+                  0.8
+                ]
+              },
+              {
+                "id": "H",
+                "team": "A",
+                "g": "f",
+                "label": "H",
+                "pos": [
+                  4.2,
+                  3.8
+                ]
+              },
+              {
+                "id": "D1",
+                "team": "B",
+                "g": "m",
+                "label": "D",
+                "pos": [
+                  -3.0,
+                  -7.0
+                ]
+              },
+              {
+                "id": "D5",
+                "team": "B",
+                "g": "f",
+                "label": "D",
+                "pos": [
+                  3.0,
+                  -7.0
+                ]
+              }
+            ],
+            "objects": [
+              {
+                "kind": "zone",
+                "rect": [
+                  0.5,
+                  0.2,
+                  2.5,
+                  2.2
+                ],
+                "label": "Zuspielzone",
+                "color": "green"
+              }
+            ],
+            "moves": [
+              {
+                "a": "D5",
+                "t": 2.6,
+                "to": [
+                  1.6,
+                  -6.4
+                ],
+                "style": "shuffle",
+                "d": 0.7
+              },
+              {
+                "a": "H",
+                "t": 3.85,
+                "to": [
+                  3.3,
+                  0.9
+                ],
+                "style": "approach",
+                "d": 0.95
+              }
+            ],
+            "touches": [
+              {
+                "t": 0.6,
+                "a": "T",
+                "act": "throw"
+              },
+              {
+                "t": 2.1,
+                "a": "R",
+                "act": "pass"
+              },
+              {
+                "t": 3.7,
+                "a": "Z",
+                "act": "set"
+              },
+              {
+                "t": 5.0,
+                "a": "H",
+                "act": "attack",
+                "to": [
+                  3.7,
+                  -7.8
+                ],
+                "d": 0.75
+              }
+            ],
+            "cues": [
+              {
+                "t": 4.0,
+                "d": 1.0,
+                "cp": 0,
+                "a": "H"
+              },
+              {
+                "t": 5.1,
+                "d": 1.3,
+                "cp": 1,
+                "a": "H"
+              }
+            ],
+            "marks": [
+              {
+                "t": 2.6,
+                "label": "Abwehr rückt in die Diagonale"
+              },
+              {
+                "t": 5.0,
+                "label": "Linie frei"
+              }
+            ]
+          }
+        },
+        {
+          "level": "schwer",
+          "name": "Gegen Einerblock: Diagonale, Linie oder Lob",
+          "description": "Aufschlag von oben, Annahme, Zuspielerin läuft von Position 2 in die Zone und stellt nach 4 oder als Rückpass nach 2. Die Außenangreiferin läuft immer mit an. Gegenüber Position 2 steht ein Einerblock, der spät Linie oder Diagonale zumacht, dahinter zwei Abwehrspieler. Die Angreiferin auf 2 wählt Diagonale, Linie oder Lob hinter den Block. Punkt für die Angriffsseite bei nicht kontrollierter Abwehr.",
+          "progression": "Doppelblock gegen Position 2; Zuspielerin darf auch zur Mitte stellen.",
+          "regression": "Block steht fest auf einer Seite; Aufschlag von unten.",
+          "constraints": [
+            "Zuspielerin wählt 4 oder 2",
+            "Einerblock verschiebt spät",
+            "Drei Lösungen: Diagonale, Linie, Lob"
+          ],
+          "coachingPoints": [
+            "Block auf der Linie: Diagonale. Block auf der Diagonale: Linie.",
+            "Block geschlossen und hoch: Lob hinter den Block in die Feldmitte.",
+            "Ruf „Hinten!“, damit die Zuspielerin weiß, dass du kommst."
+          ],
+          "intensity": 6,
+          "animation": {
+            "view": "full",
+            "actors": [
+              {
+                "id": "S",
+                "team": "B",
+                "g": "m",
+                "label": "S",
+                "pos": [
+                  -2.0,
+                  -9.8
+                ]
+              },
+              {
+                "id": "R",
+                "team": "A",
+                "g": "f",
+                "label": "A",
+                "pos": [
+                  -0.5,
+                  6.3
+                ]
+              },
+              {
+                "id": "Z",
+                "team": "A",
+                "g": "f",
+                "label": "Z",
+                "pos": [
+                  3.0,
+                  1.2
+                ]
+              },
+              {
+                "id": "H",
+                "team": "A",
+                "g": "m",
+                "label": "H",
+                "pos": [
+                  4.2,
+                  3.8
+                ]
+              },
+              {
+                "id": "H4",
+                "team": "A",
+                "g": "f",
+                "label": "H",
+                "pos": [
+                  -4.0,
+                  3.5
+                ]
+              },
+              {
+                "id": "BL",
+                "team": "B",
+                "g": "f",
+                "label": "B",
+                "pos": [
+                  2.2,
+                  -0.5
+                ]
+              },
+              {
+                "id": "D1",
+                "team": "B",
+                "g": "m",
+                "label": "D",
+                "pos": [
+                  -3.0,
+                  -7.0
+                ]
+              },
+              {
+                "id": "D5",
+                "team": "B",
+                "g": "m",
+                "label": "D",
+                "pos": [
+                  3.0,
+                  -7.0
+                ]
+              }
+            ],
+            "objects": [
+              {
+                "kind": "zone",
+                "rect": [
+                  0.5,
+                  0.2,
+                  2.5,
+                  2.2
+                ],
+                "label": "Zuspielzone",
+                "color": "green"
+              }
+            ],
+            "moves": [
+              {
+                "a": "Z",
+                "t": 1.2,
+                "to": [
+                  1.5,
+                  0.8
+                ],
+                "style": "run",
+                "d": 0.7
+              },
+              {
+                "a": "H",
+                "t": 4.25,
+                "to": [
+                  3.3,
+                  0.9
+                ],
+                "style": "approach",
+                "d": 0.95
+              },
+              {
+                "a": "H4",
+                "t": 4.3,
+                "to": [
+                  -3.3,
+                  0.9
+                ],
+                "style": "approach",
+                "d": 0.9
+              },
+              {
+                "a": "BL",
+                "t": 4.4,
+                "to": [
+                  3.4,
+                  -0.5
+                ],
+                "style": "shuffle",
+                "d": 0.5
+              }
+            ],
+            "touches": [
+              {
+                "t": 1.0,
+                "a": "S",
+                "act": "serve"
+              },
+              {
+                "t": 2.5,
+                "a": "R",
+                "act": "pass"
+              },
+              {
+                "t": 4.1,
+                "a": "Z",
+                "act": "set"
+              },
+              {
+                "t": 5.4,
+                "a": "H",
+                "act": "attack",
+                "to": [
+                  -2.5,
+                  -6.5
+                ],
+                "d": 0.7
+              }
+            ],
+            "poses": [
+              {
+                "t": 5.2,
+                "a": "BL",
+                "pose": "jump",
+                "d": 0.6
+              }
+            ],
+            "cues": [
+              {
+                "t": 3.6,
+                "d": 1.2,
+                "cp": 2,
+                "a": "H"
+              },
+              {
+                "t": 4.8,
+                "d": 1.4,
+                "cp": 0,
+                "a": "H"
+              }
+            ],
+            "marks": [
+              {
+                "t": 4.4,
+                "label": "Block geht auf die Linie"
+              },
+              {
+                "t": 5.4,
+                "label": "Diagonale"
+              }
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}

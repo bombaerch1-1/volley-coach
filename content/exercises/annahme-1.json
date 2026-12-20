@@ -1,0 +1,570 @@
+{
+  "exercises": [
+    {
+      "id": "ann-dreieck-zielzone",
+      "title": "Annahme-Dreieck mit Zielzone",
+      "summary": "Aufschlag – Annahme – Zuspieler fängt: Annahme in eine markierte Zielzone zwischen Position 2 und 3, mit festen Rotationen.",
+      "goal": "Die Annahme kommt hoch und mittig in die Zielzone des Zuspielers, auch wenn der Aufschlag variiert.",
+      "rationale": "Die Annahme wird gegen echte Aufschläge über das Netz geübt (repräsentatives Lerndesign) statt gegen Würfe. Die Zielzone liefert eine klare, externe Rückmeldung ohne Trainerkommentar. Kleine Gruppen und Rotation nach jedem Ball halten die Wartezeit gering.",
+      "category": "technik",
+      "focus": [{ "focus": "annahme", "weight": 3 }, { "focus": "aufschlag", "weight": 2 }, { "focus": "kommunikation", "weight": 1 }],
+      "levels": ["einsteiger", "freizeit", "mixedliga"],
+      "durationMin": 12,
+      "players": { "min": 6, "max": 12 },
+      "courts": 1,
+      "material": ["baelle", "netz", "huetchen"],
+      "intensity": 4,
+      "character": "statisch",
+      "contactsPerMin": 2.5,
+      "waitPct": 45,
+      "errors": [
+        {
+          "error": "Annehmende steht beim Aufschlag frontal und aufrecht, reagiert zu spät.",
+          "correction": "Vor dem Aufschlag in die Bereitschaftsstellung gehen und mit dem Ballwurf des Aufschlägers einen kleinen Split-Step machen."
+        },
+        {
+          "error": "Arme schwingen dem Ball entgegen, der Ball fliegt zu flach und zu weit.",
+          "correction": "Plattform früh bilden und zum Ziel ausrichten – der Ball prallt ab, die Beine geben die Höhe."
+        },
+        {
+          "error": "Annahme wird hinter dem Körper gespielt, weil die Füße nicht zum Ball kommen.",
+          "correction": "Erst laufen, dann spielen: mit Sidesteps hinter den Ball kommen, Kontakt vor dem Körper."
+        }
+      ],
+      "questions": [
+        "Woran erkennst du früh, wohin der Aufschlag geht?",
+        "Was machst du anders, wenn der Ball kurz hinter dem Netz runterfällt?",
+        "Wie hoch muss die Annahme sein, damit eure Zuspielerin in Ruhe stellen kann?"
+      ],
+      "mixedHints": [
+        "Aufschläge kommen unterschiedlich hart: Annehmende mit wenig Erfahrung starten in der leichten Variante mit Aufschlägen von der 6-m-Linie, Erfahrene nehmen volle Aufschläge an – gleichzeitig auf beiden Hälften möglich.",
+        "Annahmeräume nach Annahmestärke verteilen, nicht nach Geschlecht: Wer stabil annimmt, übernimmt in der schweren Variante den größeren Raum; die Zuständigkeit wird vor dem Aufschlag festgelegt, nicht im Ballflug „weggenommen“."
+      ],
+      "safety": [
+        "Bälle, die im Feld liegen bleiben, sofort aus dem Annahmebereich rollen – Umknickgefahr.",
+        "Aufschläger warten mit dem nächsten Ball, bis die Annehmenden wieder bereit sind.",
+        "Fängerin bzw. Angreiferin am Netz behält den Aufschläger im Blick, solange Bälle im Spiel sind."
+      ],
+      "tags": ["Annahme", "Zielzone", "Aufschlag-Annahme", "4-2"],
+      "variants": [
+        {
+          "level": "leicht",
+          "name": "Verkürzter Aufschlag, ein Annehmender",
+          "description": "Aufschlag von unten oder oben aus 6 m Entfernung zum Netz auf eine Annehmende. Annahme in die Zielzone (Hütchen) am Netz zwischen Position 2 und 3, dort fängt die Zuspielerin. Nach 5 Bällen rotieren: Aufschlag → Annahme → Zuspiel → Ballholen → Aufschlag.",
+          "progression": "Von 6 m auf 7,5 m Aufschlagentfernung, dann Variante mittel.",
+          "regression": "Aufschlag als hoher Wurf über das Netz; Zielzone vergrößern auf 3 × 3 m.",
+          "constraints": ["Aufschlag aus 6 m", "Zielzone 2 × 2 m", "Zuspielerin fängt"],
+          "coachingPoints": [
+            "Schau auf den Ball in der Hand des Aufschlägers – beim Ballwurf kleiner Hüpfer.",
+            "Die Plattform zeigt zur Zuspielerin, bevor der Ball kommt.",
+            "Der Ball fliegt höher als das Netz in die Zone."
+          ],
+          "animation": {
+            "view": "full",
+            "actors": [
+              { "id": "S", "team": "B", "g": "m", "label": "S", "pos": [-1.5, -6] },
+              { "id": "R", "team": "A", "g": "f", "label": "A", "pos": [0.5, 6] },
+              { "id": "Z", "team": "A", "g": "f", "label": "Z", "pos": [1.5, 0.8] }
+            ],
+            "objects": [
+              { "kind": "zone", "rect": [0.5, 0.2, 2.5, 2.2], "label": "Zielzone", "color": "green" },
+              { "kind": "cone", "pos": [-4.5, -6] },
+              { "kind": "cone", "pos": [4.5, -6] }
+            ],
+            "moves": [{ "a": "R", "t": 1.2, "to": [1.2, 5.6], "style": "shuffle", "d": 0.5 }],
+            "touches": [
+              { "t": 1.2, "a": "S", "act": "underserve" },
+              { "t": 2.8, "a": "R", "act": "pass" },
+              { "t": 4.4, "a": "Z", "act": "catch" }
+            ],
+            "cues": [
+              { "t": 0.6, "d": 1.2, "cp": 0, "a": "R" },
+              { "t": 2.1, "d": 1.2, "cp": 1, "a": "R" },
+              { "t": 3.3, "d": 1.4, "cp": 2 }
+            ],
+            "marks": [{ "t": 1.2, "label": "Ballwurf → Split-Step" }],
+            "wrong": {
+              "label": "Ohne Beinarbeit: Ball wird seitlich neben dem Körper gespielt",
+              "moves": [],
+              "cues": [{ "t": 2.4, "d": 1.6, "text": "Füße stehen – Arme müssen zur Seite: Annahme wird ungenau." }]
+            }
+          }
+        },
+        {
+          "level": "mittel",
+          "name": "Voller Aufschlag, zwei Annehmende",
+          "description": "Aufschlag von der Grundlinie auf zwei Annehmende (Positionen 5 und 1). Wer annimmt, ruft laut „Ich“. Die Zuspielerin spielt den Ball zu einer Fängerin auf Position 4. Punkt für das Annahmeteam bei Annahme in die Zone.",
+          "progression": "Aufschläger zielen auf die Naht zwischen den Annehmenden.",
+          "regression": "Aufschlag von unten; nur ein Annehmender pro Durchgang.",
+          "constraints": ["Aufschlag von der Grundlinie", "Zwei Annehmende teilen sich das Feld", "Ruf „Ich“ vor jeder Annahme"],
+          "coachingPoints": [
+            "Ruf „Ich“, sobald der Ball über das Netz ist.",
+            "Füße zuerst: hinter den Ball kommen, dann spielen.",
+            "Plattform zum Ziel – nicht zum Ball schwingen."
+          ],
+          "animation": {
+            "view": "full",
+            "actors": [
+              { "id": "S", "team": "B", "g": "m", "label": "S", "pos": [-2, -9.8] },
+              { "id": "R1", "team": "A", "g": "f", "label": "A", "pos": [-2, 6.3] },
+              { "id": "R2", "team": "A", "g": "m", "label": "A", "pos": [2, 6.3] },
+              { "id": "Z", "team": "A", "g": "f", "label": "Z", "pos": [1.5, 0.8] },
+              { "id": "F", "team": "A", "g": "m", "label": "F", "pos": [-3.3, 1.2] }
+            ],
+            "objects": [{ "kind": "zone", "rect": [0.5, 0.2, 2.5, 2.2], "label": "Zielzone", "color": "green" }],
+            "moves": [
+              { "a": "R2", "t": 1.3, "to": [0.6, 6.6], "style": "shuffle", "d": 0.6 },
+              { "a": "R1", "t": 1.4, "to": [-2.3, 7.2], "style": "back", "d": 0.6 }
+            ],
+            "touches": [
+              { "t": 1, "a": "S", "act": "serve" },
+              { "t": 2.5, "a": "R2", "act": "pass" },
+              { "t": 4.1, "a": "Z", "act": "set" },
+              { "t": 5.6, "a": "F", "act": "catch" }
+            ],
+            "cues": [{ "t": 1.5, "d": 1.2, "cp": 0, "a": "R2" }, { "t": 2, "d": 1.2, "cp": 1, "a": "R2" }],
+            "marks": [{ "t": 1.6, "label": "Ball über Netz: Ruf" }],
+            "wrong": {
+              "label": "Kein Ruf: beide Annehmenden bleiben stehen, der Ball fällt in die Naht",
+              "moves": [],
+              "cues": [
+                {
+                  "t": 1.8,
+                  "d": 1.8,
+                  "text": "Ohne „Ich“-Ruf wartet jeder auf den anderen – der Ball wird zu spät oder gar nicht gespielt."
+                }
+              ]
+            }
+          }
+        },
+        {
+          "level": "schwer",
+          "name": "Drei Annehmende gegen gezielte Aufschläge",
+          "description": "W-Formation light mit drei Annehmenden (Positionen 5, 6, 1). Aufschläger wählen frei Ziel und Art (Flatter, kurz, lang). Die Zuspielerin stellt hoch auf Position 4, dort wird mit Angriff abgeschlossen. Annahmeteam zählt Annahmen in die Zone; 5 in Folge = Wechsel.",
+          "progression": "Aufschlag aus der Sprungposition oder Sprungflatter; Annahmeteam muss den Angriff verwandeln.",
+          "regression": "Zwei Annehmende; Aufschläger kündigen das Ziel an.",
+          "constraints": ["Aufschlag frei wählbar", "Drei Annehmende", "Abschluss mit Angriff über Position 4"],
+          "coachingPoints": [
+            "Seitliche Bälle: die Außenschulter tiefer, Plattform zum Ziel kippen.",
+            "Wer näher zur Zuspielerin steht, ruft bei Bällen zwischen zwei Annehmenden.",
+            "Kurze Aufschläge: erster Schritt nach vorn, Ball vor dem Körper spielen."
+          ],
+          "animation": {
+            "view": "full",
+            "actors": [
+              { "id": "S", "team": "B", "g": "m", "label": "S", "pos": [2.5, -10] },
+              { "id": "R1", "team": "A", "g": "f", "label": "A", "pos": [-2.8, 6] },
+              { "id": "R2", "team": "A", "g": "m", "label": "A", "pos": [0, 6.8] },
+              { "id": "R3", "team": "A", "g": "m", "label": "A", "pos": [2.8, 6] },
+              { "id": "Z", "team": "A", "g": "f", "label": "Z", "pos": [1.5, 0.8] },
+              { "id": "H", "team": "A", "g": "m", "label": "H", "pos": [-4.1, 3.6] }
+            ],
+            "objects": [{ "kind": "zone", "rect": [0.5, 0.2, 2.5, 2.2], "label": "Zielzone", "color": "green" }],
+            "moves": [
+              { "a": "R1", "t": 1.2, "to": [-1.7, 5.4], "style": "shuffle", "d": 0.6 },
+              { "a": "H", "t": 4.6, "to": [-3.3, 0.9], "style": "approach", "d": 0.9 }
+            ],
+            "touches": [
+              { "t": 1, "a": "S", "act": "serve" },
+              { "t": 2.4, "a": "R1", "act": "pass" },
+              { "t": 4, "a": "Z", "act": "set" },
+              { "t": 5.45, "a": "H", "act": "attack", "to": [1.5, -6.5] }
+            ],
+            "cues": [{ "t": 1.6, "d": 1.3, "cp": 0, "a": "R1" }, { "t": 1.2, "d": 1, "cp": 1, "a": "R2" }],
+            "marks": [{ "t": 1, "label": "Aufschlag frei gewählt" }, { "t": 4, "label": "Zuspiel auf Position 4" }]
+          }
+        }
+      ]
+    },
+    {
+      "id": "ann-bewegung-richtungen",
+      "title": "Annahme nach Bewegung: seitlich, vorn und tief",
+      "summary": "Die Annehmende muss vor jedem Ball 2–4 m laufen – seitlich, nach vorn oder nach hinten – und den Ball trotzdem kontrolliert zur Zuspielposition spielen. Vom Anwurf über das Netz bis zum Aufschlag in den freien Raum.",
+      "goal": "Die Annehmende erreicht den Ball vor dem Kontakt, spielt ihn vor dem Körper und richtet die Annahme auch nach seitlicher, Vorwärts- oder Rückwärtsbewegung zur Zuspielposition aus.",
+      "rationale": "Im Spiel kommt kaum ein Aufschlag genau auf den Körper; die Annahmequalität entscheidet sich an der Beinarbeit vor dem Kontakt. Der Ball kommt immer über das Netz, damit Flugkurve lesen, Laufen und Spielen gekoppelt bleiben. Wechselnde Richtungen und Startpunkte statt fester Abläufe erzeugen Variabilität, die auf neue Aufschläger übertragbar ist.",
+      "category": "technik",
+      "focus": [{ "focus": "annahme", "weight": 3 }, { "focus": "stellungsspiel", "weight": 1 }, { "focus": "athletik", "weight": 1 }],
+      "levels": ["einsteiger", "freizeit", "mixedliga", "ambitioniert"],
+      "durationMin": 12,
+      "players": { "min": 4, "max": 12 },
+      "courts": 1,
+      "material": ["baelle", "netz", "huetchen", "ballwagen"],
+      "intensity": 5,
+      "character": "dynamisch",
+      "contactsPerMin": 3,
+      "waitPct": 35,
+      "errors": [
+        {
+          "error": "Die Annehmende läuft mit schon gebildeter Armfläche zum Ball und kommt nicht rechtzeitig zum Stehen.",
+          "correction": "Arme beim Laufen lösen, erst am Ziel die Armfläche bilden; mit dem letzten Schritt abstoppen."
+        },
+        {
+          "error": "Bei tiefen Bällen läuft die Annehmende im Rückwärtsgang und spielt den Ball über dem Kopf nach hinten.",
+          "correction": "Früh drehen und vorwärts hinter den Ball laufen, dann zum Ziel umdrehen; sehr hohe Bälle oben annehmen."
+        },
+        {
+          "error": "Kurze Bälle werden im Laufen nach vorn geschoben und gehen flach ins Netz.",
+          "correction": "Mit dem letzten Schritt tief werden und den Ball nach oben abprallen lassen – Höhe vor Tempo."
+        }
+      ],
+      "questions": [
+        "Ab wann weißt du, in welche Richtung du laufen musst?",
+        "Wann waren zwei kleine Schritte besser als ein großer?",
+        "Wie stellst du dich zum Ball, wenn du von der Seite kommst, damit er trotzdem zur Zuspielerin fliegt?"
+      ],
+      "mixedHints": [
+        "Laufdistanz nach Erfahrung dosieren: Wer schnell und sicher ist, bekommt Bälle 3–4 m entfernt, wer neu ist, 1,5–2 m – der Anwerfer bzw. Aufschläger stellt sich je Person darauf ein.",
+        "Gegen harte Aufschläger bleibt weniger Laufzeit: Annehmende stehen dann 1 m tiefer, statt dass die Aufschläge abgeschwächt werden."
+      ],
+      "safety": [
+        "Herumliegende Bälle sofort aus dem Laufbereich rollen – beim Rückwärtslaufen besonders gefährlich.",
+        "Nach hinten nicht mehr als zwei Schritte rückwärts: bei tiefen Bällen drehen und vorwärts laufen.",
+        "Mindestens 3 m Abstand zur Wand bzw. zur Nachbargruppe hinter der Grundlinie."
+      ],
+      "tags": ["Annahme", "Beinarbeit", "Bewegung", "Variabilität"],
+      "variants": [
+        {
+          "level": "leicht",
+          "name": "Anwurf über das Netz, links und rechts",
+          "description": "Der Trainer steht auf der Gegenseite 1,5 m hinter dem Netz und wirft den Ball mit beidhändigem Unterhandwurf hoch über das Netz, abwechselnd 1,5–2 m links und rechts neben die Annehmende. Sie startet zwischen zwei Hütchen auf Position 6 (6 m vom Netz), verschiebt mit Sidesteps und spielt zur Zuspielerin, die in der Zone zwischen Position 2 und 3 fängt und den Ball zum Ballwagen legt. Nach 8 Bällen Wechsel.",
+          "progression": "Seitliche Distanz auf 2,5–3 m erhöhen; die Richtung wird erst mit dem Wurf sichtbar, nicht vorher angesagt.",
+          "regression": "Ball nur 1 m seitlich; die Annehmende darf zuerst fangen und den Ball dann aus der Hand zur Zuspielerin baggern.",
+          "constraints": ["Ball kommt über das Netz", "Start zwischen den Hütchen", "Zuspielerin fängt in der Zielzone"],
+          "coachingPoints": [
+            "Komm so hinter den Ball, dass er zwischen dir und der Zuspielerin fliegt.",
+            "Sei am Ziel, bevor der Ball fällt – dann erst spielen.",
+            "Die Armfläche zeigt zur Zuspielerin, wenn der Ball kommt."
+          ],
+          "animation": {
+            "view": "full",
+            "actors": [
+              { "id": "T", "team": "C", "g": "x", "label": "T", "pos": [0, -1.5] },
+              { "id": "R", "team": "A", "g": "f", "label": "A", "pos": [0, 6] },
+              { "id": "Z", "team": "A", "g": "m", "label": "Z", "pos": [1.5, 0.8] }
+            ],
+            "objects": [
+              { "kind": "zone", "rect": [0.5, 0.2, 2.5, 2.2], "label": "Zielzone", "color": "green" },
+              { "kind": "cone", "pos": [-2, 6] },
+              { "kind": "cone", "pos": [2, 6] },
+              { "kind": "ballcart", "pos": [4.8, 2] }
+            ],
+            "moves": [
+              { "a": "R", "t": 0.8, "to": [-1.8, 6], "style": "shuffle", "d": 0.8 },
+              { "a": "R", "t": 2.4, "to": [0, 6], "style": "shuffle", "d": 0.8 },
+              { "a": "R", "t": 4.2, "to": [1.8, 6], "style": "shuffle", "d": 0.8 }
+            ],
+            "touches": [
+              { "t": 0.5, "a": "T", "act": "toss" },
+              { "t": 2, "a": "R", "act": "pass" },
+              { "t": 3.6, "a": "Z", "act": "catch" },
+              { "t": 4.2, "a": "Z", "act": "toss", "to": [4.8, 2], "d": 0.9 },
+              { "t": 3.9, "a": "T", "act": "toss", "b": "b2" },
+              { "t": 5.4, "a": "R", "act": "pass", "b": "b2" },
+              { "t": 7, "a": "Z", "act": "catch", "b": "b2" }
+            ],
+            "cues": [
+              { "t": 0.5, "d": 1, "cp": 0, "a": "R" },
+              { "t": 1.3, "d": 0.9, "cp": 1, "a": "R" },
+              { "t": 4.6, "d": 1.2, "cp": 2, "a": "R" }
+            ],
+            "marks": [{ "t": 0.5, "label": "Anwurf: Richtung lesen" }, { "t": 3.9, "label": "Nächster Ball: andere Seite" }],
+            "wrong": {
+              "label": "Arme statt Beine: Ball wird seitlich neben dem Körper gespielt",
+              "moves": [],
+              "cues": [
+                {
+                  "t": 1.4,
+                  "d": 1.8,
+                  "text": "Füße bleiben stehen – der Ball wird seitlich aus den Armen gespielt, die Richtung ist Zufall.",
+                  "a": "R"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "level": "mittel",
+          "name": "Aufschlag in den freien Raum",
+          "description": "Vier Startmarken auf Annahmeseite: vorn links, vorn rechts (je 4,5 m vom Netz), hinten links, hinten rechts (je 7 m). Vor jedem Aufschlag zeigt der Trainer der Annehmenden eine Marke. Der Aufschläger schlägt aus 7,5 m bzw. von der Grundlinie bewusst in den freien Raum, sodass sie 2–3 m nach vorn, hinten oder diagonal laufen muss. Annahme zur Zuspielerin, die fängt. Nach 6 Aufschlägen rotieren: Aufschlag → Annahme → Zuspiel → Ballholen.",
+          "progression": "Die Marke wird erst gezeigt, wenn der Aufschläger den Ball hochwirft; Aufschlag von der Grundlinie.",
+          "regression": "Nur zwei Startmarken (links und rechts auf 6 m) und Aufschlag von unten aus 6 m.",
+          "constraints": ["Start an wechselnder Marke", "Aufschlag in den freien Raum", "Annahme zur Zuspielerin"],
+          "coachingPoints": [
+            "Lies am Treffpunkt des Aufschlägers, ob der Ball vor oder hinter dir landet.",
+            "Nach hinten: drehen und laufen, dann zum Ziel umdrehen.",
+            "Kurz vor dem Kontakt stehen – die Armfläche zeigt zur Zuspielerin."
+          ],
+          "animation": {
+            "view": "full",
+            "actors": [
+              { "id": "S", "team": "B", "g": "f", "label": "S", "pos": [1.5, -9.8] },
+              { "id": "R", "team": "A", "g": "m", "label": "A", "pos": [-1.8, 4.6] },
+              { "id": "Z", "team": "A", "g": "f", "label": "Z", "pos": [1.5, 0.8] }
+            ],
+            "objects": [
+              { "kind": "zone", "rect": [0.5, 0.2, 2.5, 2.2], "label": "Zielzone", "color": "green" },
+              { "kind": "cone", "pos": [-2, 4.5] },
+              { "kind": "cone", "pos": [2, 4.5] },
+              { "kind": "cone", "pos": [-2, 7] },
+              { "kind": "cone", "pos": [2, 7] }
+            ],
+            "moves": [{ "a": "R", "t": 1.15, "to": [0.6, 7.4], "style": "crossover", "d": 1.15 }],
+            "touches": [{ "t": 1, "a": "S", "act": "serve" }, { "t": 2.6, "a": "R", "act": "pass" }, { "t": 4.2, "a": "Z", "act": "catch" }],
+            "cues": [
+              { "t": 0.8, "d": 1, "cp": 0, "a": "R" },
+              { "t": 1.5, "d": 0.9, "cp": 1, "a": "R" },
+              { "t": 2.4, "d": 1.3, "cp": 2, "a": "R" }
+            ],
+            "marks": [{ "t": 1, "label": "Treffpunkt: Richtung lesen" }],
+            "wrong": {
+              "label": "Rückwärts im Sidestep: zu langsam, Ball wird über dem Kopf gespielt",
+              "moves": [{ "a": "R", "t": 1.4, "to": [0.2, 6.6], "style": "back", "d": 1.2 }],
+              "cues": [
+                {
+                  "t": 1.6,
+                  "d": 1.6,
+                  "text": "Im Rückwärtsgang kommt sie nicht hinter den Ball – Kontakt über dem Kopf, Annahme geht nach hinten.",
+                  "a": "R"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "level": "schwer",
+          "name": "Aufschlag plus Nachschlagball",
+          "description": "Zwei Annehmende auf Position 5 und 1. Der Aufschläger schlägt von der Grundlinie frei auf eine der beiden. Unmittelbar nach der Annahme wirft der Trainer aus 1,5 m hinter dem Netz der Gegenseite einen zweiten Ball kurz vor die 3-m-Linie oder tief in eine Ecke – auf dieselbe Person. Beide Bälle sollen in die Zielzone; die Partnerin ruft beim Wurf „kurz“ oder „tief“ und sichert. Wertung: 2 Punkte für zwei Bälle in der Zone. Wechsel nach 4 Durchgängen.",
+          "progression": "Zweiter Ball als harter Schlag statt Wurf; der Trainer darf auch die Partnerin anspielen.",
+          "regression": "Zweiter Ball erst, wenn die Annehmende wieder an ihrer Marke steht; Aufschlag aus 7,5 m.",
+          "constraints": ["Zwei Bälle in Folge auf dieselbe Person", "Zweiter Ball kurz oder tief", "Partnerin ruft die Richtung"],
+          "coachingPoints": [
+            "Nach der Annahme sofort wieder bereit – der nächste Ball kommt, bevor du ihn erwartest.",
+            "Kurzer Ball: mit dem letzten Schritt tief werden und den Ball nach oben abprallen lassen.",
+            "Partnerin: Ruf „kurz“ oder „tief“, sobald der Trainer wirft."
+          ],
+          "animation": {
+            "view": "full",
+            "actors": [
+              { "id": "S", "team": "B", "g": "m", "label": "S", "pos": [-2.5, -9.8] },
+              { "id": "T", "team": "C", "g": "x", "label": "T", "pos": [0, -1.5] },
+              { "id": "R", "team": "A", "g": "f", "label": "A", "pos": [-1.5, 6.6] },
+              { "id": "R2", "team": "A", "g": "m", "label": "A", "pos": [2.2, 6.6] },
+              { "id": "Z", "team": "A", "g": "f", "label": "Z", "pos": [1.5, 0.8] }
+            ],
+            "objects": [
+              { "kind": "zone", "rect": [0.5, 0.2, 2.5, 2.2], "label": "Zielzone", "color": "green" },
+              { "kind": "ballcart", "pos": [4.8, 2.2] }
+            ],
+            "moves": [
+              { "a": "R", "t": 1.3, "to": [-0.4, 6.9], "style": "shuffle", "d": 0.6 },
+              { "a": "R2", "t": 1.4, "to": [1.4, 7.2], "style": "shuffle", "d": 0.5 },
+              { "a": "R", "t": 2.8, "to": [-1.6, 3.7], "style": "run", "d": 1 }
+            ],
+            "touches": [
+              { "t": 1, "a": "S", "act": "serve" },
+              { "t": 2.5, "a": "R", "act": "pass" },
+              { "t": 4.1, "a": "Z", "act": "catch" },
+              { "t": 4.6, "a": "Z", "act": "toss", "to": [4.8, 2.2], "d": 0.8 },
+              { "t": 3, "a": "T", "act": "toss", "b": "b2" },
+              { "t": 4.5, "a": "R", "act": "pass", "b": "b2" },
+              { "t": 5.9, "a": "Z", "act": "catch", "b": "b2" }
+            ],
+            "cues": [
+              { "t": 2.6, "d": 1, "cp": 0, "a": "R" },
+              { "t": 3.8, "d": 1, "cp": 1, "a": "R" },
+              { "t": 3, "d": 1, "cp": 2, "a": "R2" }
+            ],
+            "marks": [{ "t": 1, "label": "Aufschlag" }, { "t": 3, "label": "Zweiter Ball: kurz" }]
+          }
+        }
+      ]
+    },
+    {
+      "id": "ann-kurze-aufschlaege",
+      "title": "Kurze Aufschläge annehmen: früh starten, klar zuständig",
+      "summary": "Annahme kurzer Aufschläge hinter dem Netz: früh erkennen, nach vorn starten, Ball vor dem Körper hoch spielen – und klären, wer kurze Bälle nimmt, wenn vorn und hinten jemand steht.",
+      "goal": "Kurze Aufschläge werden erreicht und hoch in die Zuspielzone gespielt; die Zuständigkeit zwischen Vorder- und Hinterspielern ist geklärt, kein kurzer Ball fällt unberührt.",
+      "rationale": "Kurze Aufschläge sind im Mixed-Amateurbereich häufig, weil die Annahme meist tief steht und auf harte Aufschläge eingestellt ist. Wer zu spät erkennt, spielt im Laufen flach ins Netz. Kurz und lang werden gemischt, damit Erkennen und Startentscheidung trainiert werden statt eines eingeschliffenen Vorwärtslaufs; die Vorfahrtsregel vorn/hinten nimmt Entscheidungen im Ballflug ab.",
+      "category": "technik",
+      "focus": [{ "focus": "annahme", "weight": 3 }, { "focus": "kommunikation", "weight": 2 }, { "focus": "stellungsspiel", "weight": 1 }],
+      "levels": ["einsteiger", "freizeit", "mixedliga", "ambitioniert"],
+      "durationMin": 12,
+      "players": { "min": 4, "max": 12 },
+      "courts": 1,
+      "material": ["baelle", "netz", "huetchen"],
+      "intensity": 5,
+      "character": "dynamisch",
+      "contactsPerMin": 2.5,
+      "waitPct": 40,
+      "errors": [
+        {
+          "error": "Die Annehmende reagiert erst, wenn der Ball das Netz überquert.",
+          "correction": "Schon am Treffpunkt und an der Flugkurve erkennen: langsamer, flacher Bogen heißt kurz – sofort starten."
+        },
+        {
+          "error": "Der kurze Ball wird mit Schwung nach vorn gespielt und geht flach ins Netz oder hinüber.",
+          "correction": "Unter den Ball kommen, Armfläche flach nach oben – der Ball soll steigen, nicht nach vorn fliegen."
+        },
+        {
+          "error": "Vorder- und Hinterspieler laufen beide zum Ball oder bleiben beide stehen.",
+          "correction": "Vorher vereinbaren: Ball vor der 3-m-Linie gehört der Vorderspielerin, in der Naht dahinter hat die Hinterspielerin Vorfahrt und ruft."
+        }
+      ],
+      "questions": [
+        "Woran hast du erkannt, dass der Aufschlag kurz wird?",
+        "Wo stehst du gegen einen Aufschläger, der oft kurz spielt – und was riskierst du damit?",
+        "Wer hat bei euch Vorfahrt, wenn der Ball zwischen vorn und hinten fällt?"
+      ],
+      "mixedHints": [
+        "Wer noch keinen kurzen Aufschlag von oben beherrscht, schlägt von unten aus 6 m kurz – das genügt als Reiz für die Annahme und alle können aufschlagen.",
+        "Die Zuständigkeit hängt an der Position, nicht an der Person: Auch wer sonst die meisten Bälle annimmt, überlässt kurze Bälle vor der 3-m-Linie der Vorderspielerin."
+      ],
+      "safety": [
+        "Beim Vorwärtslaufen rechtzeitig abbremsen – nicht ins Netz oder unter das Netz rutschen.",
+        "Tiefe Bälle in der Hocke oder mit Ausfallschritt spielen; Hechtrollen nur, wenn sie vorher geübt wurden.",
+        "Bälle am Netz sofort wegrollen."
+      ],
+      "tags": ["Annahme", "Kurzer Aufschlag", "Zuständigkeit", "4-2"],
+      "variants": [
+        {
+          "level": "leicht",
+          "name": "Kurz oder lang von unten aus 6 m",
+          "description": "Aufschlag von unten aus 6 m auf eine Annehmende, die 6,5 m vor dem Netz auf Position 6 steht. Der Aufschläger mischt kurz (vor die 3-m-Linie) und lang (an die Grundlinie) ohne Ansage. Annahme hoch zur Zuspielerin, die fängt. 6 Bälle, dann rotieren.",
+          "progression": "Aufschlag von oben aus 7,5 m; die Annehmende steht einen Meter tiefer.",
+          "regression": "Der Aufschläger ruft beim Ausholen „kurz“ oder „lang“.",
+          "constraints": ["Aufschlag von unten aus 6 m", "Kurz und lang gemischt", "Zuspielerin fängt"],
+          "coachingPoints": [
+            "Langsamer, flacher Bogen? Dann ist er kurz – sofort los.",
+            "Komm unter den Ball und lass ihn nach oben abprallen.",
+            "Der Ball steigt höher als das Netz, bevor er zur Zuspielerin fällt."
+          ],
+          "animation": {
+            "view": "full",
+            "actors": [
+              { "id": "S", "team": "B", "g": "f", "label": "S", "pos": [0.5, -6] },
+              { "id": "R", "team": "A", "g": "m", "label": "A", "pos": [0, 6.4] },
+              { "id": "Z", "team": "A", "g": "f", "label": "Z", "pos": [1.5, 0.8] }
+            ],
+            "objects": [
+              { "kind": "zone", "rect": [0.5, 0.2, 2.5, 2.2], "label": "Zielzone", "color": "green" },
+              { "kind": "line", "from": [-4.5, 3], "to": [4.5, 3], "label": "3-m-Linie" }
+            ],
+            "moves": [{ "a": "R", "t": 1.3, "to": [0.4, 3.4], "style": "run", "d": 0.9 }],
+            "touches": [
+              { "t": 1, "a": "S", "act": "underserve" },
+              { "t": 2.6, "a": "R", "act": "pass" },
+              { "t": 4, "a": "Z", "act": "catch" }
+            ],
+            "cues": [{ "t": 1, "d": 1, "cp": 0, "a": "R" }, { "t": 2.1, "d": 0.9, "cp": 1, "a": "R" }, { "t": 3, "d": 1.2, "cp": 2 }],
+            "marks": [{ "t": 1, "label": "Flugkurve lesen: kurz!" }],
+            "wrong": {
+              "label": "Zu spät gestartet: Ball wird im Laufen nach vorn geschoben",
+              "moves": [{ "a": "R", "t": 2, "to": [0.4, 3.6], "style": "run", "d": 0.8 }],
+              "touches": [{ "t": 1, "a": "S", "act": "underserve" }, { "t": 2.6, "a": "R", "act": "pass", "to": [0.5, 1.6], "d": 0.7 }],
+              "cues": [
+                {
+                  "t": 2,
+                  "d": 1.8,
+                  "text": "Zu spät los: Der Ball wird im Laufen nach vorn geschoben und fällt vor dem Netz zu Boden.",
+                  "a": "R"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "level": "mittel",
+          "name": "Vorn oder hinten: wer nimmt den kurzen Ball?",
+          "description": "Auf einer Feldhälfte stehen eine Vorderspielerin auf Position 4 (ca. 4 m vom Netz, wie in der Annahmeformation) und ein Hinterspieler auf Position 5 (7 m). Der Aufschläger schlägt von der Grundlinie auf diese Hälfte: kurz vor die 3-m-Linie, in die Naht zwischen beide (4–5 m) oder lang. Regel: Vor der 3-m-Linie nimmt die Vorderspielerin, in der Naht hat der Hinterspieler Vorfahrt und ruft. Annahme zur Zuspielerin zwischen Position 2 und 3. Punkt für das Annahmepaar bei Annahme in die Zone.",
+          "progression": "Beide Feldhälften gleichzeitig belegen, zwei Aufschläger im Wechsel; die Vorderspielerin öffnet nach der Annahme zum Angriff.",
+          "regression": "Nur kurz oder lang, keine Nahtbälle; Aufschlag aus 7,5 m.",
+          "constraints": ["Vor der 3-m-Linie: Vorderspielerin", "Naht: Hinterspieler hat Vorfahrt", "Ruf vor jedem Ball"],
+          "coachingPoints": [
+            "Hinten: Ruf früh „Ich“ oder „Vor“ – du siehst den Ball und die Partnerin.",
+            "Wer nicht spielt, dreht sich zum Ball und sichert.",
+            "Kurz vor dem Kontakt stehen, Armfläche zur Zuspielerin."
+          ],
+          "animation": {
+            "view": "full",
+            "actors": [
+              { "id": "S", "team": "B", "g": "m", "label": "S", "pos": [-2, -9.8] },
+              { "id": "H", "team": "A", "g": "f", "label": "H", "pos": [-2.8, 4.2] },
+              { "id": "R", "team": "A", "g": "m", "label": "A", "pos": [-2.2, 7.2] },
+              { "id": "Z", "team": "A", "g": "f", "label": "Z", "pos": [1.5, 0.8] }
+            ],
+            "objects": [
+              { "kind": "zone", "rect": [0.5, 0.2, 2.5, 2.2], "label": "Zielzone", "color": "green" },
+              { "kind": "line", "from": [-4.5, 3], "to": [4.5, 3], "label": "3-m-Linie" }
+            ],
+            "moves": [
+              { "a": "H", "t": 1.3, "to": [-2.4, 2.7], "style": "run", "d": 0.6 },
+              { "a": "R", "t": 1.4, "to": [-2, 5], "style": "jog", "d": 0.9 }
+            ],
+            "touches": [{ "t": 1, "a": "S", "act": "serve" }, { "t": 2.5, "a": "H", "act": "pass" }, { "t": 3.9, "a": "Z", "act": "catch" }],
+            "cues": [
+              { "t": 1.1, "d": 1.1, "cp": 0, "a": "R" },
+              { "t": 2.3, "d": 1.3, "cp": 1, "a": "R" },
+              { "t": 1.9, "d": 0.7, "cp": 2, "a": "H" }
+            ],
+            "marks": [{ "t": 1.6, "label": "Kurz: Vorderspielerin" }, { "t": 2.5, "label": "Hinterspieler sichert" }],
+            "wrong": {
+              "label": "Niemand ruft: beide laufen zum kurzen Ball",
+              "moves": [
+                { "a": "H", "t": 1.3, "to": [-2.4, 2.7], "style": "run", "d": 0.6 },
+                { "a": "R", "t": 1.3, "to": [-2.3, 3.3], "style": "run", "d": 1.1 }
+              ],
+              "cues": [{ "t": 1.9, "d": 1.8, "text": "Ohne Ruf laufen beide – Zusammenstoß, oder der Ball fällt zwischen ihnen." }]
+            }
+          }
+        },
+        {
+          "level": "schwer",
+          "name": "Freie Aufschläge gegen die Annahmeformation",
+          "description": "Annahmeformation im 4-2: Zuspielerin am Netz auf Position 2, Mittelspielerin am Netz (nimmt nicht an), Angreiferin auf Position 4 vorn sowie drei Hinterspieler. Die Aufschläger wählen frei zwischen kurz (vor die 3-m-Linie), Naht und lang. Die Zuspielerin stellt hoch auf Position 4; die Angreiferin schließt auch nach eigener kurzer Annahme ab. Punkt für das Annahmeteam bei Annahme in die Zone, Bonuspunkt bei verwandeltem Angriff nach kurzem Aufschlag.",
+          "progression": "Kurze Sprungflatter erlaubt; die Zuspielerin wählt zwischen Position 4 und Mitte.",
+          "regression": "Aufschläger kündigen die Zone mit Handzeichen an; Angriff aus dem Stand.",
+          "constraints": ["Aufschlag frei: kurz, Naht, lang", "Formation im 4-2", "Bonus für Angriff nach kurzem Aufschlag"],
+          "coachingPoints": [
+            "Lies den Aufschläger: Wo steht er, wie wirft er hoch – kurz oder lang?",
+            "Kurzer Ball vor der 3-m-Linie: hoch in die Zone, dann sofort raus zum Anlauf.",
+            "Hinterspieler rücken bei kurzem Aufschlag einen Schritt nach und sichern."
+          ],
+          "animation": {
+            "view": "full",
+            "actors": [
+              { "id": "S", "team": "B", "g": "f", "label": "S", "pos": [1.5, -9.8] },
+              { "id": "H", "team": "A", "g": "f", "label": "H", "pos": [-2.8, 4.4] },
+              { "id": "M", "team": "A", "g": "m", "label": "M", "pos": [0.2, 1.2] },
+              { "id": "R5", "team": "A", "g": "m", "label": "A", "pos": [-2.4, 6.8] },
+              { "id": "R6", "team": "A", "g": "f", "label": "A", "pos": [0.3, 7.2] },
+              { "id": "R1", "team": "A", "g": "m", "label": "A", "pos": [2.8, 6.6] },
+              { "id": "Z", "team": "A", "g": "f", "label": "Z", "pos": [1.5, 0.8] }
+            ],
+            "objects": [
+              { "kind": "zone", "rect": [0.5, 0.2, 2.5, 2.2], "label": "Zielzone", "color": "green" },
+              { "kind": "line", "from": [-4.5, 3], "to": [4.5, 3], "label": "3-m-Linie" }
+            ],
+            "moves": [
+              { "a": "H", "t": 1.3, "to": [-2.1, 3], "style": "run", "d": 0.5 },
+              { "a": "R5", "t": 1.5, "to": [-2.2, 5.6], "style": "jog", "d": 0.6 },
+              { "a": "H", "t": 2.7, "to": [-3.9, 3.4], "style": "run", "d": 0.7 },
+              { "a": "H", "t": 4.45, "to": [-3.3, 0.9], "style": "approach", "d": 0.9 }
+            ],
+            "touches": [
+              { "t": 1, "a": "S", "act": "serve" },
+              { "t": 2.5, "a": "H", "act": "pass" },
+              { "t": 4, "a": "Z", "act": "set" },
+              { "t": 5.45, "a": "H", "act": "attack", "to": [1, -6.5] }
+            ],
+            "cues": [
+              { "t": 0.2, "d": 1, "cp": 0, "a": "H" },
+              { "t": 2.5, "d": 1.3, "cp": 1, "a": "H" },
+              { "t": 1.6, "d": 1.1, "cp": 2, "a": "R5" }
+            ],
+            "marks": [{ "t": 2.5, "label": "Kurze Annahme" }, { "t": 2.7, "label": "Öffnen zum Anlauf" }]
+          }
+        }
+      ]
+    }
+  ]
+}

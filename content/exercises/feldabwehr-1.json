@@ -1,0 +1,624 @@
+{
+  "exercises": [
+    {
+      "id": "abw-grundstellung-lesen",
+      "title": "Abwehrgrundstellung: beim Schlag stehen und lesen",
+      "summary": "Abwehrspieler passen ihre Position vor dem Schlag an und stehen im Treffmoment stabil – vom Partnerschlag über den Trainer auf dem Kasten bis zum echten Angriff mit Anlauf.",
+      "goal": "Die Abwehrspielerin steht im Moment des gegnerischen Schlags ruhig und tief, hat die Schlagrichtung aus Anlauf, Schulter und Arm abgelesen und spielt den Ball hoch vor dem Körper.",
+      "rationale": "Die meisten Abwehrfehler im Amateurbereich entstehen nicht an der Plattform, sondern weil der Spieler im Treffmoment noch läuft oder aufrecht steht. Die Übung koppelt die Ausgangsposition deshalb an einen echten Auslöser (Ausholbewegung, Körperdrehung, Anlauf) statt an ein Trainerkommando. Mit jeder Stufe werden die Hinweisreize realistischer, sodass Wahrnehmung und Bewegung gemeinsam gelernt werden.",
+      "category": "technik",
+      "focus": [
+        { "focus": "feldabwehr", "weight": 3 },
+        { "focus": "spielverstaendnis", "weight": 2 }
+      ],
+      "levels": ["einsteiger", "freizeit", "mixedliga"],
+      "durationMin": 12,
+      "players": { "min": 4, "max": 12 },
+      "courts": 1,
+      "material": ["baelle", "netz", "kasten", "huetchen"],
+      "intensity": 4,
+      "character": "dynamisch",
+      "contactsPerMin": 2.5,
+      "waitPct": 40,
+      "errors": [
+        { "error": "Der Abwehrspieler läuft noch, wenn der Ball geschlagen wird, und wird vom Ball überrascht.", "correction": "Die Position vor dem Schlag einnehmen: mit dem Ausholen des Angreifers ein kleiner Stopp-Hüpfer, im Treffmoment stehen beide Füße." },
+        { "error": "Aufrechte Haltung mit fast gestreckten Knien – harte Bälle prallen unkontrolliert ab.", "correction": "Schultern vor die Knie, Gewicht auf den Fußballen, Arme locker vor dem Körper – so ist der Ball in beide Richtungen erreichbar." },
+        { "error": "Der Blick klebt am Ball, Anlauf und Schlagschulter des Angreifers werden nicht wahrgenommen.", "correction": "Beim Zuspiel kurz auf den Ball, dann auf Anlaufweg und Schlagschulter schauen – sie verraten die Richtung früher als der Ball." }
+      ],
+      "questions": [
+        "In welchem Moment stehst du still – und woran erkennst du ihn?",
+        "Was hat dir verraten, dass der Ball in die Diagonale kommt?",
+        "Wo musst du stehen, damit harte Bälle vor dir und nicht neben dir ankommen?"
+      ],
+      "mixedHints": [
+        "Wer hart schlägt, schlägt in der leichten Variante mit etwa halber Kraft; Paare werden nach Schlaghärte und Abwehrerfahrung zusammengestellt, nicht nach Geschlecht.",
+        "In der schweren Variante wechseln Angreifer mit unterschiedlicher Schlaghärte und Reichhöhe, damit die Abwehr ihre Ausgangstiefe an den jeweiligen Angreifer anpassen lernt."
+      ],
+      "safety": [
+        "Paare stehen mindestens 3 m seitlich von der nächsten Gruppe entfernt und schlagen alle in dieselbe Richtung.",
+        "Der Kasten steht standfest und rutschsicher am Netz; Bälle liegen im Ballwagen neben dem Kasten, nicht auf dem Boden.",
+        "Schläge auf Kopfhöhe vermeiden, solange die Abwehrstellung noch nicht sicher sitzt."
+      ],
+      "tags": ["Feldabwehr", "Grundstellung", "Antizipation", "Split-Step"],
+      "variants": [
+        {
+          "level": "leicht",
+          "name": "Partnerschlag aus dem Stand",
+          "description": "Paare auf derselben Feldhälfte, 5 m Abstand. Die Partnerin wirft sich den Ball selbst an und schlägt ihn kontrolliert aus dem Stand auf den Abwehrspieler (Körpernähe, etwa halbe Kraft). Der Abwehrspieler korrigiert seine Position, steht im Treffmoment und spielt den Ball hoch zurück; die Partnerin fängt. Nach 8 Bällen Rollentausch. Mehrere Paare nebeneinander entlang des Netzes.",
+          "progression": "Abstand auf 6 m vergrößern, Schläge leicht links oder rechts neben den Körper.",
+          "regression": "Ball beidhändig über Kopf werfen statt schlagen; Abstand 4 m.",
+          "constraints": ["Schlag aus dem Stand, etwa halbe Kraft", "Ball zielt auf den Körper", "Rückspiel muss gefangen werden können"],
+          "coachingPoints": [
+            "Holt die Partnerin aus, machst du einen kleinen Hüpfer – beim Treffen stehst du.",
+            "Spiel den Ball so hoch zurück, dass er über ihrem Kopf ankommt."
+          ],
+          "animation": {
+            "view": "half",
+            "actors": [
+              { "id": "P1", "team": "A", "g": "m", "label": "P", "pos": [-2, 2.0] },
+              { "id": "D1", "team": "A", "g": "f", "label": "D", "pos": [-2, 7.0] },
+              { "id": "P2", "team": "A", "g": "f", "label": "P", "pos": [2, 2.0] },
+              { "id": "D2", "team": "A", "g": "m", "label": "D", "pos": [2, 7.0] }
+            ],
+            "moves": [
+              { "a": "D1", "t": 1.0, "to": [-1.4, 7.0], "style": "shuffle", "d": 0.35 },
+              { "a": "D2", "t": 3.0, "to": [2.6, 7.0], "style": "shuffle", "d": 0.35 }
+            ],
+            "poses": [
+              { "t": 1.4, "a": "D1", "pose": "ready", "d": 0.45 },
+              { "t": 3.4, "a": "D2", "pose": "ready", "d": 0.45 }
+            ],
+            "touches": [
+              { "t": 1.6, "a": "P1", "act": "hit", "b": "b1" },
+              { "t": 2.5, "a": "D1", "act": "dig", "b": "b1" },
+              { "t": 4.0, "a": "P1", "act": "catch", "b": "b1" },
+              { "t": 3.6, "a": "P2", "act": "hit", "b": "b2" },
+              { "t": 4.5, "a": "D2", "act": "dig", "b": "b2" },
+              { "t": 6.0, "a": "P2", "act": "catch", "b": "b2" }
+            ],
+            "cues": [
+              { "t": 1.1, "d": 1.2, "cp": 0, "a": "D1" },
+              { "t": 2.6, "d": 1.4, "cp": 1, "a": "D1" }
+            ],
+            "marks": [{ "t": 1.6, "label": "Schlag: Füße stehen" }],
+            "wrong": {
+              "label": "Zu spät: Der Abwehrspieler läuft beim Schlag noch",
+              "moves": [
+                { "a": "D1", "t": 1.4, "to": [-1.4, 7.0], "style": "shuffle", "d": 0.8 },
+                { "a": "D2", "t": 3.4, "to": [2.6, 7.0], "style": "shuffle", "d": 0.8 }
+              ],
+              "poses": [],
+              "cues": [{ "t": 1.6, "d": 1.6, "text": "Der Schlag trifft auf einen laufenden Spieler – der Ball kommt seitlich, die Abwehr wird ungenau.", "a": "D1" }]
+            }
+          }
+        },
+        {
+          "level": "mittel",
+          "name": "Trainer auf dem Kasten zeigt die Richtung",
+          "description": "Der Trainer steht auf dem Kasten gegenüber unserer Position 3 und schlägt abwechselnd links oder rechts neben die Abwehrspielerin, die in der Mitte zwischen zwei Hütchen (3 m Abstand) startet. Vor jedem Schlag dreht er Schulterachse und Schlagarm deutlich in die Zielrichtung. Die Abwehrspielerin liest die Drehung, verschiebt sich, steht im Treffmoment und spielt hoch in die Zuspielzone. Die Zuspielerin spielt den Ball weiter nach außen. 6 Bälle, dann Wechsel; 2–3 Abwehrspieler rotieren.",
+          "progression": "Trainer dreht die Schulter später und schlägt fester; dritte Zone kurz vor der Abwehrspielerin.",
+          "regression": "Trainer kündigt die Seite mit Handzeichen an; nur eine Seite pro Serie.",
+          "constraints": ["Start immer in der Mitte zwischen den Hütchen", "Verschieben erst ab der Körperdrehung des Trainers", "Abwehr in die Zuspielzone"],
+          "coachingPoints": [
+            "Lies die Schulter des Trainers: Sie zeigt dir die Zone, in die der Ball kommt.",
+            "Bring dich in die Linie des Balls und steh, bevor die Hand den Ball trifft.",
+            "Schick den Ball hoch in die Zone der Zuspielerin."
+          ],
+          "animation": {
+            "view": "full",
+            "actors": [
+              { "id": "T", "team": "C", "g": "m", "label": "T", "pos": [0, -1.5] },
+              { "id": "D", "team": "A", "g": "f", "label": "D", "pos": [0, 6.3] },
+              { "id": "Z", "team": "A", "g": "m", "label": "Z", "pos": [1.5, 0.8] }
+            ],
+            "objects": [
+              { "kind": "box", "pos": [0, -1.5] },
+              { "kind": "zone", "rect": [0.3, 0.3, 2.7, 2.5], "label": "Zuspielzone", "color": "green" },
+              { "kind": "cone", "pos": [-1.5, 6.3] },
+              { "kind": "cone", "pos": [1.5, 6.3] }
+            ],
+            "moves": [
+              { "a": "D", "t": 0.9, "to": [-1.3, 6.3], "style": "shuffle", "d": 0.55 },
+              { "a": "D", "t": 4.4, "to": [0, 6.3], "style": "shuffle", "d": 0.55 },
+              { "a": "D", "t": 5.4, "to": [1.3, 6.3], "style": "shuffle", "d": 0.55 }
+            ],
+            "poses": [
+              { "t": 1.5, "a": "D", "pose": "ready", "d": 0.4 },
+              { "t": 6.0, "a": "D", "pose": "ready", "d": 0.4 }
+            ],
+            "touches": [
+              { "t": 1.8, "a": "T", "act": "hit", "b": "b1" },
+              { "t": 2.85, "a": "D", "act": "dig", "b": "b1" },
+              { "t": 4.35, "a": "Z", "act": "set", "b": "b1", "to": [-3.2, 1.2], "d": 1.4 },
+              { "t": 6.3, "a": "T", "act": "hit", "b": "b2" },
+              { "t": 7.35, "a": "D", "act": "dig", "b": "b2" },
+              { "t": 8.85, "a": "Z", "act": "set", "b": "b2", "to": [-3.2, 1.2], "d": 1.4 }
+            ],
+            "cues": [
+              { "t": 0.6, "d": 1.2, "cp": 0, "a": "D" },
+              { "t": 1.5, "d": 1.2, "cp": 1, "a": "D" },
+              { "t": 2.9, "d": 1.4, "cp": 2, "a": "D" }
+            ],
+            "marks": [
+              { "t": 0.8, "label": "Schulter dreht: Richtung lesen" },
+              { "t": 1.8, "label": "Schlag: stehen" }
+            ],
+            "wrong": {
+              "label": "Losgelaufen erst beim Schlag",
+              "moves": [
+                { "a": "D", "t": 1.9, "to": [-1.3, 6.3], "style": "shuffle", "d": 0.7 },
+                { "a": "D", "t": 4.4, "to": [0, 6.3], "style": "shuffle", "d": 0.55 },
+                { "a": "D", "t": 6.4, "to": [1.3, 6.3], "style": "shuffle", "d": 0.7 }
+              ],
+              "poses": [],
+              "cues": [{ "t": 2.0, "d": 1.6, "text": "Start erst beim Schlag: Der Ball kommt an, während die Füße noch rutschen.", "a": "D" }]
+            }
+          }
+        },
+        {
+          "level": "schwer",
+          "name": "Echter Angriff: Anlauf und Schulter lesen",
+          "description": "Gegenüber stellt eine Zuspielerin hoch auf deren Position 4, ein Angreifer schlägt mit etwa 70 % wahlweise die Linie (zu unserer Position 1) oder die Diagonale (zu unserer Position 5). Zwei Abwehrspieler starten auf den Positionen 1 und 5, lesen Anlaufwinkel und Schlagschulter, korrigieren ihre Position und stehen im Treffmoment. Abwehr in die Zuspielzone, unsere Zuspielerin spielt weiter nach außen. Angreifer wechseln nach 6 Bällen.",
+          "progression": "Angreifer schlagen mit voller Kraft oder mischen Lobs ein; ein Einerblock auf unserer Position 2 kommt dazu.",
+          "regression": "Angriff aus dem Stand nach Zuwurf; Angreifer schlagen nur die Diagonale.",
+          "constraints": ["Angreifer wählt frei Linie oder Diagonale", "Abwehrspieler dürfen sich erst ab dem Anlauf bewegen", "Punkt für die Abwehr bei Ball in der Zuspielzone"],
+          "coachingPoints": [
+            "Schau auf den Anlaufweg: Wohin der Angreifer läuft, dahin schlägt er meist.",
+            "Springt der Angreifer ab, stehst du – Gewicht vorn auf den Fußballen.",
+            "Harte Bälle nur abprallen lassen – Ziel ist die Zone der Zuspielerin."
+          ],
+          "animation": {
+            "view": "full",
+            "actors": [
+              { "id": "ZB", "team": "B", "g": "f", "label": "Z", "pos": [-1.5, -0.8] },
+              { "id": "H", "team": "B", "g": "m", "label": "H", "pos": [4.0, -3.5] },
+              { "id": "D1", "team": "A", "g": "m", "label": "D", "pos": [3.0, 6.5] },
+              { "id": "D5", "team": "A", "g": "f", "label": "D", "pos": [-3.0, 6.3] },
+              { "id": "Z", "team": "A", "g": "f", "label": "Z", "pos": [1.5, 0.8] }
+            ],
+            "objects": [
+              { "kind": "zone", "rect": [0.3, 0.3, 2.7, 2.5], "label": "Zuspielzone", "color": "green" }
+            ],
+            "moves": [
+              { "a": "H", "t": 1.3, "to": [3.3, -0.9], "style": "approach", "d": 0.9 },
+              { "a": "D1", "t": 1.6, "to": [3.3, 6.0], "style": "shuffle", "d": 0.4 },
+              { "a": "H", "t": 3.0, "to": [4.2, -3.6], "style": "back", "d": 1.4 },
+              { "a": "H", "t": 5.3, "to": [3.0, -1.0], "style": "approach", "d": 0.9 },
+              { "a": "D5", "t": 5.6, "to": [-2.6, 5.8], "style": "shuffle", "d": 0.45 }
+            ],
+            "touches": [
+              { "t": 0.95, "a": "ZB", "act": "set", "b": "b1" },
+              { "t": 2.4, "a": "H", "act": "attack", "b": "b1" },
+              { "t": 3.0, "a": "D1", "act": "dig", "b": "b1" },
+              { "t": 4.5, "a": "Z", "act": "set", "b": "b1", "to": [-3.2, 1.2], "d": 1.4 },
+              { "t": 4.95, "a": "ZB", "act": "set", "b": "b2" },
+              { "t": 6.4, "a": "H", "act": "attack", "b": "b2" },
+              { "t": 7.05, "a": "D5", "act": "dig", "b": "b2" },
+              { "t": 8.55, "a": "Z", "act": "set", "b": "b2", "to": [-3.2, 1.2], "d": 1.4 }
+            ],
+            "cues": [
+              { "t": 1.2, "d": 1.2, "cp": 0, "a": "D1" },
+              { "t": 2.0, "d": 1.0, "cp": 1, "a": "D1" },
+              { "t": 3.1, "d": 1.4, "cp": 2, "a": "D1" }
+            ],
+            "marks": [
+              { "t": 1.3, "label": "Anlauf zeigt die Linie" },
+              { "t": 5.3, "label": "Anlauf zeigt die Diagonale" }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "abw-fallschule",
+      "title": "Fallschule Abwehr: seitlich abrollen statt aufprallen",
+      "summary": "Schrittweiser Aufbau sicherer Fall- und Abrolltechniken für die Feldabwehr – vom seitlichen Abrollen auf der Matte über Abrollen nach Ballkontakt bis zum flachen Abtauchen nach vorn für Geübte.",
+      "goal": "Die Spieler erreichen tiefe, weit entfernte Bälle, spielen sie hoch und kommen über eine runde Abrollbewegung ohne harten Aufprall und ohne Abstützen mit gestrecktem Arm wieder in die Abwehrstellung.",
+      "rationale": "Wer Angst vor dem Boden hat, bricht die Abwehraktion ab oder fällt unkontrolliert auf Knie, Hüfte oder die ausgestreckte Hand. Eine sichere Fallschule senkt das Verletzungsrisiko und vergrößert den Aktionsradius. Der Aufbau folgt dem Prinzip „erst ohne Ball, dann mit Ball, erst Matte, dann Hallenboden“; das Abtauchen nach vorn bleibt bewusst den Geübten vorbehalten.",
+      "category": "technik",
+      "focus": [
+        { "focus": "feldabwehr", "weight": 3 },
+        { "focus": "athletik", "weight": 1 }
+      ],
+      "levels": ["einsteiger", "freizeit", "mixedliga", "ambitioniert"],
+      "durationMin": 15,
+      "players": { "min": 4, "max": 16 },
+      "courts": 0,
+      "material": ["matten", "baelle", "huetchen"],
+      "intensity": 4,
+      "character": "dynamisch",
+      "contactsPerMin": 1.5,
+      "waitPct": 40,
+      "errors": [
+        { "error": "Der Sturz wird mit gestrecktem Arm und offener Hand abgefangen.", "correction": "Die Arme bleiben vor dem Körper am Ball; der Körper rollt über Gesäß, Rücken und Schulterblatt ab, die Hände bleiben vom Boden weg." },
+        { "error": "Der Spieler fällt aus dem Stand und landet hart auf Knie oder Hüfte.", "correction": "Erst tief werden: großer Ausfallschritt, Gesäß dicht an die Ferse setzen – die Fallhöhe beträgt dann nur noch wenige Zentimeter." },
+        { "error": "Der Kopf schlägt beim Abrollen nach hinten auf den Boden.", "correction": "Kinn zur Brust nehmen und über die diagonale Schulter rollen, nicht gerade über den Hinterkopf." },
+        { "error": "Abrollen beginnt vor dem Ballkontakt, der Ball wird nicht mehr gespielt.", "correction": "Erst den Ball spielen, dann fallen – der Ballkontakt passiert noch auf den Füßen bzw. im tiefen Ausfallschritt." }
+      ],
+      "questions": [
+        "Was war bei deinem ruhigsten Abrollen anders als beim lautesten?",
+        "Wo ist der Ball, wenn dein Körper den Boden berührt?",
+        "Wie schnell stehst du nach dem Abrollen wieder bereit für den nächsten Ball?"
+      ],
+      "mixedHints": [
+        "Die Variante richtet sich nach Erfahrung und Körpergefühl, nicht nach Geschlecht: Wer neu ist, bleibt länger auf der Matte; Erfahrene üben parallel die schwere Variante auf eigenen Matten.",
+        "Schwerere und größere Spieler brauchen beim Abtauchen nach vorn mehr Bremsweg – für sie erst nach sicherem seitlichem Abrollen einführen."
+      ],
+      "safety": [
+        "Leicht und mittel zuerst auf Matten; erst auf den Hallenboden wechseln, wenn das Abrollen leise und ohne Handabstützen gelingt.",
+        "Das Abtauchen nach vorn (schwere Variante) nur für Geübte und nur auf Matten; kein Hechtsprung mit Flugphase, keine Hechtrolle für Einsteiger.",
+        "Knieschoner empfehlen; Mattenränder und Fallrichtung frei von Bällen, Bänken und Mitspielern halten (mind. 2 m Raum)."
+      ],
+      "tags": ["Feldabwehr", "Fallschule", "Abrollen", "Verletzungsprävention"],
+      "variants": [
+        {
+          "level": "leicht",
+          "name": "Seitliches Abrollen aus dem Ausfallschritt",
+          "description": "Auf Matten ohne Ball: aus der Abwehrstellung großer seitlicher Ausfallschritt, Gesäß dicht neben der Ferse absetzen, über Gesäß, unteren Rücken und das gegenüberliegende Schulterblatt rollen, Beine schwingen mit. Über die Knie zurück in die Abwehrstellung. Abwechselnd nach links und rechts, je 6 Wiederholungen. Danach mit Ball in den Händen, den man beim Rollen vor dem Körper hält.",
+          "progression": "Ball wird vom Partner seitlich am Boden hingelegt und vor dem Abrollen berührt; Abrollen aus einem kurzen Sidestep heraus.",
+          "regression": "Aus dem Sitz rückwärts-seitlich abrollen, ohne Ausfallschritt; nur die bevorzugte Seite.",
+          "constraints": ["Nur auf Matten", "Keine Hand am Boden", "Nach jedem Abrollen zurück in die Abwehrstellung"],
+          "coachingPoints": [
+            "Setz dich so nah an die Ferse, dass kaum Fallhöhe bleibt.",
+            "Roll über die Matte wie ein Ball – rund, ohne Kanten.",
+            "Die Hände bleiben vorn am gedachten Ball, nicht am Boden."
+          ],
+          "animation": {
+            "view": "half",
+            "noNet": true,
+            "actors": [
+              { "id": "S1", "team": "A", "g": "f", "label": "1", "pos": [-2.5, 4.5] },
+              { "id": "S2", "team": "A", "g": "m", "label": "2", "pos": [0, 4.5] },
+              { "id": "S3", "team": "A", "g": "f", "label": "3", "pos": [2.5, 4.5] }
+            ],
+            "objects": [
+              { "kind": "mat", "rect": [-3.5, 3.5, -1.5, 5.5] },
+              { "kind": "mat", "rect": [-1.0, 3.5, 1.0, 5.5] },
+              { "kind": "mat", "rect": [1.5, 3.5, 3.5, 5.5] }
+            ],
+            "poses": [
+              { "t": 0.5, "a": "S1", "pose": "ready", "d": 1.0 },
+              { "t": 1.5, "a": "S1", "pose": "sidelunge", "d": 0.8 },
+              { "t": 2.3, "a": "S1", "pose": "sit", "d": 0.7 },
+              { "t": 3.0, "a": "S1", "pose": "lie", "d": 0.8 },
+              { "t": 3.8, "a": "S1", "pose": "kneel", "d": 0.7 },
+              { "t": 4.5, "a": "S1", "pose": "ready", "d": 0.8 },
+              { "t": 1.0, "a": "S2", "pose": "ready", "d": 1.0 },
+              { "t": 2.0, "a": "S2", "pose": "sidelunge", "d": 0.8 },
+              { "t": 2.8, "a": "S2", "pose": "sit", "d": 0.7 },
+              { "t": 3.5, "a": "S2", "pose": "lie", "d": 0.8 },
+              { "t": 4.3, "a": "S2", "pose": "kneel", "d": 0.7 },
+              { "t": 5.0, "a": "S2", "pose": "ready", "d": 0.8 },
+              { "t": 1.5, "a": "S3", "pose": "ready", "d": 1.0 },
+              { "t": 2.5, "a": "S3", "pose": "sidelunge", "d": 0.8 },
+              { "t": 3.3, "a": "S3", "pose": "sit", "d": 0.7 },
+              { "t": 4.0, "a": "S3", "pose": "lie", "d": 0.8 },
+              { "t": 4.8, "a": "S3", "pose": "kneel", "d": 0.7 },
+              { "t": 5.5, "a": "S3", "pose": "ready", "d": 0.8 }
+            ],
+            "cues": [
+              { "t": 1.5, "d": 1.2, "cp": 0, "a": "S1" },
+              { "t": 2.8, "d": 1.4, "cp": 1, "a": "S1" },
+              { "t": 3.5, "d": 1.4, "cp": 2, "a": "S2" }
+            ],
+            "marks": [{ "t": 2.3, "label": "Gesäß dicht an der Ferse" }],
+            "wrong": {
+              "label": "Sturz mit gestrecktem Arm abgefangen",
+              "poses": [
+                { "t": 0.5, "a": "S1", "pose": "ready", "d": 1.0 },
+                { "t": 1.5, "a": "S1", "pose": "sidelunge", "d": 0.6 },
+                { "t": 2.1, "a": "S1", "pose": "pushup", "d": 0.9 },
+                { "t": 3.0, "a": "S1", "pose": "lie", "d": 0.8 },
+                { "t": 3.8, "a": "S1", "pose": "kneel", "d": 0.7 },
+                { "t": 4.5, "a": "S1", "pose": "ready", "d": 0.8 },
+                { "t": 1.0, "a": "S2", "pose": "ready", "d": 1.0 },
+                { "t": 2.0, "a": "S2", "pose": "sidelunge", "d": 0.8 },
+                { "t": 2.8, "a": "S2", "pose": "sit", "d": 0.7 },
+                { "t": 3.5, "a": "S2", "pose": "lie", "d": 0.8 },
+                { "t": 4.3, "a": "S2", "pose": "kneel", "d": 0.7 },
+                { "t": 5.0, "a": "S2", "pose": "ready", "d": 0.8 },
+                { "t": 1.5, "a": "S3", "pose": "ready", "d": 1.0 },
+                { "t": 2.5, "a": "S3", "pose": "sidelunge", "d": 0.8 },
+                { "t": 3.3, "a": "S3", "pose": "sit", "d": 0.7 },
+                { "t": 4.0, "a": "S3", "pose": "lie", "d": 0.8 },
+                { "t": 4.8, "a": "S3", "pose": "kneel", "d": 0.7 },
+                { "t": 5.5, "a": "S3", "pose": "ready", "d": 0.8 }
+              ],
+              "cues": [{ "t": 2.1, "d": 1.6, "text": "Gestreckter Arm fängt den Sturz ab: Belastung für Handgelenk, Ellbogen und Schulter.", "a": "S1" }]
+            }
+          }
+        },
+        {
+          "level": "mittel",
+          "name": "Abrollen nach Ballkontakt auf seitlichen Anwurf",
+          "description": "Paare, Partner wirft aus 4 m den Ball tief und 1,5–2 m seitlich neben den Abwehrspieler. Dieser geht mit Sidestep und Ausfallschritt zum Ball, spielt ihn hoch zum Partner zurück und rollt danach in Laufrichtung ab. Sofort aufstehen, zurück zur Startmarke. Seiten abwechseln, 6 Bälle, dann Wechsel. Zuerst neben Matten, dann auf dem Hallenboden.",
+          "progression": "Anwurf weiter weg (2,5 m) und flacher; Partner wirft ohne Ansage nach links oder rechts.",
+          "regression": "Anwurf nur 1 m seitlich, Abrollen weiter auf der Matte; Ball nach dem Kontakt fangen lassen.",
+          "constraints": ["Erst Ballkontakt, dann abrollen", "Ball muss den Partner in Fanghöhe erreichen", "Abrollen in Laufrichtung"],
+          "coachingPoints": [
+            "Erst zum Ball, dann fallen: Der Ball fliegt hoch zum Partner, bevor du rollst.",
+            "Roll in die Richtung weiter, in die du gelaufen bist."
+          ],
+          "animation": {
+            "view": "half",
+            "noNet": true,
+            "actors": [
+              { "id": "P1", "team": "A", "g": "m", "label": "P", "pos": [-2.5, 2.0] },
+              { "id": "S1", "team": "A", "g": "f", "label": "S", "pos": [-2.5, 6.0] },
+              { "id": "P2", "team": "A", "g": "f", "label": "P", "pos": [2.5, 2.0] },
+              { "id": "S2", "team": "A", "g": "m", "label": "S", "pos": [2.5, 6.0] }
+            ],
+            "objects": [
+              { "kind": "mat", "rect": [-4.5, 5.0, -0.8, 7.0] },
+              { "kind": "mat", "rect": [0.8, 5.0, 4.5, 7.0] }
+            ],
+            "moves": [
+              { "a": "S1", "t": 1.2, "to": [-3.8, 6.0], "style": "shuffle", "d": 0.6 },
+              { "a": "S1", "t": 4.7, "to": [-2.5, 6.0], "style": "jog", "d": 0.7 },
+              { "a": "S2", "t": 3.7, "to": [3.8, 6.0], "style": "shuffle", "d": 0.6 },
+              { "a": "S2", "t": 7.2, "to": [2.5, 6.0], "style": "jog", "d": 0.7 }
+            ],
+            "touches": [
+              { "t": 1.0, "a": "P1", "act": "toss", "b": "b1" },
+              { "t": 2.1, "a": "S1", "act": "dig", "b": "b1" },
+              { "t": 3.6, "a": "P1", "act": "catch", "b": "b1" },
+              { "t": 3.5, "a": "P2", "act": "toss", "b": "b2" },
+              { "t": 4.6, "a": "S2", "act": "dig", "b": "b2" },
+              { "t": 6.1, "a": "P2", "act": "catch", "b": "b2" }
+            ],
+            "poses": [
+              { "t": 2.5, "a": "S1", "pose": "sit", "d": 0.5 },
+              { "t": 3.0, "a": "S1", "pose": "lie", "d": 0.7 },
+              { "t": 3.7, "a": "S1", "pose": "kneel", "d": 0.5 },
+              { "t": 5.0, "a": "S2", "pose": "sit", "d": 0.5 },
+              { "t": 5.5, "a": "S2", "pose": "lie", "d": 0.7 },
+              { "t": 6.2, "a": "S2", "pose": "kneel", "d": 0.5 }
+            ],
+            "cues": [
+              { "t": 1.8, "d": 1.2, "cp": 0, "a": "S1" },
+              { "t": 3.0, "d": 1.4, "cp": 1, "a": "S1" }
+            ],
+            "marks": [{ "t": 2.1, "label": "Ballkontakt, dann abrollen" }]
+          }
+        },
+        {
+          "level": "schwer",
+          "name": "Abtauchen nach vorn mit Abfangen (nur Geübte)",
+          "description": "Für Spieler, die seitlich sicher abrollen. Der Trainer wirft aus 2 m Entfernung zum Netz kurze, tiefe Bälle 2–3 m vor den Abwehrspieler. Dieser sprintet nach vorn, spielt den Ball im letzten Schritt hoch in die Feldmitte, fängt sich mit beiden Händen und Unterarmen dicht unter den Schultern ab und gleitet flach auf Brust und Bauch aus (kein Hechtsprung mit Flugphase). Zwei Spieler im Wechsel, je 4 Bälle, nur auf Matten.",
+          "progression": "Anwurf kürzer und tiefer, sodass der Ball nur noch im Abtauchen erreichbar ist; danach auf dem Hallenboden mit Knieschonern.",
+          "regression": "Ball im tiefen Ausfallschritt spielen und mit dem seitlichen Abrollen aus der mittleren Variante abschließen.",
+          "constraints": ["Nur auf Matten", "Kein Absprung, keine Flugphase", "Ball wird vor dem Bodenkontakt gespielt"],
+          "coachingPoints": [
+            "Spiel den Ball hoch zur Feldmitte, bevor der Körper den Boden berührt.",
+            "Gleite flach über die Matte weiter wie ein Surfbrett über das Wasser."
+          ],
+          "animation": {
+            "view": "half",
+            "noNet": true,
+            "actors": [
+              { "id": "T", "team": "C", "g": "m", "label": "T", "pos": [-0.5, 1.5] },
+              { "id": "S", "team": "A", "g": "m", "label": "S", "pos": [0.3, 6.5] },
+              { "id": "S2", "team": "A", "g": "f", "label": "S", "pos": [-2.3, 6.5] }
+            ],
+            "objects": [
+              { "kind": "mat", "rect": [-0.6, 3.0, 1.2, 5.5] },
+              { "kind": "mat", "rect": [-3.0, 3.0, -1.2, 5.5] }
+            ],
+            "moves": [
+              { "a": "S", "t": 1.1, "to": [0.3, 4.2], "style": "sprint", "d": 0.7 },
+              { "a": "S", "t": 4.6, "to": [0.3, 6.5], "style": "back", "d": 1.2 },
+              { "a": "S2", "t": 5.1, "to": [-2.1, 4.2], "style": "sprint", "d": 0.7 },
+              { "a": "S2", "t": 8.6, "to": [-2.3, 6.5], "style": "back", "d": 1.2 }
+            ],
+            "touches": [
+              { "t": 1.0, "a": "T", "act": "toss", "b": "b1" },
+              { "t": 2.1, "a": "S", "act": "dig", "b": "b1", "to": [0, 2.8], "d": 1.4 },
+              { "t": 5.0, "a": "T", "act": "toss", "b": "b2" },
+              { "t": 6.1, "a": "S2", "act": "dig", "b": "b2", "to": [-0.8, 2.8], "d": 1.4 }
+            ],
+            "poses": [
+              { "t": 2.45, "a": "S", "pose": "pushup", "d": 0.6 },
+              { "t": 3.05, "a": "S", "pose": "lie", "d": 0.6 },
+              { "t": 3.65, "a": "S", "pose": "kneel", "d": 0.5 },
+              { "t": 6.45, "a": "S2", "pose": "pushup", "d": 0.6 },
+              { "t": 7.05, "a": "S2", "pose": "lie", "d": 0.6 },
+              { "t": 7.65, "a": "S2", "pose": "kneel", "d": 0.5 }
+            ],
+            "cues": [
+              { "t": 1.5, "d": 1.2, "cp": 0, "a": "S" },
+              { "t": 2.7, "d": 1.4, "cp": 1, "a": "S" }
+            ],
+            "marks": [{ "t": 2.1, "label": "Kontakt – dann abfangen und gleiten" }]
+          }
+        }
+      ]
+    },
+    {
+      "id": "abw-pritschen-abwehr",
+      "title": "Obere Abwehr: hohe Bälle pritschen statt baggern",
+      "summary": "Bälle auf Brust- bis Kopfhöhe werden mit oberem Zuspiel abgewehrt statt mit hochgerissenem Bagger – vom Partnerwurf über den Trainer auf dem Kasten bis zur Abwehr gegen echte Angriffe.",
+      "goal": "Die Spieler entscheiden je nach Ballhöhe zwischen oberer Abwehr und Bagger und spielen Bälle über Schulterhöhe mit stabilem Fingerkontakt hoch in die Feldmitte bzw. zur Zuspielerin.",
+      "rationale": "Bälle auf Kopfhöhe sind im Amateurbereich häufig, weil Angriffe bei 2,35 m Netzhöhe oft flach und nicht steil kommen. Gebaggert springen sie meist nach hinten weg. Die Übung baut den Fingerkontakt zunächst mit planbaren Würfen auf und verlagert dann die Entscheidung oben/unten in eine realistische Abwehrsituation. Die Ballhöhe als Auslöser hält den Fokus auf der Wahrnehmung statt auf der Technik.",
+      "category": "technik",
+      "focus": [
+        { "focus": "feldabwehr", "weight": 3 },
+        { "focus": "zuspiel", "weight": 1 }
+      ],
+      "levels": ["einsteiger", "freizeit", "mixedliga"],
+      "durationMin": 12,
+      "players": { "min": 4, "max": 12 },
+      "courts": 1,
+      "material": ["baelle", "netz", "kasten", "huetchen"],
+      "intensity": 4,
+      "character": "dynamisch",
+      "contactsPerMin": 3,
+      "waitPct": 35,
+      "errors": [
+        { "error": "Bälle über Schulterhöhe werden mit hochgerissenen Baggerarmen gespielt und fliegen nach hinten ins Aus.", "correction": "Ist der Ball über der Schulter, gehen die Hände nach oben: oberes Zuspiel vor der Stirn." },
+        { "error": "Die Hände kommen zu spät und sind weich, harte Bälle rutschen durch die Finger.", "correction": "Hände früh über der Stirn bereithalten, Finger fest gespannt, der Ball prallt aus der festen Handschale ab." },
+        { "error": "Der Ball wird in den Händen geführt oder kurz festgehalten.", "correction": "Nur abprallen lassen und Richtung über die Körperstellung geben – kein Ausholen mit den Händen." }
+      ],
+      "questions": [
+        "Ab welcher Ballhöhe nimmst du die Hände statt der Arme?",
+        "Wohin fliegt der Ball, wenn du ihn über Schulterhöhe baggerst?",
+        "Wie fest müssen deine Finger sein, damit der Ball nicht durchrutscht?"
+      ],
+      "mixedHints": [
+        "Wurf- und Schlaghärte richtet sich nach dem Können der Abwehrspielerin: Erfahrene bekommen harte, flache Bälle, Neue zunächst weiche, hohe Bälle – gleichzeitig auf zwei Feldhälften möglich.",
+        "Spieler mit großer Reichhöhe können Bälle noch oben spielen, die andere schon baggern müssen; die Entscheidungsgrenze ist die eigene Schulter, nicht eine feste Höhe."
+      ],
+      "safety": [
+        "Fingerverletzungen vorbeugen: Hände vor dem Ballkontakt geformt bereithalten, harte Schläge erst nach sicheren Würfen; bei Fingerproblemen tapen oder baggern lassen.",
+        "Schläge auf Kopfhöhe in der mittleren und schweren Variante dosieren (etwa 60–70 %) und nur auf Spieler, die die Hände schon oben haben.",
+        "Regelhinweis: Beim ersten Teamkontakt sind aufeinanderfolgende Berührungen innerhalb einer Aktion erlaubt, Fangen oder Führen bleibt Fehler. Wie streng obere Abwehr in der Mixedrunde gepfiffen wird, ist nicht einheitlich – vor der Saison klären."
+      ],
+      "tags": ["Feldabwehr", "Obere Abwehr", "Pritschen", "Entscheidung"],
+      "variants": [
+        {
+          "level": "leicht",
+          "name": "Partnerwurf auf Stirnhöhe",
+          "description": "Paare auf derselben Feldhälfte, 4–5 m Abstand. Die Partnerin wirft den Ball beidhändig über Kopf zügig auf Stirnhöhe des Abwehrspielers. Dieser spielt ihn mit oberem Zuspiel hoch zurück, die Partnerin fängt. 10 Würfe, dann Wechsel. Mehrere Paare nebeneinander.",
+          "progression": "Würfe flacher und schneller; jeder dritte Wurf geht auf Brusthöhe, dann wird gebaggert.",
+          "regression": "Weicher, hoher Wurf aus 3 m; Abwehrspieler darf vor dem Zuspiel einen Schritt zurück machen.",
+          "constraints": ["Wurf auf Stirnhöhe", "Rückspiel mit oberem Zuspiel", "Partnerin muss den Ball über Kopf fangen können"],
+          "coachingPoints": [
+            "Mach über der Stirn ein Fenster, durch das du den Ball kommen siehst.",
+            "Gib dem Ball so viel Höhe, dass er über dem Kopf der Partnerin ankommt."
+          ],
+          "animation": {
+            "view": "half",
+            "actors": [
+              { "id": "P1", "team": "A", "g": "m", "label": "P", "pos": [-2, 2.0] },
+              { "id": "S1", "team": "A", "g": "f", "label": "D", "pos": [-2, 6.5] },
+              { "id": "P2", "team": "A", "g": "f", "label": "P", "pos": [2, 2.0] },
+              { "id": "S2", "team": "A", "g": "m", "label": "D", "pos": [2, 6.5] }
+            ],
+            "moves": [
+              { "a": "S1", "t": 1.1, "to": [-2, 6.8], "style": "back", "d": 0.4 },
+              { "a": "S2", "t": 2.6, "to": [2, 6.8], "style": "back", "d": 0.4 }
+            ],
+            "touches": [
+              { "t": 1.0, "a": "P1", "act": "throw", "b": "b1" },
+              { "t": 1.9, "a": "S1", "act": "overhead", "b": "b1" },
+              { "t": 3.3, "a": "P1", "act": "catch", "b": "b1" },
+              { "t": 2.5, "a": "P2", "act": "throw", "b": "b2" },
+              { "t": 3.4, "a": "S2", "act": "overhead", "b": "b2" },
+              { "t": 4.8, "a": "P2", "act": "catch", "b": "b2" }
+            ],
+            "cues": [
+              { "t": 1.0, "d": 1.2, "cp": 0, "a": "S1" },
+              { "t": 2.1, "d": 1.4, "cp": 1, "a": "S1" }
+            ],
+            "marks": [{ "t": 1.9, "label": "Ball über Schulter: Hände" }],
+            "wrong": {
+              "label": "Ball über Schulterhöhe gebaggert",
+              "touches": [
+                { "t": 1.0, "a": "P1", "act": "throw", "b": "b1" },
+                { "t": 1.9, "a": "S1", "act": "pass", "b": "b1", "to": [-2.6, 9.6], "d": 1.0 },
+                { "t": 2.5, "a": "P2", "act": "throw", "b": "b2" },
+                { "t": 3.4, "a": "S2", "act": "overhead", "b": "b2" },
+                { "t": 4.8, "a": "P2", "act": "catch", "b": "b2" }
+              ],
+              "cues": [{ "t": 1.7, "d": 1.6, "text": "Baggerarme über Schulterhöhe: Der Ball springt nach hinten weg.", "a": "S1" }]
+            }
+          }
+        },
+        {
+          "level": "mittel",
+          "name": "Trainer vom Kasten: oben oder unten?",
+          "description": "Der Trainer steht auf dem Kasten gegenüber Position 3 und schlägt auf zwei Abwehrspieler (Positionen 5 und 1) wahlweise Bälle auf Kopfhöhe oder tiefe Bälle. Die Abwehrspieler entscheiden selbst: Ball über der Schulter = obere Abwehr, darunter = Bagger. Ziel ist die Zuspielerin in der Zuspielzone, die nach außen weiterspielt. 8 Bälle, dann wechseln zwei neue Abwehrspieler ein.",
+          "progression": "Trainer schlägt fester und flacher; Abwehrspieler starten 1 m tiefer im Feld.",
+          "regression": "Trainer ruft vor dem Schlag „oben“ oder „unten“; nur ein Abwehrspieler.",
+          "constraints": ["Entscheidung oben/unten nach Ballhöhe", "Ziel Zuspielzone", "Trainer schlägt etwa 60 %"],
+          "coachingPoints": [
+            "Fliegt der Ball auf dein Gesicht zu, stehen die Hände schon über der Stirn.",
+            "Unter der Schulter wird die Plattform zur Zuspielerin gedreht.",
+            "Der Ball steigt hoch in die Zone der Zuspielerin."
+          ],
+          "animation": {
+            "view": "full",
+            "actors": [
+              { "id": "T", "team": "C", "g": "m", "label": "T", "pos": [0, -1.5] },
+              { "id": "D5", "team": "A", "g": "f", "label": "D", "pos": [-2.8, 6.0] },
+              { "id": "D1", "team": "A", "g": "m", "label": "D", "pos": [2.8, 6.0] },
+              { "id": "Z", "team": "A", "g": "f", "label": "Z", "pos": [1.5, 0.8] }
+            ],
+            "objects": [
+              { "kind": "box", "pos": [0, -1.5] },
+              { "kind": "zone", "rect": [0.3, 0.3, 2.7, 2.5], "label": "Zuspielzone", "color": "green" }
+            ],
+            "moves": [
+              { "a": "D5", "t": 1.0, "to": [-2.5, 6.2], "style": "shuffle", "d": 0.35 },
+              { "a": "D1", "t": 4.5, "to": [2.4, 6.0], "style": "shuffle", "d": 0.35 }
+            ],
+            "touches": [
+              { "t": 1.5, "a": "T", "act": "hit", "b": "b1" },
+              { "t": 2.4, "a": "D5", "act": "overhead", "b": "b1" },
+              { "t": 3.9, "a": "Z", "act": "set", "b": "b1", "to": [-3.2, 1.2], "d": 1.4 },
+              { "t": 5.0, "a": "T", "act": "hit", "b": "b2" },
+              { "t": 6.05, "a": "D1", "act": "dig", "b": "b2" },
+              { "t": 7.55, "a": "Z", "act": "set", "b": "b2", "to": [-3.2, 1.2], "d": 1.4 }
+            ],
+            "cues": [
+              { "t": 1.3, "d": 1.2, "cp": 0, "a": "D5" },
+              { "t": 5.0, "d": 1.2, "cp": 1, "a": "D1" },
+              { "t": 2.5, "d": 1.4, "cp": 2, "a": "D5" }
+            ],
+            "marks": [
+              { "t": 1.5, "label": "Kopfhöhe: oben" },
+              { "t": 5.0, "label": "Tief: Bagger" }
+            ]
+          }
+        },
+        {
+          "level": "schwer",
+          "name": "Obere Abwehr gegen echten Angriff mit Konter",
+          "description": "Gegenüber greift ein Angreifer nach Zuspiel von deren Position 4 an und schlägt bewusst flach auf Kopf- bis Brusthöhe der Abwehr (Positionen 5, 6, 1). Die Abwehr entscheidet oben oder unten und spielt hoch zur Zuspielerin, die zu unserem Angreifer auf Position 4 stellt; dieser schließt ab. Punkt für die Abwehrseite bei verwertetem Konter.",
+          "progression": "Angreifer schlägt mit voller Kraft; Konter muss in eine Zielzone im gegnerischen Feld.",
+          "regression": "Angriff aus dem Stand nach Zuwurf; Konter wird gefangen statt angegriffen.",
+          "constraints": ["Angriff flach auf Kopf- bis Brusthöhe", "Abwehr entscheidet oben/unten selbst", "Punkt nur bei verwertetem Konter"],
+          "coachingPoints": [
+            "Bleib im festen Handfenster stehen – der Ball prallt hoch in die Feldmitte.",
+            "Ball unter der Schulter? Dann Plattform statt Hände.",
+            "Nach der Abwehr sofort raus aus dem Weg der Zuspielerin."
+          ],
+          "animation": {
+            "view": "full",
+            "actors": [
+              { "id": "ZB", "team": "B", "g": "f", "label": "Z", "pos": [-1.5, -0.8] },
+              { "id": "H", "team": "B", "g": "m", "label": "H", "pos": [4.0, -3.5] },
+              { "id": "D6", "team": "A", "g": "m", "label": "D", "pos": [0, 6.5] },
+              { "id": "D5", "team": "A", "g": "f", "label": "D", "pos": [-3.0, 6.0] },
+              { "id": "Z", "team": "A", "g": "f", "label": "Z", "pos": [1.5, 0.8] },
+              { "id": "A4", "team": "A", "g": "m", "label": "H", "pos": [-4.0, 3.5] }
+            ],
+            "objects": [
+              { "kind": "zone", "rect": [0.3, 0.3, 2.7, 2.5], "label": "Zuspielzone", "color": "green" }
+            ],
+            "moves": [
+              { "a": "H", "t": 1.3, "to": [3.3, -0.9], "style": "approach", "d": 0.9 },
+              { "a": "D6", "t": 1.7, "to": [0.4, 6.6], "style": "shuffle", "d": 0.35 },
+              { "a": "A4", "t": 4.85, "to": [-3.3, 0.9], "style": "approach", "d": 0.95 }
+            ],
+            "touches": [
+              { "t": 0.95, "a": "ZB", "act": "set" },
+              { "t": 2.4, "a": "H", "act": "attack" },
+              { "t": 3.0, "a": "D6", "act": "overhead" },
+              { "t": 4.5, "a": "Z", "act": "set" },
+              { "t": 5.95, "a": "A4", "act": "attack", "to": [1.5, -6.5] }
+            ],
+            "cues": [
+              { "t": 1.8, "d": 1.2, "cp": 0, "a": "D6" },
+              { "t": 3.2, "d": 1.2, "cp": 2, "a": "D6" },
+              { "t": 0.6, "d": 1.2, "cp": 1, "a": "D5" }
+            ],
+            "marks": [
+              { "t": 2.4, "label": "Flacher Angriff auf Kopfhöhe" },
+              { "t": 5.95, "label": "Konter über Position 4" }
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}

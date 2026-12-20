@@ -1,0 +1,4042 @@
+{
+  "exercises": [
+    {
+      "id": "spf-lueckenspiel-wurf-2-2",
+      "title": "Lückenspiel 2:2 – Werfen, Fangen, freie Räume finden",
+      "summary": "Einsteiger-Kleinfeldspiel: Der Ball wird über das Netz geworfen und gefangen, Punkte entstehen durch Würfe in freie Räume. Von Stufe zu Stufe ersetzen Bagger und Pritschen das Fangen.",
+      "goal": "Die Spielenden erkennen freie Räume im gegnerischen Feld, spielen gezielt dorthin und orientieren sich nach dem eigenen Ballkontakt sofort wieder so, dass im eigenen Feld kein Raum offen bleibt.",
+      "rationale": "Fangen und Werfen nehmen den technischen Druck heraus, sodass sich Einsteigende auf die Spielidee konzentrieren können: Ball in den freien Raum, eigenen Raum absichern. Das kleine Feld erzeugt viele Entscheidungen pro Minute. Die Technik wird über die erlaubten Kontaktarten schrittweise eingeführt (Constraint statt Vorgabe), sodass Wahrnehmung und Handlung von Beginn an gekoppelt bleiben.",
+      "category": "spielform",
+      "focus": [
+        {
+          "focus": "spielverstaendnis",
+          "weight": 3
+        },
+        {
+          "focus": "feldabwehr",
+          "weight": 2
+        },
+        {
+          "focus": "kommunikation",
+          "weight": 1
+        }
+      ],
+      "levels": [
+        "einsteiger",
+        "freizeit"
+      ],
+      "durationMin": 12,
+      "players": {
+        "min": 4,
+        "max": 12
+      },
+      "courts": 1,
+      "material": [
+        "baelle",
+        "netz",
+        "huetchen"
+      ],
+      "intensity": 5,
+      "character": "dynamisch",
+      "contactsPerMin": 6,
+      "waitPct": 15,
+      "errors": [
+        {
+          "error": "Der Ball wird immer gerade zum Gegner geworfen – direkt in dessen Arme.",
+          "correction": "Vor dem Wurf ins gegnerische Feld schauen: Wo steht niemand? Dorthin werfen – oft hinten in die Ecke oder kurz hinter das Netz."
+        },
+        {
+          "error": "Nach dem eigenen Wurf bleiben beide dort stehen, wo sie gefangen haben.",
+          "correction": "Nach jedem Kontakt in die Grundaufteilung zurück (eine Person vorn, eine hinten bzw. nebeneinander), bevor der Gegner wirft."
+        },
+        {
+          "error": "Beide laufen zum selben Ball und behindern sich.",
+          "correction": "Wer den Ball nimmt, ruft vor dem Kontakt laut „Ich“; die andere Person macht Platz und bereitet den nächsten Kontakt vor."
+        }
+      ],
+      "questions": [
+        "Wo war im gegnerischen Feld am häufigsten Platz – und warum gerade dort?",
+        "Wie habt ihr euch aufgeteilt, damit im eigenen Feld kein Raum frei bleibt?",
+        "Wann lohnt sich ein kurzer Ball hinter das Netz, wann ein langer in die Ecke?"
+      ],
+      "mixedHints": [
+        "Paare nach Erfahrung mischen: Wer schon Volleyball gespielt hat, übernimmt in „mittel“ und „schwer“ die anspruchsvollere Kontaktart (z. B. Pritschen statt Fangen), Einsteigende dürfen länger fangen.",
+        "Die Regel „Ball im Bogen über das Netz“ begrenzt Wurfhärte und -tempo; so können auch Spielende mit sehr kräftigem Wurf fair mit Einsteigenden spielen."
+      ],
+      "safety": [
+        "Zwischen den beiden Längsfeldern eine Hütchenlinie und mind. 1 m Abstand; Bälle im Nachbarfeld nicht nachlaufen, sondern „Ball!“ rufen und unterbrechen.",
+        "Keine Hechtsprünge auf dem Hallenboden: Bälle, die man nur fallend erreicht, gehen lassen."
+      ],
+      "tags": [
+        "Einsteiger",
+        "Fangen erlaubt",
+        "Werfen",
+        "2:2",
+        "Kleinfeld",
+        "Spielidee"
+      ],
+      "scoring": {
+        "mode": "rally",
+        "target": 11,
+        "note": "Rallyzählung bis 11 (max. 5 min je Satz); danach wechseln die Paare im Uhrzeigersinn den Gegner. Bei mehr als 8 Spielenden wartet ein Paar je Feld und kommt nach jedem Punkt für das verlierende Paar ins Spiel."
+      },
+      "variants": [
+        {
+          "level": "leicht",
+          "name": "Werfen und Fangen auf dem Längsfeld",
+          "description": "2:2 auf einem Längsfeld (4,5 m breit, 6 m tief; zwei Spiele pro Netz). Der Ball wird beidhändig über Kopf im Bogen über das Netz geworfen. Das empfangende Paar fängt, darf einmal zum Partner werfen (zwei Kontakte) und wirft dann zurück. Mit dem Ball in der Hand höchstens ein Schritt. Punkt, wenn der Ball im gegnerischen Feld den Boden berührt.",
+          "progression": "Der erste Kontakt nach dem Wurf über das Netz muss als Bagger zum Partner gespielt werden (Variante mittel).",
+          "regression": "Netz bzw. Zauberschnur auf 2,0 m absenken; Feldtiefe auf 4,5 m verkürzen.",
+          "constraints": [
+            "Wurf beidhändig über Kopf, im Bogen über das Netz",
+            "max. 2 Kontakte pro Paar, Fangen erlaubt",
+            "mit Ball höchstens ein Schritt"
+          ],
+          "coachingPoints": [
+            "Schau vor dem Wurf ins gegnerische Feld und wirf dorthin, wo niemand steht.",
+            "Nach dem Wurf sofort zurück in deinen Bereich – einer vorn, einer hinten.",
+            "Ruf „Ich“, bevor du zum Ball gehst."
+          ],
+          "animation": {
+            "view": "full",
+            "actors": [
+              {
+                "id": "A1",
+                "team": "A",
+                "g": "f",
+                "pos": [
+                  1.3,
+                  2.0
+                ],
+                "label": "1"
+              },
+              {
+                "id": "A2",
+                "team": "A",
+                "g": "m",
+                "pos": [
+                  3.2,
+                  4.4
+                ],
+                "label": "2"
+              },
+              {
+                "id": "B1",
+                "team": "B",
+                "g": "m",
+                "pos": [
+                  3.2,
+                  -2.0
+                ],
+                "label": "1"
+              },
+              {
+                "id": "B2",
+                "team": "B",
+                "g": "f",
+                "pos": [
+                  1.3,
+                  -4.4
+                ],
+                "label": "2"
+              }
+            ],
+            "objects": [
+              {
+                "kind": "line",
+                "from": [
+                  0,
+                  -6
+                ],
+                "to": [
+                  0,
+                  6
+                ],
+                "label": "Kleinfeldgrenze"
+              },
+              {
+                "kind": "line",
+                "from": [
+                  0,
+                  6
+                ],
+                "to": [
+                  4.5,
+                  6
+                ],
+                "label": "Grundlinie 6 m"
+              },
+              {
+                "kind": "line",
+                "from": [
+                  0,
+                  -6
+                ],
+                "to": [
+                  4.5,
+                  -6
+                ]
+              }
+            ],
+            "moves": [
+              {
+                "a": "A2",
+                "t": 1.2,
+                "to": [
+                  3.0,
+                  4.0
+                ],
+                "style": "shuffle"
+              },
+              {
+                "a": "A2",
+                "t": 3.3,
+                "to": [
+                  3.0,
+                  4.6
+                ],
+                "style": "back"
+              },
+              {
+                "a": "A1",
+                "t": 5.2,
+                "to": [
+                  2.0,
+                  1.6
+                ],
+                "style": "jog"
+              },
+              {
+                "a": "B1",
+                "t": 5.0,
+                "to": [
+                  3.4,
+                  -2.8
+                ],
+                "style": "back"
+              },
+              {
+                "a": "B2",
+                "t": 6.2,
+                "to": [
+                  2.4,
+                  -3.0
+                ],
+                "style": "jog"
+              },
+              {
+                "a": "B2",
+                "t": 11.3,
+                "to": [
+                  1.3,
+                  -4.5
+                ],
+                "style": "sprint"
+              }
+            ],
+            "touches": [
+              {
+                "t": 1.0,
+                "a": "B2",
+                "act": "throw"
+              },
+              {
+                "t": 2.2,
+                "a": "A2",
+                "act": "catch"
+              },
+              {
+                "t": 3.0,
+                "a": "A2",
+                "act": "throw"
+              },
+              {
+                "t": 4.0,
+                "a": "A1",
+                "act": "catch"
+              },
+              {
+                "t": 4.8,
+                "a": "A1",
+                "act": "throw"
+              },
+              {
+                "t": 6.0,
+                "a": "B1",
+                "act": "catch"
+              },
+              {
+                "t": 6.8,
+                "a": "B1",
+                "act": "throw"
+              },
+              {
+                "t": 8.0,
+                "a": "A2",
+                "act": "catch"
+              },
+              {
+                "t": 8.8,
+                "a": "A2",
+                "act": "throw"
+              },
+              {
+                "t": 9.8,
+                "a": "A1",
+                "act": "catch"
+              },
+              {
+                "t": 10.6,
+                "a": "A1",
+                "act": "throw",
+                "to": [
+                  0.9,
+                  -5.2
+                ],
+                "d": 1.3
+              }
+            ],
+            "cues": [
+              {
+                "t": 3.2,
+                "d": 1.4,
+                "cp": 2,
+                "a": "A2"
+              },
+              {
+                "t": 5.2,
+                "d": 1.4,
+                "cp": 1,
+                "a": "A1"
+              },
+              {
+                "t": 9.9,
+                "d": 1.5,
+                "cp": 0,
+                "a": "A1"
+              }
+            ],
+            "marks": [
+              {
+                "t": 6.3,
+                "label": "B rückt vor – hinten wird es frei"
+              },
+              {
+                "t": 11.9,
+                "label": "Punkt: Ball im freien Raum"
+              }
+            ]
+          }
+        },
+        {
+          "level": "mittel",
+          "name": "Erster Kontakt Bagger, dann Fangen",
+          "description": "2:2 auf dem Längsfeld (4,5 × 6 m). Der Ball kommt per Wurf über das Netz. Der erste Kontakt ist ein Bagger zum Partner, der den Ball fängt und von dort, wo er gefangen hat, über das Netz zurückwirft. Wer nicht annimmt, läuft während der Annahme an das Netz zur Fangposition.",
+          "progression": "Fangen entfällt: Der zweite Kontakt wird gepritscht, der dritte ist ein Pritschball oder Lob über das Netz (Variante schwer).",
+          "regression": "Einwurf von unten statt über Kopf; Bagger darf auch zu sich selbst hochgespielt und dann gefangen werden.",
+          "constraints": [
+            "1. Kontakt Bagger zum Partner",
+            "2. Kontakt fangen, dann Wurf über das Netz",
+            "wer nicht annimmt, geht ans Netz"
+          ],
+          "coachingPoints": [
+            "Spiel den Bagger hoch vor die Fangposition deines Partners – über Kopfhöhe, vor das Netz.",
+            "Wer nicht annimmt, ist schon unterwegs zum Netz, während der Ball noch fliegt.",
+            "Beobachte, wohin die Gegner nach ihrem Wurf laufen – der Platz dahinter oder davor wird frei."
+          ],
+          "animation": {
+            "view": "full",
+            "actors": [
+              {
+                "id": "A1",
+                "team": "A",
+                "g": "m",
+                "pos": [
+                  3.2,
+                  2.0
+                ],
+                "label": "1"
+              },
+              {
+                "id": "A2",
+                "team": "A",
+                "g": "f",
+                "pos": [
+                  1.3,
+                  4.4
+                ],
+                "label": "2"
+              },
+              {
+                "id": "B1",
+                "team": "B",
+                "g": "f",
+                "pos": [
+                  1.3,
+                  -2.0
+                ],
+                "label": "1"
+              },
+              {
+                "id": "B2",
+                "team": "B",
+                "g": "m",
+                "pos": [
+                  3.2,
+                  -4.4
+                ],
+                "label": "2"
+              }
+            ],
+            "objects": [
+              {
+                "kind": "line",
+                "from": [
+                  0,
+                  -6
+                ],
+                "to": [
+                  0,
+                  6
+                ],
+                "label": "Kleinfeldgrenze"
+              },
+              {
+                "kind": "line",
+                "from": [
+                  0,
+                  6
+                ],
+                "to": [
+                  4.5,
+                  6
+                ],
+                "label": "Grundlinie 6 m"
+              },
+              {
+                "kind": "line",
+                "from": [
+                  0,
+                  -6
+                ],
+                "to": [
+                  4.5,
+                  -6
+                ]
+              }
+            ],
+            "moves": [
+              {
+                "a": "A2",
+                "t": 1.2,
+                "to": [
+                  1.6,
+                  4.8
+                ],
+                "style": "shuffle"
+              },
+              {
+                "a": "A1",
+                "t": 2.0,
+                "to": [
+                  2.4,
+                  1.4
+                ],
+                "style": "jog"
+              },
+              {
+                "a": "B1",
+                "t": 4.7,
+                "to": [
+                  1.0,
+                  -3.0
+                ],
+                "style": "back"
+              },
+              {
+                "a": "B2",
+                "t": 5.0,
+                "to": [
+                  2.6,
+                  -1.6
+                ],
+                "style": "run"
+              },
+              {
+                "a": "A2",
+                "t": 8.2,
+                "to": [
+                  3.4,
+                  4.9
+                ],
+                "style": "run"
+              },
+              {
+                "a": "B2",
+                "t": 8.4,
+                "to": [
+                  3.0,
+                  -4.2
+                ],
+                "style": "back"
+              },
+              {
+                "a": "A1",
+                "t": 9.4,
+                "to": [
+                  2.8,
+                  1.2
+                ],
+                "style": "shuffle"
+              },
+              {
+                "a": "B1",
+                "t": 11.8,
+                "to": [
+                  1.0,
+                  -1.9
+                ],
+                "style": "run"
+              }
+            ],
+            "touches": [
+              {
+                "t": 1.0,
+                "a": "B2",
+                "act": "throw"
+              },
+              {
+                "t": 2.3,
+                "a": "A2",
+                "act": "pass"
+              },
+              {
+                "t": 3.7,
+                "a": "A1",
+                "act": "catch"
+              },
+              {
+                "t": 4.5,
+                "a": "A1",
+                "act": "throw"
+              },
+              {
+                "t": 5.8,
+                "a": "B1",
+                "act": "pass"
+              },
+              {
+                "t": 7.2,
+                "a": "B2",
+                "act": "catch"
+              },
+              {
+                "t": 8.0,
+                "a": "B2",
+                "act": "throw"
+              },
+              {
+                "t": 9.3,
+                "a": "A2",
+                "act": "pass"
+              },
+              {
+                "t": 10.7,
+                "a": "A1",
+                "act": "catch"
+              },
+              {
+                "t": 11.5,
+                "a": "A1",
+                "act": "throw",
+                "to": [
+                  1.0,
+                  -1.0
+                ],
+                "d": 1.1
+              }
+            ],
+            "cues": [
+              {
+                "t": 2.0,
+                "d": 1.4,
+                "cp": 1,
+                "a": "A1"
+              },
+              {
+                "t": 2.4,
+                "d": 1.3,
+                "cp": 0,
+                "a": "A2"
+              },
+              {
+                "t": 10.8,
+                "d": 1.5,
+                "cp": 2,
+                "a": "A1"
+              }
+            ],
+            "marks": [
+              {
+                "t": 8.6,
+                "label": "B weicht nach hinten aus"
+              },
+              {
+                "t": 12.6,
+                "label": "Kurzer Ball hinter das Netz: Punkt"
+              }
+            ]
+          }
+        },
+        {
+          "level": "schwer",
+          "name": "Ohne Fangen: Bagger, Pritschen, Lob",
+          "description": "2:2 auf einem Längsfeld mit 7 m Tiefe. Start mit Aufschlag von unten. Kein Fangen mehr: Bagger – Pritschen – über das Netz gepritscht oder als Lob gespielt (kein harter Schlag). Wer stellt, läuft nach dem Zuspiel sofort zurück in die Abwehr. Punkt durch Ball in den freien Raum.",
+          "progression": "Feldtiefe 9 m; der dritte Kontakt darf als Schlag aus dem Stand gespielt werden.",
+          "regression": "Zweiter Kontakt darf wieder gefangen werden, wenn der Bagger nicht pritschbar ankommt.",
+          "constraints": [
+            "kein Fangen",
+            "3. Kontakt Pritschen oder Lob über das Netz",
+            "Aufschlag von unten"
+          ],
+          "coachingPoints": [
+            "Spiel den dritten Ball dorthin, wo die Gegner gerade nicht hinschauen – meist hinter die Person am Netz.",
+            "Nach dem Zuspiel zwei, drei Schritte zurück: Dein Feld ist wieder halb deins.",
+            "Lies den Körper der Gegner: Wer seitlich zum Netz steht, spielt selten lang."
+          ],
+          "animation": {
+            "view": "full",
+            "actors": [
+              {
+                "id": "A1",
+                "team": "A",
+                "g": "f",
+                "pos": [
+                  1.2,
+                  4.6
+                ],
+                "label": "1"
+              },
+              {
+                "id": "A2",
+                "team": "A",
+                "g": "m",
+                "pos": [
+                  3.3,
+                  4.6
+                ],
+                "label": "2"
+              },
+              {
+                "id": "B1",
+                "team": "B",
+                "g": "m",
+                "pos": [
+                  2.2,
+                  -7.6
+                ],
+                "label": "S"
+              },
+              {
+                "id": "B2",
+                "team": "B",
+                "g": "f",
+                "pos": [
+                  1.2,
+                  -3.5
+                ],
+                "label": "2"
+              }
+            ],
+            "objects": [
+              {
+                "kind": "line",
+                "from": [
+                  0,
+                  -7
+                ],
+                "to": [
+                  0,
+                  7
+                ],
+                "label": "Kleinfeldgrenze"
+              },
+              {
+                "kind": "line",
+                "from": [
+                  0,
+                  7
+                ],
+                "to": [
+                  4.5,
+                  7
+                ],
+                "label": "Grundlinie 7 m"
+              },
+              {
+                "kind": "line",
+                "from": [
+                  0,
+                  -7
+                ],
+                "to": [
+                  4.5,
+                  -7
+                ]
+              }
+            ],
+            "moves": [
+              {
+                "a": "B1",
+                "t": 1.4,
+                "to": [
+                  3.2,
+                  -4.5
+                ],
+                "style": "run"
+              },
+              {
+                "a": "A2",
+                "t": 1.3,
+                "to": [
+                  3.0,
+                  5.0
+                ],
+                "style": "shuffle"
+              },
+              {
+                "a": "A1",
+                "t": 1.6,
+                "to": [
+                  2.2,
+                  0.9
+                ],
+                "style": "run"
+              },
+              {
+                "a": "A2",
+                "t": 3.0,
+                "to": [
+                  3.0,
+                  2.6
+                ],
+                "style": "jog"
+              },
+              {
+                "a": "A1",
+                "t": 4.6,
+                "to": [
+                  1.4,
+                  3.8
+                ],
+                "style": "back"
+              },
+              {
+                "a": "A2",
+                "t": 6.0,
+                "to": [
+                  3.0,
+                  4.4
+                ],
+                "style": "back"
+              },
+              {
+                "a": "B2",
+                "t": 5.8,
+                "to": [
+                  2.0,
+                  -0.9
+                ],
+                "style": "run"
+              },
+              {
+                "a": "B1",
+                "t": 7.4,
+                "to": [
+                  2.8,
+                  -1.3
+                ],
+                "style": "run"
+              },
+              {
+                "a": "A1",
+                "t": 10.7,
+                "to": [
+                  0.9,
+                  5.4
+                ],
+                "style": "run"
+              }
+            ],
+            "touches": [
+              {
+                "t": 1.0,
+                "a": "B1",
+                "act": "underserve"
+              },
+              {
+                "t": 2.8,
+                "a": "A2",
+                "act": "pass"
+              },
+              {
+                "t": 4.3,
+                "a": "A1",
+                "act": "set"
+              },
+              {
+                "t": 5.7,
+                "a": "A2",
+                "act": "set"
+              },
+              {
+                "t": 7.2,
+                "a": "B1",
+                "act": "pass"
+              },
+              {
+                "t": 8.7,
+                "a": "B2",
+                "act": "set"
+              },
+              {
+                "t": 10.0,
+                "a": "B1",
+                "act": "tip",
+                "to": [
+                  0.6,
+                  6.0
+                ],
+                "d": 1.1
+              }
+            ],
+            "cues": [
+              {
+                "t": 4.5,
+                "d": 1.5,
+                "cp": 1,
+                "a": "A1"
+              },
+              {
+                "t": 8.8,
+                "d": 1.4,
+                "cp": 2,
+                "a": "B1"
+              },
+              {
+                "t": 9.9,
+                "d": 1.4,
+                "cp": 0,
+                "a": "B1"
+              }
+            ],
+            "marks": [
+              {
+                "t": 5.7,
+                "label": "Pritschball über das Netz"
+              },
+              {
+                "t": 11.1,
+                "label": "Lob hinter die Abwehr: Punkt B"
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "spf-king-of-the-court",
+      "title": "King/Queen of the Court – Punkte nur auf der Königsseite",
+      "summary": "Mehrere Teams wechseln sich auf einem Feld ab: Nur das Team auf der Königsseite kann punkten, Herausforderer müssen erst einen Ballwechsel gewinnen, um aufzusteigen. Hohe Intensität, schnelle Wechsel, viele Angriffsentscheidungen.",
+      "goal": "Die Spielenden schließen Ballwechsel unter Wettkampfdruck mit einem bewusst gewählten Angriff ab (Schlag, Lob oder Shot in den freien Raum) und stellen sich als kleines Team schnell auf wechselnde Gegner ein.",
+      "rationale": "King/Queen of the Court verbindet hohe Kontaktzahl mit Wettkampfdruck: Jeder Ballwechsel entscheidet über Auf- oder Abstieg. Weil die Herausforderer aufschlagen, muss das Königsteam seine Punkte über den eigenen Angriff nach der Annahme holen – der Angriffsabschluss wird so zum entscheidenden Lernanlass. Kleine Teams zwingen jede Person in alle Spielelemente, und die Wartezeit bleibt kurz, weil sofort das nächste Team nachrückt.",
+      "category": "spielform",
+      "focus": [
+        {
+          "focus": "angriff",
+          "weight": 3
+        },
+        {
+          "focus": "spielverstaendnis",
+          "weight": 2
+        },
+        {
+          "focus": "feldabwehr",
+          "weight": 2
+        },
+        {
+          "focus": "annahme",
+          "weight": 1
+        }
+      ],
+      "levels": [
+        "freizeit",
+        "mixedliga",
+        "ambitioniert"
+      ],
+      "durationMin": 15,
+      "players": {
+        "min": 6,
+        "max": 12
+      },
+      "courts": 1,
+      "material": [
+        "baelle",
+        "netz",
+        "huetchen",
+        "leibchen"
+      ],
+      "intensity": 8,
+      "character": "dynamisch",
+      "contactsPerMin": 4,
+      "waitPct": 35,
+      "errors": [
+        {
+          "error": "Das Königsteam spielt nach der Annahme „sicher“ zurück und verliert die Initiative.",
+          "correction": "Jeden Ballwechsel mit einem gewählten Angriff abschließen: hart in den freien Raum oder als Lob hinter die Abwehr – aber nie ohne Ziel."
+        },
+        {
+          "error": "Herausforderer laufen nach verlorenem Ballwechsel langsam vom Feld, das nächste Team wartet.",
+          "correction": "Wechsel in unter 5 Sekunden: Verlierer laufen seitlich hinaus, neue Herausforderer stehen schon mit Ball an der Grundlinie."
+        },
+        {
+          "error": "Im 2:2 bleiben beide nach dem Angriff vorn, der Gegenangriff fällt ins leere Hinterfeld.",
+          "correction": "Nach dem eigenen Angriff sofort zurück auf die Abwehrposition; die zuspielende Person öffnet zur Seite."
+        }
+      ],
+      "questions": [
+        "Welcher Angriff hat gegen dieses Team am besten funktioniert – und warum?",
+        "Wo im Feld standen die Herausforderer, als ihr gepunktet habt?",
+        "Was ändert sich, wenn ihr nach einem verlorenen Ballwechsel sofort wieder angreifen müsst?"
+      ],
+      "mixedHints": [
+        "Teams mischen und über Leistungsprofile ausbalancieren (z. B. eine Person mit großer Reichhöhe zusammen mit einer Person mit viel Abwehrerfahrung).",
+        "Wer sehr hart schlägt, bekommt als Zusatzaufgabe „Punkt nur mit Lob oder Shot“ – so bleiben die Ballwechsel für alle spielbar."
+      ],
+      "safety": [
+        "Wartende Teams stehen seitlich hinter der Grundlinie der Herausforderer, nicht im Auslauf hinter der Königsseite.",
+        "Nur ein Ball im Spiel; der nächste Ball wird erst nach dem Wechsel von der Grundlinie aus ins Spiel gebracht.",
+        "Bei hoher Intensität nach jeweils 5 min eine kurze Trinkpause einplanen."
+      ],
+      "tags": [
+        "King of the Court",
+        "Queen of the Court",
+        "Mehrfeld-Organisation",
+        "2:2",
+        "3:3",
+        "Punkt nur auf Königsseite",
+        "Angriff"
+      ],
+      "scoring": {
+        "mode": "action",
+        "target": 7,
+        "note": "Die Herausforderer schlagen bzw. werfen auf die Königsseite. Das Königsteam punktet nur, wenn es den Ballwechsel gewinnt; gewinnen die Herausforderer, wechseln sie ohne Punkt auf die Königsseite, ein neues Team rückt nach. Wer zuerst 7 Punkte hat (oder nach 10 min führt), gewinnt. In „schwer“ zählt nur ein Ballwechselgewinn durch den eigenen Angriff."
+      },
+      "variants": [
+        {
+          "level": "leicht",
+          "name": "3:3, Feld 6 m tief, Aufschlag von unten",
+          "description": "3:3 auf voller Breite, die Feldtiefe ist mit Hütchen auf 6 m verkürzt. Die Herausforderer schlagen von unten von der 6-m-Linie auf. Drei Kontakte sind Pflicht, der dritte darf ein Schlag aus dem Stand sein. Nach jedem Ballwechsel steigt das Siegerteam auf bzw. bleibt auf der Königsseite, das nächste Team kommt mit Ball von der Grundlinie.",
+          "progression": "2:2 auf 7 × 7 m, Aufschlag von oben oder unten, Angriff mit Sprung erlaubt (Variante mittel).",
+          "regression": "Herausforderer starten mit einem beidhändigen Einwurf über das Netz statt mit Aufschlag.",
+          "constraints": [
+            "3:3, Feldtiefe 6 m",
+            "Aufschlag der Herausforderer von unten",
+            "3 Kontakte Pflicht"
+          ],
+          "coachingPoints": [
+            "Wähl beim dritten Ball ein Ziel: die Lücke zwischen zwei Abwehrspielenden oder die tiefe Ecke.",
+            "Nach dem eigenen Angriff sofort zurück in die Abwehr – der Ball kann zurückkommen.",
+            "Spiel die Annahme hoch zur Netzmitte, dann hat dein Team alle Angriffsoptionen."
+          ],
+          "animation": {
+            "view": "full",
+            "actors": [
+              {
+                "id": "A1",
+                "team": "A",
+                "g": "f",
+                "pos": [
+                  -2.5,
+                  4.0
+                ],
+                "label": "A"
+              },
+              {
+                "id": "A2",
+                "team": "A",
+                "g": "m",
+                "pos": [
+                  1.8,
+                  1.6
+                ],
+                "label": "Z"
+              },
+              {
+                "id": "A3",
+                "team": "A",
+                "g": "f",
+                "pos": [
+                  2.5,
+                  4.0
+                ],
+                "label": "H"
+              },
+              {
+                "id": "B1",
+                "team": "B",
+                "g": "m",
+                "pos": [
+                  -2.5,
+                  -3.5
+                ]
+              },
+              {
+                "id": "B2",
+                "team": "B",
+                "g": "f",
+                "pos": [
+                  0,
+                  -6.6
+                ],
+                "label": "S"
+              },
+              {
+                "id": "B3",
+                "team": "B",
+                "g": "m",
+                "pos": [
+                  2.5,
+                  -3.5
+                ]
+              },
+              {
+                "id": "W1",
+                "team": "B",
+                "g": "f",
+                "pos": [
+                  6.0,
+                  -7.0
+                ],
+                "label": "W"
+              },
+              {
+                "id": "W2",
+                "team": "B",
+                "g": "m",
+                "pos": [
+                  6.8,
+                  -7.5
+                ],
+                "label": "W"
+              },
+              {
+                "id": "W3",
+                "team": "B",
+                "g": "f",
+                "pos": [
+                  6.0,
+                  -8.0
+                ],
+                "label": "W"
+              }
+            ],
+            "objects": [
+              {
+                "kind": "line",
+                "from": [
+                  -4.5,
+                  6
+                ],
+                "to": [
+                  4.5,
+                  6
+                ],
+                "label": "Grundlinie 6 m"
+              },
+              {
+                "kind": "line",
+                "from": [
+                  -4.5,
+                  -6
+                ],
+                "to": [
+                  4.5,
+                  -6
+                ]
+              },
+              {
+                "kind": "zone",
+                "rect": [
+                  -4.5,
+                  0,
+                  4.5,
+                  6
+                ],
+                "label": "Königsseite",
+                "color": "yellow"
+              }
+            ],
+            "moves": [
+              {
+                "a": "A1",
+                "t": 1.3,
+                "to": [
+                  -2.2,
+                  4.3
+                ],
+                "style": "shuffle"
+              },
+              {
+                "a": "B2",
+                "t": 1.3,
+                "to": [
+                  0,
+                  -4.2
+                ],
+                "style": "run"
+              },
+              {
+                "a": "A2",
+                "t": 1.4,
+                "to": [
+                  1.5,
+                  0.9
+                ],
+                "style": "run"
+              },
+              {
+                "a": "A3",
+                "t": 2.9,
+                "to": [
+                  3.0,
+                  2.0
+                ],
+                "style": "jog"
+              },
+              {
+                "a": "B1",
+                "t": 5.0,
+                "to": [
+                  -2.5,
+                  -3.8
+                ],
+                "style": "shuffle"
+              },
+              {
+                "a": "B3",
+                "t": 5.6,
+                "to": [
+                  0.5,
+                  -0.9
+                ],
+                "style": "run"
+              },
+              {
+                "a": "B2",
+                "t": 7.0,
+                "to": [
+                  -2.2,
+                  -2.2
+                ],
+                "style": "jog"
+              },
+              {
+                "a": "B1",
+                "t": 13.6,
+                "to": [
+                  -1.6,
+                  -4.8
+                ],
+                "style": "run"
+              },
+              {
+                "a": "W1",
+                "t": 14.4,
+                "to": [
+                  3.0,
+                  -6.6
+                ],
+                "style": "jog"
+              }
+            ],
+            "touches": [
+              {
+                "t": 1.0,
+                "a": "B2",
+                "act": "underserve"
+              },
+              {
+                "t": 2.7,
+                "a": "A1",
+                "act": "pass"
+              },
+              {
+                "t": 4.2,
+                "a": "A2",
+                "act": "set"
+              },
+              {
+                "t": 5.5,
+                "a": "A3",
+                "act": "standattack"
+              },
+              {
+                "t": 6.5,
+                "a": "B1",
+                "act": "dig"
+              },
+              {
+                "t": 8.0,
+                "a": "B3",
+                "act": "set"
+              },
+              {
+                "t": 9.4,
+                "a": "B2",
+                "act": "standattack"
+              },
+              {
+                "t": 10.4,
+                "a": "A1",
+                "act": "dig"
+              },
+              {
+                "t": 11.9,
+                "a": "A2",
+                "act": "set"
+              },
+              {
+                "t": 13.3,
+                "a": "A3",
+                "act": "standattack",
+                "to": [
+                  -1.0,
+                  -5.2
+                ],
+                "d": 1.0
+              }
+            ],
+            "cues": [
+              {
+                "t": 2.8,
+                "d": 1.3,
+                "cp": 2,
+                "a": "A1"
+              },
+              {
+                "t": 5.0,
+                "d": 1.4,
+                "cp": 0,
+                "a": "A3"
+              },
+              {
+                "t": 12.0,
+                "d": 1.4,
+                "cp": 0,
+                "a": "A3"
+              }
+            ],
+            "marks": [
+              {
+                "t": 14.3,
+                "label": "Punkt Königsteam"
+              },
+              {
+                "t": 14.5,
+                "label": "Nächste Herausforderer rücken nach"
+              }
+            ]
+          }
+        },
+        {
+          "level": "mittel",
+          "name": "2:2 auf 7 × 7 m mit Sprungangriff",
+          "description": "2:2 auf einem mit Hütchen markierten Feld von 7 × 7 m je Seite. Die Herausforderer schlagen von oben oder unten auf. Angriff mit Anlauf und Sprung erlaubt. Gewinnen die Herausforderer den Ballwechsel, wechseln sie sofort auf die Königsseite; die bisherigen Könige gehen ans Ende der Warteschlange.",
+          "progression": "2:2 auf 8 × 8 m mit freiem Aufschlag; Königsteam punktet nur durch eigenen Angriff (Variante schwer).",
+          "regression": "Feld 6 × 6 m; Angriff nur aus dem Stand oder als Lob.",
+          "constraints": [
+            "2:2, Feld 7 × 7 m",
+            "Aufschlag beliebig",
+            "Wechsel in unter 5 Sekunden"
+          ],
+          "coachingPoints": [
+            "Schau beim Anlauf auf die Abwehr: Wo ist das Feld offen – Linie, Diagonale oder kurz?",
+            "Wer nicht angreift, geht nach dem Zuspiel sofort zurück in die Abwehrposition.",
+            "Herausforderer: Aufschlag auf die Person, die danach angreifen soll."
+          ],
+          "animation": {
+            "view": "full",
+            "actors": [
+              {
+                "id": "A1",
+                "team": "A",
+                "g": "f",
+                "pos": [
+                  -1.6,
+                  4.5
+                ]
+              },
+              {
+                "id": "A2",
+                "team": "A",
+                "g": "m",
+                "pos": [
+                  1.6,
+                  4.5
+                ]
+              },
+              {
+                "id": "B1",
+                "team": "B",
+                "g": "m",
+                "pos": [
+                  1.0,
+                  -7.8
+                ],
+                "label": "S"
+              },
+              {
+                "id": "B2",
+                "team": "B",
+                "g": "f",
+                "pos": [
+                  -1.0,
+                  -4.5
+                ]
+              },
+              {
+                "id": "W1",
+                "team": "B",
+                "g": "m",
+                "pos": [
+                  5.5,
+                  -6.0
+                ],
+                "label": "W"
+              },
+              {
+                "id": "W2",
+                "team": "B",
+                "g": "f",
+                "pos": [
+                  5.5,
+                  -7.0
+                ],
+                "label": "W"
+              }
+            ],
+            "objects": [
+              {
+                "kind": "line",
+                "from": [
+                  -3.5,
+                  -7
+                ],
+                "to": [
+                  -3.5,
+                  7
+                ]
+              },
+              {
+                "kind": "line",
+                "from": [
+                  3.5,
+                  -7
+                ],
+                "to": [
+                  3.5,
+                  7
+                ]
+              },
+              {
+                "kind": "line",
+                "from": [
+                  -3.5,
+                  7
+                ],
+                "to": [
+                  3.5,
+                  7
+                ],
+                "label": "Feld 7 × 7 m"
+              },
+              {
+                "kind": "line",
+                "from": [
+                  -3.5,
+                  -7
+                ],
+                "to": [
+                  3.5,
+                  -7
+                ]
+              },
+              {
+                "kind": "zone",
+                "rect": [
+                  -3.5,
+                  0,
+                  3.5,
+                  7
+                ],
+                "label": "Königsseite",
+                "color": "yellow"
+              }
+            ],
+            "moves": [
+              {
+                "a": "A1",
+                "t": 1.2,
+                "to": [
+                  -1.2,
+                  4.8
+                ],
+                "style": "shuffle"
+              },
+              {
+                "a": "B1",
+                "t": 1.4,
+                "to": [
+                  1.4,
+                  -4.6
+                ],
+                "style": "run"
+              },
+              {
+                "a": "A2",
+                "t": 1.5,
+                "to": [
+                  0.5,
+                  1.0
+                ],
+                "style": "run"
+              },
+              {
+                "a": "A1",
+                "t": 2.8,
+                "to": [
+                  -2.4,
+                  3.6
+                ],
+                "style": "jog"
+              },
+              {
+                "a": "A1",
+                "t": 4.6,
+                "to": [
+                  -1.8,
+                  1.0
+                ],
+                "style": "approach",
+                "d": 0.8
+              },
+              {
+                "a": "A2",
+                "t": 4.3,
+                "to": [
+                  1.2,
+                  4.2
+                ],
+                "style": "back"
+              },
+              {
+                "a": "B2",
+                "t": 5.6,
+                "to": [
+                  -1.4,
+                  -4.8
+                ],
+                "style": "shuffle"
+              },
+              {
+                "a": "A1",
+                "t": 6.0,
+                "to": [
+                  -1.4,
+                  4.2
+                ],
+                "style": "back"
+              },
+              {
+                "a": "B1",
+                "t": 6.3,
+                "to": [
+                  0.0,
+                  -1.2
+                ],
+                "style": "run"
+              },
+              {
+                "a": "B2",
+                "t": 6.5,
+                "to": [
+                  -2.4,
+                  -3.6
+                ],
+                "style": "jog"
+              },
+              {
+                "a": "B2",
+                "t": 8.2,
+                "to": [
+                  -1.6,
+                  -1.0
+                ],
+                "style": "approach",
+                "d": 0.8
+              },
+              {
+                "a": "A2",
+                "t": 9.2,
+                "to": [
+                  2.2,
+                  5.4
+                ],
+                "style": "sprint"
+              },
+              {
+                "a": "W1",
+                "t": 10.6,
+                "to": [
+                  1.0,
+                  -7.6
+                ],
+                "style": "jog"
+              },
+              {
+                "a": "W2",
+                "t": 10.6,
+                "to": [
+                  -1.0,
+                  -5.5
+                ],
+                "style": "jog"
+              },
+              {
+                "a": "A1",
+                "t": 10.6,
+                "to": [
+                  -4.6,
+                  2.0
+                ],
+                "style": "jog"
+              },
+              {
+                "a": "A2",
+                "t": 10.8,
+                "to": [
+                  4.6,
+                  2.0
+                ],
+                "style": "jog"
+              }
+            ],
+            "touches": [
+              {
+                "t": 1.0,
+                "a": "B1",
+                "act": "serve"
+              },
+              {
+                "t": 2.5,
+                "a": "A1",
+                "act": "pass"
+              },
+              {
+                "t": 4.0,
+                "a": "A2",
+                "act": "set"
+              },
+              {
+                "t": 5.5,
+                "a": "A1",
+                "act": "attack"
+              },
+              {
+                "t": 6.15,
+                "a": "B2",
+                "act": "dig"
+              },
+              {
+                "t": 7.6,
+                "a": "B1",
+                "act": "set"
+              },
+              {
+                "t": 9.1,
+                "a": "B2",
+                "act": "attack",
+                "to": [
+                  2.6,
+                  6.2
+                ]
+              }
+            ],
+            "cues": [
+              {
+                "t": 4.6,
+                "d": 1.4,
+                "cp": 0,
+                "a": "A1"
+              },
+              {
+                "t": 4.4,
+                "d": 1.4,
+                "cp": 1,
+                "a": "A2"
+              },
+              {
+                "t": 0.2,
+                "d": 1.2,
+                "cp": 2,
+                "a": "B1"
+              }
+            ],
+            "marks": [
+              {
+                "t": 9.7,
+                "label": "Herausforderer gewinnen den Ballwechsel"
+              },
+              {
+                "t": 10.6,
+                "label": "Wechsel: B auf die Königsseite"
+              }
+            ]
+          }
+        },
+        {
+          "level": "schwer",
+          "name": "2:2 auf 8 × 8 m – Punkt nur durch eigenen Angriff",
+          "description": "2:2 auf 8 × 8 m je Seite, freier Aufschlag der Herausforderer (auch Sprungaufschlag). Die Person am Netz darf blocken. Das Königsteam bekommt den Punkt nur, wenn es den Ballwechsel durch einen eigenen Angriff (Schlag, Lob oder Shot) gewinnt; Fehler der Herausforderer bringen nur den Verbleib auf der Königsseite.",
+          "progression": "Königsteam muss 2 Punkte in Folge holen, um einen Zählerpunkt zu erhalten; Shot in die Tiefe zählt doppelt.",
+          "regression": "Feld 7 × 7 m; jeder gewonnene Ballwechsel der Könige zählt.",
+          "constraints": [
+            "2:2, Feld 8 × 8 m",
+            "freier Aufschlag",
+            "Punkt nur durch eigenen Angriff",
+            "Block erlaubt"
+          ],
+          "coachingPoints": [
+            "Sieh vor dem Absprung, wo der Block steht – und spiel am Block vorbei oder darüber in die Tiefe.",
+            "Gegen Abwehr am Netz ist der Shot in die tiefe Ecke oft stärker als der harte Schlag.",
+            "Nach der Abwehr die Zuspielperson ansprechen: „Hoch!“ heißt Zeit für den Anlauf."
+          ],
+          "animation": {
+            "view": "full",
+            "actors": [
+              {
+                "id": "A1",
+                "team": "A",
+                "g": "f",
+                "pos": [
+                  -1.8,
+                  5.0
+                ]
+              },
+              {
+                "id": "A2",
+                "team": "A",
+                "g": "m",
+                "pos": [
+                  1.8,
+                  5.0
+                ]
+              },
+              {
+                "id": "B1",
+                "team": "B",
+                "g": "m",
+                "pos": [
+                  -1.0,
+                  -8.8
+                ],
+                "label": "S"
+              },
+              {
+                "id": "B2",
+                "team": "B",
+                "g": "f",
+                "pos": [
+                  1.0,
+                  -1.0
+                ],
+                "label": "B"
+              },
+              {
+                "id": "W1",
+                "team": "B",
+                "g": "f",
+                "pos": [
+                  6.0,
+                  -6.5
+                ],
+                "label": "W"
+              },
+              {
+                "id": "W2",
+                "team": "B",
+                "g": "m",
+                "pos": [
+                  6.0,
+                  -7.5
+                ],
+                "label": "W"
+              }
+            ],
+            "objects": [
+              {
+                "kind": "line",
+                "from": [
+                  -4,
+                  -8
+                ],
+                "to": [
+                  -4,
+                  8
+                ]
+              },
+              {
+                "kind": "line",
+                "from": [
+                  4,
+                  -8
+                ],
+                "to": [
+                  4,
+                  8
+                ]
+              },
+              {
+                "kind": "line",
+                "from": [
+                  -4,
+                  8
+                ],
+                "to": [
+                  4,
+                  8
+                ],
+                "label": "Feld 8 × 8 m"
+              },
+              {
+                "kind": "line",
+                "from": [
+                  -4,
+                  -8
+                ],
+                "to": [
+                  4,
+                  -8
+                ]
+              },
+              {
+                "kind": "zone",
+                "rect": [
+                  -4,
+                  0,
+                  4,
+                  8
+                ],
+                "label": "Königsseite",
+                "color": "yellow"
+              }
+            ],
+            "moves": [
+              {
+                "a": "A2",
+                "t": 1.1,
+                "to": [
+                  1.6,
+                  5.3
+                ],
+                "style": "shuffle"
+              },
+              {
+                "a": "B1",
+                "t": 1.6,
+                "to": [
+                  -1.6,
+                  -5.0
+                ],
+                "style": "run"
+              },
+              {
+                "a": "A1",
+                "t": 1.2,
+                "to": [
+                  0.3,
+                  1.0
+                ],
+                "style": "run"
+              },
+              {
+                "a": "A2",
+                "t": 2.2,
+                "to": [
+                  2.4,
+                  3.6
+                ],
+                "style": "jog"
+              },
+              {
+                "a": "A2",
+                "t": 4.1,
+                "to": [
+                  1.8,
+                  1.0
+                ],
+                "style": "approach",
+                "d": 0.8
+              },
+              {
+                "a": "A1",
+                "t": 3.8,
+                "to": [
+                  -1.4,
+                  4.6
+                ],
+                "style": "back"
+              },
+              {
+                "a": "B2",
+                "t": 4.0,
+                "to": [
+                  1.7,
+                  -0.5
+                ],
+                "style": "shuffle"
+              },
+              {
+                "a": "B2",
+                "t": 5.5,
+                "to": [
+                  0.4,
+                  -1.2
+                ],
+                "style": "jog"
+              },
+              {
+                "a": "A2",
+                "t": 5.6,
+                "to": [
+                  1.6,
+                  4.6
+                ],
+                "style": "back"
+              },
+              {
+                "a": "B1",
+                "t": 6.0,
+                "to": [
+                  -2.6,
+                  -3.6
+                ],
+                "style": "jog"
+              },
+              {
+                "a": "B1",
+                "t": 7.7,
+                "to": [
+                  -1.6,
+                  -1.0
+                ],
+                "style": "approach",
+                "d": 0.8
+              },
+              {
+                "a": "B1",
+                "t": 9.2,
+                "to": [
+                  -1.0,
+                  -4.5
+                ],
+                "style": "back"
+              },
+              {
+                "a": "A2",
+                "t": 9.3,
+                "to": [
+                  0.6,
+                  1.6
+                ],
+                "style": "run"
+              },
+              {
+                "a": "A1",
+                "t": 9.6,
+                "to": [
+                  -2.4,
+                  3.4
+                ],
+                "style": "jog"
+              },
+              {
+                "a": "A1",
+                "t": 11.3,
+                "to": [
+                  -1.6,
+                  1.0
+                ],
+                "style": "approach",
+                "d": 0.8
+              },
+              {
+                "a": "B2",
+                "t": 10.8,
+                "to": [
+                  -1.4,
+                  -0.5
+                ],
+                "style": "shuffle"
+              },
+              {
+                "a": "B1",
+                "t": 12.4,
+                "to": [
+                  1.8,
+                  -6.0
+                ],
+                "style": "sprint"
+              }
+            ],
+            "touches": [
+              {
+                "t": 1.0,
+                "a": "B1",
+                "act": "jumpserve"
+              },
+              {
+                "t": 2.0,
+                "a": "A2",
+                "act": "pass"
+              },
+              {
+                "t": 3.5,
+                "a": "A1",
+                "act": "set"
+              },
+              {
+                "t": 5.0,
+                "a": "A2",
+                "act": "attack"
+              },
+              {
+                "t": 5.6,
+                "a": "B1",
+                "act": "dig"
+              },
+              {
+                "t": 7.1,
+                "a": "B2",
+                "act": "set"
+              },
+              {
+                "t": 8.6,
+                "a": "B1",
+                "act": "attack"
+              },
+              {
+                "t": 9.2,
+                "a": "A1",
+                "act": "dig"
+              },
+              {
+                "t": 10.7,
+                "a": "A2",
+                "act": "set"
+              },
+              {
+                "t": 12.2,
+                "a": "A1",
+                "act": "tip",
+                "to": [
+                  3.0,
+                  -6.8
+                ],
+                "d": 1.1
+              }
+            ],
+            "poses": [
+              {
+                "t": 4.75,
+                "a": "B2",
+                "pose": "jump",
+                "d": 0.6
+              },
+              {
+                "t": 11.95,
+                "a": "B2",
+                "pose": "jump",
+                "d": 0.6
+              }
+            ],
+            "cues": [
+              {
+                "t": 4.4,
+                "d": 1.4,
+                "cp": 0,
+                "a": "A2"
+              },
+              {
+                "t": 11.4,
+                "d": 1.5,
+                "cp": 1,
+                "a": "A1"
+              },
+              {
+                "t": 9.4,
+                "d": 1.3,
+                "cp": 2,
+                "a": "A1"
+              }
+            ],
+            "marks": [
+              {
+                "t": 4.9,
+                "label": "Am Block vorbei in die Diagonale"
+              },
+              {
+                "t": 13.3,
+                "label": "Shot in die Tiefe: Punkt Königsteam"
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "spf-angriffsspiel-3-3-quer",
+      "title": "Angriffsspiel 3:3 quer – Punkt nur durch Angriff",
+      "summary": "3:3 auf voller Breite mit verkürzter Tiefe: Ein Ballwechsel bringt nur dann einen Punkt, wenn er durch den eigenen Angriff als dritten Kontakt entschieden wird. Gegnerfehler bringen nur das Aufschlagrecht.",
+      "goal": "Die Spielenden bauen jeden Ballwechsel über drei Kontakte auf und schließen ihn bewusst ab – kraftvoll in den freien Raum oder gezielt mit Lob –, statt den Ball nur zurückzuspielen.",
+      "rationale": "Die Punktregel lenkt die Aufmerksamkeit auf den Angriffsabschluss: Nur wer einen spielbaren dritten Ball aufbaut und ihn gezielt verwertet, punktet (Constraint über die Zählweise). Die volle Netzbreite bietet Platz für Anläufe von Position 4 und 2, die verkürzte Tiefe hält die Feldabwehr im 3:3 lösbar. So entstehen viele Angriffe pro Spieler in wettkampfnahen Situationen mit Annahme, Zuspiel und Gegner.",
+      "category": "spielform",
+      "focus": [
+        {
+          "focus": "angriff",
+          "weight": 3
+        },
+        {
+          "focus": "zuspiel",
+          "weight": 2
+        },
+        {
+          "focus": "feldabwehr",
+          "weight": 1
+        }
+      ],
+      "levels": [
+        "freizeit",
+        "mixedliga",
+        "ambitioniert"
+      ],
+      "durationMin": 15,
+      "players": {
+        "min": 6,
+        "max": 9
+      },
+      "courts": 1,
+      "material": [
+        "baelle",
+        "netz",
+        "huetchen"
+      ],
+      "intensity": 7,
+      "character": "dynamisch",
+      "contactsPerMin": 4,
+      "waitPct": 20,
+      "errors": [
+        {
+          "error": "Der dritte Ball wird aus Unsicherheit als Freeball zurückgespielt.",
+          "correction": "Auch aus schlechter Lage angreifen: Lob in die freie Zone oder Schlag aus dem Stand auf die Person, die gerade in Bewegung ist."
+        },
+        {
+          "error": "Die angreifende Person läuft zu früh an und steht unter dem Ball.",
+          "correction": "Anlauf erst starten, wenn der Ball die Hände der Zuspielperson verlässt; Ziel ist, den Ball vor dem Körper zu treffen."
+        },
+        {
+          "error": "Das Zuspiel geht flach und nah ans Netz, der Angriff wird abgefangen.",
+          "correction": "Zuspiel hoch und etwa einen Meter vom Netz entfernt – die angreifende Person kommt von hinten an den Ball."
+        }
+      ],
+      "questions": [
+        "Welcher Abschluss hat am häufigsten gepunktet: harter Schlag, Lob oder Schlag in die Ecke?",
+        "Was muss beim zweiten Kontakt passieren, damit der dritte ein echter Angriff wird?",
+        "Wo stand die gegnerische Abwehr, wenn euer Lob gepunktet hat?"
+      ],
+      "mixedHints": [
+        "Leistungsprofile mischen: In jedem Dreierteam mindestens eine Person, die sicher pritscht, und eine mit Angriffserfahrung.",
+        "Wer sehr hart schlägt, bekommt die Zusatzaufgabe, jeden zweiten Punkt per Lob oder Schlag in eine angesagte Zone zu machen."
+      ],
+      "safety": [
+        "Die verkürzte Grundlinie mit Hütchen markieren, nicht mit Bändern am Boden (Stolpergefahr bei Rückwärtsbewegung).",
+        "Landung nach dem Angriff beidbeinig auf der eigenen Seite; Mittellinie nicht überlaufen."
+      ],
+      "tags": [
+        "Angriff",
+        "3:3",
+        "Querfeld",
+        "Punkt nur nach Aktion",
+        "Lob"
+      ],
+      "scoring": {
+        "mode": "action",
+        "target": 10,
+        "note": "Ein Team punktet nur, wenn es den Ballwechsel mit einem eigenen Angriff als drittem Kontakt gewinnt (direkt oder über einen nicht kontrollierten Abwehrversuch). Andere Ballwechselgewinne (Aufschlag- oder Eigenfehler des Gegners) bringen nur das Aufschlagrecht. In „schwer“ zählt ein Angriff in eine Zielzone doppelt. Ein drittes Team rotiert nach jedem Punkt über die Aufschlagposition ein."
+      },
+      "variants": [
+        {
+          "level": "leicht",
+          "name": "Einwurf, Zuspiel fangen, Schlag aus dem Stand",
+          "description": "3:3 auf 9 m Breite und 6 m Tiefe je Seite. Start mit beidhändigem Einwurf über das Netz. Die Zuspielperson darf den Ball fangen und sich bzw. dem Angreifer von unten hochwerfen; der dritte Kontakt ist ein Schlag aus dem Stand oder ein Lob. Punkt nur durch diesen Angriff.",
+          "progression": "Fangen entfällt, Aufschlag von unten, Angriff mit Anlauf (Variante mittel).",
+          "regression": "Angriff darf auch als gezielter Wurf über das Netz ausgeführt werden; Netz auf 2,20 m absenken.",
+          "constraints": [
+            "Start mit Einwurf",
+            "Zuspiel fangen und hochwerfen erlaubt",
+            "Punkt nur durch Angriff (Schlag aus dem Stand oder Lob)"
+          ],
+          "coachingPoints": [
+            "Wirf dem Angreifer den Ball hoch vor die Schlaghand, etwa einen Meter vom Netz.",
+            "Schlag den Ball über das Netz nach unten in die Lücke zwischen zwei Abwehrspielenden.",
+            "Nach dem Angriff sofort zurück in die Abwehr – der Ball kann zurückkommen."
+          ],
+          "animation": {
+            "view": "full",
+            "actors": [
+              {
+                "id": "A1",
+                "team": "A",
+                "g": "f",
+                "pos": [
+                  2.2,
+                  4.4
+                ],
+                "label": "A"
+              },
+              {
+                "id": "A2",
+                "team": "A",
+                "g": "f",
+                "pos": [
+                  1.0,
+                  1.2
+                ],
+                "label": "Z"
+              },
+              {
+                "id": "A3",
+                "team": "A",
+                "g": "m",
+                "pos": [
+                  -2.5,
+                  3.4
+                ],
+                "label": "H"
+              },
+              {
+                "id": "B1",
+                "team": "B",
+                "g": "f",
+                "pos": [
+                  -2.0,
+                  -4.4
+                ]
+              },
+              {
+                "id": "B2",
+                "team": "B",
+                "g": "m",
+                "pos": [
+                  -1.0,
+                  -1.2
+                ],
+                "label": "Z"
+              },
+              {
+                "id": "B3",
+                "team": "B",
+                "g": "f",
+                "pos": [
+                  2.5,
+                  -3.4
+                ]
+              }
+            ],
+            "objects": [
+              {
+                "kind": "line",
+                "from": [
+                  -4.5,
+                  6
+                ],
+                "to": [
+                  4.5,
+                  6
+                ],
+                "label": "Grundlinie 6 m"
+              },
+              {
+                "kind": "line",
+                "from": [
+                  -4.5,
+                  -6
+                ],
+                "to": [
+                  4.5,
+                  -6
+                ]
+              }
+            ],
+            "moves": [
+              {
+                "a": "A1",
+                "t": 1.2,
+                "to": [
+                  2.0,
+                  4.8
+                ],
+                "style": "shuffle"
+              },
+              {
+                "a": "A2",
+                "t": 1.4,
+                "to": [
+                  1.4,
+                  0.8
+                ],
+                "style": "jog"
+              },
+              {
+                "a": "A3",
+                "t": 3.0,
+                "to": [
+                  -2.4,
+                  1.8
+                ],
+                "style": "jog"
+              },
+              {
+                "a": "B3",
+                "t": 5.0,
+                "to": [
+                  2.4,
+                  -4.0
+                ],
+                "style": "shuffle"
+              },
+              {
+                "a": "B2",
+                "t": 6.8,
+                "to": [
+                  0.0,
+                  -0.9
+                ],
+                "style": "jog"
+              },
+              {
+                "a": "B1",
+                "t": 7.0,
+                "to": [
+                  -2.2,
+                  -2.0
+                ],
+                "style": "jog"
+              },
+              {
+                "a": "A3",
+                "t": 6.0,
+                "to": [
+                  -2.6,
+                  3.4
+                ],
+                "style": "back"
+              },
+              {
+                "a": "A3",
+                "t": 11.4,
+                "to": [
+                  -2.4,
+                  1.8
+                ],
+                "style": "jog"
+              },
+              {
+                "a": "B1",
+                "t": 10.3,
+                "to": [
+                  -1.8,
+                  -3.8
+                ],
+                "style": "back"
+              }
+            ],
+            "touches": [
+              {
+                "t": 1.0,
+                "a": "B1",
+                "act": "throw"
+              },
+              {
+                "t": 2.3,
+                "a": "A1",
+                "act": "pass"
+              },
+              {
+                "t": 3.8,
+                "a": "A2",
+                "act": "catch"
+              },
+              {
+                "t": 4.6,
+                "a": "A2",
+                "act": "toss"
+              },
+              {
+                "t": 5.6,
+                "a": "A3",
+                "act": "standattack"
+              },
+              {
+                "t": 6.6,
+                "a": "B3",
+                "act": "dig"
+              },
+              {
+                "t": 8.0,
+                "a": "B2",
+                "act": "catch"
+              },
+              {
+                "t": 8.8,
+                "a": "B2",
+                "act": "toss"
+              },
+              {
+                "t": 9.8,
+                "a": "B1",
+                "act": "standattack"
+              },
+              {
+                "t": 10.8,
+                "a": "A1",
+                "act": "dig"
+              },
+              {
+                "t": 12.2,
+                "a": "A2",
+                "act": "catch"
+              },
+              {
+                "t": 12.9,
+                "a": "A2",
+                "act": "toss"
+              },
+              {
+                "t": 13.9,
+                "a": "A3",
+                "act": "standattack",
+                "to": [
+                  0.5,
+                  -5.4
+                ],
+                "d": 1.0
+              }
+            ],
+            "cues": [
+              {
+                "t": 4.0,
+                "d": 1.4,
+                "cp": 0,
+                "a": "A2"
+              },
+              {
+                "t": 5.2,
+                "d": 1.3,
+                "cp": 1,
+                "a": "A3"
+              },
+              {
+                "t": 6.1,
+                "d": 1.4,
+                "cp": 2,
+                "a": "A3"
+              }
+            ],
+            "marks": [
+              {
+                "t": 10.4,
+                "label": "Kein Punkt für B: Abwehr hält"
+              },
+              {
+                "t": 14.9,
+                "label": "Punkt durch Angriff"
+              }
+            ]
+          }
+        },
+        {
+          "level": "mittel",
+          "name": "Aufschlag von unten, Angriff mit Anlauf",
+          "description": "3:3 auf 9 × 6 m je Seite, Start mit Aufschlag von unten von der verkürzten Grundlinie. Kein Fangen. Eine Person stellt aus der Zone zwischen Position 2 und 3, angegriffen wird mit Anlauf von Position 4 oder 2; Lob hinter den Block ist erlaubt. Punkt nur durch den eigenen Angriff.",
+          "progression": "Feldtiefe 7 m, eine Person der Abwehr blockt; Zielzonen in den hinteren Ecken zählen doppelt (Variante schwer).",
+          "regression": "Zuspielperson darf bei ungenauer Annahme fangen und hochwerfen.",
+          "constraints": [
+            "Aufschlag von unten",
+            "kein Fangen",
+            "Angriff mit Anlauf oder Lob",
+            "Punkt nur durch Angriff"
+          ],
+          "coachingPoints": [
+            "Starte den Anlauf, wenn der Ball die Hände der Zuspielperson verlässt.",
+            "Schlag in die Ecke, in der gerade niemand steht – nicht auf die Person.",
+            "Sichere den Angriff: Wer nicht angreift, steht nah hinter dem Angreifer."
+          ],
+          "animation": {
+            "view": "full",
+            "actors": [
+              {
+                "id": "A1",
+                "team": "A",
+                "g": "m",
+                "pos": [
+                  -2.4,
+                  3.6
+                ],
+                "label": "H"
+              },
+              {
+                "id": "A2",
+                "team": "A",
+                "g": "f",
+                "pos": [
+                  1.8,
+                  1.2
+                ],
+                "label": "Z"
+              },
+              {
+                "id": "A3",
+                "team": "A",
+                "g": "f",
+                "pos": [
+                  1.4,
+                  4.6
+                ],
+                "label": "A"
+              },
+              {
+                "id": "B1",
+                "team": "B",
+                "g": "f",
+                "pos": [
+                  1.5,
+                  -6.7
+                ],
+                "label": "S"
+              },
+              {
+                "id": "B2",
+                "team": "B",
+                "g": "m",
+                "pos": [
+                  -1.5,
+                  -0.9
+                ],
+                "label": "Z"
+              },
+              {
+                "id": "B3",
+                "team": "B",
+                "g": "m",
+                "pos": [
+                  2.4,
+                  -3.6
+                ]
+              }
+            ],
+            "objects": [
+              {
+                "kind": "line",
+                "from": [
+                  -4.5,
+                  6
+                ],
+                "to": [
+                  4.5,
+                  6
+                ],
+                "label": "Grundlinie 6 m"
+              },
+              {
+                "kind": "line",
+                "from": [
+                  -4.5,
+                  -6
+                ],
+                "to": [
+                  4.5,
+                  -6
+                ]
+              }
+            ],
+            "moves": [
+              {
+                "a": "A3",
+                "t": 1.2,
+                "to": [
+                  0.8,
+                  4.8
+                ],
+                "style": "shuffle"
+              },
+              {
+                "a": "B1",
+                "t": 1.3,
+                "to": [
+                  1.6,
+                  -4.4
+                ],
+                "style": "run"
+              },
+              {
+                "a": "A2",
+                "t": 1.4,
+                "to": [
+                  1.5,
+                  0.8
+                ],
+                "style": "jog"
+              },
+              {
+                "a": "A1",
+                "t": 3.0,
+                "to": [
+                  -3.8,
+                  3.5
+                ],
+                "style": "jog"
+              },
+              {
+                "a": "A1",
+                "t": 4.8,
+                "to": [
+                  -3.2,
+                  0.9
+                ],
+                "style": "approach",
+                "d": 0.9
+              },
+              {
+                "a": "B3",
+                "t": 5.0,
+                "to": [
+                  2.2,
+                  -4.4
+                ],
+                "style": "shuffle"
+              },
+              {
+                "a": "A1",
+                "t": 7.0,
+                "to": [
+                  -3.8,
+                  3.4
+                ],
+                "style": "back"
+              },
+              {
+                "a": "B1",
+                "t": 7.0,
+                "to": [
+                  3.6,
+                  -3.4
+                ],
+                "style": "jog"
+              },
+              {
+                "a": "B1",
+                "t": 8.45,
+                "to": [
+                  3.0,
+                  -0.9
+                ],
+                "style": "approach",
+                "d": 0.8
+              },
+              {
+                "a": "A3",
+                "t": 9.5,
+                "to": [
+                  2.4,
+                  2.6
+                ],
+                "style": "run"
+              },
+              {
+                "a": "A1",
+                "t": 12.4,
+                "to": [
+                  -3.2,
+                  0.9
+                ],
+                "style": "approach",
+                "d": 0.9
+              }
+            ],
+            "touches": [
+              {
+                "t": 1.0,
+                "a": "B1",
+                "act": "underserve"
+              },
+              {
+                "t": 2.8,
+                "a": "A3",
+                "act": "pass"
+              },
+              {
+                "t": 4.3,
+                "a": "A2",
+                "act": "set"
+              },
+              {
+                "t": 5.8,
+                "a": "A1",
+                "act": "attack"
+              },
+              {
+                "t": 6.45,
+                "a": "B3",
+                "act": "dig"
+              },
+              {
+                "t": 7.95,
+                "a": "B2",
+                "act": "set"
+              },
+              {
+                "t": 9.35,
+                "a": "B1",
+                "act": "tip"
+              },
+              {
+                "t": 10.45,
+                "a": "A3",
+                "act": "dig"
+              },
+              {
+                "t": 11.9,
+                "a": "A2",
+                "act": "set"
+              },
+              {
+                "t": 13.4,
+                "a": "A1",
+                "act": "attack",
+                "to": [
+                  -3.0,
+                  -5.2
+                ]
+              }
+            ],
+            "cues": [
+              {
+                "t": 4.4,
+                "d": 1.3,
+                "cp": 0,
+                "a": "A1"
+              },
+              {
+                "t": 5.9,
+                "d": 1.4,
+                "cp": 1,
+                "a": "A1"
+              },
+              {
+                "t": 9.6,
+                "d": 1.4,
+                "cp": 2,
+                "a": "A3"
+              }
+            ],
+            "marks": [
+              {
+                "t": 10.5,
+                "label": "Lob abgewehrt – kein Punkt für B"
+              },
+              {
+                "t": 14.0,
+                "label": "Punkt durch Angriff von Position 4"
+              }
+            ]
+          }
+        },
+        {
+          "level": "schwer",
+          "name": "Gegen Einerblock, Zielzonen doppelt",
+          "description": "3:3 auf 9 m Breite und 7 m Tiefe, Aufschlag von oben. Die Person am Netz blockt, zwei Spielende verteidigen. Punkt nur durch den eigenen Angriff; landet der Angriff in einer der beiden Zielzonen in den hinteren Ecken, zählt er doppelt.",
+          "progression": "Zielzonen verkleinern (2 × 1,5 m); Angriff nur noch mit Sprung, Lob zählt einfach.",
+          "regression": "Block nur stehend mit erhobenen Händen (ohne Sprung); Feldtiefe 6 m.",
+          "constraints": [
+            "Aufschlag von oben",
+            "Einerblock erlaubt",
+            "Punkt nur durch Angriff",
+            "Zielzone hinten = doppelt"
+          ],
+          "coachingPoints": [
+            "Schau beim letzten Anlaufschritt auf den Block: Linie offen oder Diagonale offen?",
+            "Die Zielzone ist dein Ziel, der Block nur das Hindernis – schlag am äußeren Blockarm vorbei.",
+            "Nach dem Block sofort zurück und neu anlaufen: Der Gegenangriff braucht dich."
+          ],
+          "animation": {
+            "view": "full",
+            "actors": [
+              {
+                "id": "A1",
+                "team": "A",
+                "g": "f",
+                "pos": [
+                  1.6,
+                  0.9
+                ],
+                "label": "Z"
+              },
+              {
+                "id": "A2",
+                "team": "A",
+                "g": "m",
+                "pos": [
+                  -2.6,
+                  4.0
+                ],
+                "label": "H"
+              },
+              {
+                "id": "A3",
+                "team": "A",
+                "g": "f",
+                "pos": [
+                  1.6,
+                  4.8
+                ],
+                "label": "A"
+              },
+              {
+                "id": "B1",
+                "team": "B",
+                "g": "m",
+                "pos": [
+                  -2.0,
+                  -7.8
+                ],
+                "label": "S"
+              },
+              {
+                "id": "B2",
+                "team": "B",
+                "g": "f",
+                "pos": [
+                  -1.5,
+                  -0.9
+                ],
+                "label": "Z"
+              },
+              {
+                "id": "B3",
+                "team": "B",
+                "g": "m",
+                "pos": [
+                  -1.0,
+                  -0.9
+                ],
+                "label": "B"
+              }
+            ],
+            "objects": [
+              {
+                "kind": "line",
+                "from": [
+                  -4.5,
+                  7
+                ],
+                "to": [
+                  4.5,
+                  7
+                ],
+                "label": "Grundlinie 7 m"
+              },
+              {
+                "kind": "line",
+                "from": [
+                  -4.5,
+                  -7
+                ],
+                "to": [
+                  4.5,
+                  -7
+                ]
+              },
+              {
+                "kind": "zone",
+                "rect": [
+                  -4.5,
+                  -7,
+                  -2.5,
+                  -5
+                ],
+                "label": "Zielzone ×2",
+                "color": "red"
+              },
+              {
+                "kind": "zone",
+                "rect": [
+                  2.5,
+                  -7,
+                  4.5,
+                  -5
+                ],
+                "label": "Zielzone ×2",
+                "color": "red"
+              }
+            ],
+            "moves": [
+              {
+                "a": "A3",
+                "t": 1.2,
+                "to": [
+                  1.2,
+                  5.0
+                ],
+                "style": "shuffle"
+              },
+              {
+                "a": "A1",
+                "t": 1.0,
+                "to": [
+                  1.4,
+                  0.8
+                ],
+                "style": "walk"
+              },
+              {
+                "a": "B1",
+                "t": 1.3,
+                "to": [
+                  1.6,
+                  -4.4
+                ],
+                "style": "run"
+              },
+              {
+                "a": "A2",
+                "t": 2.6,
+                "to": [
+                  -4.0,
+                  3.4
+                ],
+                "style": "jog"
+              },
+              {
+                "a": "A2",
+                "t": 4.4,
+                "to": [
+                  -3.2,
+                  0.9
+                ],
+                "style": "approach",
+                "d": 0.9
+              },
+              {
+                "a": "B3",
+                "t": 4.4,
+                "to": [
+                  -2.9,
+                  -0.5
+                ],
+                "style": "shuffle"
+              },
+              {
+                "a": "B1",
+                "t": 5.5,
+                "to": [
+                  1.8,
+                  -4.8
+                ],
+                "style": "shuffle"
+              },
+              {
+                "a": "B3",
+                "t": 5.9,
+                "to": [
+                  -3.8,
+                  -3.2
+                ],
+                "style": "back"
+              },
+              {
+                "a": "B3",
+                "t": 7.9,
+                "to": [
+                  -3.2,
+                  -0.9
+                ],
+                "style": "approach",
+                "d": 0.8
+              },
+              {
+                "a": "A3",
+                "t": 8.6,
+                "to": [
+                  1.0,
+                  4.9
+                ],
+                "style": "shuffle"
+              },
+              {
+                "a": "A2",
+                "t": 9.3,
+                "to": [
+                  -3.9,
+                  3.3
+                ],
+                "style": "back"
+              },
+              {
+                "a": "A2",
+                "t": 11.4,
+                "to": [
+                  -3.2,
+                  0.9
+                ],
+                "style": "approach",
+                "d": 0.9
+              },
+              {
+                "a": "B3",
+                "t": 9.9,
+                "to": [
+                  -2.9,
+                  -0.5
+                ],
+                "style": "shuffle"
+              },
+              {
+                "a": "B1",
+                "t": 12.5,
+                "to": [
+                  -2.2,
+                  -5.6
+                ],
+                "style": "sprint"
+              }
+            ],
+            "touches": [
+              {
+                "t": 1.0,
+                "a": "B1",
+                "act": "serve"
+              },
+              {
+                "t": 2.5,
+                "a": "A3",
+                "act": "pass"
+              },
+              {
+                "t": 4.0,
+                "a": "A1",
+                "act": "set"
+              },
+              {
+                "t": 5.4,
+                "a": "A2",
+                "act": "attack"
+              },
+              {
+                "t": 6.05,
+                "a": "B1",
+                "act": "dig"
+              },
+              {
+                "t": 7.5,
+                "a": "B2",
+                "act": "set"
+              },
+              {
+                "t": 8.8,
+                "a": "B3",
+                "act": "attack"
+              },
+              {
+                "t": 9.45,
+                "a": "A3",
+                "act": "dig"
+              },
+              {
+                "t": 10.95,
+                "a": "A1",
+                "act": "set"
+              },
+              {
+                "t": 12.35,
+                "a": "A2",
+                "act": "attack",
+                "to": [
+                  -4.0,
+                  -6.2
+                ]
+              }
+            ],
+            "poses": [
+              {
+                "t": 5.15,
+                "a": "B3",
+                "pose": "jump",
+                "d": 0.6
+              },
+              {
+                "t": 8.55,
+                "a": "A2",
+                "pose": "jump",
+                "d": 0.6
+              },
+              {
+                "t": 12.1,
+                "a": "B3",
+                "pose": "jump",
+                "d": 0.6
+              }
+            ],
+            "cues": [
+              {
+                "t": 4.6,
+                "d": 1.3,
+                "cp": 0,
+                "a": "A2"
+              },
+              {
+                "t": 11.6,
+                "d": 1.4,
+                "cp": 1,
+                "a": "A2"
+              },
+              {
+                "t": 8.9,
+                "d": 1.4,
+                "cp": 2,
+                "a": "A2"
+              }
+            ],
+            "marks": [
+              {
+                "t": 8.6,
+                "label": "Block A, Abwehr hinten"
+              },
+              {
+                "t": 12.95,
+                "label": "Linie in die Zielzone: 2 Punkte"
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "spf-kein-ball-faellt-3-3",
+      "title": "Kein Ball fällt 3:3 – Punkte nach Feldabwehr zählen doppelt",
+      "summary": "3:3 auf Längsfeld oder ganzem Feld mit Bonus für Ballwechsel, die nach einer eigenen Feldabwehr gewonnen werden: Wer einen Angriff abwehrt und den Gegenangriff verwandelt, punktet doppelt.",
+      "goal": "Die Spielenden stehen vor jedem gegnerischen Angriff abwehrbereit, verteidigen ihren Raum mit klarer Absprache und spielen den Abwehrball so hoch in die Feldmitte, dass ein Gegenangriff möglich wird.",
+      "rationale": "Feldabwehr wird im Spiel oft dem Zufall überlassen; der doppelte Punkt macht den Wert einer gehaltenen Abwehr sichtbar und belohnt Bereitschaft statt Aufgeben. Das 3:3 erzeugt deutlich mehr Abwehraktionen pro Person als das 6:6, bleibt aber spielgemäß, weil Angriffe aus echten Zuspielen kommen und die Abwehr den Angreifer lesen muss. Über Feldgröße und Angriffsart lässt sich die Schwierigkeit fein dosieren.",
+      "category": "spielform",
+      "focus": [
+        {
+          "focus": "feldabwehr",
+          "weight": 3
+        },
+        {
+          "focus": "kommunikation",
+          "weight": 2
+        },
+        {
+          "focus": "angriff",
+          "weight": 1
+        }
+      ],
+      "levels": [
+        "einsteiger",
+        "freizeit",
+        "mixedliga"
+      ],
+      "durationMin": 15,
+      "players": {
+        "min": 6,
+        "max": 12
+      },
+      "courts": 1,
+      "material": [
+        "baelle",
+        "netz",
+        "huetchen"
+      ],
+      "intensity": 7,
+      "character": "dynamisch",
+      "contactsPerMin": 5,
+      "waitPct": 15,
+      "errors": [
+        {
+          "error": "Die Abwehr steht aufrecht und beobachtet, statt vor dem Angriff tief und bereit zu sein.",
+          "correction": "Wenn die Angreiferin oder der Angreifer abspringt, stehen alle still, tief und mit Gewicht auf den Fußballen – erst dann reagieren."
+        },
+        {
+          "error": "Abwehrbälle gehen direkt über das Netz zurück.",
+          "correction": "Ziel ist ein hoher Ball in die eigene Feldmitte, ca. 3 m vom Netz – dort kann jemand zuspielen."
+        },
+        {
+          "error": "Bälle zwischen zwei Abwehrspielenden fallen ohne Ruf.",
+          "correction": "Vor jedem Ballwechsel absprechen, wer die Mitte nimmt (meist die Person diagonal zum Angreifer), und laut „Ich“ rufen."
+        }
+      ],
+      "questions": [
+        "Wo standet ihr, als ihr einen Angriff abwehren konntet – und wo, als er durchkam?",
+        "Wer nimmt bei euch den Ball zwischen zwei Abwehrspielenden?",
+        "Woran erkennt ihr früh, ob ein Lob oder ein harter Schlag kommt?"
+      ],
+      "mixedHints": [
+        "Wer sehr hart schlägt, greift gegen Einsteigende aus dem Stand oder auf eine Zone an; gegen erfahrene Abwehr ist der volle Angriff erlaubt.",
+        "Abwehrräume nach Beweglichkeit und Erfahrung, nicht nach Geschlecht verteilen; die Dreierteams so mischen, dass jede Person regelmäßig verteidigt."
+      ],
+      "safety": [
+        "Abwehr auf dem Hallenboden mit Knieschonern; keine Hechtbagger ohne geübte Abrolltechnik.",
+        "Zwischen zwei Längsfeldern mindestens 1 m Abstand und eine Hütchenlinie; fremde Bälle nicht verfolgen."
+      ],
+      "tags": [
+        "Feldabwehr",
+        "Bonuspunkte",
+        "3:3",
+        "Kleinfeld",
+        "Längsfeld",
+        "Gegenangriff"
+      ],
+      "scoring": {
+        "mode": "bonus",
+        "target": 15,
+        "note": "Rallyzählung bis 15. Ballwechsel, die nach einer eigenen Feldabwehr (Abwehr eines gegnerischen Angriffs oder Lobs, Ball bleibt spielbar im eigenen Feld) gewonnen werden, zählen doppelt. In „schwer“ zählt der Bonus nur, wenn der Abwehrball in der Zuspielzone ankommt."
+      },
+      "variants": [
+        {
+          "level": "leicht",
+          "name": "Längsfeld 7 m, zweiter Ball darf gefangen werden",
+          "description": "3:3 auf einem Längsfeld (4,5 m breit, 7 m tief; zwei Spiele pro Netz). Start mit Einwurf. Der erste Kontakt (Annahme oder Abwehr) ist ein Bagger, der zweite darf gefangen und der angreifenden Person zugeworfen werden, der dritte ist ein Schlag aus dem Stand oder Lob. Gewinn nach eigener Abwehr = 2 Punkte.",
+          "progression": "Kein Fangen, Längsfeld 9 m tief, Start mit Aufschlag von unten (Variante mittel).",
+          "regression": "Angriff nur als Lob oder Wurf; Abwehrball darf auch gefangen werden, wenn er vorher gebaggert wurde.",
+          "constraints": [
+            "Start mit Einwurf",
+            "1. Kontakt Bagger",
+            "2. Kontakt fangen und zuwerfen erlaubt",
+            "Angriff aus dem Stand oder Lob"
+          ],
+          "coachingPoints": [
+            "Wenn drüben jemand schlägt: stehen bleiben, tief werden, Ball ansehen.",
+            "Spiel den Abwehrball hoch in die Mitte deines Feldes, nicht zurück übers Netz.",
+            "Ruf „Ich“, sobald du weißt, dass der Ball zu dir kommt."
+          ],
+          "animation": {
+            "view": "full",
+            "actors": [
+              {
+                "id": "A1",
+                "team": "A",
+                "g": "f",
+                "pos": [
+                  1.2,
+                  4.6
+                ],
+                "label": "H"
+              },
+              {
+                "id": "A2",
+                "team": "A",
+                "g": "m",
+                "pos": [
+                  3.3,
+                  4.6
+                ],
+                "label": "A"
+              },
+              {
+                "id": "A3",
+                "team": "A",
+                "g": "f",
+                "pos": [
+                  2.2,
+                  1.0
+                ],
+                "label": "Z"
+              },
+              {
+                "id": "B1",
+                "team": "B",
+                "g": "m",
+                "pos": [
+                  2.2,
+                  -4.6
+                ],
+                "label": "H"
+              },
+              {
+                "id": "B2",
+                "team": "B",
+                "g": "f",
+                "pos": [
+                  1.0,
+                  -4.6
+                ],
+                "label": "A"
+              },
+              {
+                "id": "B3",
+                "team": "B",
+                "g": "m",
+                "pos": [
+                  2.2,
+                  -1.0
+                ],
+                "label": "Z"
+              }
+            ],
+            "objects": [
+              {
+                "kind": "line",
+                "from": [
+                  0,
+                  -7
+                ],
+                "to": [
+                  0,
+                  7
+                ],
+                "label": "Kleinfeldgrenze"
+              },
+              {
+                "kind": "line",
+                "from": [
+                  0,
+                  7
+                ],
+                "to": [
+                  4.5,
+                  7
+                ],
+                "label": "Grundlinie 7 m"
+              },
+              {
+                "kind": "line",
+                "from": [
+                  0,
+                  -7
+                ],
+                "to": [
+                  4.5,
+                  -7
+                ]
+              }
+            ],
+            "moves": [
+              {
+                "a": "A2",
+                "t": 1.2,
+                "to": [
+                  3.1,
+                  4.5
+                ],
+                "style": "shuffle"
+              },
+              {
+                "a": "A1",
+                "t": 2.5,
+                "to": [
+                  1.4,
+                  2.2
+                ],
+                "style": "jog"
+              },
+              {
+                "a": "B2",
+                "t": 5.4,
+                "to": [
+                  1.2,
+                  -4.2
+                ],
+                "style": "shuffle"
+              },
+              {
+                "a": "B1",
+                "t": 6.6,
+                "to": [
+                  3.2,
+                  -2.2
+                ],
+                "style": "jog"
+              },
+              {
+                "a": "A1",
+                "t": 6.0,
+                "to": [
+                  1.4,
+                  3.6
+                ],
+                "style": "back"
+              },
+              {
+                "a": "A1",
+                "t": 10.6,
+                "to": [
+                  1.4,
+                  2.2
+                ],
+                "style": "jog"
+              },
+              {
+                "a": "B1",
+                "t": 10.2,
+                "to": [
+                  2.6,
+                  -4.0
+                ],
+                "style": "back"
+              }
+            ],
+            "touches": [
+              {
+                "t": 1.0,
+                "a": "B1",
+                "act": "throw"
+              },
+              {
+                "t": 2.2,
+                "a": "A2",
+                "act": "pass"
+              },
+              {
+                "t": 3.6,
+                "a": "A3",
+                "act": "catch"
+              },
+              {
+                "t": 4.3,
+                "a": "A3",
+                "act": "throw"
+              },
+              {
+                "t": 5.3,
+                "a": "A1",
+                "act": "standattack"
+              },
+              {
+                "t": 6.3,
+                "a": "B2",
+                "act": "dig"
+              },
+              {
+                "t": 7.7,
+                "a": "B3",
+                "act": "catch"
+              },
+              {
+                "t": 8.4,
+                "a": "B3",
+                "act": "toss"
+              },
+              {
+                "t": 9.4,
+                "a": "B1",
+                "act": "standattack"
+              },
+              {
+                "t": 10.4,
+                "a": "A2",
+                "act": "dig"
+              },
+              {
+                "t": 11.8,
+                "a": "A3",
+                "act": "catch"
+              },
+              {
+                "t": 12.5,
+                "a": "A3",
+                "act": "throw"
+              },
+              {
+                "t": 13.5,
+                "a": "A1",
+                "act": "standattack",
+                "to": [
+                  2.0,
+                  -5.8
+                ],
+                "d": 1.0
+              }
+            ],
+            "cues": [
+              {
+                "t": 8.6,
+                "d": 1.5,
+                "cp": 0,
+                "a": "A2"
+              },
+              {
+                "t": 10.5,
+                "d": 1.4,
+                "cp": 1,
+                "a": "A2"
+              },
+              {
+                "t": 5.6,
+                "d": 1.2,
+                "cp": 2,
+                "a": "B2"
+              }
+            ],
+            "marks": [
+              {
+                "t": 10.4,
+                "label": "Abwehr gehalten"
+              },
+              {
+                "t": 14.5,
+                "label": "Punkt nach Abwehr: doppelt"
+              }
+            ]
+          }
+        },
+        {
+          "level": "mittel",
+          "name": "Längsfeld 9 m, ohne Fangen",
+          "description": "3:3 auf einem Längsfeld in voller Tiefe (4,5 × 9 m). Start mit Aufschlag von unten. Kein Fangen: Bagger bzw. Abwehr – Pritschen – Schlag aus dem Stand oder Lob. Vor jedem Aufschlag sprechen die Teams ab, wer welchen Abwehrraum übernimmt. Gewinn nach eigener Abwehr = 2 Punkte.",
+          "progression": "3:3 auf dem ganzen Feld mit Sprungangriff und Einerblock; Bonus nur bei Abwehr in die Zuspielzone (Variante schwer).",
+          "regression": "Längsfeld auf 7 m verkürzen; Angriff nur als Lob.",
+          "constraints": [
+            "Aufschlag von unten",
+            "kein Fangen",
+            "Angriff aus dem Stand oder Lob",
+            "Absprache vor jedem Aufschlag"
+          ],
+          "coachingPoints": [
+            "Lies den Angreifer: Steht er frontal zum Netz, kommt der Ball meist gerade; dreht er die Schulter, diagonal.",
+            "Beim Lob den ersten Schritt nach vorn machen und den Ball hoch in die Mitte spielen.",
+            "Wer nicht abwehrt, ist sofort die Zuspielperson oder sichert – niemand schaut nur zu."
+          ],
+          "animation": {
+            "view": "full",
+            "actors": [
+              {
+                "id": "A1",
+                "team": "A",
+                "g": "m",
+                "pos": [
+                  -1.2,
+                  5.0
+                ]
+              },
+              {
+                "id": "A2",
+                "team": "A",
+                "g": "f",
+                "pos": [
+                  -3.4,
+                  5.0
+                ]
+              },
+              {
+                "id": "A3",
+                "team": "A",
+                "g": "f",
+                "pos": [
+                  -2.2,
+                  1.0
+                ],
+                "label": "Z"
+              },
+              {
+                "id": "B1",
+                "team": "B",
+                "g": "f",
+                "pos": [
+                  -2.4,
+                  -9.6
+                ],
+                "label": "S"
+              },
+              {
+                "id": "B2",
+                "team": "B",
+                "g": "m",
+                "pos": [
+                  -1.2,
+                  -4.6
+                ]
+              },
+              {
+                "id": "B3",
+                "team": "B",
+                "g": "m",
+                "pos": [
+                  -2.2,
+                  -1.0
+                ],
+                "label": "Z"
+              }
+            ],
+            "objects": [
+              {
+                "kind": "line",
+                "from": [
+                  0,
+                  -9
+                ],
+                "to": [
+                  0,
+                  9
+                ],
+                "label": "Kleinfeldgrenze"
+              },
+              {
+                "kind": "line",
+                "from": [
+                  -4.5,
+                  9
+                ],
+                "to": [
+                  0,
+                  9
+                ],
+                "label": "Grundlinie 9 m"
+              },
+              {
+                "kind": "line",
+                "from": [
+                  -4.5,
+                  -9
+                ],
+                "to": [
+                  0,
+                  -9
+                ]
+              }
+            ],
+            "moves": [
+              {
+                "a": "A2",
+                "t": 1.2,
+                "to": [
+                  -3.2,
+                  5.2
+                ],
+                "style": "shuffle"
+              },
+              {
+                "a": "B1",
+                "t": 1.3,
+                "to": [
+                  -3.0,
+                  -5.0
+                ],
+                "style": "run"
+              },
+              {
+                "a": "A1",
+                "t": 3.0,
+                "to": [
+                  -1.2,
+                  2.6
+                ],
+                "style": "jog"
+              },
+              {
+                "a": "B2",
+                "t": 5.8,
+                "to": [
+                  -1.4,
+                  -5.0
+                ],
+                "style": "shuffle"
+              },
+              {
+                "a": "A1",
+                "t": 6.0,
+                "to": [
+                  -1.4,
+                  4.4
+                ],
+                "style": "back"
+              },
+              {
+                "a": "B1",
+                "t": 7.0,
+                "to": [
+                  -3.2,
+                  -2.4
+                ],
+                "style": "jog"
+              },
+              {
+                "a": "A1",
+                "t": 9.8,
+                "to": [
+                  -1.6,
+                  3.8
+                ],
+                "style": "shuffle"
+              },
+              {
+                "a": "A2",
+                "t": 10.9,
+                "to": [
+                  -3.2,
+                  2.6
+                ],
+                "style": "jog"
+              },
+              {
+                "a": "B1",
+                "t": 10.2,
+                "to": [
+                  -3.0,
+                  -5.0
+                ],
+                "style": "back"
+              }
+            ],
+            "touches": [
+              {
+                "t": 1.0,
+                "a": "B1",
+                "act": "underserve"
+              },
+              {
+                "t": 2.8,
+                "a": "A2",
+                "act": "pass"
+              },
+              {
+                "t": 4.3,
+                "a": "A3",
+                "act": "set"
+              },
+              {
+                "t": 5.7,
+                "a": "A1",
+                "act": "standattack"
+              },
+              {
+                "t": 6.7,
+                "a": "B2",
+                "act": "dig"
+              },
+              {
+                "t": 8.2,
+                "a": "B3",
+                "act": "set"
+              },
+              {
+                "t": 9.6,
+                "a": "B1",
+                "act": "tip"
+              },
+              {
+                "t": 10.7,
+                "a": "A1",
+                "act": "dig"
+              },
+              {
+                "t": 12.2,
+                "a": "A3",
+                "act": "set"
+              },
+              {
+                "t": 13.6,
+                "a": "A2",
+                "act": "standattack",
+                "to": [
+                  -3.6,
+                  -7.0
+                ],
+                "d": 1.1
+              }
+            ],
+            "cues": [
+              {
+                "t": 5.0,
+                "d": 1.4,
+                "cp": 0,
+                "a": "B2"
+              },
+              {
+                "t": 9.8,
+                "d": 1.4,
+                "cp": 1,
+                "a": "A1"
+              },
+              {
+                "t": 10.9,
+                "d": 1.3,
+                "cp": 2,
+                "a": "A2"
+              }
+            ],
+            "marks": [
+              {
+                "t": 10.7,
+                "label": "Lob abgewehrt"
+              },
+              {
+                "t": 14.7,
+                "label": "Abwehr – Gegenangriff – Punkt doppelt"
+              }
+            ]
+          }
+        },
+        {
+          "level": "schwer",
+          "name": "Ganzes Feld, Abwehr in die Zuspielzone",
+          "description": "3:3 auf dem ganzen Feld (9 × 9 m): eine Person vorn (Block und Zuspiel), zwei verteidigen hinten. Aufschlag von oben, Angriff mit Sprung. Ein Ballwechsel zählt doppelt, wenn er nach einer eigenen Abwehr gewonnen wird, deren Abwehrball in der Zuspielzone (zwischen Netz und 3-m-Linie, Mitte bis rechts) ankommt.",
+          "progression": "Vierte Person auf der Gegenseite als zweite Angreiferin bzw. zweiter Angreifer (4:3-Angriff gegen 3er-Abwehr).",
+          "regression": "Bonus für jede gehaltene Abwehr, auch außerhalb der Zone; Angriff nur aus dem Stand.",
+          "constraints": [
+            "ganzes Feld 3:3",
+            "1 vorn, 2 hinten",
+            "Bonus nur bei Abwehr in die Zuspielzone"
+          ],
+          "coachingPoints": [
+            "Steh dort, wo der Angreifer hinschlagen kann, nicht dort, wo du gern stehst – am Block vorbei.",
+            "Spiel den Abwehrball in die Zone, aus der eure Zuspielperson kommt.",
+            "Blockspieler: Nach der Landung sofort zur Zuspielzone drehen."
+          ],
+          "animation": {
+            "view": "full",
+            "actors": [
+              {
+                "id": "A1",
+                "team": "A",
+                "g": "f",
+                "pos": [
+                  1.0,
+                  0.8
+                ],
+                "label": "Z"
+              },
+              {
+                "id": "A2",
+                "team": "A",
+                "g": "m",
+                "pos": [
+                  -2.5,
+                  6.0
+                ]
+              },
+              {
+                "id": "A3",
+                "team": "A",
+                "g": "f",
+                "pos": [
+                  2.5,
+                  6.0
+                ]
+              },
+              {
+                "id": "B1",
+                "team": "B",
+                "g": "m",
+                "pos": [
+                  -2.5,
+                  -9.8
+                ],
+                "label": "S"
+              },
+              {
+                "id": "B2",
+                "team": "B",
+                "g": "m",
+                "pos": [
+                  -1.0,
+                  -0.8
+                ],
+                "label": "Z"
+              },
+              {
+                "id": "B3",
+                "team": "B",
+                "g": "f",
+                "pos": [
+                  2.5,
+                  -6.0
+                ]
+              }
+            ],
+            "objects": [
+              {
+                "kind": "zone",
+                "rect": [
+                  -0.5,
+                  0,
+                  3.5,
+                  3
+                ],
+                "label": "Zuspielzone",
+                "color": "yellow"
+              }
+            ],
+            "moves": [
+              {
+                "a": "A3",
+                "t": 1.2,
+                "to": [
+                  2.3,
+                  5.8
+                ],
+                "style": "shuffle"
+              },
+              {
+                "a": "B1",
+                "t": 1.3,
+                "to": [
+                  -2.5,
+                  -6.0
+                ],
+                "style": "run"
+              },
+              {
+                "a": "A2",
+                "t": 2.6,
+                "to": [
+                  -3.6,
+                  3.6
+                ],
+                "style": "jog"
+              },
+              {
+                "a": "A2",
+                "t": 4.6,
+                "to": [
+                  -3.0,
+                  1.0
+                ],
+                "style": "approach",
+                "d": 0.8
+              },
+              {
+                "a": "B2",
+                "t": 4.2,
+                "to": [
+                  -2.8,
+                  -0.5
+                ],
+                "style": "shuffle"
+              },
+              {
+                "a": "B3",
+                "t": 5.4,
+                "to": [
+                  2.3,
+                  -5.7
+                ],
+                "style": "shuffle"
+              },
+              {
+                "a": "B2",
+                "t": 5.9,
+                "to": [
+                  -1.2,
+                  -0.9
+                ],
+                "style": "jog"
+              },
+              {
+                "a": "A2",
+                "t": 6.0,
+                "to": [
+                  -2.6,
+                  5.6
+                ],
+                "style": "back"
+              },
+              {
+                "a": "B1",
+                "t": 6.4,
+                "to": [
+                  -3.6,
+                  -3.6
+                ],
+                "style": "jog"
+              },
+              {
+                "a": "B1",
+                "t": 8.25,
+                "to": [
+                  -3.0,
+                  -1.0
+                ],
+                "style": "approach",
+                "d": 0.8
+              },
+              {
+                "a": "A1",
+                "t": 7.4,
+                "to": [
+                  -2.6,
+                  0.5
+                ],
+                "style": "shuffle"
+              },
+              {
+                "a": "A1",
+                "t": 9.6,
+                "to": [
+                  0.6,
+                  0.9
+                ],
+                "style": "run"
+              },
+              {
+                "a": "A2",
+                "t": 10.0,
+                "to": [
+                  -3.6,
+                  3.6
+                ],
+                "style": "jog"
+              },
+              {
+                "a": "A2",
+                "t": 11.9,
+                "to": [
+                  -3.0,
+                  1.0
+                ],
+                "style": "approach",
+                "d": 0.8
+              },
+              {
+                "a": "B1",
+                "t": 9.8,
+                "to": [
+                  -2.5,
+                  -5.5
+                ],
+                "style": "back"
+              }
+            ],
+            "touches": [
+              {
+                "t": 1.0,
+                "a": "B1",
+                "act": "serve"
+              },
+              {
+                "t": 2.5,
+                "a": "A3",
+                "act": "pass"
+              },
+              {
+                "t": 4.0,
+                "a": "A1",
+                "act": "set"
+              },
+              {
+                "t": 5.5,
+                "a": "A2",
+                "act": "attack"
+              },
+              {
+                "t": 6.15,
+                "a": "B3",
+                "act": "dig"
+              },
+              {
+                "t": 7.65,
+                "a": "B2",
+                "act": "set"
+              },
+              {
+                "t": 9.15,
+                "a": "B1",
+                "act": "attack"
+              },
+              {
+                "t": 9.8,
+                "a": "A3",
+                "act": "dig"
+              },
+              {
+                "t": 11.3,
+                "a": "A1",
+                "act": "set"
+              },
+              {
+                "t": 12.8,
+                "a": "A2",
+                "act": "attack",
+                "to": [
+                  0.2,
+                  -7.6
+                ]
+              }
+            ],
+            "poses": [
+              {
+                "t": 5.15,
+                "a": "B2",
+                "pose": "jump",
+                "d": 0.6
+              },
+              {
+                "t": 8.85,
+                "a": "A1",
+                "pose": "jump",
+                "d": 0.6
+              },
+              {
+                "t": 12.45,
+                "a": "B2",
+                "pose": "jump",
+                "d": 0.6
+              }
+            ],
+            "cues": [
+              {
+                "t": 8.5,
+                "d": 1.4,
+                "cp": 0,
+                "a": "A3"
+              },
+              {
+                "t": 9.9,
+                "d": 1.4,
+                "cp": 1,
+                "a": "A3"
+              },
+              {
+                "t": 9.5,
+                "d": 1.2,
+                "cp": 2,
+                "a": "A1"
+              }
+            ],
+            "marks": [
+              {
+                "t": 10.3,
+                "label": "Abwehr in die Zuspielzone"
+              },
+              {
+                "t": 13.4,
+                "label": "Gegenangriff verwandelt: doppelt"
+              }
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}

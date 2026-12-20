@@ -7,6 +7,8 @@ export const DEFAULT_NET_HEIGHT = 2.35; // Mixedrunde Mittelfranken (Mixed-Ordnu
 export const NET_HEIGHTS = { mixed: 2.35, damen: 2.24, herren: 2.43 } as const;
 /** typische Hallendecke im Amateurbereich – Bälle darüber erzeugen eine Warnung */
 export const CEILING = 7;
+/** Höhe eines Kastens (Trainer schlägt von erhöhter Position) */
+export const BOX_HEIGHT = 0.8;
 
 /** Laufgeschwindigkeiten in m/s je Stil */
 export const MOVE_SPEED: Record<MoveStyle, number> = {
