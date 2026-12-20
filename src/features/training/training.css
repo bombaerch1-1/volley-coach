@@ -141,6 +141,7 @@
   text-align: center;
   line-height: 1;
   font-family: var(--font-num);
+  font-variant-numeric: tabular-nums;
 }
 .tm-timer.phase-done .tm-time {
   color: var(--danger);

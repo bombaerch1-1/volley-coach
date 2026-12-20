@@ -375,7 +375,7 @@
         },
         {
           "uid": "vorlage-abwehr-block-5",
-          "exerciseId": "zw-spiegellauf-partner",
+          "exerciseId": "zw-fangsprint-partner",
           "variant": "mittel",
           "durationMin": 1,
           "block": "zwischen",
@@ -646,9 +646,9 @@
         },
         {
           "uid": "vorlage-play-practice-play-6",
-          "exerciseId": "zw-hampelmann-block",
+          "exerciseId": "zw-farbstart-linien",
           "variant": "mittel",
-          "durationMin": 1,
+          "durationMin": 1.5,
           "block": "zwischen",
           "reason": "Nach 24 min geringer Intensität (dynamisch, ca. 40 % Wartezeit) – Kreislauf und Aufmerksamkeit wieder hochbringen."
         },
@@ -670,7 +670,7 @@
           "uid": "vorlage-play-practice-play-9",
           "exerciseId": "spf-kein-ball-faellt-3-3",
           "variant": "mittel",
-          "durationMin": 14,
+          "durationMin": 13.5,
           "block": "abschluss"
         },
         {

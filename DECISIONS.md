@@ -26,3 +26,31 @@ Offene Detailentscheidungen, die während der Entwicklung getroffen wurden.
 - Gewichtung der Schwerpunkte 1–3 (Neben-, deutlicher, Hauptschwerpunkt); der Generator rechnet daraus Zeitanteile je Schwerpunkt.
 - Kommunikation wird in der Abdeckungsmatrix mit Stellungsspiel zusammengefasst (Vorgabe: „Stellungsspiel/Kommunikation“).
 - three.js-Code wird erst beim Öffnen einer Animation geladen (Code-Splitting) → schneller Start.
+
+## Trainingsgenerator
+- **Material**: Fehlt Material, gelten Ersatzmaterialien (Zielfeld → Hütchen, Ballwagen → Bälle). Matten, Bank, Kasten und Reifen sind als Hallenausstattung vorausgewählt und lassen sich abwählen.
+- **Personenzahl**: Übungen bleiben wählbar, solange die Anwesenden die maximale Personenzahl um höchstens 25 % übersteigen (Rotation/Wartende).
+- **Kreislauf-Zwischenübungen**: Einfügen nach ≥ 15 min mit niedriger Intensität, frühestens 20 min nach der letzten und nie direkt nach dem Aufwärmen; jede trägt ihre Begründung.
+- **Abwechslung**: Aufwärmen und Cool-down werden pro Plan leicht zufällig gewichtet (Seed), damit nicht immer dieselben Übungen kommen; ab 12 min Aufwärmzeit zwei Aufwärmübungen (RAMP).
+- **Zeiten**: Dauern werden so angepasst, dass die Summe exakt der Trainingsdauer entspricht.
+- **Vorlagen** werden per Skript aus Kurzbeschreibungen und festem Seed erzeugt (`npm run templates`) – reproduzierbar und nach Inhaltsänderungen neu erzeugbar.
+
+## Leistung
+- three.js/R3F liegt in einem eigenen, verzögert geladenen Chunk (nur beim Öffnen einer Animation). Ein manueller Chunk für three wurde entfernt, weil er React in denselben Chunk zog und damit beim Start geladen wurde.
+- Inhalte (JSON) bilden einen eigenen Chunk; Service Worker lädt alles beim ersten Start vor, auch den 3D-Code.
+
+## Barrierefreiheit
+- Automatische Prüfung mit axe (WCAG 2.2 AA) für alle Seiten in hell und dunkel als E2E-Test; die CI schlägt bei ernsten/kritischen Verstößen fehl.
+- Fortschrittssegmente im Trainingsmodus sind nicht einzeln anklickbar (Zielgröße); Wechsel über Vor/Zurück-Tasten und Pfeiltasten.
+- Bei Symbol-Buttons mit sichtbarem Text bestimmt der sichtbare Text den zugänglichen Namen (WCAG 2.5.3 „Label in Name“).
+- Zonenbeschriftungen in 2D-Grafiken werden über den Spielerfiguren gezeichnet und passen sich der Ausrichtung an.
+
+## Bereitstellung
+- Pages-Workflow läuft nur, wenn die Repository-Variable `PAGES_ENABLED=true` gesetzt ist – so schlägt er bei privatem Repo ohne Pages-Plan nicht fehl.
+- Lokale E2E-Tests können ein vorhandenes Chromium über `PW_CHROMIUM` nutzen.
+
+## Fachliche Unsicherheiten (aus der Inhaltserstellung)
+- Gültigkeit der Mixed-Ordnung vom 27.02.2020 mit der Mixedrunde klären.
+- 14 Regelkarten mit Hinweis „ungeprüft“ (Liste in `docs/SELBSTPRUEFUNG.md`), u. a. Doppelwechsel, Leihspielerin, nur zwei Herren.
+- Bezeichnungen von Abwehrsystemen variieren regional.
+- Die Zwischenübung „Ball-Staffel“ hat mit ca. 45 % den höchsten Warteanteil ihrer Kategorie; der Generator wählt Zwischenübungen zufällig, gewichtet nach geringer Wartezeit.

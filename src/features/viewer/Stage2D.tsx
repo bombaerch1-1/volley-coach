@@ -43,7 +43,7 @@ export default function Stage2D({ scene, playback, at, netHeight, orientation = 
       {layers.zones !== false &&
         scene.objects
           .filter((o) => o.rect && (o.kind === 'zone' || o.kind === 'target'))
-          .map((o, i) => <ZoneRect key={i} zone={{ rect: o.rect!, color: o.color ?? 'yellow', label: o.label }} />)}
+          .map((o, i) => <ZoneRect key={i} zone={{ rect: o.rect!, color: o.color ?? 'yellow', label: o.label }} rotateText={rot} part="rect" />)}
       {scene.objects
         .filter((o) => o.pos && o.kind !== 'zone')
         .map((o, i) => (
@@ -60,6 +60,10 @@ export default function Stage2D({ scene, playback, at, netHeight, orientation = 
       {f.actors.map((a) => (
         <PlayerMarker key={a.id} p={{ id: a.id, team: a.team, g: a.g, label: a.label, pos: [a.x, a.y], highlight: f.cues.some((c) => c.actor === a.id) }} heading={layers.view ? a.heading : undefined} rotateText={rot} />
       ))}
+      {layers.zones !== false &&
+        scene.objects
+          .filter((o) => o.rect && o.label && (o.kind === 'zone' || o.kind === 'target'))
+          .map((o, i) => <ZoneRect key={`zl${i}`} zone={{ rect: o.rect!, color: o.color ?? 'yellow', label: o.label }} rotateText={rot} part="label" />)}
       {f.balls
         .filter((b) => b.visible)
         .map((b) => (

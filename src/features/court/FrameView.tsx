@@ -21,7 +21,7 @@ export function FrameView({ frame, orientation = 'vertical', half, title, durati
   return (
     <Court2D orientation={orientation} half={half} title={title}>
       {frame.zones.map((z, i) => (
-        <ZoneRect key={i} zone={z} />
+        <ZoneRect key={i} zone={z} rotateText={rot} part="rect" />
       ))}
       {frame.arrows.map((a, i) => (
         <ArrowLine key={`${i}-${a.from.join()}-${a.to.join()}`} arrow={a} rotateText={rot} />
@@ -30,6 +30,9 @@ export function FrameView({ frame, orientation = 'vertical', half, title, durati
         <g key={p.id} style={{ transform: `translate(${p.pos[0]}px, ${p.pos[1]}px)`, transition: tr }}>
           <PlayerMarker p={{ ...p, pos: [0, 0] }} rotateText={rot} />
         </g>
+      ))}
+      {frame.zones.map((z, i) => (
+        <ZoneRect key={`l${i}`} zone={z} rotateText={rot} part="label" />
       ))}
       {frame.ball && (
         <g style={{ transform: `translate(${frame.ball[0]}px, ${frame.ball[1]}px)`, transition: tr }} aria-hidden>

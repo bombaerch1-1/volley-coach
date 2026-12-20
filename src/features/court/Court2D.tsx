@@ -76,14 +76,23 @@ export const Court2D = forwardRef<SVGSVGElement, Props>(function Court2D(
   );
 });
 
-export function ZoneRect({ zone }: { zone: BoardZone }) {
+/** part: 'rect' nur Fläche, 'label' nur Beschriftung (über den Spielern zeichnen), sonst beides */
+export function ZoneRect({ zone, rotateText, part }: { zone: BoardZone; rotateText?: boolean; part?: 'rect' | 'label' }) {
   const [x1, y1, x2, y2] = zone.rect;
   const c = ZONE[zone.color];
+  const cx = (x1 + x2) / 2;
+  const cy = (y1 + y2) / 2;
+  // Quer gedreht: Text waagerecht lassen, wenn er in die Zone passt, sonst entlang der langen Seite.
+  const w = Math.abs(x2 - x1) - 0.2;
+  const h = Math.abs(y2 - y1) - 0.2;
+  const n = (zone.label?.length ?? 1) * 0.55;
+  const upright = rotateText && h / n >= 0.28;
+  const fontSize = Math.max(0.22, Math.min(0.42, (upright ? h : w) / n));
   return (
     <g>
-      <rect x={Math.min(x1, x2)} y={Math.min(y1, y2)} width={Math.abs(x2 - x1)} height={Math.abs(y2 - y1)} fill={c} fillOpacity={0.3} stroke={c} strokeWidth={0.05} />
-      {zone.label && (
-        <text x={(x1 + x2) / 2} y={(y1 + y2) / 2} fontSize={0.42} textAnchor="middle" dominantBaseline="middle" fill="#111" fontWeight={700}>
+      {part !== 'label' && <rect x={Math.min(x1, x2)} y={Math.min(y1, y2)} width={Math.abs(x2 - x1)} height={Math.abs(y2 - y1)} fill={c} fillOpacity={0.3} stroke={c} strokeWidth={0.05} />}
+      {part !== 'rect' && zone.label && (
+        <text x={cx} y={cy} fontSize={Math.max(0.2, fontSize)} textAnchor="middle" dominantBaseline="middle" fill="#111" fontWeight={700} transform={upright ? `rotate(90 ${cx} ${cy})` : undefined} paintOrder="stroke" stroke="#fff" strokeWidth={0.08} strokeOpacity={0.85} pointerEvents="none">
           {zone.label}
         </text>
       )}

@@ -264,7 +264,13 @@ export function insertCirculation(
     const due = low >= CIRC_LOW_MIN && sinceBreak >= CIRC_GAP_MIN;
     if (due && next && nextEx && isLowActivity(nextEx) && next.block !== 'cooldown' && next.block !== 'zwischen') {
       const candidates = pool.filter((e) => !used.has(e.id));
-      const z = candidates.length ? candidates[Math.floor(rnd() * candidates.length)] : pool[0];
+      // Zufällig, aber Übungen mit wenig Wartezeit bevorzugt (Gewicht sinkt mit dem Warteanteil)
+      const weight = (e: Exercise) => Math.max(5, 60 - e.waitPct);
+      let z = candidates.length ? undefined : pool[0];
+      if (candidates.length) {
+        let r = rnd() * candidates.reduce((sum, e) => sum + weight(e), 0);
+        z = candidates.find((e) => (r -= weight(e)) < 0) ?? candidates[candidates.length - 1];
+      }
       if (z) {
         used.add(z.id);
         const dur = Math.min(1.5, Math.max(0.5, z.durationMin));

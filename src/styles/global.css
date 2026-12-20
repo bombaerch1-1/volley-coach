@@ -1,7 +1,7 @@
 /* Design-System Volley Coach – Vereinsfarbe Grün mit Weiß und Schwarz. Kontraste nach WCAG 2.2 AA. */
 :root {
   --font: system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;
-  --font-num: ui-monospace, 'SF Mono', 'Roboto Mono', Menlo, monospace;
+  --font-num: system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
   --radius-s: 8px;
   --radius: 14px;
   --radius-l: 22px;
@@ -698,6 +698,7 @@ ol.coaching li {
 }
 .timer-digits {
   font-family: var(--font-num);
+  font-variant-numeric: tabular-nums;
   font-weight: 800;
   font-size: clamp(3.5rem, 12vw, 7rem);
   line-height: 1;
@@ -803,6 +804,7 @@ ol.coaching li {
 }
 .score-num {
   font-family: var(--font-num);
+  font-variant-numeric: tabular-nums;
   font-weight: 800;
   font-size: clamp(4rem, 14vw, 9rem);
   line-height: 1;

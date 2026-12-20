@@ -157,8 +157,8 @@ export function TacticBoard({ initial }: { initial?: BoardFrame }) {
         <button className="btn" onClick={() => addPlayer('B')}>
           + Team B
         </button>
-        <button className="btn" onClick={() => setOrientation(rot ? 'vertical' : 'horizontal')} aria-label="Feld drehen">
-          ⟲
+        <button className="btn" onClick={() => setOrientation(rot ? 'vertical' : 'horizontal')} >
+          Feld drehen
         </button>
       </div>
       {sel && (
