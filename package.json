@@ -15,7 +15,8 @@
     "coverage:matrix": "tsx scripts/coverage-matrix.ts",
     "typecheck": "tsc -b",
     "templates": "tsx scripts/make-templates.ts",
-    "plan:sample": "tsx scripts/plan-sample.ts"
+    "plan:sample": "tsx scripts/plan-sample.ts",
+    "net:report": "tsx scripts/net-report.ts"
   },
   "dependencies": {
     "@dnd-kit/core": "^6.3.1",

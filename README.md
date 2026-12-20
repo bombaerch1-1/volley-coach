@@ -46,9 +46,11 @@ Ist eine neue Version verfügbar, zeigt die App den Hinweis „Neue Version verf
 
 Navigation: links (Tablet/PC) bzw. unten (Handy) – Start, Übungen, Planer, Training, Werkzeuge, Taktik, Regeln und Mehr (Einstellungen).
 
+Beim ersten Start bietet die Startseite eine kurze **Einführung** (7 Schritte) an. Später lässt sie sich über die Schaltfläche „Einführung“ oben auf der Startseite erneut öffnen.
+
 ### 2.1 Übungen
 - Suche nach Titel, Stichwort oder Inhalt; Filter nach Kategorie, Schwerpunkt, Niveau, Personenzahl, Favoriten und eigenen Übungen.
-- Detailansicht: Varianten leicht/mittel/schwer jeweils mit eigener Animation. Die Animation ist umschaltbar zwischen 3D und 2D, mit Kamera-Presets (Trainersicht, Vogelperspektive, Spielersicht, frei) und Ebenen (Laufwege, Ballwege, Zonen, Blickrichtung, Timing, Coaching-Punkte). Es gibt einen Vergleich richtig/falsch, Zeitlupe (½×, ¼×) und Einzelschritt.
+- Detailansicht: Varianten leicht/mittel/schwer jeweils mit eigener Animation. Die Trainersicht rahmt die Übung automatisch eng ein; Ballkontakte werden mit einem kurzen Ring markiert. Die Animation ist umschaltbar zwischen 3D und 2D, mit Kamera-Presets (Trainersicht, Vogelperspektive, Spielersicht, frei) und Ebenen (Laufwege, Ballwege, Zonen, Blickrichtung, Timing, Coaching-Punkte). Es gibt einen Vergleich richtig/falsch, Zeitlupe (½×, ¼×) und Einzelschritt.
 - **Neue Übung** bzw. **Bearbeiten**: Übungseditor mit Grunddaten, Didaktik, Varianten und Animationseditor. Der Animationseditor arbeitet mit 2D-Keyframes, zeigt eine 3D-Vorschau und prüft die Szene laufend auf Fehler (z. B. Ball durchs Netz, unrealistische Laufwege). Eingebaute Übungen werden beim Bearbeiten als eigene Kopie gespeichert.
 
 ### 2.2 Training planen
@@ -154,6 +156,12 @@ npm run plan:sample -- 90 5 5 freizeit 1
 ```
 
 Dieser Befehl gibt einen Beispielplan aus (Dauer, Damen, Herren, Niveau, Seed) und dient zur Kontrolle des Generators.
+
+```bash
+npm run net:report
+```
+
+Dieser Befehl listet Ballflüge, die die Netzebene zu tief überqueren. Er hilft bei neuen Animationen; die Inhaltsprüfung meldet solche Fälle ebenfalls als Fehler.
 
 Alternativ ohne Code: Übungen im Übungseditor der App anlegen. Eigene Übungen und Regel-Anpassungen lassen sich per Sicherungsdatei auf andere Geräte übertragen. Soll eine eigene Übung fest in die App: Sicherung exportieren, unter `stores.exercises` das Objekt `exercise` der Übung kopieren, `source` entfernen und in eine Datei unter `content/exercises/` einfügen, dann `npm run validate:content`.
 

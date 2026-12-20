@@ -2,9 +2,9 @@
  * Körperhaltungen der stilisierten Figuren als Gelenkwinkel (anatomisch: Beugung positiv, Radiant).
  * Die Figur-Komponente übersetzt diese Werte in Rotationen der Körperteile.
  */
-import type { ActorState } from '../../engine/timeline';
-import { TOUCH_WINDOW } from '../../engine/constants';
-import type { TouchAct } from '../../domain/schema';
+import type { ActorState } from './timeline';
+import { SELF_TOSS, TOUCH_WINDOW } from './constants';
+import { TOUCH_ACTS, type TouchAct } from '../domain/schema';
 
 export interface Pose {
   crouch: number; // Absenken der Hüfte in m
@@ -72,9 +72,16 @@ function keys(frames: [number, Pose][], phase: number): Pose {
   return frames[frames.length - 1][1];
 }
 
-const contactPhase = (act: TouchAct) => {
+export const contactPhase = (act: TouchAct) => {
   const [pre, post] = TOUCH_WINDOW[act];
   return pre / (pre + post);
+};
+
+/** Phase, in der beim Selbst-Anwurf der Ball die Hand verlässt (0, wenn vor dem Zeitfenster) */
+export const releasePhase = (act: TouchAct) => {
+  const [pre, post] = TOUCH_WINDOW[act];
+  const toss = SELF_TOSS[act] ?? 0;
+  return Math.max(0, (pre - toss) / (pre + post));
 };
 
 const PASS = P({ crouch: 0.24, lean: 0.45, shL: 0.75, shR: 0.75, abL: -0.22, abR: -0.22, elL: 0, elR: 0, hipL: 0.85, hipR: 0.85, knL: 1.2, knR: 1.2, hipAbL: 0.16, hipAbR: 0.16 });
@@ -84,51 +91,69 @@ const SET_OUT = P({ crouch: 0, lean: -0.05, shL: 2.85, shR: 2.85, abL: 0.25, abR
 const ARMS_BACK = P({ crouch: 0.28, lean: 0.55, shL: -0.9, shR: -0.9, abL: 0.2, abR: 0.2, elL: 0.2, elR: 0.2, hipL: 0.9, hipR: 0.9, knL: 1.3, knR: 1.3 });
 const COCK = P({ lean: -0.15, shL: 2.4, shR: 2.6, abL: 0.2, abR: 0.6, elL: 0.3, elR: 1.9, hipL: 0.2, hipR: 0.3, knL: 0.5, knR: 0.6, head: 0.35 });
 const HIT = P({ lean: 0.15, shL: 1.2, shR: 3.0, abL: 0.2, abR: 0.15, elL: 0.6, elR: 0.05, hipL: 0.4, hipR: 0.3, knL: 0.6, knR: 0.5, head: 0.2 });
+const TIP = P({ lean: 0.1, shL: 1.2, shR: 2.85, abL: 0.2, abR: 0.15, elL: 0.6, elR: 0.45, hipL: 0.4, hipR: 0.3, knL: 0.6, knR: 0.5, head: 0.25 });
 const FOLLOW = P({ crouch: 0.15, lean: 0.4, shL: 0.6, shR: 0.7, abL: 0.2, abR: -0.1, elL: 0.6, elR: 0.3, hipL: 0.6, hipR: 0.6, knL: 0.9, knR: 0.9 });
 const BLOCK_PRE = P({ crouch: 0.22, lean: 0.1, shL: 2.3, shR: 2.3, abL: 0.15, abR: 0.15, elL: 0.8, elR: 0.8, hipL: 0.7, hipR: 0.7, knL: 1.2, knR: 1.2 });
-const BLOCK_UP = P({ lean: -0.05, shL: 3.0, shR: 3.0, abL: 0.12, abR: 0.12, elL: 0.05, elR: 0.05, head: 0.15, hipL: 0.1, hipR: 0.1, knL: 0.2, knR: 0.2 });
+const BLOCK_UP = P({ lean: 0.05, shL: 2.8, shR: 2.8, abL: 0.12, abR: 0.12, elL: 0.05, elR: 0.05, head: 0.15, hipL: 0.1, hipR: 0.1, knL: 0.2, knR: 0.2 });
 const DIG = P({ crouch: 0.42, lean: 0.7, shL: 0.6, shR: 0.6, abL: -0.22, abR: -0.22, elL: 0, elR: 0, hipL: 1.25, hipR: 1.0, knL: 1.6, knR: 1.4, hipAbL: 0.35, hipAbR: 0.35, head: -0.3 });
 const TOSS_LOW = P({ crouch: 0.1, lean: 0.3, shL: -0.2, shR: -0.2, elL: 0.2, elR: 0.2, hipL: 0.35, hipR: 0.35, knL: 0.5, knR: 0.5 });
 const TOSS_HIGH = P({ lean: 0.1, shL: 1.7, shR: 1.7, elL: 0.1, elR: 0.1 });
-const CATCH = P({ crouch: 0.08, lean: 0.15, shL: 1.35, shR: 1.35, abL: -0.1, abR: -0.1, elL: 0.7, elR: 0.7, hipL: 0.3, hipR: 0.3, knL: 0.4, knR: 0.4 });
-const SERVE_TOSS = P({ lean: -0.05, shL: 2.6, shR: 1.0, abL: 0.1, abR: 0.5, elL: 0.1, elR: 1.0, hipL: 0.15, hipR: -0.2, knL: 0.2, knR: 0.25, head: 0.4 });
+/** Ball vor der Brust in der linken Hand, rechte Hand locker */
+const SERVE_HOLD = P({ lean: 0.08, shL: 1.15, shR: 0.45, abL: -0.25, abR: 0.2, elL: 0.75, elR: 0.6, hipL: 0.15, hipR: -0.1, knL: 0.2, knR: 0.15, head: -0.05 });
+/** Linker Arm hebt den Ball gestreckt an (Moment des Loslassens) */
+const SERVE_RELEASE = P({ lean: -0.02, shL: 2.2, shR: 0.8, abL: 0.0, abR: 0.45, elL: 0.12, elR: 0.9, hipL: 0.15, hipR: -0.15, knL: 0.25, knR: 0.2, head: 0.35 });
+const UNDER_HOLD = P({ crouch: 0.08, lean: 0.4, shL: 0.95, shR: 0.1, abL: -0.1, elL: 0.35, elR: 0.1, hipL: 0.45, hipR: 0.1, knL: 0.5, knR: 0.35, head: -0.2 });
+export const CATCH = P({ crouch: 0.08, lean: 0.15, shL: 1.35, shR: 1.35, abL: -0.1, abR: -0.1, elL: 0.7, elR: 0.7, hipL: 0.3, hipR: 0.3, knL: 0.4, knR: 0.4 });
 const SERVE_COCK = P({ lean: -0.2, shL: 1.8, shR: 2.6, abL: 0.2, abR: 0.6, elL: 0.3, elR: 1.9, hipL: 0.3, hipR: -0.2, knL: 0.3, knR: 0.3, head: 0.4 });
-const UNDER_BACK = P({ crouch: 0.1, lean: 0.45, shL: 0.9, shR: -0.9, elL: 0.3, elR: 0, hipL: 0.5, hipR: 0.1, knL: 0.6, knR: 0.4 });
+const UNDER_BACK = P({ crouch: 0.1, lean: 0.45, shL: 0.7, shR: -0.9, elL: 0.3, elR: 0, hipL: 0.5, hipR: 0.1, knL: 0.6, knR: 0.4 });
 const UNDER_HIT = P({ crouch: 0.06, lean: 0.35, shL: 0.6, shR: 0.9, elL: 0.3, elR: 0, hipL: 0.45, hipR: 0.2, knL: 0.5, knR: 0.3 });
 const THROW_BACK = P({ lean: -0.2, shL: 2.8, shR: 2.8, elL: 1.4, elR: 1.4, head: 0.3 });
-const THROW_OUT = P({ lean: 0.2, shL: 1.9, shR: 1.9, elL: 0.15, elR: 0.15 });
+const THROW_OUT = P({ lean: 0.1, shL: 2.45, shR: 2.45, elL: 0.15, elR: 0.15, head: 0.2 });
 
-function touchPose(act: TouchAct, phase: number): Pose {
+export function touchPose(act: TouchAct, phase: number): Pose {
   const c = contactPhase(act);
+  const r = releasePhase(act);
+  // Phasen zwischen Loslassen (r) und Kontakt (c)
+  const rc = (u: number) => r + (c - r) * u;
   switch (act) {
     case 'pass':
-      return keys([[0, READY], [c * 0.7, PASS], [c, PASS], [Math.min(1, c + 0.25), PASS_UP], [1, READY]], phase);
+      return keys([[0, READY], [c * 0.6, PASS], [c, PASS], [Math.min(1, c + 0.25), PASS_UP], [1, READY]], phase);
     case 'dig':
-      return keys([[0, READY], [c * 0.6, DIG], [c, DIG], [1, READY]], phase);
+      return keys([[0, READY], [c * 0.55, DIG], [c, DIG], [1, READY]], phase);
     case 'set':
     case 'overhead':
-      return keys([[0, READY], [c * 0.6, SET_PRE], [c, SET_PRE], [Math.min(1, c + 0.2), SET_OUT], [1, ZERO]], phase);
+      return keys([[0, READY], [c * 0.55, SET_PRE], [c, SET_PRE], [Math.min(1, c + 0.2), SET_OUT], [1, ZERO]], phase);
     case 'jumpset':
-      return keys([[0, BLOCK_PRE], [c * 0.6, SET_PRE], [c, SET_PRE], [Math.min(1, c + 0.2), SET_OUT], [1, ZERO]], phase);
+      return keys([[0, BLOCK_PRE], [c * 0.55, SET_PRE], [c, SET_PRE], [Math.min(1, c + 0.2), SET_OUT], [1, ZERO]], phase);
     case 'attack':
-    case 'jumpserve':
     case 'tip':
-      return keys([[0, ARMS_BACK], [c * 0.35, ARMS_BACK], [c * 0.75, COCK], [c, act === 'tip' ? P({ ...HIT, elR: 0.5 }) : HIT], [Math.min(1, c + 0.3), FOLLOW], [1, READY]], phase);
+      return keys([[0, ARMS_BACK], [c * 0.35, ARMS_BACK], [c * 0.75, COCK], [c, act === 'tip' ? TIP : HIT], [Math.min(1, c + 0.3), FOLLOW], [1, READY]], phase);
+    case 'jumpserve':
+    case 'serve':
     case 'standattack':
     case 'hit':
-      return keys([[0, ZERO], [c * 0.6, SERVE_COCK], [c, HIT], [Math.min(1, c + 0.3), FOLLOW], [1, ZERO]], phase);
+      return keys(
+        [
+          [0, SERVE_HOLD],
+          [Math.max(0.001, r * 0.55), SERVE_HOLD],
+          [Math.max(0.002, r), SERVE_RELEASE],
+          [rc(0.75), SERVE_COCK],
+          [c, HIT],
+          [Math.min(1, c + 0.3), FOLLOW],
+          [1, ZERO],
+        ],
+        phase,
+      );
     case 'block':
       return keys([[0, BLOCK_PRE], [c * 0.4, BLOCK_PRE], [c, BLOCK_UP], [Math.min(1, c + 0.25), BLOCK_UP], [1, BLOCK_PRE]], phase);
-    case 'serve':
-      return keys([[0, ZERO], [c * 0.35, SERVE_TOSS], [c * 0.8, SERVE_COCK], [c, HIT], [Math.min(1, c + 0.3), FOLLOW], [1, ZERO]], phase);
     case 'underserve':
-      return keys([[0, ZERO], [c * 0.5, UNDER_BACK], [c, UNDER_HIT], [1, P({ ...UNDER_HIT, shR: 1.6 })]], phase);
+      return keys([[0, UNDER_HOLD], [Math.max(0.001, r), UNDER_HOLD], [rc(0.55), UNDER_BACK], [c, UNDER_HIT], [1, P({ ...UNDER_HIT, shR: 1.6 })]], phase);
     case 'toss':
       return keys([[0, TOSS_LOW], [c, TOSS_HIGH], [1, ZERO]], phase);
     case 'throw':
-      return keys([[0, ZERO], [c * 0.6, THROW_BACK], [c, THROW_OUT], [1, ZERO]], phase);
+      return keys([[0, CATCH], [c * 0.6, THROW_BACK], [c, THROW_OUT], [1, ZERO]], phase);
     case 'catch':
-      return keys([[0, ZERO], [c, CATCH], [1, CATCH]], phase);
+      return keys([[0, READY], [c, CATCH], [1, CATCH]], phase);
   }
 }
 
@@ -219,11 +244,19 @@ export function locomotionPose(style: string | undefined, speed: number, cycle: 
   });
 }
 
+const ARM_KEYS = ['shL', 'shR', 'abL', 'abR', 'elL', 'elR'] as const;
+
 export function poseFor(a: ActorState, cycle: number): Pose {
   const m = a.motion;
-  if (m === 'move') return locomotionPose(a.moveStyle, a.speed, cycle);
-  if (m === 'ready' || m === 'stand' || m === 'run') return m === 'ready' ? READY : ZERO;
-  const touch = ['serve', 'jumpserve', 'underserve', 'pass', 'overhead', 'set', 'jumpset', 'attack', 'standattack', 'tip', 'block', 'dig', 'toss', 'throw', 'hit', 'catch'];
-  if (touch.includes(m)) return touchPose(m as TouchAct, a.phase);
-  return exercisePose(m, a.phase);
+  let pose: Pose;
+  if (m === 'move') pose = locomotionPose(a.moveStyle, a.speed, cycle);
+  else if (m === 'ready' || m === 'stand' || m === 'run') pose = m === 'ready' ? READY : ZERO;
+  else if ((TOUCH_ACTS as readonly string[]).includes(m)) pose = touchPose(m as TouchAct, a.phase);
+  else pose = exercisePose(m, a.phase);
+  // Ball wird getragen: Arme halten den Ball vor dem Körper
+  if (a.carry && m === 'move') {
+    pose = { ...pose };
+    for (const k of ARM_KEYS) pose[k] = CATCH[k];
+  }
+  return pose;
 }

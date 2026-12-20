@@ -3,8 +3,8 @@
  * Objekte und didaktische Ebenen. Wird per Code-Splitting erst bei Bedarf geladen.
  */
 import { Canvas, useFrame, useThree } from '@react-three/fiber';
-import { OrbitControls } from '@react-three/drei';
-import { useEffect, useMemo, useRef } from 'react';
+import { OrbitControls, PerformanceMonitor } from '@react-three/drei';
+import { useEffect, useMemo, useRef, useState } from 'react';
 import * as THREE from 'three';
 import type { Scene, SceneObject } from '../../domain/schema';
 import { actorPaths, ballPath, compileScene, evaluate, type CompiledScene } from '../../engine/timeline';
@@ -65,15 +65,16 @@ function Court({ netHeight, showNet }: { netHeight: number; showNet: boolean }) 
   const floor = useMemo(() => floorTexture(), []);
   return (
     <group>
-      <mesh rotation-x={-Math.PI / 2} position-y={-0.002} receiveShadow>
+      {/* Reihenfolge: oberste Fläche zuerst – der Tiefentest verwirft verdeckte Pixel (weniger Überzeichnen) */}
+      <mesh rotation-x={-Math.PI / 2} position-y={-0.002} renderOrder={-1}>
         <planeGeometry args={[40, 50]} />
         <meshLambertMaterial color="#4b5563" />
       </mesh>
-      <mesh rotation-x={-Math.PI / 2} position-y={0.001}>
+      <mesh rotation-x={-Math.PI / 2} position-y={0.001} renderOrder={-2}>
         <planeGeometry args={[15, 24]} />
         <meshLambertMaterial map={floor} color="#d6b88d" />
       </mesh>
-      <mesh rotation-x={-Math.PI / 2} position-y={0.003}>
+      <mesh rotation-x={-Math.PI / 2} position-y={0.003} renderOrder={-3}>
         <planeGeometry args={[9, 18]} />
         <meshLambertMaterial color="#e6914a" />
       </mesh>
@@ -262,6 +263,7 @@ function Paths({ cs, showPaths, showBall }: { cs: CompiledScene; showPaths: bool
   );
 }
 
+/** Feste Kameras für Spielersicht und als Rückfall */
 const CAMS: Record<Exclude<CameraPreset, 'free'>, Record<'full' | 'half' | 'hall', { pos: [number, number, number]; target: [number, number, number]; fov: number }>> = {
   trainer: {
     full: { pos: [17.5, 11.5, 4.5], target: [0, 0.4, 0.6], fov: 46 },
@@ -280,22 +282,150 @@ const CAMS: Record<Exclude<CameraPreset, 'free'>, Record<'full' | 'half' | 'hall
   },
 };
 
-function CameraRig({ preset, view }: { preset: CameraPreset; view: 'full' | 'half' | 'hall' }) {
+export interface Bounds {
+  minX: number;
+  maxX: number;
+  minY: number;
+  maxY: number;
+  maxZ: number;
+  /** Punkte (three.js-Koordinaten), die im Bild sein sollen */
+  points: THREE.Vector3[];
+}
+
+/**
+ * Bereich, in dem sich die Übung abspielt: Füße und Köpfe aller Spieler und alle Ballpositionen
+ * über die ganze Dauer (Bälle bis 3,6 m – hohe Bögen dürfen kurz oben aus dem Bild) plus Objekte.
+ */
+export function sceneBounds(cs: CompiledScene): Bounds {
+  const pts: THREE.Vector3[] = [];
+  const add = (x: number, y: number, z: number) => pts.push(new THREE.Vector3(x, z, y));
+  const step = Math.max(0.05, cs.duration / 120);
+  const keep = new Set<string>();
+  for (let t = 0; t <= cs.duration + 1e-6; t += step) {
+    const f = evaluate(cs, t);
+    for (const a of f.actors) {
+      // gerastert, damit stehende Spieler nicht hundertfach zählen
+      const k = `${a.id}:${a.x.toFixed(1)}:${a.y.toFixed(1)}:${a.z.toFixed(1)}`;
+      if (keep.has(k)) continue;
+      keep.add(k);
+      for (const [dx, dy] of [[-0.35, 0], [0.35, 0], [0, -0.35], [0, 0.35]]) add(a.x + dx, a.y + dy, 0);
+      add(a.x, a.y, a.z + 2.05);
+    }
+    for (const ball of f.balls) if (ball.visible) add(ball.pos[0], ball.pos[1], Math.min(3.6, ball.pos[2] + 0.15));
+  }
+  for (const o of cs.scene.objects) {
+    if (o.pos) add(o.pos[0], o.pos[1], o.kind === 'box' ? 0.8 : 0.3);
+    if (o.rect) {
+      add(o.rect[0], o.rect[1], 0);
+      add(o.rect[2], o.rect[3], 0);
+      add(o.rect[0], o.rect[3], 0);
+      add(o.rect[2], o.rect[1], 0);
+    }
+    if (o.from) add(o.from[0], o.from[1], 0);
+    if (o.to) add(o.to[0], o.to[1], 0);
+  }
+  if (!pts.length) for (const [x, y] of [[-4.5, -9], [4.5, -9], [-4.5, 9], [4.5, 9]]) add(x, y, 0);
+  // Mindestgröße, damit Einzelübungen nicht formatfüllend „kleben“
+  const xs = pts.map((p) => p.x);
+  const ys = pts.map((p) => p.z);
+  const b = { minX: Math.min(...xs), maxX: Math.max(...xs), minY: Math.min(...ys), maxY: Math.max(...ys), maxZ: Math.max(...pts.map((p) => p.y)) };
+  const cx = (b.minX + b.maxX) / 2;
+  const cy = (b.minY + b.maxY) / 2;
+  for (const [dx, dy] of [[-1.6, -1.6], [1.6, -1.6], [-1.6, 1.6], [1.6, 1.6]]) add(cx + dx, cy + dy, 0);
+  return { ...b, points: pts };
+}
+
+const tmpCam = new THREE.PerspectiveCamera();
+
+/**
+ * Kameraposition, bei der alle Punkte aus Richtung `dir` im Bild sind und die Übung möglichst
+ * groß erscheint (Rand 5 %). Das Ziel wird so verschoben, dass der Inhalt mittig liegt.
+ */
+export function fitCamera(b: Bounds, dir: THREE.Vector3, fov: number, aspect: number, bottomReserve = 0): { pos: THREE.Vector3; target: THREE.Vector3 } {
+  const d = dir.clone().normalize();
+  const target = new THREE.Vector3((b.minX + b.maxX) / 2, Math.min(1.0, b.maxZ / 2), (b.minY + b.maxY) / 2);
+  tmpCam.position.copy(target).add(d);
+  tmpCam.up.set(0, 1, 0);
+  tmpCam.lookAt(target);
+  tmpCam.updateMatrixWorld();
+  const right = new THREE.Vector3().setFromMatrixColumn(tmpCam.matrixWorld, 0);
+  const up = new THREE.Vector3().setFromMatrixColumn(tmpCam.matrixWorld, 1);
+  const tanFull = Math.tan(((fov / 2) * Math.PI) / 180);
+  const tanH = (tanFull * aspect) / 1.05;
+  // unterer Bildstreifen bleibt für Hinweise frei: Inhalt in [−tanFull + Reserve, tanFull]
+  const tanV = (tanFull * (1 - bottomReserve)) / 1.05;
+  const centerV = tanFull * bottomReserve;
+  const p = new THREE.Vector3();
+  let D = 3;
+  for (let iter = 0; iter < 4; iter++) {
+    // Abstand: jeder Punkt innerhalb des Sichtkegels
+    D = 3;
+    for (const q of b.points) {
+      p.copy(q).sub(target);
+      const along = p.dot(d);
+      D = Math.max(D, Math.abs(p.dot(right)) / tanH + along, Math.abs(p.dot(up)) / tanV + along);
+    }
+    // Bildausschnitt mittig ausrichten: Ziel in Richtung der Mitte der projizierten Ausdehnung schieben
+    let minU = Infinity;
+    let maxU = -Infinity;
+    let minV = Infinity;
+    let maxV = -Infinity;
+    for (const q of b.points) {
+      p.copy(q).sub(target);
+      const depth = D - p.dot(d);
+      const u = p.dot(right) / depth;
+      const v = p.dot(up) / depth;
+      minU = Math.min(minU, u);
+      maxU = Math.max(maxU, u);
+      minV = Math.min(minV, v);
+      maxV = Math.max(maxV, v);
+    }
+    const shiftU = ((minU + maxU) / 2) * D;
+    const shiftV = ((minV + maxV) / 2 - centerV) * D;
+    if (Math.abs(shiftU) < 0.02 && Math.abs(shiftV) < 0.02) break;
+    target.addScaledVector(right, shiftU).addScaledVector(up, shiftV);
+  }
+  return { pos: target.clone().addScaledVector(d, D), target };
+}
+
+/** Blickrichtungen (vom Ziel zur Kamera) */
+const DIRS = {
+  // Trainer an der Seitenlinie, erhöht – Feldlänge liegt quer im Bild
+  trainerSide: new THREE.Vector3(1, 0.62, 0.18),
+  // Hochformat: Trainer hinter der Grundlinie von Team A, leicht seitlich versetzt
+  trainerEnd: new THREE.Vector3(0.22, 0.7, 1),
+  bird: new THREE.Vector3(0, 1, 0.0005),
+};
+
+function CameraRig({ preset, view, bounds }: { preset: CameraPreset; view: 'full' | 'half' | 'hall'; bounds: Bounds }) {
   const { camera, size } = useThree();
   const controls = useRef<React.ComponentRef<typeof OrbitControls>>(null);
   const anim = useRef<{ from: THREE.Vector3; to: THREE.Vector3; tFrom: THREE.Vector3; tTo: THREE.Vector3; fovFrom: number; fovTo: number; u: number } | null>(null);
   useEffect(() => {
     if (preset === 'free') return;
-    const c = CAMS[preset][view];
     const cam = camera as THREE.PerspectiveCamera;
-    // schmale Hochformat-Ansichten etwas weiter zurück
-    const portrait = size.width < size.height * 0.9 ? 1.35 : 1;
-    const to = new THREE.Vector3(...c.pos);
-    const tTo = new THREE.Vector3(...c.target);
-    to.sub(tTo).multiplyScalar(portrait).add(tTo);
+    const aspect = size.width / Math.max(1, size.height);
+    let to: THREE.Vector3;
+    let tTo: THREE.Vector3;
+    let fov: number;
+    if (preset === 'player') {
+      const c = CAMS.player[view];
+      to = new THREE.Vector3(...c.pos);
+      tTo = new THREE.Vector3(...c.target);
+      fov = c.fov;
+    } else {
+      fov = 40;
+      // Querformat: von der Seite; Hochformat: von hinten, damit die lange Seite der Übung ins Bild passt
+      const spanX = bounds.maxX - bounds.minX;
+      const spanY = bounds.maxY - bounds.minY;
+      const dir = preset === 'bird' ? DIRS.bird : aspect >= 1 ? (spanY >= spanX * 0.8 ? DIRS.trainerSide : DIRS.trainerEnd) : spanY >= spanX * 1.25 ? DIRS.trainerEnd : DIRS.trainerSide;
+      const fit = fitCamera(bounds, dir, fov, aspect, preset === 'bird' ? 0 : 0.14);
+      to = fit.pos;
+      tTo = fit.target;
+    }
     const tFrom = controls.current ? controls.current.target.clone() : tTo.clone();
-    anim.current = { from: cam.position.clone(), to, tFrom, tTo, fovFrom: cam.fov, fovTo: c.fov, u: 0 };
-  }, [preset, view, camera, size.width, size.height]);
+    anim.current = { from: cam.position.clone(), to, tFrom, tTo, fovFrom: cam.fov, fovTo: fov, u: 0 };
+  }, [preset, view, camera, size.width, size.height, bounds]);
   useFrame((_, dt) => {
     const a = anim.current;
     if (!a) return;
@@ -312,13 +442,17 @@ function CameraRig({ preset, view }: { preset: CameraPreset; view: 'full' | 'hal
     } else cam.lookAt(target);
     if (a.u >= 1) anim.current = null;
   });
-  return <OrbitControls ref={controls} enabled={preset === 'free'} enableDamping maxPolarAngle={Math.PI / 2.05} minDistance={3} maxDistance={45} />;
+  return <OrbitControls ref={controls} enabled={preset === 'free'} enableDamping maxPolarAngle={Math.PI / 2.05} minDistance={2} maxDistance={45} />;
 }
 
+const FLASH = 0.28;
+
 function Actors({ cs, playback, layers, onFrame }: { cs: CompiledScene; playback: Playback; layers: Layers; onFrame?: (ids: string[]) => void }) {
+  const { camera } = useThree();
   const refs = useRef(new Map<string, FigureHandle>());
   const ballRefs = useRef(new Map<string, THREE.Group>());
   const shadowRefs = useRef(new Map<string, THREE.Mesh>());
+  const flashRefs = useRef(new Map<string, THREE.Mesh>());
   const lastCue = useRef('');
   const ballTex = useMemo(() => ballTexture(), []);
   const actors = useMemo(() => [...cs.actors.values()], [cs]);
@@ -337,11 +471,29 @@ function Actors({ cs, playback, layers, onFrame }: { cs: CompiledScene; playback
       g.visible = b.visible;
       sh.visible = b.visible;
       if (b.visible) {
-        g.position.set(b.pos[0], b.pos[2], b.pos[1]);
-        g.rotation.x += dt * 6;
-        g.rotation.z += dt * 3;
-        sh.position.set(b.pos[0], 0.011, b.pos[1]);
-        sh.scale.setScalar(Math.max(0.4, 1 - b.pos[2] * 0.12));
+        // Gehaltener Ball sitzt an den Händen der gezeigten Figur (auch während Überblendungen)
+        const holder = b.holder ? refs.current.get(b.holder) : undefined;
+        const p = holder && b.grip ? holder.ballAt(b.grip) : b.pos;
+        g.position.set(p[0], p[2], p[1]);
+        if (!b.holder) {
+          g.rotation.x += dt * 6;
+          g.rotation.z += dt * 3;
+        }
+        sh.position.set(p[0], 0.011, p[1]);
+        sh.scale.setScalar(Math.max(0.4, 1 - p[2] * 0.12));
+      }
+      // Kontakt-Impuls: kurzer Ring um den Ball im Moment der Ballberührung
+      const fl = flashRefs.current.get(b.id);
+      if (fl) {
+        const tc = layers.cues ? cs.touches.find((x) => x.ball === b.id && playback.t >= x.t - 0.04 && playback.t <= x.t + FLASH) : undefined;
+        fl.visible = !!tc;
+        if (tc) {
+          const u = Math.max(0, (playback.t - tc.t + 0.04) / (FLASH + 0.04));
+          fl.position.set(tc.point[0], tc.point[2], tc.point[1]);
+          fl.scale.setScalar(1 + u * 1.6);
+          (fl.material as THREE.MeshBasicMaterial).opacity = 0.75 * (1 - u);
+          fl.lookAt(camera.position);
+        }
       }
     }
     const key = cueActors.join(',') + '|' + f.cues.map((c) => c.cp ?? c.text).join(',');
@@ -387,6 +539,16 @@ function Actors({ cs, playback, layers, onFrame }: { cs: CompiledScene; playback
             <circleGeometry args={[0.13, 16]} />
             <meshBasicMaterial color="#000" transparent opacity={0.3} depthWrite={false} />
           </mesh>
+          <mesh
+            ref={(m) => {
+              if (m) flashRefs.current.set(b.id, m);
+            }}
+            visible={false}
+            renderOrder={3}
+          >
+            <ringGeometry args={[0.14, 0.2, 28]} />
+            <meshBasicMaterial color="#facc15" transparent opacity={0.75} depthWrite={false} depthTest={false} side={THREE.DoubleSide} />
+          </mesh>
         </group>
       ))}
     </group>
@@ -395,23 +557,28 @@ function Actors({ cs, playback, layers, onFrame }: { cs: CompiledScene; playback
 
 export default function Stage3D({ scene, playback, netHeight, camera, layers, onFrame, dark }: StageProps) {
   const cs = useMemo(() => compileScene(scene, netHeight), [scene, netHeight]);
+  const bounds = useMemo(() => sceneBounds(cs), [cs]);
   useEffect(() => playback.setDuration(cs.duration), [cs, playback]);
+  // Auflösung passt sich an: sinkt die Bildrate, wird mit geringerer Pixeldichte gerendert
+  const maxDpr = Math.min(2, typeof window !== 'undefined' ? window.devicePixelRatio : 1);
+  const [dpr, setDpr] = useState(maxDpr);
   return (
     <Canvas
-      dpr={[1, Math.min(2, typeof window !== 'undefined' ? window.devicePixelRatio : 1)]}
+      dpr={dpr}
       camera={{ position: [17.5, 11.5, 4.5], fov: 46, near: 0.1, far: 200 }}
       gl={{ antialias: true, powerPreference: 'high-performance' }}
       style={{ background: dark ? '#0b0f0c' : '#dfe7e2', touchAction: 'none' }}
       aria-label="3D-Animation der Übung"
       role="img"
     >
+      <PerformanceMonitor bounds={() => [50, 58]} flipflops={4} onDecline={() => setDpr((d) => Math.max(1, d - 0.5))} onIncline={() => setDpr((d) => Math.min(maxDpr, d + 0.5))} onFallback={() => setDpr(1)} />
       <hemisphereLight args={['#ffffff', '#6b7280', 1.6]} />
       <directionalLight position={[6, 14, 8]} intensity={1.6} />
       <Court netHeight={cs.netHeight} showNet={!scene.noNet} />
       <SceneObjects objects={scene.objects} showZones={layers.zones} />
       <Paths cs={cs} showPaths={layers.paths} showBall={layers.ball} />
       <Actors cs={cs} playback={playback} layers={layers} onFrame={onFrame} />
-      <CameraRig preset={camera} view={scene.view} />
+      <CameraRig preset={camera} view={scene.view} bounds={bounds} />
     </Canvas>
   );
 }

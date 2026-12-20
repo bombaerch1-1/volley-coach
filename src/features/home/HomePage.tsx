@@ -6,6 +6,7 @@ import { neglectedFoci, totalMinutes } from '../../planner/generator';
 import { t } from '../../i18n';
 import { Icon, type IconName } from '../../components/Icon';
 import { activeSession } from '../training/session';
+import { TutorialDialog, useTutorial } from './Tutorial';
 
 const TILES: { to: string; title: string; text: string; icon: IconName }[] = [
   { to: '/planer/neu', title: 'Training planen', text: 'Eckdaten eingeben, Schwerpunkte setzen – Plan in einer Minute.', icon: 'wand' },
@@ -25,6 +26,7 @@ export default function HomePage() {
     .sort((a, b) => a.input.date.localeCompare(b.input.date))
     .slice(0, 3);
   const running = plans.find((p) => activeSession(p.id));
+  const tour = useTutorial();
   const neglected = useMemo(() => neglectedFoci(sessions.slice(0, 4).map((s) => s.plan), byId), [sessions, byId]);
 
   return (
@@ -35,7 +37,31 @@ export default function HomePage() {
           <h1>Volley Coach</h1>
           <p className="muted">Training planen und leiten für Mixed-Teams – offline, auf Tablet, Handy und PC.</p>
         </div>
+        {tour.done && (
+          <button className="btn ghost home-tour-btn" onClick={tour.start}>
+            <Icon name="info" /> Einführung
+          </button>
+        )}
       </header>
+
+      {!tour.done && (
+        <section className="card tutorial-teaser" aria-labelledby="tour-h">
+          <Icon name="info" size={32} />
+          <div className="tutorial-teaser-text">
+            <h2 id="tour-h">Neu hier?</h2>
+            <p className="muted">Die kurze Einführung zeigt in 7 Schritten die wichtigsten Funktionen – etwa eine Minute.</p>
+          </div>
+          <div className="row">
+            <button className="btn primary" onClick={tour.start}>
+              <Icon name="play" /> Einführung starten
+            </button>
+            <button className="btn ghost" onClick={tour.dismiss}>
+              Nicht mehr anzeigen
+            </button>
+          </div>
+        </section>
+      )}
+      {tour.open && <TutorialDialog onClose={tour.close} />}
 
       {running && (
         <Link href={`/training/${running.id}`} className="notice big-link">

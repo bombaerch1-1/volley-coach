@@ -6,7 +6,8 @@ import { forwardRef, useImperativeHandle, useMemo, useRef } from 'react';
 import * as THREE from 'three';
 import type { ActorState } from '../../engine/timeline';
 import { genderScale } from '../../engine/constants';
-import { lerpPose, poseFor, ZERO, type Pose } from './poses';
+import { lerpPose, poseFor, ZERO, type Pose } from '../../engine/poses';
+import { ballPoint, BODY, type BallGrip } from '../../engine/body';
 import { labelTexture } from './textures';
 
 export const TEAM_COLORS = {
@@ -21,9 +22,9 @@ const G = {
   torso: new THREE.CapsuleGeometry(0.16, 0.3, 4, 10),
   hipsBox: new THREE.CapsuleGeometry(0.15, 0.08, 4, 10),
   head: new THREE.SphereGeometry(0.115, 16, 12),
-  upper: new THREE.CapsuleGeometry(0.05, 0.22, 3, 8),
-  lower: new THREE.CapsuleGeometry(0.045, 0.2, 3, 8),
-  hand: new THREE.SphereGeometry(0.05, 8, 6),
+  upper: new THREE.CapsuleGeometry(0.05, BODY.upper - 0.08, 3, 8),
+  lower: new THREE.CapsuleGeometry(0.045, BODY.fore - 0.12, 3, 8),
+  hand: new THREE.SphereGeometry(0.052, 10, 8),
   thigh: new THREE.CapsuleGeometry(0.075, 0.32, 3, 8),
   shin: new THREE.CapsuleGeometry(0.06, 0.34, 3, 8),
   foot: new THREE.BoxGeometry(0.1, 0.06, 0.22),
@@ -49,7 +50,12 @@ const viewMat = new THREE.MeshBasicMaterial({ color: '#fde047', transparent: tru
 
 export interface FigureHandle {
   update(a: ActorState, dt: number, smooth: boolean, highlight: boolean, showView: boolean): void;
+  /** Ballposition (Feldkoordinaten) für einen gehaltenen Ball – an den Händen der aktuell gezeigten Haltung */
+  ballAt(grip: BallGrip): [number, number, number];
 }
+
+/** Dauer der Überblendung, wenn eine neue Bewegung beginnt (s) */
+const BLEND = 0.12;
 
 interface Props {
   id: string;
@@ -102,7 +108,7 @@ export const Figure = forwardRef<FigureHandle, Props>(function Figure({ id, team
   const shadow = useRef<THREE.Mesh>(null!);
   const ring = useRef<THREE.Mesh>(null!);
   const view = useRef<THREE.Mesh>(null!);
-  const state = useRef({ pose: { ...ZERO } as Pose, heading: 0, cycle: 0, init: false, pulse: 0 });
+  const state = useRef({ pose: { ...ZERO } as Pose, from: { ...ZERO } as Pose, motion: '', blend: 1, heading: 0, cycle: 0, init: false, pulse: 0, x: 0, y: 0, z: 0 });
 
   const colors = useMemo(() => {
     const shirt = TEAM_COLORS[team][g];
@@ -117,19 +123,31 @@ export const Figure = forwardRef<FigureHandle, Props>(function Figure({ id, team
       // Schrittzyklus aus Geschwindigkeit
       st.cycle += dt * (a.speed * 2.6 + (a.moveStyle === 'shuffle' ? 2 : 0));
       const target = poseFor(a, st.cycle);
-      const k = !smooth || !st.init ? 1 : 1 - Math.exp(-dt * 16);
-      st.pose = lerpPose(st.pose, target, k);
+      // Haltung exakt aus der Engine; nur beim Wechsel der Bewegung kurz überblenden
+      if (!smooth || !st.init) {
+        st.blend = 1;
+      } else if (a.motion !== st.motion) {
+        st.from = { ...st.pose };
+        st.blend = 0;
+      }
+      st.motion = a.motion;
+      st.blend = Math.min(1, st.blend + dt / BLEND);
+      const w = st.blend * st.blend * (3 - 2 * st.blend);
+      st.pose = w >= 1 ? target : lerpPose(st.from, target, w);
       // Blickrichtung über den kürzesten Winkel glätten
       let dh = a.heading - st.heading;
       dh = Math.atan2(Math.sin(dh), Math.cos(dh));
-      st.heading += dh * (!smooth || !st.init ? 1 : 1 - Math.exp(-dt * 10));
+      st.heading += dh * (!smooth || !st.init ? 1 : 1 - Math.exp(-dt * 18));
       st.init = true;
+      st.x = a.x;
+      st.y = a.y;
+      st.z = a.z;
       const p = st.pose;
 
       root.current.position.set(a.x, a.z + p.lift * s, a.y);
       root.current.rotation.y = -st.heading;
       const bodyAmt = Math.min(1, Math.abs(p.body) / 1.5);
-      pivot.current.position.y = (0.95 * s - p.crouch * s) * (1 - bodyAmt) + 0.3 * bodyAmt;
+      pivot.current.position.y = (BODY.pivot * s - p.crouch * s) * (1 - bodyAmt) + BODY.pivotLow * bodyAmt;
       pivot.current.rotation.x = p.body;
       torso.current.rotation.set(-p.lean, 0, p.side);
       head.current.rotation.x = p.head;
@@ -158,6 +176,10 @@ export const Figure = forwardRef<FigureHandle, Props>(function Figure({ id, team
         view.current.position.set(a.x + hx * 0.75, 0.03, a.y + hy * 0.75);
         view.current.rotation.set(-Math.PI / 2, 0, -st.heading + Math.PI);
       }
+    },
+    ballAt(grip) {
+      const st = state.current;
+      return ballPoint(st.pose, { x: st.x, y: st.y, z: st.z, heading: st.heading, g }, grip);
     },
   }));
 
@@ -190,20 +212,15 @@ export const Figure = forwardRef<FigureHandle, Props>(function Figure({ id, team
                 <spriteMaterial map={labelTex} depthTest={false} transparent />
               </sprite>
             )}
-            <group ref={shL} position={[-0.22, 0.52, 0]}>
-              <mesh geometry={G.upper} material={C.shirt} position-y={-0.14} />
-              <group ref={elL} position-y={-0.29}>
-                <mesh geometry={G.lower} material={C.skin} position-y={-0.13} />
-                <mesh geometry={G.hand} material={C.skin} position-y={-0.27} />
+            {([-1, 1] as const).map((side) => (
+              <group key={side} ref={side < 0 ? shL : shR} position={[side * BODY.shoulderX, BODY.shoulderY, 0]}>
+                <mesh geometry={G.upper} material={C.shirt} position-y={-BODY.upper / 2} />
+                <group ref={side < 0 ? elL : elR} position-y={-BODY.upper}>
+                  <mesh geometry={G.lower} material={C.skin} position-y={-(BODY.fore - 0.04) / 2} />
+                  <mesh geometry={G.hand} material={C.skin} position-y={-BODY.fore} />
+                </group>
               </group>
-            </group>
-            <group ref={shR} position={[0.22, 0.52, 0]}>
-              <mesh geometry={G.upper} material={C.shirt} position-y={-0.14} />
-              <group ref={elR} position-y={-0.29}>
-                <mesh geometry={G.lower} material={C.skin} position-y={-0.13} />
-                <mesh geometry={G.hand} material={C.skin} position-y={-0.27} />
-              </group>
-            </group>
+            ))}
           </group>
           <group ref={hipL} position={[-0.1 * s, 0, 0]} scale={s}>
             <mesh geometry={G.thigh} material={C.shorts} position-y={-0.22} />

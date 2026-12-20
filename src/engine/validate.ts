@@ -88,7 +88,7 @@ export function validateScene(scene: Scene, netHeight?: number): SceneIssue[] {
         if (apex > CEILING) issues.push({ level: 'warning', message: `Ball ${ball.id}: Scheitelpunkt ${apex.toFixed(1)} m über typischer Hallendecke (t=${s.t0.toFixed(2)})` });
       }
       // Netzüberquerung
-      if (scene.noNet) continue;
+      if (scene.noNet || s.bounce) continue;
       const p0 = s.p0;
       const p1 = flyAt(s, s.t1);
       if ((p0[1] > 0 && p1[1] < 0) || (p0[1] < 0 && p1[1] > 0)) {

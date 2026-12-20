@@ -667,13 +667,13 @@ details.disclosure > summary {
 
 .detail-grid {
   display: grid;
-  grid-template-columns: minmax(0, 1.65fr) minmax(280px, 1fr);
+  grid-template-columns: minmax(0, 2fr) minmax(280px, 1fr);
   gap: var(--space-5);
   align-items: start;
 }
 @media (max-width: 980px) {
   .detail-grid {
-    grid-template-columns: 1fr;
+    grid-template-columns: minmax(0, 1fr);
   }
 }
 .kpi-grid {
@@ -1436,3 +1436,51 @@ tr.sel td {
   grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
   gap: 4px 16px;
 }
+
+/* Einführung */
+.home-hero { flex-wrap: wrap; }
+.home-tour-btn { margin-left: auto; }
+.tutorial-teaser {
+  display: flex;
+  align-items: center;
+  gap: var(--space-4);
+  flex-wrap: wrap;
+  border: 2px solid var(--primary);
+  color: var(--text);
+}
+.tutorial-teaser > svg { color: var(--primary); flex: none; }
+.tutorial-teaser-text { flex: 1 1 260px; }
+.tutorial-teaser h2 { margin: 0 0 4px; font-size: 1.25rem; }
+.tutorial-teaser p { margin: 0; }
+.tutorial { display: flex; flex-direction: column; gap: var(--space-4); min-width: min(560px, 82vw); }
+.tutorial-step { display: flex; flex-direction: column; align-items: flex-start; gap: 8px; min-height: 330px; }
+.tutorial-icon {
+  width: 76px;
+  height: 76px;
+  border-radius: 22px;
+  display: grid;
+  place-items: center;
+  background: var(--primary);
+  color: var(--on-primary);
+}
+.tutorial-count { margin: 6px 0 0; }
+.tutorial-title { margin: 0; font-size: 1.5rem; }
+.tutorial-lead { margin: 0; font-size: 1.1rem; }
+.tutorial-points { list-style: none; padding: 0; margin: 6px 0 10px; display: grid; gap: 10px; }
+.tutorial-points li { display: flex; gap: 10px; align-items: flex-start; line-height: 1.45; }
+.tutorial-points svg { color: var(--primary); flex: none; margin-top: 3px; }
+.tutorial-dots { display: flex; justify-content: center; gap: 2px; }
+.tutorial-dot {
+  appearance: none;
+  border: 0;
+  background: none;
+  width: 32px;
+  height: 32px;
+  display: grid;
+  place-items: center;
+  cursor: pointer;
+  border-radius: 50%;
+}
+.tutorial-dot span { width: 10px; height: 10px; border-radius: 50%; background: var(--text-2); transition: transform 0.15s; }
+.tutorial-dot[aria-current='step'] span { background: var(--primary); transform: scale(1.35); }
+.tutorial-dot:focus-visible { outline: 3px solid var(--focus, var(--primary)); }

@@ -1,6 +1,9 @@
 import { describe, expect, it } from 'vitest';
 import { applyAlt, compileScene, evaluate, parseScene, actorPaths, ballPath } from './timeline';
 import { validateScene } from './validate';
+import { joints } from './body';
+import { contactPhase, touchPose } from './poses';
+import { BALL_RADIUS } from './constants';
 
 const rally = parseScene({
   actors: [
@@ -127,4 +130,34 @@ describe('Animations-Engine', () => {
     expect(f.balls[0].pos[0]).toBeCloseTo(a.x, 5);
     expect(ballPath(cs).length).toBeGreaterThan(5);
   });
+
+  it('legt den Ball beim Kontakt an Hand bzw. Unterarme der Figur', () => {
+    const cs = compileScene(rally);
+    for (const tc of cs.touches) {
+      const a = evaluate(cs, tc.t).actors.find((x) => x.id === tc.actor)!;
+      const j = joints(touchPose(tc.act, contactPhase(tc.act)), { x: a.x, y: a.y, z: a.z, heading: a.heading, g: a.g });
+      const hand = tc.act === 'attack' || tc.act === 'serve' ? j.handR : j.handL.map((v, i) => (v + j.handR[i]) / 2);
+      // three.js-Koordinaten (x, Höhe, y) → Feld (x, y, Höhe)
+      const d = Math.hypot(hand[0] - tc.point[0], hand[2] - tc.point[1], hand[1] - tc.point[2]);
+      expect(d, `${tc.act} von ${tc.actor}`).toBeLessThan(0.3);
+    }
+  });
+
+  it('trifft den Angriff über der Netzkante und erhöht dafür den Sprung', () => {
+    const cs = compileScene(rally);
+    const atk = cs.touches.find((t) => t.act === 'attack')!;
+    expect(atk.point[2]).toBeGreaterThan(cs.netHeight + BALL_RADIUS);
+    expect(atk.jump).toBeGreaterThan(0.3);
+  });
+
+  it('wirft den Ball beim Aufschlag aus der Hand an und trifft ihn darüber', () => {
+    const cs = compileScene(rally);
+    const serve = cs.touches[0];
+    const before = evaluate(cs, serve.t - 1.0).balls[0];
+    expect(before.holder).toBe('S');
+    const toss = evaluate(cs, serve.t - 0.4).balls[0];
+    expect(toss.holder).toBeUndefined();
+    expect(toss.pos[2]).toBeGreaterThan(serve.point[2]);
+  });
 });
+

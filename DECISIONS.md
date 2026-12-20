@@ -54,3 +54,18 @@ Offene Detailentscheidungen, die während der Entwicklung getroffen wurden.
 - 14 Regelkarten mit Hinweis „ungeprüft“ (Liste in `docs/SELBSTPRUEFUNG.md`), u. a. Doppelwechsel, Leihspielerin, nur zwei Herren.
 - Bezeichnungen von Abwehrsystemen variieren regional.
 - Die Zwischenübung „Ball-Staffel“ hat mit ca. 45 % den höchsten Warteanteil ihrer Kategorie; der Generator wählt Zwischenübungen zufällig, gewichtet nach geringer Wartezeit.
+
+## 3D-Animationen: Präzision und Kamera (Dezember 2026)
+- **Kontaktpunkte aus der Körperhaltung**: Die Engine kennt dieselben Körpermaße und dieselbe Gelenkkette wie die 3D-Figur (`src/engine/body.ts`). Blickrichtung und Haltung im Kontaktmoment werden zuerst festgelegt; der Ballpunkt ergibt sich daraus (Hände über der Stirn beim Pritschen, Unterarme beim Baggern, Schlaghand beim Angriff/Aufschlag, beide Hände beim Block). Feste Kontakthöhen entfallen.
+- **Blickrichtung beim Kontakt**: Zuspiel/Angriff/Aufschlag zum Ziel, Block zum Netz, Annahme/Abwehr zum Ball mit 35 % bzw. 25 % Drehung zum Ziel (Plattform zeigt Richtung Ziel).
+- **Netz**: Angriff und Block erhöhen bei Bedarf den Sprung (max. 0,85 m), damit der Ball über der Netzkante getroffen wird und die Bahn das Netz überquert; beim letzten Ball einer Szene wird notfalls die Flugzeit verlängert. Vier Szenen mit fest getakteten Folgekontakten wurden zeitlich angepasst. `npm run net:report` listet zu tiefe Netzüberquerungen.
+- **Aufschlag und Trainerschlag**: Ball liegt zuerst in der linken Hand, wird im Moment des Loslassens mit gestrecktem Arm angeworfen und über dem Kopf getroffen (`SELF_TOSS`).
+- **Gehaltene Bälle** sitzen im Renderer an den Händen der tatsächlich gezeigten Figur, auch während Überblendungen.
+- **Haltungen ohne Nachlauf**: Die Figur zeigt die Haltung exakt aus der Engine; nur beim Wechsel der Bewegung wird 0,12 s überblendet. Dadurch stimmen Ball und Hand im Kontaktmoment überein.
+- **Kontakt-Impuls**: kurzer gelber Ring am Ball im Moment der Berührung (Ebene „Coaching-Punkte“).
+- **Trainersicht rahmt automatisch**: Aus allen Spieler- und Ballpositionen über die Szene wird die Kamera so nah gesetzt, dass alles im Bild ist (Rand 5 %, unterer Streifen für Hinweise frei). Querformat: Blick von der Seitenlinie; Hochformat oder quer liegende Übungen: von hinten. Vogelperspektive ebenfalls eingepasst.
+- **Leistung**: Bodenflächen werden von oben nach unten gezeichnet (weniger Überzeichnen); die Pixeldichte sinkt automatisch, wenn die Bildrate unter ~50 fps fällt.
+- Übungsdetail: Animationsspalte breiter (2:1), im Hochformat kein horizontales Überlaufen mehr.
+
+## Einführung
+- 7 Schritte als Dialog auf der Startseite; beim ersten Besuch als Hinweiskarte angeboten, danach über „Einführung“ erneut aufrufbar. Gemerkt wird nur, dass sie gesehen wurde (`localStorage`).

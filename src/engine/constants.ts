@@ -23,25 +23,6 @@ export const MOVE_SPEED: Record<MoveStyle, number> = {
   crossover: 3.3,
 };
 
-/** Kontakthöhe (Ballmittelpunkt) in m für Männer; Frauen werden mit FEMALE_SCALE skaliert */
-export const CONTACT_HEIGHT: Record<TouchAct, number> = {
-  serve: 2.45,
-  jumpserve: 3.0,
-  underserve: 0.9,
-  pass: 0.75,
-  overhead: 2.3,
-  set: 2.35,
-  jumpset: 2.8,
-  attack: 3.05,
-  standattack: 2.45,
-  tip: 2.9,
-  block: 2.75,
-  dig: 0.55,
-  toss: 1.1,
-  throw: 2.2,
-  hit: 2.0,
-  catch: 1.3,
-};
 export const FEMALE_SCALE = 0.92;
 export const NEUTRAL_SCALE = 0.96;
 
@@ -51,21 +32,21 @@ export function genderScale(g: Gender): number {
 
 /** Zeitfenster der Körperbewegung um den Kontaktzeitpunkt [vorher, nachher] in s */
 export const TOUCH_WINDOW: Record<TouchAct, [number, number]> = {
-  serve: [0.9, 0.45],
-  jumpserve: [1.3, 0.5],
-  underserve: [0.6, 0.35],
-  pass: [0.3, 0.3],
+  serve: [1.25, 0.45],
+  jumpserve: [1.6, 0.5],
+  underserve: [0.8, 0.35],
+  pass: [0.45, 0.3],
   overhead: [0.35, 0.25],
   set: [0.35, 0.25],
   jumpset: [0.4, 0.35],
   attack: [0.5, 0.45],
-  standattack: [0.4, 0.3],
+  standattack: [0.9, 0.3],
   tip: [0.45, 0.4],
   block: [0.4, 0.4],
-  dig: [0.25, 0.35],
+  dig: [0.35, 0.35],
   toss: [0.35, 0.2],
   throw: [0.4, 0.3],
-  hit: [0.4, 0.3],
+  hit: [0.9, 0.3],
   catch: [0.25, 0.3],
 };
 
@@ -99,8 +80,15 @@ export const DEFAULT_FLIGHT: Record<TouchAct, number> = {
   catch: 1.0,
 };
 
-/** Anwurf beim Aufschlag: Dauer vom Loslassen bis Kontakt */
-export const SERVE_TOSS: Partial<Record<TouchAct, number>> = { serve: 0.85, jumpserve: 1.25, underserve: 0.5 };
+/**
+ * Selbst-Anwurf vor einem Schlag aus der Hand (Aufschlag, Trainerschlag …):
+ * Dauer vom Loslassen bis zum Kontakt in s. Gilt, wenn der Ball vorher gehalten wird.
+ */
+export const SELF_TOSS: Partial<Record<TouchAct, number>> = { serve: 0.85, jumpserve: 1.25, underserve: 0.5, hit: 0.6, standattack: 0.6, attack: 0.9, tip: 0.9 };
+
+/** Mindesthöhe des Balls (über Netzkante) bei Kontakten am Netz; fehlende Höhe wird über den Absprung ausgeglichen */
+export const NET_CLEARANCE: Partial<Record<TouchAct, number>> = { attack: 0.2, tip: 0.2, block: 0.2 };
+export const MAX_JUMP = 0.85;
 
 export const FACE_TARGET_ACTS: ReadonlySet<TouchAct> = new Set<TouchAct>([
   'set',
