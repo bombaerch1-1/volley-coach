@@ -196,9 +196,11 @@ npm run build && npm run test:e2e
 Bei einem bereits vorhandenen Chromium kann `PW_CHROMIUM=/pfad/zu/chromium` gesetzt werden.
 
 ### GitHub Pages
-1. Repository → Settings → Pages → Source: **GitHub Actions**.
-2. Settings → Secrets and variables → Actions → Variables: `PAGES_ENABLED` = `true`.
-3. Push auf `main` → Workflow „Deploy GitHub Pages“ → App unter `https://<benutzer>.github.io/volley-coach/`.
+1. Repository öffentlich schalten (Settings → General → Danger Zone → Change visibility).
+2. Settings → Pages → Build and deployment → Source: **GitHub Actions**.
+3. Actions → „Deploy GitHub Pages“ → **Run workflow** (oder Push auf `main`) → App unter `https://<benutzer>.github.io/volley-coach/`.
+
+Bei einem privaten Repository mit bezahltem Plan statt Schritt 1 die Repository-Variable `PAGES_ENABLED` = `true` setzen.
 
 GitHub Pages für **private** Repositories setzt einen kostenpflichtigen Plan voraus (Pro/Team/Enterprise). Ohne diesen Plan gibt es zwei Möglichkeiten: das Repository öffentlich schalten oder `dist/` (gebaut mit `npm run build`) auf einem beliebigen statischen Webspace mit HTTPS ablegen. Für einen anderen Pfad als `/` muss vor dem Build `VC_BASE=/unterpfad/` gesetzt werden.
 
