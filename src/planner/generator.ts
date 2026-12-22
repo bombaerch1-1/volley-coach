@@ -313,6 +313,19 @@ export function totalMinutes(items: PlanItem[]): number {
   return items.reduce((a, b) => a + b.durationMin, 0);
 }
 
+/** Verteilt die Zeiten anteilig neu; der Rest (auch Viertelminuten aus Zwischenübungen) geht auf den längsten Abschnitt. */
+export function stretchTo(items: PlanItem[], total: number): PlanItem[] {
+  const fixed = items.filter((i) => i.block === 'zwischen').reduce((a, b) => a + b.durationMin, 0);
+  const flex = items.filter((i) => i.block !== 'zwischen');
+  const flexSum = flex.reduce((a, b) => a + b.durationMin, 0) || 1;
+  const f = (total - fixed) / flexSum;
+  const out = items.map((i) => (i.block === 'zwischen' ? i : { ...i, durationMin: Math.max(1, Math.round(i.durationMin * f)) }));
+  const rest = Math.round((total - totalMinutes(out)) * 100) / 100;
+  const longest = out.reduce((best, i, k) => (i.block !== 'zwischen' && i.durationMin > out[best].durationMin ? k : best), out.findIndex((i) => i.block !== 'zwischen'));
+  if (longest >= 0 && rest) out[longest] = { ...out[longest], durationMin: Math.max(1, out[longest].durationMin + rest) };
+  return out;
+}
+
 /** Passende Alternativen für einen Plan-Eintrag (gleiche Kategorie bzw. Block, ähnlicher Schwerpunkt) */
 export function alternatives(item: PlanItem, input: PlanInput, exercises: Exercise[], limit = 6): Exercise[] {
   const cur = exercises.find((e) => e.id === item.exerciseId);

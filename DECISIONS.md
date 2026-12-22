@@ -67,5 +67,16 @@ Offene Detailentscheidungen, die während der Entwicklung getroffen wurden.
 - **Leistung**: Bodenflächen werden von oben nach unten gezeichnet (weniger Überzeichnen); die Pixeldichte sinkt automatisch, wenn die Bildrate unter ~50 fps fällt.
 - Übungsdetail: Animationsspalte breiter (2:1), im Hochformat kein horizontales Überlaufen mehr.
 
+## 3D-Animationen: Körper, Kamera- und Temporegie (Dezember 2026)
+Ersetzt die Punkte „Haltungen ohne Nachlauf“ und „Trainersicht rahmt automatisch“ oben als Standardansicht; die Gesamtansicht heißt jetzt „Übersicht“.
+- **Beine über Fußziele**: Haltungen geben Rumpf, Arme und Fußpositionen vor; Knie und Hüfte werden berechnet (Zwei-Knochen-IK). Füße stehen dadurch immer auf einer Fläche. Beim Laufen bleibt der Standfuß am Ort (`src/engine/gait.ts`), beim Drehen im Stand wird ein Schritt gesetzt.
+- **Standflächen**: Matte 6 cm, Langbank 30 cm, Kasten 60 cm (`src/engine/surface.ts`). Trainer mit Kasten stehen auf der Kastenfläche. Wer auf einer Matte liegt oder stützt, richtet sich längs zur Matte aus.
+- **Bewegungsablauf in echten Sekunden**: Techniken sind Schlüsselbilder relativ zum Ballkontakt; Sprünge folgen der Fallzeit aus der Sprunghöhe.
+- **Kameraregie** (`src/engine/director.ts`): vorab berechnete, geglättete Fahrt. Im Ballkontakt groß auf den Spieler, bei weiten Bällen mit dem Ball mit, am Netz schräg über das Netz. Wer die Aktion verdeckt, wird durchscheinend; Pfosten und Antenne auf der Kameraseite ebenfalls. Bei „Bewegung reduzieren“ im System startet der Player mit der „Übersicht“.
+- **Temporegie**: Zeitlupe bei den ersten zwei Kontakten je Technik, Leerlauf etwas schneller, schnelle Kamerafahrten langsamer. Szenen dauern höchstens gut doppelt so lang.
+- **Bekannte Grenze**: Sehr hohe Bälle verlassen kurz den Ausschnitt (ca. 8 % der Flugzeit), damit die Spieler groß bleiben.
+- **Leistung**: Bei niedriger Bildrate sinkt erst die Pixeldichte, dann entfällt der Schattenwurf (weiche Bodenschatten bleiben).
+- Drei Spielform-Szenen wurden um 0,1–0,3 s verschoben, damit der Ball das Netz sauber überquert.
+
 ## Einführung
 - 7 Schritte als Dialog auf der Startseite; beim ersten Besuch als Hinweiskarte angeboten, danach über „Einführung“ erneut aufrufbar. Gemerkt wird nur, dass sie gesehen wurde (`localStorage`).

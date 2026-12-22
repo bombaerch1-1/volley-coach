@@ -1,5 +1,5 @@
 import { describe, expect, it } from 'vitest';
-import { alternatives, blankInput, fits, generatePlan, loadCurve, loadSummary, neglectedFoci, newPlan, totalMinutes } from './generator';
+import { alternatives, blankInput, fits, generatePlan, loadCurve, loadSummary, neglectedFoci, newPlan, stretchTo, totalMinutes } from './generator';
 import { makeExercise, makeLibrary } from '../test/fixtures';
 
 const lib = makeLibrary();
@@ -72,5 +72,13 @@ describe('Trainingsgenerator', () => {
     const neg = neglectedFoci(plans, byId);
     expect(neg).not.toContain('annahme');
     expect(neg.length).toBeGreaterThan(0);
+  });
+});
+
+describe('Zeiten anpassen', () => {
+  it('trifft die Trainingsdauer auch mit Viertelminuten in Zwischenübungen genau', () => {
+    const items = generatePlan({ ...blankInput(), durationMin: 90 }, lib, { seed: 4 }).map((i) => (i.block === 'zwischen' ? { ...i, durationMin: 0.75 } : i));
+    const odd = [...items.slice(0, 1), { ...items[1], uid: 'z', block: 'zwischen' as const, durationMin: 0.75 }, ...items.slice(1)];
+    expect(totalMinutes(stretchTo(odd, 90))).toBe(90);
   });
 });

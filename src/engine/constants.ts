@@ -7,8 +7,13 @@ export const DEFAULT_NET_HEIGHT = 2.35; // Mixedrunde Mittelfranken (Mixed-Ordnu
 export const NET_HEIGHTS = { mixed: 2.35, damen: 2.24, herren: 2.43 } as const;
 /** typische Hallendecke im Amateurbereich – Bälle darüber erzeugen eine Warnung */
 export const CEILING = 7;
-/** Höhe eines Kastens (Trainer schlägt von erhöhter Position) */
+/** Kasten (Trainer schlägt von erhöhter Position): Breite, Tiefe, Höhe */
 export const BOX_HEIGHT = 0.8;
+export const BOX_SIZE = [1, 0.6] as const;
+/** Turnmatte und Langbank */
+export const MAT_HEIGHT = 0.06;
+export const BENCH_HEIGHT = 0.3;
+export const BENCH_SIZE = [3, 0.28] as const;
 
 /** Laufgeschwindigkeiten in m/s je Stil */
 export const MOVE_SPEED: Record<MoveStyle, number> = {
@@ -32,22 +37,22 @@ export function genderScale(g: Gender): number {
 
 /** Zeitfenster der Körperbewegung um den Kontaktzeitpunkt [vorher, nachher] in s */
 export const TOUCH_WINDOW: Record<TouchAct, [number, number]> = {
-  serve: [1.25, 0.45],
-  jumpserve: [1.6, 0.5],
-  underserve: [0.8, 0.35],
-  pass: [0.45, 0.3],
-  overhead: [0.35, 0.25],
-  set: [0.35, 0.25],
-  jumpset: [0.4, 0.35],
-  attack: [0.5, 0.45],
-  standattack: [0.9, 0.3],
-  tip: [0.45, 0.4],
-  block: [0.4, 0.4],
-  dig: [0.35, 0.35],
-  toss: [0.35, 0.2],
-  throw: [0.4, 0.3],
-  hit: [0.9, 0.3],
-  catch: [0.25, 0.3],
+  serve: [1.45, 0.6],
+  jumpserve: [1.75, 0.8],
+  underserve: [0.9, 0.5],
+  pass: [0.55, 0.45],
+  overhead: [0.5, 0.45],
+  set: [0.5, 0.45],
+  jumpset: [0.65, 0.65],
+  attack: [0.75, 0.75],
+  standattack: [1.05, 0.5],
+  tip: [0.75, 0.75],
+  block: [0.7, 0.75],
+  dig: [0.45, 0.5],
+  toss: [0.5, 0.35],
+  throw: [0.55, 0.4],
+  hit: [1.05, 0.5],
+  catch: [0.35, 0.35],
 };
 
 /** Aktionen mit Absprung (Sprunghöhe in m für Männer) */
@@ -58,7 +63,8 @@ export const JUMP_HEIGHT: Partial<Record<TouchAct, number>> = {
   jumpset: 0.3,
   tip: 0.45,
 };
-export const JUMP_AIRTIME = 0.62;
+/** halbe Flugzeit eines Sprungs der Höhe h (freier Fall) */
+export const halfAirtime = (h: number) => (h > 0 ? Math.sqrt((2 * h) / GRAVITY) : 0);
 
 /** Standard-Flugdauer zum Landepunkt, wenn nicht angegeben */
 export const DEFAULT_FLIGHT: Record<TouchAct, number> = {
@@ -84,7 +90,7 @@ export const DEFAULT_FLIGHT: Record<TouchAct, number> = {
  * Selbst-Anwurf vor einem Schlag aus der Hand (Aufschlag, Trainerschlag …):
  * Dauer vom Loslassen bis zum Kontakt in s. Gilt, wenn der Ball vorher gehalten wird.
  */
-export const SELF_TOSS: Partial<Record<TouchAct, number>> = { serve: 0.85, jumpserve: 1.25, underserve: 0.5, hit: 0.6, standattack: 0.6, attack: 0.9, tip: 0.9 };
+export const SELF_TOSS: Partial<Record<TouchAct, number>> = { serve: 0.7, jumpserve: 1.25, underserve: 0.5, hit: 0.6, standattack: 0.6, attack: 0.9, tip: 0.9 };
 
 /** Mindesthöhe des Balls (über Netzkante) bei Kontakten am Netz; fehlende Höhe wird über den Absprung ausgeglichen */
 export const NET_CLEARANCE: Partial<Record<TouchAct, number>> = { attack: 0.2, tip: 0.2, block: 0.2 };

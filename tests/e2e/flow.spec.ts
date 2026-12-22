@@ -49,3 +49,15 @@ test('Regel-Quiz beantworten', async ({ page }) => {
   await page.locator('.quiz-option').first().click();
   await expect(page.locator('.quiz .notice')).toBeVisible();
 });
+
+test('Automatik: Kamera folgt der Aktion, Tempo ist umschaltbar', async ({ page }) => {
+  await page.goto('/#/uebungen/ann-dreieck-zielzone');
+  await expect(page.locator('.player-stage canvas')).toBeVisible({ timeout: 30_000 });
+  await expect(page.getByRole('button', { name: 'Automatik' })).toHaveAttribute('aria-pressed', 'true');
+  const speed = page.getByRole('button', { name: /^Tempo/ });
+  await expect(speed).toHaveText('Auto');
+  await speed.click();
+  await expect(speed).toHaveText('1×');
+  await page.getByRole('button', { name: 'Übersicht' }).click();
+  await expect(page.getByRole('button', { name: 'Übersicht' })).toHaveAttribute('aria-pressed', 'true');
+});

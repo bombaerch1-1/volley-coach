@@ -1632,7 +1632,7 @@
                 "act": "standattack"
               },
               {
-                "t": 6.5,
+                "t": 6.75,
                 "a": "A1",
                 "act": "pass"
               },
@@ -3821,7 +3821,7 @@
                 "act": "standattack"
               },
               {
-                "t": 6.7,
+                "t": 7.0,
                 "a": "A3",
                 "act": "dig"
               },

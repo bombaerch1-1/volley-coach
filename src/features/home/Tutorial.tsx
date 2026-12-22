@@ -36,7 +36,7 @@ export const TUTORIAL_STEPS: Step[] = [
     lead: 'Über 120 Übungen mit Suche und Filtern nach Schwerpunkt, Niveau und Personenzahl.',
     points: [
       'Jede Übung hat drei Varianten (leicht, mittel, schwer) mit eigener 3D-Animation.',
-      'In der Animation: Kamera wechseln, Zeitlupe, Einzelschritt und Vergleich richtig/falsch.',
+      'In der Animation: Die Kamera folgt der Aktion, Ballkontakte laufen automatisch in Zeitlupe. „Übersicht“ zeigt das ganze Feld.',
       'Mit ★ als Favorit merken; eigene Übungen über „Neue Übung“ anlegen.',
     ],
     to: '/uebungen',

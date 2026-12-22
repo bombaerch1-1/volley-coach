@@ -8,7 +8,9 @@ import { useEffect, useMemo, useRef, useState } from 'react';
 import * as THREE from 'three';
 import type { Scene, SceneObject } from '../../domain/schema';
 import { actorPaths, ballPath, compileScene, evaluate, type CompiledScene } from '../../engine/timeline';
-import { BALL_RADIUS } from '../../engine/constants';
+import { BALL_RADIUS, BENCH_HEIGHT, BENCH_SIZE, BOX_HEIGHT, BOX_SIZE, MAT_HEIGHT } from '../../engine/constants';
+import { AUTO_FOV, cameraAt, direct, type Direction } from '../../engine/director';
+import { heightAt } from '../../engine/surface';
 import { Figure, type FigureHandle } from './Figure';
 import type { Playback } from './playback';
 import { antennaTexture, ballTexture, floorTexture, netTexture, textTexture } from './textures';
@@ -37,6 +39,20 @@ const line = (pts: THREE.Vector3[], color: string, opacity = 1, dashed = false) 
   if (dashed) l.computeLineDistances();
   return l;
 };
+
+/** Pfosten und Antenne auf der Kameraseite werden durchscheinend, damit sie niemanden verdecken */
+function SidePart({ x, children }: { x: number; children: React.ReactNode }) {
+  const ref = useRef<THREE.Group>(null);
+  useFrame(({ camera }) => {
+    const m = ref.current?.children[0] as THREE.Mesh | undefined;
+    if (!m) return;
+    const near = Math.hypot(camera.position.x - x, camera.position.z);
+    const between = Math.sign(camera.position.x) === Math.sign(x) && Math.abs(camera.position.x) > 4;
+    m.visible = near > 2.2;
+    (m.material as THREE.Material).opacity = between ? 0.22 : 1;
+  });
+  return <group ref={ref}>{children}</group>;
+}
 
 function Court({ netHeight, showNet }: { netHeight: number; showNet: boolean }) {
   const group = useMemo(() => {
@@ -70,11 +86,11 @@ function Court({ netHeight, showNet }: { netHeight: number; showNet: boolean }) 
         <planeGeometry args={[40, 50]} />
         <meshLambertMaterial color="#4b5563" />
       </mesh>
-      <mesh rotation-x={-Math.PI / 2} position-y={0.001} renderOrder={-2}>
+      <mesh rotation-x={-Math.PI / 2} position-y={0.001} renderOrder={-2} receiveShadow>
         <planeGeometry args={[15, 24]} />
         <meshLambertMaterial map={floor} color="#d6b88d" />
       </mesh>
-      <mesh rotation-x={-Math.PI / 2} position-y={0.003} renderOrder={-3}>
+      <mesh rotation-x={-Math.PI / 2} position-y={0.003} renderOrder={-3} receiveShadow>
         <planeGeometry args={[9, 18]} />
         <meshLambertMaterial color="#e6914a" />
       </mesh>
@@ -82,10 +98,12 @@ function Court({ netHeight, showNet }: { netHeight: number; showNet: boolean }) 
       {showNet && (
         <group>
           {[-5.1, 5.1].map((x) => (
-            <mesh key={x} position={[x, 1.25, 0]}>
-              <cylinderGeometry args={[0.05, 0.05, 2.5, 10]} />
-              <meshLambertMaterial color="#cbd5e1" />
-            </mesh>
+            <SidePart key={x} x={x}>
+              <mesh position={[x, 1.25, 0]}>
+                <cylinderGeometry args={[0.04, 0.04, 2.5, 12]} />
+                <meshLambertMaterial color="#cbd5e1" transparent />
+              </mesh>
+            </SidePart>
           ))}
           <mesh position={[0, netHeight - 0.5, 0]}>
             <planeGeometry args={[9.6, 1]} />
@@ -100,10 +118,12 @@ function Court({ netHeight, showNet }: { netHeight: number; showNet: boolean }) 
             <meshLambertMaterial color="#f8fafc" />
           </mesh>
           {[-4.5, 4.5].map((x) => (
-            <mesh key={x} position={[x, netHeight + 0.3, 0]}>
-              <cylinderGeometry args={[0.01, 0.01, 1.8, 6]} />
-              <meshBasicMaterial map={antTex} />
-            </mesh>
+            <SidePart key={x} x={x}>
+              <mesh position={[x, netHeight + 0.3, 0]}>
+                <cylinderGeometry args={[0.01, 0.01, 1.8, 6]} />
+                <meshBasicMaterial map={antTex} transparent />
+              </mesh>
+            </SidePart>
           ))}
         </group>
       )}
@@ -136,8 +156,8 @@ function SceneObjects({ objects, showZones }: { objects: SceneObject[]; showZone
           if (o.kind === 'zone' && !showZones) return null;
           if (o.kind === 'mat')
             return (
-              <mesh key={i} position={[cx, 0.03, cz]}>
-                <boxGeometry args={[w, 0.06, d]} />
+              <mesh key={i} position={[cx, MAT_HEIGHT / 2, cz]} receiveShadow>
+                <boxGeometry args={[w, MAT_HEIGHT, d]} />
                 <meshLambertMaterial color="#2563eb" />
               </mesh>
             );
@@ -166,6 +186,27 @@ function SceneObjects({ objects, showZones }: { objects: SceneObject[]; showZone
             </group>
           );
         }
+        if (o.kind === 'bench') {
+          // Langbank als Rechteck oder über den Mittelpunkt
+          const [x1, y1, x2, y2] = o.rect ?? [(o.pos?.[0] ?? 0) - BENCH_SIZE[0] / 2, (o.pos?.[1] ?? 0) - BENCH_SIZE[1] / 2, (o.pos?.[0] ?? 0) + BENCH_SIZE[0] / 2, (o.pos?.[1] ?? 0) + BENCH_SIZE[1] / 2];
+          const w = Math.abs(x2 - x1);
+          const d = Math.abs(y2 - y1);
+          const long = w >= d;
+          return (
+            <group key={i} position={[(x1 + x2) / 2, 0, (y1 + y2) / 2]}>
+              <mesh position-y={BENCH_HEIGHT - 0.025} castShadow receiveShadow>
+                <boxGeometry args={[w, 0.05, d]} />
+                <meshLambertMaterial color="#d08a45" />
+              </mesh>
+              {[-0.4, 0.4].map((u) => (
+                <mesh key={u} position={[long ? w * u : 0, (BENCH_HEIGHT - 0.05) / 2, long ? 0 : d * u]} castShadow>
+                  <boxGeometry args={[long ? 0.06 : w * 0.85, BENCH_HEIGHT - 0.05, long ? d * 0.85 : 0.06]} />
+                  <meshLambertMaterial color="#7c4a1e" />
+                </mesh>
+              ))}
+            </group>
+          );
+        }
         if ((o.kind === 'line' || o.kind === 'band') && o.from && o.to) {
           const pts = [new THREE.Vector3(o.from[0], o.kind === 'band' ? 1.2 : 0.015, o.from[1]), new THREE.Vector3(o.to[0], o.kind === 'band' ? 1.2 : 0.015, o.to[1])];
           return <primitive key={i} object={line(pts, o.kind === 'band' ? '#facc15' : c, 1, o.kind === 'line')} />;
@@ -174,7 +215,7 @@ function SceneObjects({ objects, showZones }: { objects: SceneObject[]; showZone
         switch (o.kind) {
           case 'cone':
             return (
-              <mesh key={i} position={[p[0], 0.15, p[1]]}>
+              <mesh key={i} position={[p[0], 0.15, p[1]]} castShadow>
                 <coneGeometry args={[0.12, 0.3, 14]} />
                 <meshLambertMaterial color={o.color ? c : '#f97316'} />
               </mesh>
@@ -188,17 +229,19 @@ function SceneObjects({ objects, showZones }: { objects: SceneObject[]; showZone
             );
           case 'box':
             return (
-              <mesh key={i} position={[p[0], 0.4, p[1]]}>
-                <boxGeometry args={[1, 0.8, 0.6]} />
-                <meshLambertMaterial color="#a16207" />
-              </mesh>
-            );
-          case 'bench':
-            return (
-              <mesh key={i} position={[p[0], 0.2, p[1]]}>
-                <boxGeometry args={[3, 0.1, 0.3]} />
-                <meshLambertMaterial color="#b45309" />
-              </mesh>
+              <group key={i} position={[p[0], 0, p[1]]}>
+                {/* Turnkasten: Holzteile mit Fugen, Lederdecke bis zur Standhöhe */}
+                {[0, 1, 2].map((k) => (
+                  <mesh key={k} position-y={0.115 + k * 0.235} castShadow receiveShadow>
+                    <boxGeometry args={[BOX_SIZE[0] - 0.02, 0.222, BOX_SIZE[1] - 0.02]} />
+                    <meshLambertMaterial color="#c98d4e" />
+                  </mesh>
+                ))}
+                <mesh position-y={BOX_HEIGHT - 0.05} castShadow receiveShadow>
+                  <boxGeometry args={[BOX_SIZE[0], 0.1, BOX_SIZE[1]]} />
+                  <meshLambertMaterial color="#7c4a1e" />
+                </mesh>
+              </group>
             );
           case 'ballcart':
             return (
@@ -264,7 +307,7 @@ function Paths({ cs, showPaths, showBall }: { cs: CompiledScene; showPaths: bool
 }
 
 /** Feste Kameras für Spielersicht und als Rückfall */
-const CAMS: Record<Exclude<CameraPreset, 'free'>, Record<'full' | 'half' | 'hall', { pos: [number, number, number]; target: [number, number, number]; fov: number }>> = {
+const CAMS: Record<Exclude<CameraPreset, 'free' | 'auto'>, Record<'full' | 'half' | 'hall', { pos: [number, number, number]; target: [number, number, number]; fov: number }>> = {
   trainer: {
     full: { pos: [17.5, 11.5, 4.5], target: [0, 0.4, 0.6], fov: 46 },
     half: { pos: [12.5, 8, 9.5], target: [0, 0.6, 4.2], fov: 44 },
@@ -397,23 +440,31 @@ const DIRS = {
   bird: new THREE.Vector3(0, 1, 0.0005),
 };
 
-function CameraRig({ preset, view, bounds }: { preset: CameraPreset; view: 'full' | 'half' | 'hall'; bounds: Bounds }) {
+const vPos = new THREE.Vector3();
+const vTarget = new THREE.Vector3();
+
+function CameraRig({ preset, view, bounds, direction, playback }: { preset: CameraPreset; view: 'full' | 'half' | 'hall'; bounds: Bounds; direction: Direction; playback: Playback }) {
   const { camera, size } = useThree();
   const controls = useRef<React.ComponentRef<typeof OrbitControls>>(null);
-  const anim = useRef<{ from: THREE.Vector3; to: THREE.Vector3; tFrom: THREE.Vector3; tTo: THREE.Vector3; fovFrom: number; fovTo: number; u: number } | null>(null);
+  // Übergang von der letzten Kamera zur neuen (u 0 → 1); feste Ziele nur bei den ruhenden Ansichten
+  const anim = useRef<{ from: THREE.Vector3; tFrom: THREE.Vector3; fovFrom: number; u: number; to?: THREE.Vector3; tTo?: THREE.Vector3; fov: number } | null>(null);
+  const first = useRef(true);
   useEffect(() => {
-    if (preset === 'free') return;
+    if (preset === 'free') {
+      anim.current = null;
+      return;
+    }
     const cam = camera as THREE.PerspectiveCamera;
     const aspect = size.width / Math.max(1, size.height);
-    let to: THREE.Vector3;
-    let tTo: THREE.Vector3;
-    let fov: number;
+    let to: THREE.Vector3 | undefined;
+    let tTo: THREE.Vector3 | undefined;
+    let fov = AUTO_FOV;
     if (preset === 'player') {
       const c = CAMS.player[view];
       to = new THREE.Vector3(...c.pos);
       tTo = new THREE.Vector3(...c.target);
       fov = c.fov;
-    } else {
+    } else if (preset !== 'auto') {
       fov = 40;
       // Querformat: von der Seite; Hochformat: von hinten, damit die lange Seite der Übung ins Bild passt
       const spanX = bounds.maxX - bounds.minX;
@@ -423,31 +474,44 @@ function CameraRig({ preset, view, bounds }: { preset: CameraPreset; view: 'full
       to = fit.pos;
       tTo = fit.target;
     }
-    const tFrom = controls.current ? controls.current.target.clone() : tTo.clone();
-    anim.current = { from: cam.position.clone(), to, tFrom, tTo, fovFrom: cam.fov, fovTo: fov, u: 0 };
+    const tFrom = controls.current ? controls.current.target.clone() : new THREE.Vector3();
+    anim.current = { from: cam.position.clone(), tFrom, fovFrom: cam.fov, u: first.current ? 1 : 0, to, tTo, fov };
+    first.current = false;
   }, [preset, view, camera, size.width, size.height, bounds]);
   useFrame((_, dt) => {
     const a = anim.current;
     if (!a) return;
-    a.u = Math.min(1, a.u + dt / 0.6);
-    const e = 1 - (1 - a.u) ** 3;
     const cam = camera as THREE.PerspectiveCamera;
-    cam.position.lerpVectors(a.from, a.to, e);
-    cam.fov = a.fovFrom + (a.fovTo - a.fovFrom) * e;
-    cam.updateProjectionMatrix();
-    const target = new THREE.Vector3().lerpVectors(a.tFrom, a.tTo, e);
-    if (controls.current) {
-      controls.current.target.copy(target);
-      controls.current.update();
-    } else cam.lookAt(target);
-    if (a.u >= 1) anim.current = null;
+    a.u = Math.min(1, a.u + Math.min(dt, 0.05) / 0.7);
+    const e = 1 - (1 - a.u) ** 3;
+    if (a.to && a.tTo) {
+      vPos.copy(a.to);
+      vTarget.copy(a.tTo);
+    } else {
+      const c = cameraAt(direction, playback.t, size.width / Math.max(1, size.height));
+      vPos.set(...c.pos);
+      vTarget.set(...c.target);
+    }
+    if (a.u < 1) {
+      vPos.lerpVectors(a.from, vPos, e);
+      vTarget.lerpVectors(a.tFrom, vTarget, e);
+    }
+    cam.position.copy(vPos);
+    const fov = a.fovFrom + (a.fov - a.fovFrom) * e;
+    if (Math.abs(cam.fov - fov) > 1e-3) {
+      cam.fov = fov;
+      cam.updateProjectionMatrix();
+    }
+    cam.lookAt(vTarget);
+    controls.current?.target.copy(vTarget);
+    if (a.u >= 1 && a.to) anim.current = null;
   });
   return <OrbitControls ref={controls} enabled={preset === 'free'} enableDamping maxPolarAngle={Math.PI / 2.05} minDistance={2} maxDistance={45} />;
 }
 
-const FLASH = 0.28;
+const FLASH = 0.22;
 
-function Actors({ cs, playback, layers, onFrame }: { cs: CompiledScene; playback: Playback; layers: Layers; onFrame?: (ids: string[]) => void }) {
+function Actors({ cs, playback, layers, onFrame, direction, auto }: { cs: CompiledScene; playback: Playback; layers: Layers; direction: Direction; auto: boolean; onFrame?: (ids: string[]) => void }) {
   const { camera } = useThree();
   const refs = useRef(new Map<string, FigureHandle>());
   const ballRefs = useRef(new Map<string, THREE.Group>());
@@ -458,12 +522,27 @@ function Actors({ cs, playback, layers, onFrame }: { cs: CompiledScene; playback
   const actors = useMemo(() => [...cs.actors.values()], [cs]);
 
   useFrame((_, dt) => {
+    const before = playback.t;
     playback.tick(dt);
     const f = evaluate(cs, playback.t);
     const smooth = playback.playing && !playback.jumped;
+    const step = smooth ? Math.max(0, playback.t - before) : 0;
     playback.jumped = false;
     const cueActors = layers.cues ? f.cues.filter((c) => c.actor).map((c) => c.actor!) : [];
-    for (const a of f.actors) refs.current.get(a.id)?.update(a, dt, smooth, cueActors.includes(a.id), layers.view);
+    // Wer bei automatischer Kamera vor der Aktion steht, wird durchscheinend
+    const focus = auto ? direction.focus(playback.t) : undefined;
+    const shot = focus ? direction.shot(playback.t) : undefined;
+    const covers = (x: number, y: number) => {
+      if (!shot) return false;
+      const dx = camera.position.x - shot.x;
+      const dy = camera.position.z - shot.y;
+      const D = Math.hypot(dx, dy);
+      const along = ((x - shot.x) * dx + (y - shot.y) * dy) / D;
+      const off = Math.abs((x - shot.x) * dy - (y - shot.y) * dx) / D;
+      // Sichtkegel: zur Kamera hin schmaler
+      return along > 1 && off < 0.5 + 1.1 * (1 - along / D);
+    };
+    for (const a of f.actors) refs.current.get(a.id)?.update(a, step, smooth, cueActors.includes(a.id), layers.view, camera.position, !!focus && !focus.has(a.id) && !cueActors.includes(a.id) && covers(a.x, a.y));
     for (const b of f.balls) {
       const g = ballRefs.current.get(b.id);
       const sh = shadowRefs.current.get(b.id);
@@ -476,10 +555,10 @@ function Actors({ cs, playback, layers, onFrame }: { cs: CompiledScene; playback
         const p = holder && b.grip ? holder.ballAt(b.grip) : b.pos;
         g.position.set(p[0], p[2], p[1]);
         if (!b.holder) {
-          g.rotation.x += dt * 6;
-          g.rotation.z += dt * 3;
+          g.rotation.x += step * 6;
+          g.rotation.z += step * 3;
         }
-        sh.position.set(p[0], 0.011, p[1]);
+        sh.position.set(p[0], heightAt(cs.surfaces, p[0], p[1]) + 0.013, p[1]);
         sh.scale.setScalar(Math.max(0.4, 1 - p[2] * 0.12));
       }
       // Kontakt-Impuls: kurzer Ring um den Ball im Moment der Ballberührung
@@ -490,7 +569,7 @@ function Actors({ cs, playback, layers, onFrame }: { cs: CompiledScene; playback
         if (tc) {
           const u = Math.max(0, (playback.t - tc.t + 0.04) / (FLASH + 0.04));
           fl.position.set(tc.point[0], tc.point[2], tc.point[1]);
-          fl.scale.setScalar(1 + u * 1.6);
+          fl.scale.setScalar(0.9 + u * 0.9);
           (fl.material as THREE.MeshBasicMaterial).opacity = 0.75 * (1 - u);
           fl.lookAt(camera.position);
         }
@@ -509,6 +588,7 @@ function Actors({ cs, playback, layers, onFrame }: { cs: CompiledScene; playback
         <Figure
           key={a.id}
           id={a.id}
+          cs={cs}
           team={a.team}
           g={a.g}
           label={a.label}
@@ -525,8 +605,8 @@ function Actors({ cs, playback, layers, onFrame }: { cs: CompiledScene; playback
               if (g) ballRefs.current.set(b.id, g);
             }}
           >
-            <mesh>
-              <sphereGeometry args={[BALL_RADIUS, 20, 14]} />
+            <mesh castShadow>
+              <sphereGeometry args={[BALL_RADIUS, 24, 18]} />
               <meshLambertMaterial map={ballTex} />
             </mesh>
           </group>
@@ -558,12 +638,51 @@ function Actors({ cs, playback, layers, onFrame }: { cs: CompiledScene; playback
 export default function Stage3D({ scene, playback, netHeight, camera, layers, onFrame, dark }: StageProps) {
   const cs = useMemo(() => compileScene(scene, netHeight), [scene, netHeight]);
   const bounds = useMemo(() => sceneBounds(cs), [cs]);
-  useEffect(() => playback.setDuration(cs.duration), [cs, playback]);
+  const direction = useMemo(() => direct(cs), [cs]);
+  useEffect(() => {
+    playback.setDuration(cs.duration);
+    playback.rateAt = direction.rate;
+    return () => {
+      playback.rateAt = null;
+    };
+  }, [cs, playback, direction]);
+  const light = useMemo(() => {
+    // Schattenwurf nur für den genutzten Bereich – schärfere Schatten bei kleiner Textur
+    const cx = (bounds.minX + bounds.maxX) / 2;
+    const cy = (bounds.minY + bounds.maxY) / 2;
+    const r = Math.min(14, Math.max(bounds.maxX - bounds.minX, bounds.maxY - bounds.minY) / 2 + 2.5);
+    const l = new THREE.DirectionalLight('#ffffff', 1.9);
+    l.position.set(cx + direction.side * 5, 15, cy + 4);
+    l.target.position.set(cx, 0, cy);
+    l.castShadow = true;
+    l.shadow.mapSize.set(1536, 1536);
+    const c = l.shadow.camera;
+    c.left = -r;
+    c.right = r;
+    c.top = r;
+    c.bottom = -r;
+    c.near = 1;
+    c.far = 34;
+    l.shadow.bias = -0.0006;
+    l.shadow.normalBias = 0.03;
+    return l;
+  }, [bounds, direction]);
+  useEffect(() => () => light.dispose(), [light]);
   // Auflösung passt sich an: sinkt die Bildrate, wird mit geringerer Pixeldichte gerendert
   const maxDpr = Math.min(2, typeof window !== 'undefined' ? window.devicePixelRatio : 1);
   const [dpr, setDpr] = useState(maxDpr);
+  // reicht das nicht, entfällt der Schattenwurf (die weichen Bodenschatten bleiben)
+  const [cast, setCast] = useState(true);
+  useEffect(() => {
+    light.castShadow = cast;
+  }, [light, cast]);
+  const slower = () => {
+    if (dpr > 1) setDpr(Math.max(1, dpr - 0.5));
+    else setCast(false);
+  };
   return (
     <Canvas
+      shadows="percentage"
       dpr={dpr}
       camera={{ position: [17.5, 11.5, 4.5], fov: 46, near: 0.1, far: 200 }}
       gl={{ antialias: true, powerPreference: 'high-performance' }}
@@ -571,14 +690,15 @@ export default function Stage3D({ scene, playback, netHeight, camera, layers, on
       aria-label="3D-Animation der Übung"
       role="img"
     >
-      <PerformanceMonitor bounds={() => [50, 58]} flipflops={4} onDecline={() => setDpr((d) => Math.max(1, d - 0.5))} onIncline={() => setDpr((d) => Math.min(maxDpr, d + 0.5))} onFallback={() => setDpr(1)} />
-      <hemisphereLight args={['#ffffff', '#6b7280', 1.6]} />
-      <directionalLight position={[6, 14, 8]} intensity={1.6} />
+      <PerformanceMonitor bounds={() => [50, 58]} flipflops={4} onDecline={slower} onIncline={() => setDpr((d) => Math.min(maxDpr, d + 0.5))} onFallback={() => { setDpr(1); setCast(false); }} />
+      <hemisphereLight args={['#ffffff', '#8a8f98', 1.55]} />
+      <primitive object={light} />
+      <primitive object={light.target} />
       <Court netHeight={cs.netHeight} showNet={!scene.noNet} />
       <SceneObjects objects={scene.objects} showZones={layers.zones} />
       <Paths cs={cs} showPaths={layers.paths} showBall={layers.ball} />
-      <Actors cs={cs} playback={playback} layers={layers} onFrame={onFrame} />
-      <CameraRig preset={camera} view={scene.view} bounds={bounds} />
+      <Actors cs={cs} playback={playback} layers={layers} onFrame={onFrame} direction={direction} auto={camera === 'auto'} />
+      <CameraRig preset={camera} view={scene.view} bounds={bounds} direction={direction} playback={playback} />
     </Canvas>
   );
 }

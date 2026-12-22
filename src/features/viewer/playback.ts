@@ -6,6 +6,10 @@ export interface PlaybackSnapshot {
   playing: boolean;
   speed: number;
   duration: number;
+  /** automatisches Tempo (Zeitlupe an Ballkontakten) */
+  auto: boolean;
+  /** aktueller Tempofaktor der Automatik */
+  rate: number;
 }
 
 export class Playback {
@@ -14,10 +18,13 @@ export class Playback {
   speed = 1;
   duration = 1;
   loop = true;
+  auto = true;
+  /** Tempoverlauf der Szene (Regie); ohne Angabe gleichmäßig */
+  rateAt: ((t: number) => number) | null = null;
   /** true, wenn sich die Zeit sprunghaft geändert hat (Haltungen ohne Glättung setzen) */
   jumped = true;
   private listeners = new Set<() => void>();
-  private snap: PlaybackSnapshot = { t: 0, playing: true, speed: 1, duration: 1 };
+  private snap: PlaybackSnapshot = { t: 0, playing: true, speed: 1, duration: 1, auto: true, rate: 1 };
   private lastEmit = 0;
 
   subscribe = (fn: () => void) => {
@@ -30,8 +37,13 @@ export class Playback {
     const now = performance.now();
     if (!force && now - this.lastEmit < 90) return;
     this.lastEmit = now;
-    this.snap = { t: this.t, playing: this.playing, speed: this.speed, duration: this.duration };
+    this.snap = { t: this.t, playing: this.playing, speed: this.speed, duration: this.duration, auto: this.auto, rate: this.rate };
     this.listeners.forEach((l) => l());
+  }
+
+  /** aktueller Faktor aus der Regie */
+  get rate() {
+    return this.auto && this.rateAt ? this.rateAt(this.t) : 1;
   }
 
   setDuration(d: number) {
@@ -41,7 +53,7 @@ export class Playback {
   }
   tick(dt: number) {
     if (!this.playing) return;
-    this.t += Math.min(dt, 0.1) * this.speed;
+    this.t += Math.min(dt, 0.1) * this.speed * this.rate;
     if (this.t >= this.duration) {
       if (this.loop) {
         this.t = 0;
@@ -76,8 +88,10 @@ export class Playback {
     this.playing = false;
     this.seek(this.t + dir * size);
   }
-  setSpeed(s: number) {
-    this.speed = s;
+  /** Tempo: 'auto' = Regie, sonst fester Faktor */
+  setSpeed(s: number | 'auto') {
+    this.auto = s === 'auto';
+    this.speed = s === 'auto' ? 1 : s;
     this.emit(true);
   }
   restart() {

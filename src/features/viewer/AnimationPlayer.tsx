@@ -38,7 +38,10 @@ interface Props {
   onClose?: () => void;
 }
 
-const SPEEDS = [1, 0.5, 0.25];
+const SPEEDS = ['auto', 1, 0.5, 0.25] as const;
+const speedLabel = (s: (typeof SPEEDS)[number]) => (s === 'auto' ? 'Auto' : s === 1 ? '1×' : s === 0.5 ? '½×' : '¼×');
+/** Geräteeinstellung „Bewegung reduzieren“: ruhende Kamera als Voreinstellung */
+const calm = () => typeof matchMedia !== 'undefined' && matchMedia('(prefers-reduced-motion: reduce)').matches;
 
 export function AnimationPlayer({ scene, coachingPoints = [], title, autoplay = true, large, startFullscreen, onClose }: Props) {
   const netHeight = useSettings((s) => s.netHeight);
@@ -49,7 +52,7 @@ export function AnimationPlayer({ scene, coachingPoints = [], title, autoplay = 
     return p;
   }, [autoplay]);
   const snap = usePlaybackState(playback);
-  const [camera, setCamera] = useState<CameraPreset>('trainer');
+  const [camera, setCamera] = useState<CameraPreset>(() => (calm() ? 'trainer' : 'auto'));
   const [layers, setLayers] = useState<Layers>(DEFAULT_LAYERS);
   const [compare, setCompare] = useState<'right' | 'wrong'>('right');
   const [mode, setMode] = useState<'3d' | '2d'>(() => (hasWebGL() ? '3d' : '2d'));
@@ -97,7 +100,9 @@ export function AnimationPlayer({ scene, coachingPoints = [], title, autoplay = 
   };
 
   const toggleLayer = (k: keyof Layers) => setLayers((l) => ({ ...l, [k]: !l[k] }));
-  const speedIdx = SPEEDS.indexOf(snap.speed);
+  const speed = snap.auto ? 'auto' : (snap.speed as 1 | 0.5 | 0.25);
+  const speedIdx = SPEEDS.indexOf(speed);
+  const slowed = snap.auto && snap.playing && snap.rate < 0.8;
 
   return (
     <div ref={root} className={`player ${fs ? 'player-fs' : ''} ${large ? 'player-large' : ''}`} onKeyDown={onKey} tabIndex={-1} role="region" aria-label={title ? `Animation: ${title}` : 'Animation'}>
@@ -121,7 +126,7 @@ export function AnimationPlayer({ scene, coachingPoints = [], title, autoplay = 
           </div>
         ) : null}
         {compare === 'wrong' && scene.wrong && <div className="player-wrong-badge">✗ {scene.wrong.label}</div>}
-        {snap.speed < 1 && <div className="player-speed-badge">{snap.speed === 0.5 ? '½×' : '¼×'}</div>}
+        {(slowed || snap.speed < 1) && <div className="player-speed-badge">{slowed ? t.viewer.slow : speedLabel(speed)}</div>}
         {fs && onClose === undefined && (
           <button className="btn icon player-close" onClick={() => setFs(false)} aria-label="Vollbild beenden">
             <Icon name="close" />
@@ -168,9 +173,9 @@ export function AnimationPlayer({ scene, coachingPoints = [], title, autoplay = 
           <button className="btn icon" onClick={() => playback.restart()} aria-label={t.viewer.replay}>
             <Icon name="replay" />
           </button>
-          <button className="btn" onClick={() => playback.setSpeed(SPEEDS[(speedIdx + 1) % SPEEDS.length])} aria-label={`${t.viewer.slow}: ${snap.speed}-fach`}>
+          <button className="btn" onClick={() => playback.setSpeed(SPEEDS[(speedIdx + 1) % SPEEDS.length])} aria-label={`${t.viewer.speed} ${speedLabel(speed)}${speed === 'auto' ? `: ${t.viewer.speedAuto}` : ''}`}>
             <Icon name="slow" />
-            {snap.speed === 1 ? '1×' : snap.speed === 0.5 ? '½×' : '¼×'}
+            {speedLabel(speed)}
           </button>
           <span className="muted small badge-num">
             {snap.t.toFixed(1)} / {snap.duration.toFixed(1)} s
@@ -191,6 +196,7 @@ export function AnimationPlayer({ scene, coachingPoints = [], title, autoplay = 
             <div className="segmented" role="group" aria-label="Kamera">
               {(
                 [
+                  ['auto', t.viewer.cameraAuto],
                   ['trainer', t.viewer.cameraTrainer],
                   ['bird', t.viewer.cameraBird],
                   ['player', t.viewer.cameraPlayer],

@@ -1,6 +1,6 @@
 # Selbstprüfung gegen die Anforderungen
 
-Stand: 20.12.2026 (aktualisiert nach Überarbeitung der 3D-Animationen und Einführung). Prüfumgebung: Linux-Container, Chromium (headless, Playwright), Node 22.
+Stand: 22.12.2026 (aktualisiert nach Neuaufbau der Körperbewegung, Kamera- und Temporegie). Prüfumgebung: Linux-Container, Chromium (headless, Playwright), Node 22.
 
 Legende: ✅ erfüllt und geprüft · ⚠️ umgesetzt, aber nur eingeschränkt prüfbar (Hinweis dabei)
 
@@ -11,13 +11,13 @@ Legende: ✅ erfüllt und geprüft · ⚠️ umgesetzt, aber nur eingeschränkt 
 | Typecheck `tsc -b` | ✅ fehlerfrei |
 | Inhaltsprüfung `npm run validate:content` | ✅ 123 Übungen, 27 Taktikszenarien, 62 Regelkarten, 10 Vorlagen – 0 Fehler, 0 Warnungen |
 | Abdeckungsmatrix `npm run coverage:matrix -- --strict` | ✅ „Keine Lücken – alle Mindestanforderungen erfüllt“ (`docs/COVERAGE.md`) |
-| Unit-Tests `npm test` | ✅ 36/36 (Engine inkl. Ball-an-Hand und Netzüberquerung, Generator, Schwerpunkte, Teams, Zählweisen, Timer, Suche) |
+| Unit-Tests `npm test` | ✅ 44/44 (Engine inkl. Ball-an-Hand und Netzüberquerung, Füße auf Boden/Matte/Kasten in allen Übungsszenen, Kameraausschnitt an allen verfolgten Ballkontakten, Generator, Schwerpunkte, Teams, Zählweisen, Timer, Suche) |
 | Build `npm run build` | ✅ erfolgreich; Service Worker mit 55 vorgeladenen Dateien (≈ 3,1 MB inkl. 3D-Code) |
-| E2E `npm run test:e2e` | ✅ 63/63 (Tablet 1180×820 mit Touch und Pixel 7; inkl. Einführung hell/dunkel) |
+| E2E `npm run test:e2e` | ✅ 64/64 (Tablet 1180×820 mit Touch und Pixel 7; inkl. Einführung hell/dunkel) |
 | Offline | ✅ E2E: Service Worker aktiv → Netz aus → Neuladen → Übung mit 3D-Animation und Mixed-Regeln funktionieren |
 | Barrierefreiheit | ✅ axe-core, WCAG 2.0/2.1/2.2 A+AA: 0 ernste/kritische Verstöße auf 14 Seiten × hell/dunkel und im Trainingsmodus ⚠️ Automatische Tests decken nur einen Teil von WCAG ab; ein Test mit VoiceOver steht aus. |
 | Startzeit < 2 s | ✅ Startseite sichtbar nach 0,45–0,52 s, mit 4-facher CPU-Drosselung nach 0,61–0,70 s (kalt und aus Cache, lokaler Server). three.js wird erst beim Öffnen einer Animation geladen. ⚠️ Nicht auf einem echten iPad gemessen. |
-| 60 fps | ✅ 3D-Animation mit naher Trainerkamera: 60 fps (Bühne 680 px breit) bzw. 53 fps (Bühne 900 px breit) in Chromium mit Software-Rendering ohne GPU; die Pixeldichte passt sich bei sinkender Bildrate automatisch an. ⚠️ Nicht auf einem echten iPad gemessen. |
+| 60 fps | ⚠️ In Chromium mit Software-Rendering ohne GPU (Bühne 675 px breit) rund 31 fps mit Schattenwurf und 45–51 fps, nachdem die App ihn bei niedriger Bildrate automatisch abgeschaltet hat (vor dem Neuaufbau 60 fps). Auf Geräten mit GPU ist deutlich mehr zu erwarten, auf einem echten iPad aber nicht gemessen. |
 
 ## Technische Anforderungen
 
@@ -69,7 +69,7 @@ Legende: ✅ erfüllt und geprüft · ⚠️ umgesetzt, aber nur eingeschränkt 
 |---|---|---|
 | Datengetrieben | ✅ | Szenen-DSL in JSON; `compileScene`/`evaluate` als reine Funktionen (Unit-Tests) |
 | Feld, Netz, Antennen, Figuren, Ballphysik | ✅ | Low-Poly-Figuren (Frau/Mann unterscheidbar), Wurfparabel mit g = 9,81; Kontaktpunkte aus der Gelenkkette der Figur (Ball an Händen/Unterarmen, Unit-Test); Validator erkennt Bälle durchs Netz und unrealistische Geschwindigkeiten |
-| Kamera-Presets, didaktische Ebenen | ✅ | Trainersicht und Vogelperspektive rahmen die Übung automatisch eng ein; Spielersicht, frei; Ebenen Laufwege, Ballwege, Zonen, Blickrichtung, Timing, Coaching-Punkte (inkl. Kontakt-Impuls) |
+| Kamera-Presets, didaktische Ebenen | ✅ | „Automatik“ folgt der Aktion mit Zeitlupe an wichtigen Kontakten (`src/engine/director.ts`); „Übersicht“ und „Von oben“ zeigen die ganze Übung; Spielersicht, frei; Ebenen Laufwege, Ballwege, Zonen, Blickrichtung, Timing, Coaching-Punkte (inkl. Kontakt-Impuls) |
 | Vergleich richtig/falsch | ✅ | `wrong`-Szene je Variante (vorrangig Technik) |
 | 2D-Keyframe-Editor mit 3D-Vorschau | ✅ | `AnimationEditor.tsx` mit laufender Szenenprüfung |
 

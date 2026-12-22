@@ -1,5 +1,5 @@
 /** Gemeinsame Typen für Player und 3D-Bühne (ohne three.js-Abhängigkeit). */
-export type CameraPreset = 'trainer' | 'bird' | 'player' | 'free';
+export type CameraPreset = 'auto' | 'trainer' | 'bird' | 'player' | 'free';
 
 export interface Layers {
   paths: boolean;

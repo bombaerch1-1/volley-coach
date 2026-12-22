@@ -27,6 +27,7 @@ import {
   newPlan,
   totalMinutes,
   variantForLevel,
+  stretchTo,
 } from '../../planner/generator';
 import { normalize100, setFocusShare } from '../../planner/focus';
 import { Icon } from '../../components/Icon';
@@ -143,7 +144,7 @@ export default function PlanEditor() {
   };
 
   const total = totalMinutes(plan.items);
-  const diff = Math.round((total - plan.input.durationMin) * 10) / 10;
+  const diff = Math.round((total - plan.input.durationMin) * 100) / 100;
   const curve = loadCurve(plan.items, byId);
   const summary = loadSummary(curve);
   const usedCustom = plan.items.map((i) => byId.get(i.exerciseId)).filter((e): e is Exercise => !!e && e.source === 'custom');
@@ -313,18 +314,6 @@ export default function PlanEditor() {
 }
 
 /** Zeiten proportional strecken/stauchen (Zwischenübungen bleiben), auf 0,5 min runden */
-function stretchTo(items: PlanItem[], total: number): PlanItem[] {
-  const fixed = items.filter((i) => i.block === 'zwischen').reduce((a, b) => a + b.durationMin, 0);
-  const flex = items.filter((i) => i.block !== 'zwischen');
-  const flexSum = flex.reduce((a, b) => a + b.durationMin, 0) || 1;
-  const f = (total - fixed) / flexSum;
-  const out = items.map((i) => (i.block === 'zwischen' ? i : { ...i, durationMin: Math.max(1, Math.round(i.durationMin * f)) }));
-  const rest = Math.round((total - totalMinutes(out)) * 2) / 2;
-  const longest = out.reduce((best, i, k) => (i.block !== 'zwischen' && i.durationMin > out[best].durationMin ? k : best), out.findIndex((i) => i.block !== 'zwischen'));
-  if (longest >= 0 && rest) out[longest] = { ...out[longest], durationMin: Math.max(1, out[longest].durationMin + rest) };
-  return out;
-}
-
 function InputPanel({ input, setInput, onGenerate, hasItems, neglected }: { input: PlanInput; setInput: (p: Partial<PlanInput>) => void; onGenerate: () => void; hasItems: boolean; neglected: string[] }) {
   const focus = normalizeIfNeeded(input.focus);
   const toggleMat = (m: (typeof MATERIALS)[number]) => setInput({ material: input.material.includes(m) ? input.material.filter((x) => x !== m) : [...input.material, m] });

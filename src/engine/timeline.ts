@@ -19,18 +19,20 @@ import {
   DEFAULT_NET_HEIGHT,
   FACE_TARGET_ACTS,
   GRAVITY,
-  JUMP_AIRTIME,
   JUMP_HEIGHT,
   MAX_JUMP,
   MOVE_SPEED,
   NET_CLEARANCE,
   SELF_TOSS,
-  BOX_HEIGHT,
   TOUCH_WINDOW,
   genderScale,
+  halfAirtime,
 } from './constants';
-import { ballPoint, gripFor, type BallGrip } from './body';
-import { contactPhase, poseFor, touchPose } from './poses';
+import { ballPoint, gripFor, type BallGrip, type Foot } from './body';
+import { gaitAt, type GaitState } from './gait';
+import { smooth01 } from './math3';
+import { JUMP_PHASES, poseFor, touchPoseAt } from './poses';
+import { heightAt, surfaceAt, surfacesOf, type Surface } from './surface';
 
 export type Vec3 = [number, number, number]; // x, y (Feldlänge), z (Höhe)
 
@@ -40,6 +42,8 @@ export interface MoveSeg {
   from: Vec2;
   to: Vec2;
   style: MoveStyle;
+  /** Anteil 0…1 des Wegs, an dem abgesprungen wird (sonst 1): bis dorthin reichen die Schritte */
+  off: number;
 }
 
 export interface ActorTrack {
@@ -48,8 +52,6 @@ export interface ActorTrack {
   g: Gender;
   label?: string;
   start: Vec2;
-  /** Standhöhe (z. B. Trainer auf dem Kasten) */
-  elev: number;
   face?: number;
   moves: MoveSeg[];
 }
@@ -94,7 +96,10 @@ export interface CompiledScene {
   netHeight: number;
   actors: Map<string, ActorTrack>;
   touches: CompiledTouch[];
+  /** Kontakte je Akteur, zeitlich sortiert */
+  byActor: Map<string, CompiledTouch[]>;
   balls: BallTrack[];
+  surfaces: Surface[];
 }
 
 export interface ActorState {
@@ -104,8 +109,10 @@ export interface ActorState {
   label?: string;
   x: number;
   y: number;
-  /** Höhe über Boden (Sprung) */
+  /** Höhe über Hallenboden (Standfläche + Sprung) */
   z: number;
+  /** Höhe der Standfläche unter der Figur (Matte, Kasten) */
+  ground: number;
   /** Blickrichtung in Radiant; 0 = Richtung -y */
   heading: number;
   /** aktive Bewegung/Haltung */
@@ -117,6 +124,17 @@ export interface ActorState {
   moveStyle?: MoveStyle;
   /** trägt einen Ball (Arme halten den Ball) */
   carry?: boolean;
+  t: number;
+  /** Zeit relativ zum Ballkontakt (s) bei Ballaktionen */
+  tau?: number;
+  /** halbe Flugzeit des Sprungs (s) */
+  air?: number;
+  /** Schritte während eines Laufwegs (Füße in Weltkoordinaten) */
+  gait?: GaitState;
+  /** Füße folgen der Vorgabe exakt (Laufen, Sprung, Übungen) statt am Boden stehen zu bleiben */
+  drive: boolean;
+  /** Blickpunkt (Ball) */
+  look?: Vec3;
 }
 
 export interface BallState {
@@ -163,16 +181,10 @@ export function applyAlt(scene: Scene, alt: SceneAlt | undefined): Scene {
 const dist = (a: Vec2, b: Vec2) => Math.hypot(b[0] - a[0], b[1] - a[1]);
 const lerp = (a: number, b: number, t: number) => a + (b - a) * t;
 const clamp01 = (v: number) => (v < 0 ? 0 : v > 1 ? 1 : v);
-const easeInOut = (t: number) => (t < 0.5 ? 2 * t * t : 1 - (-2 * t + 2) ** 2 / 2);
 
 function buildActorTracks(scene: Scene): Map<string, ActorTrack> {
   const map = new Map<string, ActorTrack>();
-  for (const a of scene.actors) {
-    // Steht der Akteur auf einem Kasten, wird er um dessen Höhe angehoben
-    const onBox = scene.objects.some((o) => o.kind === 'box' && o.pos && Math.abs(o.pos[0] - a.pos[0]) <= 0.55 && Math.abs(o.pos[1] - a.pos[1]) <= 0.45);
-    const elev = onBox && !scene.moves.some((m) => m.a === a.id) ? BOX_HEIGHT : 0;
-    map.set(a.id, { id: a.id, team: a.team, g: a.g, label: a.label, start: a.pos, elev, face: a.face, moves: [] });
-  }
+  for (const a of scene.actors) map.set(a.id, { id: a.id, team: a.team, g: a.g, label: a.label, start: a.pos, face: a.face, moves: [] });
   const sorted = [...scene.moves].sort((p, q) => p.t - q.t);
   for (const m of sorted) {
     const track = map.get(m.a);
@@ -182,27 +194,56 @@ function buildActorTracks(scene: Scene): Map<string, ActorTrack> {
     const t0 = last ? Math.max(m.t, last.t1) : m.t;
     const style = m.style ?? 'run';
     const d = m.d ?? Math.max(0.25, dist(from, m.to) / MOVE_SPEED[style] + 0.15);
-    track.moves.push({ t0, t1: t0 + d, from, to: m.to, style });
+    track.moves.push({ t0, t1: t0 + d, from, to: m.to, style, off: 1 });
   }
   return map;
 }
 
-export function actorPosAt(track: ActorTrack, t: number): { pos: Vec2; seg?: MoveSeg; speed: number } {
+/** Weganteil und Tempo: zügig antreten, gleichmäßig laufen, abbremsen */
+function progress(seg: MoveSeg, t: number): { e: number; rate: number } {
+  const T = seg.t1 - seg.t0;
+  const r = Math.min(0.42, T / 2);
+  const x = Math.max(0, Math.min(T, t - seg.t0));
+  const v = 1 / (T - r);
+  if (x < r) return { e: (v * x * x) / (2 * r), rate: (v * x) / r };
+  if (x > T - r) return { e: 1 - (v * (T - x) * (T - x)) / (2 * r), rate: (v * (T - x)) / r };
+  return { e: v * (x - r / 2), rate: v };
+}
+
+export function actorPosAt(track: ActorTrack, t: number): { pos: Vec2; seg?: MoveSeg; speed: number; e: number } {
   let pos: Vec2 = track.start;
   for (const s of track.moves) {
     if (t < s.t0) break;
     if (t <= s.t1) {
-      const u = (t - s.t0) / (s.t1 - s.t0);
-      const e = easeInOut(u);
-      const d = dist(s.from, s.to);
-      // Geschwindigkeit der Ease-Kurve (Ableitung) für den Schrittzyklus
-      const de = u < 0.5 ? 4 * u : 4 * (1 - u);
-      const speed = (d / (s.t1 - s.t0)) * de;
-      return { pos: [lerp(s.from[0], s.to[0], e), lerp(s.from[1], s.to[1], e)], seg: s, speed };
+      const { e, rate } = progress(s, t);
+      return { pos: [lerp(s.from[0], s.to[0], e), lerp(s.from[1], s.to[1], e)], seg: s, speed: dist(s.from, s.to) * rate, e };
     }
     pos = s.to;
   }
-  return { pos, speed: 0 };
+  return { pos, speed: 0, e: 1 };
+}
+
+/** Höhe der Standfläche; beim Betreten oder Verlassen einer Matte/eines Kastens weich über den Weg */
+function groundOf(surfaces: Surface[], pos: Vec2, seg?: MoveSeg): number {
+  if (!surfaces.length) return 0;
+  if (!seg) return heightAt(surfaces, pos[0], pos[1], 0.1);
+  const D = dist(seg.from, seg.to);
+  if (D < 1e-6) return heightAt(surfaces, pos[0], pos[1], 0.1);
+  const ux = (seg.to[0] - seg.from[0]) / D;
+  const uy = (seg.to[1] - seg.from[1]) / D;
+  const reach = Math.min(0.3, dist(seg.from, pos), dist(pos, seg.to));
+  let sum = 0;
+  for (let i = -3; i <= 3; i++) sum += heightAt(surfaces, pos[0] + (ux * reach * i) / 3, pos[1] + (uy * reach * i) / 3, 0.1);
+  return sum / 7;
+}
+
+/** Absprungstelle je Laufweg: Ein Anlauf endet mit dem Stemmschritt, der Rest ist Flug */
+function markTakeoffs(actors: Map<string, ActorTrack>, touches: CompiledTouch[]) {
+  for (const tc of touches) {
+    if (!tc.jump) continue;
+    const seg = actors.get(tc.actor)!.moves.find((m) => tc.t - halfAirtime(tc.jump) > m.t0 && tc.t - halfAirtime(tc.jump) < m.t1);
+    if (seg) seg.off = Math.max(0.2, progress(seg, tc.t - halfAirtime(tc.jump)).e);
+  }
 }
 
 /** Richtung "zum Netz" für ein Team als Einheitsvektor */
@@ -240,8 +281,8 @@ function holdGrip(act: TouchAct): BallGrip {
 /** Sprunghöhe zum Zeitpunkt t für einen Kontakt (Parabel, Scheitel im Kontaktmoment) */
 function jumpAt(tc: CompiledTouch, t: number): number {
   if (!tc.jump) return 0;
-  const s = (t - (tc.t - JUMP_AIRTIME / 2)) / JUMP_AIRTIME;
-  return s > 0 && s < 1 ? 4 * tc.jump * s * (1 - s) : 0;
+  const s = (t - tc.t) / halfAirtime(tc.jump);
+  return s > -1 && s < 1 ? tc.jump * (1 - s * s) : 0;
 }
 
 export function compileScene(sceneIn: Scene, netHeightOverride?: number): CompiledScene {
@@ -249,6 +290,7 @@ export function compileScene(sceneIn: Scene, netHeightOverride?: number): Compil
   const netHeight = scene.netHeight ?? netHeightOverride ?? DEFAULT_NET_HEIGHT;
   const actors = buildActorTracks(scene);
   const posOf = (id: string, t: number) => actorPosAt(actors.get(id)!, t).pos;
+  const surfaces = surfacesOf(scene.objects);
 
   const touches: CompiledTouch[] = [];
   for (const tc of [...scene.touches].sort((p, q) => p.t - q.t)) {
@@ -281,17 +323,19 @@ export function compileScene(sceneIn: Scene, netHeightOverride?: number): Compil
       } else h = hIn ?? hOut ?? toNet;
       tc.heading = h;
 
-      const pose = touchPose(tc.act, contactPhase(tc.act));
+      const at = actorPosAt(tr, tc.t);
+      const ground = groundOf(surfaces, at.pos, at.seg);
       const grip = gripFor(tc.act);
       let jump = (JUMP_HEIGHT[tc.act] ?? 0) * genderScale(tr.g);
-      const place = (j: number) => ({ x: pos[0], y: pos[1], z: tr.elev + j, heading: h, g: tr.g });
-      let pt = ballPoint(pose, place(jump), grip);
+      const place = (j: number) => ({ x: pos[0], y: pos[1], z: ground + j, heading: h, g: tr.g });
+      const point = (j: number) => ballPoint(touchPoseAt(tc.act, 0, halfAirtime(j)), place(j), grip);
+      let pt = point(jump);
       const clr = NET_CLEARANCE[tc.act];
       if (clr !== undefined && jump > 0 && !scene.noNet && Math.abs(pos[1]) < 4.5) {
         const need = netHeight + clr - pt[2];
         if (need > 0) {
           jump = Math.min(MAX_JUMP, jump + need);
-          pt = ballPoint(pose, place(jump), grip);
+          pt = point(jump);
         }
       }
       tc.jump = jump;
@@ -337,8 +381,12 @@ export function compileScene(sceneIn: Scene, netHeightOverride?: number): Compil
     }
   }
 
+  markTakeoffs(actors, touches);
+
   // 3. Ballbahnen
-  const partial: CompiledScene = { scene, duration: 0, netHeight, actors, touches, balls: [] };
+  const byActor = new Map<string, CompiledTouch[]>();
+  for (const tc of touches) byActor.set(tc.actor, [...(byActor.get(tc.actor) ?? []), tc]);
+  const partial: CompiledScene = { scene, duration: 0, netHeight, actors, touches, byActor, balls: [], surfaces };
   const balls: BallTrack[] = [];
   let lastEvent = 0;
   for (const [id, list] of byBall) {
@@ -397,7 +445,7 @@ export function compileScene(sceneIn: Scene, netHeightOverride?: number): Compil
   for (const tc of touches) lastEvent = Math.max(lastEvent, tc.t + TOUCH_WINDOW[tc.act][1]);
 
   const duration = scene.duration ?? Math.ceil((lastEvent + 1.5) * 10) / 10;
-  return { scene, duration, netHeight, actors, touches, balls };
+  return { scene, duration, netHeight, actors, touches, byActor, balls, surfaces };
 }
 
 function segAt(track: BallTrack, t: number): BallSeg | undefined {
@@ -413,12 +461,53 @@ function segAt(track: BallTrack, t: number): BallSeg | undefined {
 const CYCLIC_POSES: ReadonlySet<string> = new Set(['jumpjack', 'highknees', 'armcircle', 'squat', 'lunge', 'sidelunge', 'calfraise', 'pushup', 'jump']);
 const FORWARD_STYLES: ReadonlySet<MoveStyle> = new Set<MoveStyle>(['walk', 'jog', 'run', 'sprint', 'approach', 'skip']);
 
+const FLOOR_POSES: ReadonlySet<string> = new Set(['plank', 'pushup', 'lie']);
+
+/** Wer auf einer Matte liegt, liegt längs – außer ein anderer Spieler teilt sich die Matte in dieser Richtung */
+function alongMat(cs: CompiledScene, me: ActorTrack, pos: Vec2, heading: number, t: number): number {
+  const m = cs.surfaces.find((s) => !s.raised && pos[0] >= s.x0 && pos[0] <= s.x1 && pos[1] >= s.y0 && pos[1] <= s.y1);
+  if (!m) return heading;
+  const w = m.x1 - m.x0;
+  const d = m.y1 - m.y0;
+  if (Math.max(w, d) < Math.min(w, d) * 1.3) return heading;
+  const alongY = d > w;
+  for (const o of cs.actors.values()) {
+    if (o.id === me.id) continue;
+    const q = actorPosAt(o, t).pos;
+    if (Math.abs(q[alongY ? 0 : 1] - pos[alongY ? 0 : 1]) < 0.7 && Math.abs(q[alongY ? 1 : 0] - pos[alongY ? 1 : 0]) < 1.9) return heading;
+  }
+  if (alongY) return Math.cos(heading) >= -0.01 ? 0 : Math.PI;
+  return Math.sin(heading) >= -0.01 ? Math.PI / 2 : -Math.PI / 2;
+}
+
+/** Haltungen, bei denen die Füße am Boden stehen bleiben */
+const STANDING: ReadonlySet<string> = new Set(['ready', 'stand', 'point', 'celebrate']);
+
+/** Kontakt, dessen Bewegung zum Zeitpunkt t läuft; bei dichter Folge zählt ab der Mitte der nächste */
+function activeTouch(list: CompiledTouch[] | undefined, t: number, moving: boolean): CompiledTouch | undefined {
+  if (!list) return undefined;
+  for (let i = 0; i < list.length; i++) {
+    const tc = list[i];
+    const [pre, post] = TOUCH_WINDOW[tc.act];
+    if (t < tc.t - pre) return undefined;
+    const next = list[i + 1];
+    let end = tc.t + post;
+    // läuft der Spieler danach weiter, endet der Ausschwung früher (nach der Landung)
+    if (moving) end = Math.min(end, tc.t + Math.max(0.28, halfAirtime(tc.jump) + 0.1));
+    if (next) end = Math.min(end, Math.max(tc.t + Math.min(0.14, (next.t - tc.t) / 2), next.t - TOUCH_WINDOW[next.act][0]));
+    if (t <= end) return tc;
+  }
+  return undefined;
+}
+
 /** Zustand eines Akteurs zum Zeitpunkt t; `ball` = Ball, dem er nachschaut; `hold` = Ball, den er hält */
-function actorState(cs: CompiledScene, tr: ActorTrack, t: number, ball: Vec2 | undefined, hold: HoldSeg | undefined): ActorState {
-  const { pos, seg, speed } = actorPosAt(tr, t);
+function actorState(cs: CompiledScene, tr: ActorTrack, t: number, ball: Vec3 | undefined, hold: HoldSeg | undefined): ActorState {
+  const { pos, seg, speed, e } = actorPosAt(tr, t);
   let motion: ActorState['motion'] = tr.team === 'C' ? 'stand' : ball ? 'ready' : 'stand';
   let phase = 0;
   let z = 0;
+  let tau: number | undefined;
+  let air: number | undefined;
   let heading = tr.face !== undefined ? (tr.face * Math.PI) / 180 : tr.team === 'B' ? Math.PI : 0;
   if (tr.face === undefined && tr.team === 'C') heading = pos[1] > 0 ? 0 : Math.PI;
   let moveStyle: MoveStyle | undefined;
@@ -426,33 +515,45 @@ function actorState(cs: CompiledScene, tr: ActorTrack, t: number, ball: Vec2 | u
 
   if (hold) {
     heading = hold.heading;
-    if (hold.prep && hold.next) motion = hold.next;
-    else {
+    if (hold.prep && hold.next) {
+      motion = hold.next;
+      tau = -TOUCH_WINDOW[hold.next][0];
+    } else {
       motion = 'catch';
       phase = 1;
+      tau = TOUCH_WINDOW.catch[1];
     }
-  } else if (ball && tr.face === undefined && dist(pos, ball) > 0.05) heading = headingTo(pos, ball);
+  } else if (ball && tr.face === undefined && Math.hypot(ball[0] - pos[0], ball[1] - pos[1]) > 0.05) heading = headingTo(pos, [ball[0], ball[1]]);
 
   if (seg) {
     motion = 'move';
     moveStyle = seg.style;
     carry = !!hold;
-    if (FORWARD_STYLES.has(seg.style) && dist(seg.from, seg.to) > 0.05) heading = headingTo(seg.from, seg.to);
-    else if (!ball && !hold) heading = tr.team === 'B' ? Math.PI : 0; // Blick bleibt Richtung Netz
+    const run = headingTo(seg.from, seg.to);
+    if (FORWARD_STYLES.has(seg.style) && dist(seg.from, seg.to) > 0.05) heading = run;
+    else {
+      if (!ball && !hold) heading = tr.team === 'B' ? Math.PI : 0; // Blick bleibt Richtung Netz
+      if (seg.style === 'crossover') heading = mixAngle(heading, run, 0.55);
+    }
   }
 
   // Ballkontakte (höchste Priorität vor Bewegung)
-  for (const tc of cs.touches) {
-    if (tc.actor !== tr.id) continue;
+  const tc = activeTouch(cs.byActor.get(tr.id), t, !!seg);
+  if (tc) {
     const [pre, post] = TOUCH_WINDOW[tc.act];
-    if (t >= tc.t - pre && t <= tc.t + post) {
+    tau = t - tc.t;
+    air = halfAirtime(tc.jump);
+    // Anlauf: bis zum Stemmschritt wird gelaufen
+    const running = seg && speed > 1 && tau < (tc.jump ? -air - 0.26 : -0.32);
+    if (!running) {
       motion = tc.act;
-      phase = (t - (tc.t - pre)) / (pre + post);
-      z = jumpAt(tc, t);
-      heading = tc.heading;
+      phase = (tau + pre) / (pre + post);
       carry = false;
-      break;
     }
+    z = jumpAt(tc, t);
+    // Körper dreht sich vor dem Kontakt ein und steht rechtzeitig richtig
+    const lead = tc.jump ? air + 0.05 : 0.14;
+    heading = mixAngle(heading, tc.heading, Math.min(smooth01((tau + pre) / Math.max(0.1, pre - lead)), 1 - smooth01((tau - 0.2) / Math.max(0.1, post - 0.2))));
   }
 
   // Explizite Haltungen (Athletik, Mobilität …) überschreiben alles
@@ -460,19 +561,58 @@ function actorState(cs: CompiledScene, tr: ActorTrack, t: number, ball: Vec2 | u
     if (p.a !== tr.id) continue;
     if (t >= p.t && t <= p.t + p.d) {
       motion = p.pose;
+      tau = undefined;
       const reps = p.reps ?? 1;
       const u = (t - p.t) / p.d;
-      phase = CYCLIC_POSES.has(p.pose) ? (u * reps) % 1 : clamp01(u);
-      if (p.pose === 'jump' || p.pose === 'jumpjack') {
-        const s = phase;
-        z = (p.pose === 'jump' ? 0.35 : 0.12) * 4 * s * (1 - s);
-      }
+      const cyc = CYCLIC_POSES.has(p.pose);
+      phase = cyc ? (u >= 1 ? 1 : (u * reps) % 1) : clamp01(u);
+      z = 0;
+      if (p.pose === 'jump') {
+        const s = (phase - JUMP_PHASES.off) / (JUMP_PHASES.land - JUMP_PHASES.off);
+        const T = ((JUMP_PHASES.land - JUMP_PHASES.off) * p.d) / reps;
+        if (s > 0 && s < 1) z = Math.min(0.42, (GRAVITY * T * T) / 8) * 4 * s * (1 - s);
+      } else if (p.pose === 'jumpjack') z = 0.09 * Math.sin(phase * Math.PI * 2) ** 2;
       if (tr.face !== undefined) heading = (tr.face * Math.PI) / 180;
+      if (FLOOR_POSES.has(p.pose)) heading = alongMat(cs, tr, pos, heading, t);
       break;
     }
   }
 
-  return { id: tr.id, team: tr.team, g: tr.g, label: tr.label, x: pos[0], y: pos[1], z: z + tr.elev, heading, motion, phase, speed, moveStyle, carry };
+  const ground = groundOf(cs.surfaces, pos, seg);
+  const airborne = z > 0.005;
+  let gait: GaitState | undefined;
+  if (seg && !airborne && (motion === 'move' || tau !== undefined) && e <= seg.off + 1e-6) {
+    const end: Vec2 = seg.off < 1 ? [lerp(seg.from[0], seg.to[0], seg.off), lerp(seg.from[1], seg.to[1], seg.off)] : seg.to;
+    // der letzte Schritt sitzt kurz vor dem Absprung
+    const s = seg.off < 1 ? Math.min(1, (e / seg.off) * 1.06) : e;
+    gait = gaitAt(seg.from, end, s, seg.style, heading, (x, y) => heightAt(cs.surfaces, x, y));
+  }
+  const drive = !!gait || airborne || (tau === undefined && motion !== 'move' && !STANDING.has(motion));
+  return { id: tr.id, team: tr.team, g: tr.g, label: tr.label, x: pos[0], y: pos[1], z: z + ground, ground, heading, motion, phase, speed, moveStyle, carry, t, tau, air, gait, drive, look: hold ? undefined : ball };
+}
+
+/** Füße der Haltung auf die Standfläche setzen (Mattenrand, Kastenkante) */
+export function groundFeet(cs: CompiledScene, a: ActorState, feet: [Foot, Foot]): [Foot, Foot] {
+  // im Sprung: gestreckte Fußspitzen reichen höchstens bis zum Boden
+  if (a.z - a.ground > 0.005) return feet.map((f) => ({ ...f, h: Math.max(f.h, heightAt(cs.surfaces, f.x, f.y)) })) as [Foot, Foot];
+  if (!cs.surfaces.length) return feet;
+  const under = surfaceAt(cs.surfaces, a.x, a.y, 0.1);
+  return feet.map((f) => {
+    let { x, y } = f;
+    if (under?.raised) {
+      // auf Kasten/Bank: Fußmitte bleibt innerhalb der Kante
+      const cx = Math.sin(f.yaw) * 0.06;
+      const cy = -Math.cos(f.yaw) * 0.06;
+      const m = 0.12;
+      const lim = (v: number, lo: number, hi: number) => (hi - lo < 2 * m ? (lo + hi) / 2 : Math.max(lo + m, Math.min(hi - m, v)));
+      x = lim(x + cx, under.x0, under.x1) - cx;
+      y = lim(y + cy, under.y0, under.y1) - cy;
+      return { ...f, x, y };
+    }
+    const s = surfaceAt(cs.surfaces, x, y);
+    const h = s && !s.raised ? s.h : 0;
+    return { ...f, h: f.h - a.ground + h };
+  }) as [Foot, Foot];
 }
 
 /** Griff für einen gehaltenen Ball je nach aktueller Bewegung des Halters */
@@ -488,7 +628,7 @@ function holdBall(cs: CompiledScene, seg: HoldSeg, t: number): { pos: Vec3; grip
   const tr = cs.actors.get(seg.actor)!;
   const st = actorState(cs, tr, Math.min(t, seg.t1), undefined, seg);
   const grip = gripOfHolder(st);
-  const pos = ballPoint(poseFor(st, 0), { x: st.x, y: st.y, z: st.z, heading: st.heading, g: st.g }, grip);
+  const pos = ballPoint(poseFor(st), { x: st.x, y: st.y, z: st.z, heading: st.heading, g: st.g }, grip);
   return { pos, grip, state: st };
 }
 
@@ -496,23 +636,37 @@ export function evaluate(cs: CompiledScene, tIn: number): FrameState {
   const t = Math.max(0, Math.min(tIn, cs.duration));
   const segs = cs.balls.map((b) => ({ b, seg: segAt(b, t) }));
   const holds = new Map<string, HoldSeg>();
-  // Blickziel: erster fliegender Ball, sonst ein gehaltener Ball (Position des Halters)
-  let flying: Vec2 | undefined;
-  let held: Vec2 | undefined;
-  for (const { seg } of segs) {
+  // Blickziele: jeder schaut auf den Ball, an dem er beteiligt ist, sonst auf den ersten fliegenden
+  const where = new Map<string, Vec3>();
+  let flying: Vec3 | undefined;
+  let held: Vec3 | undefined;
+  for (const { b, seg } of segs) {
     if (!seg) continue;
     if (seg.kind === 'hold') {
       if (!holds.has(seg.actor)) holds.set(seg.actor, seg);
-      held ??= actorPosAt(cs.actors.get(seg.actor)!, t).pos;
-    } else if (!flying) {
+      const p = actorPosAt(cs.actors.get(seg.actor)!, t).pos;
+      const q: Vec3 = [p[0], p[1], 1.3];
+      where.set(b.id, q);
+      held ??= q;
+    } else {
       const p = flyAt(seg, Math.min(t, seg.t1));
-      flying = [p[0], p[1]];
+      where.set(b.id, p);
+      flying ??= p;
     }
   }
-  const look = flying ?? held;
+  const lookOf = (id: string): Vec3 | undefined => {
+    const mine = cs.byActor.get(id);
+    if (mine && where.size > 1) {
+      const next = mine.find((tc) => tc.t >= t && where.has(tc.ball));
+      if (next && next.t - t < 3) return where.get(next.ball);
+      for (let i = mine.length - 1; i >= 0; i--) if (mine[i].t < t && where.has(mine[i].ball)) return where.get(mine[i].ball);
+      if (next) return where.get(next.ball);
+    }
+    return flying ?? held;
+  };
 
   const actors: ActorState[] = [];
-  for (const tr of cs.actors.values()) actors.push(actorState(cs, tr, t, look, holds.get(tr.id)));
+  for (const tr of cs.actors.values()) actors.push(actorState(cs, tr, t, lookOf(tr.id), holds.get(tr.id)));
 
   const balls: BallState[] = segs.map(({ b, seg }) => {
     if (!seg) return { id: b.id, visible: false, pos: [0, 0, -1] };

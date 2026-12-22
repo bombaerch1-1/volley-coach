@@ -51,7 +51,8 @@ Checkliste aller Module und Inhalte. Stand 20.12.2026: alle Punkte erledigt, Nac
 
 ## Ergebnis
 - 123 Übungen, 27 Taktikszenarien, 62 Regelkarten, 10 Vorlagen; Abdeckungsmatrix ohne Lücken
-- Unit-Tests 33/33, E2E 61/61 (inkl. Offline und Barrierefreiheit), Build OK
+- Unit-Tests 44/44, E2E 64/64 (inkl. Offline und Barrierefreiheit), Build OK
+- [x] 3D-Animationen neu aufgebaut: Körpermodell mit Fußzielen, Standflächen, Kamera- und Temporegie
 
 ## Mögliche nächste Schritte
 - Geräteprüfung auf dem Trainings-iPad (Installation, Wake Lock, Sprache, Musik)

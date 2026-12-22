@@ -50,7 +50,7 @@ Beim ersten Start bietet die Startseite eine kurze **Einführung** (7 Schritte) 
 
 ### 2.1 Übungen
 - Suche nach Titel, Stichwort oder Inhalt; Filter nach Kategorie, Schwerpunkt, Niveau, Personenzahl, Favoriten und eigenen Übungen.
-- Detailansicht: Varianten leicht/mittel/schwer jeweils mit eigener Animation. Die Trainersicht rahmt die Übung automatisch eng ein; Ballkontakte werden mit einem kurzen Ring markiert. Die Animation ist umschaltbar zwischen 3D und 2D, mit Kamera-Presets (Trainersicht, Vogelperspektive, Spielersicht, frei) und Ebenen (Laufwege, Ballwege, Zonen, Blickrichtung, Timing, Coaching-Punkte). Es gibt einen Vergleich richtig/falsch, Zeitlupe (½×, ¼×) und Einzelschritt.
+- Detailansicht: Varianten leicht/mittel/schwer jeweils mit eigener Animation. Die Kamera folgt automatisch der Aktion („Automatik“), und das Tempo wird an wichtigen Ballkontakten von selbst langsamer („Auto“). Ballkontakte werden mit einem kurzen Ring markiert. Die Animation ist umschaltbar zwischen 3D und 2D, mit Kamera-Presets (Automatik, Übersicht, Von oben, Spielersicht, frei) und Ebenen (Laufwege, Ballwege, Zonen, Blickrichtung, Timing, Coaching-Punkte). Es gibt einen Vergleich richtig/falsch, feste Tempi (1×, ½×, ¼×) und Einzelschritt.
 - **Neue Übung** bzw. **Bearbeiten**: Übungseditor mit Grunddaten, Didaktik, Varianten und Animationseditor. Der Animationseditor arbeitet mit 2D-Keyframes, zeigt eine 3D-Vorschau und prüft die Szene laufend auf Fehler (z. B. Ball durchs Netz, unrealistische Laufwege). Eingebaute Übungen werden beim Bearbeiten als eigene Kopie gespeichert.
 
 ### 2.2 Training planen
