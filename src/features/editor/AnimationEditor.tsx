@@ -14,7 +14,7 @@ import { Icon } from '../../components/Icon';
 
 type Tool = 'move' | 'touch' | 'target' | 'object';
 const r1 = (n: number) => Math.round(n * 10) / 10;
-const OBJ_COLOR: Record<string, string> = { cone: '#f97316', target: '#22c55e', mat: '#60a5fa', hoop: '#eab308', box: '#a16207', ballcart: '#52525b', zone: '#facc15', line: '#f8fafc', ladder: '#f8fafc', bench: '#92400e', band: '#ef4444' };
+const OBJ_COLOR: Record<string, string> = { cone: '#f97316', target: '#22c55e', mat: '#60a5fa', softmat: '#1d4ed8', hoop: '#eab308', box: '#a16207', ballcart: '#52525b', zone: '#facc15', line: '#f8fafc', ladder: '#f8fafc', bench: '#92400e', band: '#ef4444' };
 
 export function AnimationEditor({ scene, onChange, coachingPoints }: { scene: Scene; onChange: (s: Scene) => void; coachingPoints: string[] }) {
   const [time, setTime] = useState(0);
@@ -87,7 +87,7 @@ export function AnimationEditor({ scene, onChange, coachingPoints }: { scene: Sc
       if (!last) return;
       set({ touches: scene.touches.map((x) => (x === last ? { ...x, to: p } : x)) });
     } else if (tool === 'object') {
-      const rectKinds = ['zone', 'mat', 'target', 'ladder'];
+      const rectKinds = ['zone', 'mat', 'softmat', 'target', 'ladder'];
       const lineKinds = ['line', 'band'];
       const o: SceneObject = rectKinds.includes(objKind)
         ? { kind: objKind, rect: [r1(p[0] - 1), r1(p[1] - 1), r1(p[0] + 1), r1(p[1] + 1)], color: objKind === 'zone' ? 'yellow' : undefined }

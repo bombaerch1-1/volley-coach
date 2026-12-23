@@ -1,0 +1,168 @@
+{
+  "exercises": [
+    {
+      "id": "zw-schere-stein-sprint",
+      "title": "Schere-Stein-Papier-Sprint",
+      "summary": "Zwei Reihen, ein Handzeichen, sofort Sprint: Wer verliert, flieht zur Linie, wer gewinnt, fängt. Bringt in einer Minute Puls und Stimmung hoch.",
+      "goal": "Nach ruhigen Phasen Kreislauf, Reaktion und Aufmerksamkeit mit einem einfachen Spiel schnell wieder hochbringen.",
+      "rationale": "Der Ausgang ist nicht vorhersehbar, deshalb reagieren alle auf ein Bild und nicht auf ein gelerntes Signal. Sprints über 6 m liegen im Bereich der Wege im Feld. Alle sind gleichzeitig aktiv, Material wird nicht gebraucht, und der spielerische Rahmen holt auch müde Gruppen zurück.",
+      "category": "zwischenuebung",
+      "focus": [{"focus": "athletik", "weight": 3}, {"focus": "spielverstaendnis", "weight": 1}],
+      "levels": ["einsteiger", "freizeit", "mixedliga", "ambitioniert"],
+      "durationMin": 1,
+      "players": {"min": 4, "max": 16},
+      "courts": 1,
+      "material": [],
+      "intensity": 8,
+      "character": "dynamisch",
+      "contactsPerMin": 0,
+      "waitPct": 10,
+      "interval": {"work": 20, "rest": 10, "rounds": 2},
+      "errors": [
+        {
+          "error": "Beide laufen in dieselbe Richtung oder bleiben stehen.",
+          "correction": "Vorher festlegen: Wer verliert, dreht um; wer gewinnt, läuft nach."
+        },
+        {"error": "Beim Fangen wird geschubst.", "correction": "Berührung nur mit der flachen Hand zwischen den Schulterblättern."},
+        {"error": "Der Start erfolgt aus aufrechtem Stand.", "correction": "In Abwehrbereitschaft spielen, dann ist der erste Schritt schon vorbereitet."}
+      ],
+      "questions": ["Was hilft dir, die Entscheidung schneller zu erkennen?", "Wo im Spiel musst du auch erst sehen und dann loslaufen?"],
+      "mixedHints": [
+        "Paare nach Sprinttempo bilden oder der schnelleren Person einen Meter mehr Abstand geben.",
+        "Nach jeder Runde einen Platz weiterrücken, damit alle gegeneinander spielen."
+      ],
+      "safety": [
+        "Auslaufzone von mindestens 2 m hinter der Ziellinie freihalten, keine Bälle auf dem Feld.",
+        "Abstand zwischen den Paaren mindestens 1,5 m.",
+        "Drehen auf den Fußballen, nicht auf der ganzen Sohle."
+      ],
+      "tags": ["Kreislauf", "Reaktion", "ohne Material", "Spaß"],
+      "variants": [
+        {
+          "level": "leicht",
+          "name": "Verlierer läuft zur Linie",
+          "description": "Zwei Reihen stehen sich in der Feldhälfte mit 1,5 m Abstand gegenüber. Gemeinsam „Schere, Stein, Papier“. Wer verliert, sprintet zur eigenen Linie hinter sich, wer gewinnt, bleibt stehen und zählt laut bis drei. Danach zurück. 20 s, 10 s Pause, 2 Runden.",
+          "progression": "Wer gewinnt, läuft als Verfolger mit.",
+          "regression": "Laufen im zügigen Gehen.",
+          "constraints": ["Nur wer verliert, läuft", "Linie mit dem Fuß berühren", "Bei Gleichstand sofort neu"],
+          "coachingPoints": ["Schau auf die Hand, dann lauf.", "Dreh dich klein und schnell.", "Tritt die Linie an und komm zurück."],
+          "intensity": 6,
+          "interval": {"work": 20, "rest": 10, "rounds": 2},
+          "bpm": 124,
+          "animation": {
+            "view": "half",
+            "duration": 5,
+            "actors": [
+              {"id": "A1", "team": "A", "g": "f", "pos": [-2, 6.8], "label": "1", "face": 0},
+              {"id": "A2", "team": "A", "g": "m", "pos": [0, 6.8], "label": "2", "face": 0},
+              {"id": "B1", "team": "B", "g": "m", "pos": [-2, 5.2], "label": "1", "face": 180},
+              {"id": "B2", "team": "B", "g": "f", "pos": [0, 5.2], "label": "2", "face": 180}
+            ],
+            "moves": [
+              {"t": 1.5, "a": "A1", "to": [-2, 8.8], "style": "run", "d": 0.9},
+              {"t": 1.5, "a": "B2", "to": [0, 3.1], "style": "run", "d": 0.9},
+              {"t": 2.6, "a": "A1", "to": [-2, 6.8], "style": "jog", "d": 0.95},
+              {"t": 2.6, "a": "B2", "to": [0, 5.2], "style": "jog", "d": 0.95}
+            ],
+            "poses": [
+              {"t": 0.4, "a": "A1", "pose": "point", "d": 1.0},
+              {"t": 0.4, "a": "A2", "pose": "point", "d": 1.0},
+              {"t": 0.4, "a": "B1", "pose": "point", "d": 1.0},
+              {"t": 0.4, "a": "B2", "pose": "point", "d": 1.0}
+            ],
+            "cues": [{"t": 0.5, "d": 1.0, "cp": 0, "a": "A1"}, {"t": 1.55, "d": 0.9, "cp": 1, "a": "B2"}, {"t": 2.5, "d": 1.1, "cp": 2, "a": "A1"}],
+            "marks": [{"t": 1.4, "label": "Entscheidung"}]
+          }
+        },
+        {
+          "level": "mittel",
+          "name": "Fangen bis zur Linie",
+          "description": "Wie leicht, aber wer gewinnt, fängt: Wer verliert, sprintet zur eigenen Grund- oder Angriffslinie und ist dahinter sicher. Gefangen gibt einen Punkt. Danach rücken alle in der Reihe einen Platz weiter. 20 s, 10 s Pause, 2 Runden.",
+          "progression": "Start aus dem Unterarmstütz oder im Sitzen.",
+          "regression": "Abstand auf 2,5 m vergrößern.",
+          "constraints": ["Gewinner fängt, Verlierer flieht", "Hinter der Linie ist frei", "Nach jeder Runde einen Platz weiter"],
+          "coachingPoints": [
+            "Erst sehen, dann starten – ein Fehlstart kostet den Punkt.",
+            "Berühr mit der flachen Hand am Rücken.",
+            "Lauf durch die Linie, nicht bis zur Linie."
+          ],
+          "intensity": 8,
+          "interval": {"work": 20, "rest": 10, "rounds": 2},
+          "bpm": 130,
+          "animation": {
+            "view": "half",
+            "duration": 5.2,
+            "actors": [
+              {"id": "A1", "team": "A", "g": "m", "pos": [-2.4, 6.7], "label": "1", "face": 0},
+              {"id": "A2", "team": "A", "g": "f", "pos": [-0.4, 6.7], "label": "2", "face": 0},
+              {"id": "A3", "team": "A", "g": "m", "pos": [1.6, 6.7], "label": "3", "face": 0},
+              {"id": "B1", "team": "B", "g": "f", "pos": [-2.4, 5.3], "label": "1", "face": 180},
+              {"id": "B2", "team": "B", "g": "m", "pos": [-0.4, 5.3], "label": "2", "face": 180},
+              {"id": "B3", "team": "B", "g": "f", "pos": [1.6, 5.3], "label": "3", "face": 180}
+            ],
+            "moves": [
+              {"t": 1.4, "a": "A1", "to": [-2.4, 9.6], "style": "sprint", "d": 1.15},
+              {"t": 1.55, "a": "B1", "to": [-2.4, 8.3], "style": "sprint", "d": 1.15},
+              {"t": 1.4, "a": "B2", "to": [-0.4, 2.4], "style": "sprint", "d": 1.15},
+              {"t": 1.55, "a": "A2", "to": [-0.4, 3.6], "style": "sprint", "d": 1.15},
+              {"t": 1.4, "a": "A3", "to": [1.6, 9.6], "style": "sprint", "d": 1.2},
+              {"t": 1.6, "a": "B3", "to": [1.6, 8.2], "style": "sprint", "d": 1.2}
+            ],
+            "poses": [
+              {"t": 0.3, "a": "A1", "pose": "point", "d": 1.0},
+              {"t": 0.3, "a": "A2", "pose": "point", "d": 1.0},
+              {"t": 0.3, "a": "A3", "pose": "point", "d": 1.0},
+              {"t": 0.3, "a": "B1", "pose": "point", "d": 1.0},
+              {"t": 0.3, "a": "B2", "pose": "point", "d": 1.0},
+              {"t": 0.3, "a": "B3", "pose": "point", "d": 1.0}
+            ],
+            "cues": [{"t": 0.5, "d": 1.0, "cp": 0, "a": "A2"}, {"t": 1.7, "d": 1.0, "cp": 1, "a": "B1"}, {"t": 2.6, "d": 1.2, "cp": 2, "a": "A3"}],
+            "marks": [{"t": 1.3, "label": "Entscheidung: Lauf!"}]
+          }
+        },
+        {
+          "level": "schwer",
+          "name": "Handzeichen aus der Bewegung",
+          "description": "Paare bewegen sich im Sidestep gegenüber und spiegeln sich. Auf Pfiff sofort „Schere, Stein, Papier“, dann Fangen wie bei mittel. Wer gefangen wird, macht zwei Strecksprünge, bevor es weitergeht. 25 s, 10 s Pause, 2 Runden.",
+          "progression": "Handzeichen mit der schwächeren Hand.",
+          "regression": "Ohne Strecksprünge, Sidestep langsamer.",
+          "constraints": ["Spiegeln bis zum Pfiff", "Zwei Strecksprünge nach dem Fangen", "Bei Gleichstand weiter spiegeln"],
+          "coachingPoints": ["Bleib tief, dann kommst du aus jeder Richtung los.", "Pfiff, Zeichen, Lauf – ohne Pause.", "Lande leise, dann sofort zurück ins Spiel."],
+          "intensity": 9,
+          "interval": {"work": 25, "rest": 10, "rounds": 2},
+          "bpm": 134,
+          "animation": {
+            "view": "half",
+            "duration": 6.4,
+            "actors": [
+              {"id": "A1", "team": "A", "g": "f", "pos": [-2.6, 6.8], "label": "1", "face": 0},
+              {"id": "A2", "team": "A", "g": "m", "pos": [1.2, 6.8], "label": "2", "face": 0},
+              {"id": "B1", "team": "B", "g": "m", "pos": [-2.6, 5.0], "label": "1", "face": 180},
+              {"id": "B2", "team": "B", "g": "f", "pos": [1.2, 5.0], "label": "2", "face": 180}
+            ],
+            "moves": [
+              {"t": 0.4, "a": "A1", "to": [-1.4, 6.8], "style": "shuffle", "d": 0.8},
+              {"t": 0.45, "a": "B1", "to": [-1.4, 5.0], "style": "shuffle", "d": 0.8},
+              {"t": 0.4, "a": "A2", "to": [2.4, 6.8], "style": "shuffle", "d": 0.8},
+              {"t": 0.45, "a": "B2", "to": [2.4, 5.0], "style": "shuffle", "d": 0.8},
+              {"t": 2.4, "a": "A1", "to": [-1.4, 9.6], "style": "sprint", "d": 1.1},
+              {"t": 2.5, "a": "B1", "to": [-1.4, 8.6], "style": "sprint", "d": 1.1},
+              {"t": 2.4, "a": "B2", "to": [2.4, 2.4], "style": "sprint", "d": 1.1},
+              {"t": 2.5, "a": "A2", "to": [2.4, 3.4], "style": "sprint", "d": 1.1}
+            ],
+            "poses": [
+              {"t": 1.4, "a": "A1", "pose": "point", "d": 0.9},
+              {"t": 1.4, "a": "A2", "pose": "point", "d": 0.9},
+              {"t": 1.4, "a": "B1", "pose": "point", "d": 0.9},
+              {"t": 1.4, "a": "B2", "pose": "point", "d": 0.9},
+              {"t": 3.9, "a": "A1", "pose": "jump", "d": 1.8, "reps": 2},
+              {"t": 3.9, "a": "B2", "pose": "jump", "d": 1.8, "reps": 2}
+            ],
+            "cues": [{"t": 0.4, "d": 1.0, "cp": 0, "a": "B1"}, {"t": 1.45, "d": 1.0, "cp": 1, "a": "A2"}, {"t": 4.1, "d": 1.4, "cp": 2, "a": "A1"}],
+            "marks": [{"t": 1.35, "label": "Pfiff"}, {"t": 3.9, "label": "2 Strecksprünge"}]
+          }
+        }
+      ]
+    }
+  ]
+}

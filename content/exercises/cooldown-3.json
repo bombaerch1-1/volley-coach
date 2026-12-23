@@ -1,0 +1,145 @@
+{
+  "exercises": [
+    {
+      "id": "cd-nach-hit",
+      "title": "Runterfahren nach HIT: gehen, lösen, atmen",
+      "summary": "Geführter Abschluss nach intensiven Intervallen: erst weitergehen, dann Waden, Oberschenkel und Rücken lösen, zuletzt ruhig atmen.",
+      "goal": "Den Kreislauf nach hoher Belastung schrittweise beruhigen und die beim Springen und Sprinten belasteten Muskeln lösen.",
+      "rationale": "Nach maximaler Belastung hilft lockeres Weitergehen dem Rückstrom des Blutes; plötzliches Hinsetzen kann zu Schwindel führen. Für weniger Muskelkater durch Dehnen gibt es keine gute Beleglage, für das subjektive Wohlbefinden und die Beweglichkeit ist der ruhige Abschluss trotzdem sinnvoll. Die langsame Ausatmung unterstützt das Umschalten auf Erholung.",
+      "category": "cooldown",
+      "focus": [{"focus": "mobilitaet", "weight": 3}],
+      "levels": ["einsteiger", "freizeit", "mixedliga", "ambitioniert"],
+      "durationMin": 6,
+      "players": {"min": 1, "max": 16},
+      "courts": 0,
+      "material": ["matten"],
+      "intensity": 2,
+      "character": "statisch",
+      "contactsPerMin": 0,
+      "waitPct": 0,
+      "errors": [
+        {"error": "Nach der letzten Runde setzen sich alle sofort hin.", "correction": "Zwei Minuten weitergehen, erst dann auf die Matte."},
+        {"error": "Es wird wippend und mit Kraft gedehnt.", "correction": "Nur so weit gehen, dass man dabei noch ruhig sprechen kann."},
+        {"error": "Die Atmung bleibt flach und schnell.", "correction": "Länger aus- als einatmen: vier Zählzeiten ein, sechs aus."}
+      ],
+      "questions": ["Wo spürst du die Belastung heute am deutlichsten?", "Wie lange dauert es, bis du wieder in ganzen Sätzen sprechen kannst?"],
+      "mixedHints": ["Dehnweite ist individuell; niemand vergleicht, wie tief andere kommen.", "Wer noch Energie hat, geht länger, statt stärker zu dehnen."],
+      "safety": [
+        "Bei Schwindel hinlegen und die Beine hochlagern; hält der Schwindel an, Hilfe holen.",
+        "Trinken bereitstellen, warme Kleidung überziehen.",
+        "Keine schmerzhaften Dehnpositionen."
+      ],
+      "tags": ["Cool-down", "nach HIT", "Atmung"],
+      "variants": [
+        {
+          "level": "leicht",
+          "name": "Gehen und lösen im Stand",
+          "description": "2 min lockeres Gehen, dabei Arme ausschütteln. Danach im Stand: Fersen langsam heben und senken, Oberschenkelvorderseite dehnen (30 s je Seite), hintere Kette lösen. Zum Schluss fünf ruhige Atemzüge mit gehobenen Armen.",
+          "progression": "Zweite Runde mit längerer Haltezeit.",
+          "regression": "Nur gehen und atmen.",
+          "constraints": ["Mindestens 2 min gehen", "30 s je Dehnung", "Atmung bleibt ruhig"],
+          "coachingPoints": ["Geh so locker, dass du dich unterhalten kannst.", "Lass die Fersen langsam zum Boden sinken.", "Atme länger aus als ein."],
+          "intensity": 2,
+          "animation": {
+            "view": "hall",
+            "noNet": true,
+            "duration": 10.8,
+            "actors": [{"id": "P1", "team": "A", "g": "f", "pos": [-3, 7], "label": "1"}, {"id": "P2", "team": "A", "g": "m", "pos": [-1.4, 8], "label": "2"}],
+            "moves": [{"t": 0.4, "a": "P1", "to": [1.2, 7], "style": "walk", "d": 3.0}, {"t": 0.4, "a": "P2", "to": [2.8, 8], "style": "walk", "d": 3.0}],
+            "poses": [
+              {"t": 3.7, "a": "P1", "pose": "calfraise", "d": 3, "reps": 2},
+              {"t": 3.7, "a": "P2", "pose": "quadstretch", "d": 3},
+              {"t": 7.0, "a": "P1", "pose": "stretchup", "d": 3},
+              {"t": 7.0, "a": "P2", "pose": "stretchup", "d": 3}
+            ],
+            "cues": [{"t": 0.6, "d": 2, "cp": 0, "a": "P1"}, {"t": 4.0, "d": 2, "cp": 1, "a": "P1"}, {"t": 7.4, "d": 2, "cp": 2, "a": "P2"}],
+            "marks": [{"t": 0.4, "label": "Gehen"}, {"t": 3.7, "label": "Lösen"}, {"t": 7.0, "label": "Atmen"}]
+          }
+        },
+        {
+          "level": "mittel",
+          "name": "Lösen auf der Matte",
+          "description": "2 min gehen, dann auf die Matte: Halbkniestand für den Hüftbeuger (30 s je Seite), hintere Oberschenkel im Stand, Seitneigung, zuletzt 1 min in Rückenlage mit ruhiger Atmung.",
+          "progression": "In Rückenlage die Beine auf eine Bank legen, 3 min.",
+          "regression": "Halbkniestand durch Dehnung im Stand ersetzen.",
+          "constraints": ["Erst gehen, dann Matte", "Jede Seite gleich lang", "Letzte Minute ohne Reden"],
+          "coachingPoints": ["Schieb die Hüfte sanft nach vorn, bis du den Zug spürst.", "Lass den Oberkörper schwer werden.", "Leg dich hin und lass die Matte dich tragen."],
+          "durationMin": 7,
+          "intensity": 2,
+          "animation": {
+            "view": "hall",
+            "noNet": true,
+            "duration": 12,
+            "actors": [
+              {"id": "P1", "team": "A", "g": "m", "pos": [-1.6, 5], "label": "1", "face": 0},
+              {"id": "P2", "team": "A", "g": "f", "pos": [0, 5], "label": "2", "face": 0},
+              {"id": "P3", "team": "A", "g": "f", "pos": [1.6, 5], "label": "3", "face": 0}
+            ],
+            "objects": [
+              {"kind": "mat", "rect": [-2.1, 3.95, -1.1, 6.05]},
+              {"kind": "mat", "rect": [-0.5, 3.95, 0.5, 6.05]},
+              {"kind": "mat", "rect": [1.1, 3.95, 2.1, 6.05]}
+            ],
+            "poses": [
+              {"t": 0.4, "a": "P1", "pose": "kneel", "d": 3.2},
+              {"t": 0.4, "a": "P2", "pose": "hamstring", "d": 3.2},
+              {"t": 0.4, "a": "P3", "pose": "sidestretch", "d": 3.2},
+              {"t": 4.0, "a": "P1", "pose": "hamstring", "d": 3},
+              {"t": 4.0, "a": "P2", "pose": "sidestretch", "d": 3},
+              {"t": 4.0, "a": "P3", "pose": "kneel", "d": 3},
+              {"t": 7.4, "a": "P1", "pose": "lie", "d": 4},
+              {"t": 7.4, "a": "P2", "pose": "lie", "d": 4},
+              {"t": 7.4, "a": "P3", "pose": "lie", "d": 4}
+            ],
+            "cues": [{"t": 0.8, "d": 2, "cp": 0, "a": "P1"}, {"t": 4.3, "d": 2, "cp": 1, "a": "P1"}, {"t": 8.0, "d": 2.4, "cp": 2, "a": "P2"}],
+            "marks": [{"t": 0.4, "label": "Lösen"}, {"t": 7.4, "label": "Rückenlage"}]
+          }
+        },
+        {
+          "level": "schwer",
+          "name": "Atemleiter im Team",
+          "description": "Kreis mit der ganzen Gruppe. 2 min gemeinsam im Kreis gehen, dann Atemleiter: ein Atemzug einatmen über 3, ausatmen über 4 Schläge, dann 4/5, 4/6. Dazwischen Waden und Oberschenkel lösen. Zum Schluss sagt jede Person einen Satz zur eigenen Belastung (RPE 1 bis 10).",
+          "progression": "Eine Person aus der Gruppe leitet die Atemleiter an.",
+          "regression": "Atemleiter nur bis 4/5.",
+          "constraints": ["Ausatmen immer länger als einatmen", "RPE nennt jede Person selbst", "Niemand kommentiert die Werte anderer"],
+          "coachingPoints": [
+            "Geht im gleichen Schritt, bis es still wird.",
+            "Atme aus, als würdest du eine Scheibe anhauchen.",
+            "Nenn deine Zahl ehrlich – sie steuert das nächste Training."
+          ],
+          "durationMin": 8,
+          "intensity": 2,
+          "animation": {
+            "view": "hall",
+            "noNet": true,
+            "duration": 9.6,
+            "actors": [
+              {"id": "P1", "team": "A", "g": "f", "pos": [-1.8, 5], "label": "1"},
+              {"id": "P2", "team": "A", "g": "m", "pos": [0, 3.4], "label": "2"},
+              {"id": "P3", "team": "A", "g": "f", "pos": [1.8, 5], "label": "3"},
+              {"id": "P4", "team": "A", "g": "m", "pos": [0, 6.6], "label": "4"}
+            ],
+            "moves": [
+              {"t": 0.4, "a": "P1", "to": [0, 3.4], "style": "walk", "d": 2.0},
+              {"t": 0.4, "a": "P2", "to": [1.8, 5], "style": "walk", "d": 2.0},
+              {"t": 0.4, "a": "P3", "to": [0, 6.6], "style": "walk", "d": 2.0},
+              {"t": 0.4, "a": "P4", "to": [-1.8, 5], "style": "walk", "d": 2.0}
+            ],
+            "poses": [
+              {"t": 2.8, "a": "P1", "pose": "stretchup", "d": 2.6},
+              {"t": 2.8, "a": "P2", "pose": "stretchup", "d": 2.6},
+              {"t": 2.8, "a": "P3", "pose": "stretchup", "d": 2.6},
+              {"t": 2.8, "a": "P4", "pose": "stretchup", "d": 2.6},
+              {"t": 5.7, "a": "P1", "pose": "calfraise", "d": 3, "reps": 2},
+              {"t": 5.7, "a": "P2", "pose": "quadstretch", "d": 3},
+              {"t": 5.7, "a": "P3", "pose": "calfraise", "d": 3, "reps": 2},
+              {"t": 5.7, "a": "P4", "pose": "quadstretch", "d": 3}
+            ],
+            "cues": [{"t": 0.5, "d": 1.8, "cp": 0, "a": "P1"}, {"t": 3.0, "d": 2, "cp": 1, "a": "P2"}, {"t": 6.6, "d": 2.2, "cp": 2, "a": "P3"}],
+            "marks": [{"t": 0.4, "label": "Gehen im Kreis"}, {"t": 2.8, "label": "Atmen"}, {"t": 5.7, "label": "Lösen"}]
+          }
+        }
+      ]
+    }
+  ]
+}

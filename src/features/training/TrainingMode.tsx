@@ -12,7 +12,7 @@ import { useSettings } from '../../stores/settings';
 import type { TrainingSession } from '../../data/db';
 import { t } from '../../i18n';
 import { uid } from '../../lib/id';
-import { fmt, type TimerConfig } from '../../lib/timer';
+import { fmt } from '../../lib/timer';
 import { keepAwake, enterFullscreen, exitFullscreen } from '../../lib/device';
 import { say } from '../../lib/speech';
 import { beep, unlockAudio } from '../../lib/audio';
@@ -26,6 +26,8 @@ import { TacticBoard } from '../tools/TacticBoard';
 import { TimerTool } from '../tools/TimerTool';
 import { MusicTool } from '../tools/MusicTool';
 import { useMusic, type MusicPhase } from '../tools/music';
+import { itemTimer } from './itemTimer';
+import { beatLevel, useBeat } from '../../lib/beat';
 import { AnimationPlayer } from '../viewer/AnimationPlayer';
 import { formatMin } from '../library/exerciseText';
 import { BLOCK_COLORS } from '../planner/PlanEditor';
@@ -51,17 +53,6 @@ const MUSIC_PHASE: Partial<Record<NonNullable<PlanItem['block']>, MusicPhase>> =
   athletik: 'zwischen',
   cooldown: 'cooldown',
 };
-
-function itemTimer(item: PlanItem | undefined, ex: Exercise | undefined): TimerConfig {
-  const sec = Math.round((item?.durationMin ?? 5) * 60);
-  if (ex?.interval) {
-    const { work, rest, rounds } = ex.interval;
-    const total = rounds * work + (rounds - 1) * rest;
-    // Intervall nur übernehmen, wenn es in den Abschnitt passt
-    if (total <= sec + 5) return { mode: 'interval', duration: 0, work, rest, rounds };
-  }
-  return { mode: 'countdown', duration: sec, work: 0, rest: 0, rounds: 1 };
-}
 
 export default function TrainingMode() {
   const { planId } = useParams<{ planId: string }>();
@@ -109,6 +100,7 @@ function Runner({
   const [showAnim, setShowAnim] = useState(false);
   const [wrapUp, setWrapUp] = useState(false);
   const [autoMusic, setAutoMusic] = useState(true);
+  const [ownHit, setOwnHit] = useState(false);
   const [fs, setFs] = useState(false);
   const usePlayersSetting = useSettings((s) => s.usePlayers);
 
@@ -141,14 +133,35 @@ function Runner({
     if (firstRun.current && resume.current?.elapsed) tm.seek(resume.current.elapsed);
     firstRun.current = false;
     if (ex?.scoring) presetBoards(ex.scoring.mode, ex.scoring.target);
-    const phase = item?.block && MUSIC_PHASE[item.block];
+    const phase = ex?.category === 'hit' ? 'hit' : item?.block && MUSIC_PHASE[item.block];
     const music = useMusic.getState();
     if (autoMusic) {
-      if (phase) void music.playPhase(phase);
+      if (phase === 'hit') {
+        // eigene HIT-Playlist geht vor, sonst übernimmt der eingebaute Beat mit dem Timer
+        void music.playPhase('hit').then((ok) => {
+          setOwnHit(ok);
+          if (!ok && useMusic.getState().playing) useMusic.getState().stop();
+        });
+      } else if (phase) void music.playPhase(phase);
       else if (music.playing && music.activePlaylist) music.stop();
     }
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [index]);
+
+  // Eingebauter Beat: läuft mit dem Timer, ruhig in der Pause, Aufbau kurz vor dem Start
+  const bpm = autoMusic && !ownHit ? variant?.bpm : undefined;
+  const level = beatLevel(tm.snap.phase, tm.snap.remaining);
+  const beatPlaying = useBeat((s) => s.playing);
+  const beatOn = !!bpm && tm.running && tm.snap.phase !== 'done';
+  useEffect(() => {
+    if (!beatOn) return;
+    useBeat.getState().start(bpm!, beatLevel(tm.snap.phase, tm.snap.remaining));
+    return () => useBeat.getState().stop();
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, [beatOn, bpm]);
+  useEffect(() => {
+    if (beatOn) useBeat.getState().setLevel(level);
+  }, [beatOn, level]);
 
   // Session speichern (gedrosselt) + Zeiger
   const sessRef = useRef(session);
@@ -305,7 +318,7 @@ function Runner({
                 <div className="stack">
                   <label className="row toggle">
                     <input type="checkbox" checked={autoMusic} onChange={(e) => setAutoMusic(e.target.checked)} />
-                    Musik automatisch nach Phase (Aufwärmen, Zwischenübungen/Athletik, Cool-down)
+                    Musik automatisch nach Phase (Aufwärmen, Zwischenübungen/Athletik, HIT mit Beat, Cool-down)
                   </label>
                   <MusicTool compact />
                 </div>
@@ -330,6 +343,7 @@ function Runner({
           {tm.config.mode === 'interval' && (
             <div className="tm-interval">
               {tm.snap.phase === 'rest' ? 'Pause' : tm.snap.phase === 'done' ? 'Fertig' : 'Belastung'} · Runde {tm.snap.round}/{tm.config.rounds}
+              {bpm && <div className="muted">{beatPlaying ? '♪ Beat läuft' : 'Beat'} · {bpm} bpm</div>}
             </div>
           )}
           <div className="timer-bar">

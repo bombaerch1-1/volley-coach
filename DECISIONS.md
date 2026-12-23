@@ -78,5 +78,13 @@ Ersetzt die Punkte „Haltungen ohne Nachlauf“ und „Trainersicht rahmt autom
 - **Leistung**: Bei niedriger Bildrate sinkt erst die Pixeldichte, dann entfällt der Schattenwurf (weiche Bodenschatten bleiben).
 - Drei Spielform-Szenen wurden um 0,1–0,3 s verschoben, damit der Ball das Netz sauber überquert.
 
+## HIT, Power Jumping und Beat (Dezember 2026)
+- **Eigene Kategorie `hit`** mit 8 Übungen. Im Plan liegen sie im Block Athletik; der Generator wählt sie dort seltener als Athletik und in der Wettkampfphase nur, wenn nichts anderes passt.
+- **Power Jumping auf dem Weichboden: ja, als Ausdauer- und Motivationsteil.** Weicher Untergrund verringert Landebelastung und Muskelkater; für den reaktiven Absprung ist fester Boden besser. Die Belege sind indirekt (Sand, allgemeine HIIT-Studien), nichts davon stammt aus Volleyball auf Weichbodenmatten.
+- **Sicherheitsregeln** nach DGUV Information 202-035: nur gerade Sprünge, eine Person pro Matte, Landung in der Mitte.
+- **Weichboden nur bei Auswahl**: Der Generator schlägt die Matten nur vor, wenn sie als Material angehakt sind.
+- **Beat im Code erzeugt** (`src/lib/beat.ts`, Web Audio): keine Musikrechte, keine Dateien, offline. Eigene Playlist der Phase HIT hat Vorrang. Tempo- und Intervallwerte sind Praxiswerte, keine Studienvorgaben.
+- **Kürzerer Planabschnitt**: Der Intervalltimer kürzt die Runden, statt auf einen einfachen Countdown zu wechseln.
+
 ## Einführung
 - 7 Schritte als Dialog auf der Startseite; beim ersten Besuch als Hinweiskarte angeboten, danach über „Einführung“ erneut aufrufbar. Gemerkt wird nur, dass sie gesehen wurde (`localStorage`).

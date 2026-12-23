@@ -14,6 +14,7 @@ const BLOCK_FOR: Record<string, 'aufwaermen' | 'technik' | 'spielform' | 'zwisch
   komplex: 'technik',
   spielform: 'spielform',
   athletik: 'athletik',
+  hit: 'athletik',
   zwischenuebung: 'zwischen',
   cooldown: 'cooldown',
 };

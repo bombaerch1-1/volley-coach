@@ -1,0 +1,627 @@
+{
+  "exercises": [
+    {
+      "id": "hit-netz-block-anlauf",
+      "title": "Netz-Intervall: Block, Absetzen, Anlauf",
+      "summary": "Der komplette Weg eines Außenspielers ohne Ball: Block springen, vom Netz lösen, neu anlaufen – kurz, maximal, mit langer Pause.",
+      "goal": "Die Abfolge Block – Absetzen – Anlauf auch unter Ermüdung schnell und sauber wiederholen können.",
+      "rationale": "Im Ballwechsel folgen Block und Angriff oft innerhalb weniger Sekunden aufeinander. Kurze Belastung mit doppelt bis dreifach so langer Pause hält jeden Sprung nahe am Maximum; so wird Qualität unter Ermüdung geübt und nicht nur Ermüdung. Die Zahl der Sprünge ist bewusst begrenzt, weil auf hartem Boden jede Landung zählt.",
+      "category": "hit",
+      "focus": [{"focus": "athletik", "weight": 3}, {"focus": "block", "weight": 2}, {"focus": "angriff", "weight": 2}],
+      "levels": ["freizeit", "mixedliga", "ambitioniert"],
+      "durationMin": 8,
+      "players": {"min": 3, "max": 12},
+      "courts": 1,
+      "material": ["netz", "huetchen"],
+      "intensity": 8,
+      "character": "dynamisch",
+      "contactsPerMin": 0,
+      "waitPct": 60,
+      "interval": {"work": 15, "rest": 30, "rounds": 9},
+      "errors": [
+        {
+          "error": "Nach der Landung wird zuerst gestanden, dann erst gelaufen.",
+          "correction": "Landung und erster Schritt gehören zusammen: Der Fuß, der vom Netz weiter weg ist, geht sofort zurück."
+        },
+        {"error": "Der Anlauf beginnt zu nah am Netz.", "correction": "Hütchen an der Angriffslinie hinter den Füßen lassen, bevor der Anlauf startet."},
+        {"error": "Der Sprung geht ins Netz.", "correction": "Letzten Schritt als Bremsschritt setzen, Absprung 50 cm vor dem Netz."}
+      ],
+      "questions": ["Wie viele Schritte brauchst du vom Block zurück zum Startpunkt?", "Wann musst du im Spiel auf den Angriff verzichten, weil die Zeit nicht reicht?"],
+      "mixedHints": [
+        "Wer das Netz im Block nicht überragt, löst früher und gewinnt Zeit für den Anlauf – beides sind gültige Lösungen.",
+        "Dreiergruppen mit ähnlicher Laufgeschwindigkeit bilden, damit die Pausen gleich bleiben."
+      ],
+      "safety": [
+        "Höchstens 24 Sprünge pro Person im ganzen Block; an Tagen mit viel Angriffstraining halbieren.",
+        "Keine Bälle im Netzbereich, Mittellinie nicht übertreten.",
+        "Beidbeinig und leise landen; wer auf einem Bein landet, pausiert eine Runde."
+      ],
+      "tags": ["HIT", "Transition", "Block", "Anlauf", "ohne Ball"],
+      "variants": [
+        {
+          "level": "leicht",
+          "name": "Ein Block, ein Anlauf",
+          "description": "Dreiergruppen auf Position 4. 10 s Belastung: Blocksprung, rückwärts zur Angriffslinie, Anlauf mit Strecksprung. 30 s Pause, 9 Runden – jede Person ist dreimal dran, die anderen gehen zurück und beobachten die Landung.",
+          "progression": "Zwei Durchgänge direkt hintereinander.",
+          "regression": "Statt Sprung am Netz auf die Zehenspitzen gehen und die Arme strecken.",
+          "constraints": ["Ein Block und ein Anlauf pro Runde", "Hinter dem Hütchen starten", "Die Gruppe hört auf leise Landungen"],
+          "coachingPoints": ["Lande und schieb dich sofort vom Netz weg.", "Lass das Hütchen hinter dir, bevor du anläufst.", "Spring hoch, nicht nach vorn ins Netz."],
+          "durationMin": 6,
+          "intensity": 7,
+          "interval": {"work": 10, "rest": 30, "rounds": 9},
+          "animation": {
+            "view": "half",
+            "duration": 6.2,
+            "actors": [
+              {"id": "H", "team": "A", "g": "m", "pos": [-3.2, 0.8], "label": "1"},
+              {"id": "W1", "team": "A", "g": "f", "pos": [-3.6, 6.2], "label": "2"},
+              {"id": "W2", "team": "A", "g": "f", "pos": [-2.2, 6.6], "label": "3"}
+            ],
+            "objects": [{"kind": "cone", "pos": [-4.3, 3]}],
+            "moves": [{"t": 1.45, "a": "H", "to": [-4, 3.5], "style": "back", "d": 1.5}, {"t": 3.1, "a": "H", "to": [-3.2, 1.1], "style": "approach", "d": 0.95}],
+            "poses": [{"t": 0.4, "a": "H", "pose": "jump", "d": 1.0, "reps": 1}, {"t": 4.1, "a": "H", "pose": "jump", "d": 1.0, "reps": 1}],
+            "cues": [{"t": 1.2, "d": 1.6, "cp": 0, "a": "H"}, {"t": 2.8, "d": 1.0, "cp": 1, "a": "H"}, {"t": 4.1, "d": 1.4, "cp": 2, "a": "H"}],
+            "marks": [{"t": 0.7, "label": "Block"}, {"t": 1.45, "label": "Absetzen"}, {"t": 3.1, "label": "Anlauf"}]
+          }
+        },
+        {
+          "level": "mittel",
+          "name": "Zwei Seiten im Wechsel",
+          "description": "Je eine Gruppe auf Position 4 und Position 2, 15 s Belastung, 30 s Pause, 9 Runden. Beide Seiten starten gleichzeitig: Block, Absetzen, Anlauf, sofort zweiter Block. Sieger der Runde ist, wer nach dem zweiten Block zuerst wieder hinter dem Hütchen steht.",
+          "progression": "Vor dem ersten Block ein Sidestep von der Mitte nach außen.",
+          "regression": "Ohne zweiten Block; Wettkampf weglassen.",
+          "constraints": ["Beide Seiten starten auf Signal", "Zwei Blocks und ein Anlauf pro Runde", "Nur saubere Landungen zählen für den Sieg"],
+          "coachingPoints": [
+            "Vom Netz weg ist der erste Schritt der wichtigste.",
+            "Schieb beim Block die Hände über die Netzkante.",
+            "Ein gewonnener Lauf zählt nur mit leiser Landung."
+          ],
+          "durationMin": 7,
+          "intensity": 8,
+          "interval": {"work": 15, "rest": 30, "rounds": 9},
+          "animation": {
+            "view": "half",
+            "duration": 8.6,
+            "actors": [
+              {"id": "L", "team": "A", "g": "f", "pos": [-3.2, 0.8], "label": "4"},
+              {"id": "R", "team": "A", "g": "m", "pos": [3.2, 0.8], "label": "2"},
+              {"id": "W1", "team": "A", "g": "m", "pos": [-3.4, 6.4], "label": "4"},
+              {"id": "W2", "team": "A", "g": "f", "pos": [3.4, 6.4], "label": "2"}
+            ],
+            "objects": [{"kind": "cone", "pos": [-4.3, 3]}, {"kind": "cone", "pos": [4.3, 3]}],
+            "moves": [
+              {"t": 1.45, "a": "L", "to": [-4, 3.5], "style": "back", "d": 1.4},
+              {"t": 1.45, "a": "R", "to": [4, 3.5], "style": "back", "d": 1.35},
+              {"t": 2.95, "a": "L", "to": [-3.2, 1.0], "style": "approach", "d": 0.95},
+              {"t": 2.95, "a": "R", "to": [3.2, 1.0], "style": "approach", "d": 0.95},
+              {"t": 6.35, "a": "L", "to": [-4, 3.6], "style": "back", "d": 1.4},
+              {"t": 6.35, "a": "R", "to": [4, 3.6], "style": "back", "d": 1.35}
+            ],
+            "poses": [
+              {"t": 0.4, "a": "L", "pose": "jump", "d": 1, "reps": 1},
+              {"t": 0.4, "a": "R", "pose": "jump", "d": 1, "reps": 1},
+              {"t": 3.95, "a": "L", "pose": "jump", "d": 1, "reps": 1},
+              {"t": 3.95, "a": "R", "pose": "jump", "d": 1, "reps": 1},
+              {"t": 5.3, "a": "L", "pose": "jump", "d": 1, "reps": 1},
+              {"t": 5.3, "a": "R", "pose": "jump", "d": 1, "reps": 1}
+            ],
+            "cues": [{"t": 1.3, "d": 1.5, "cp": 0, "a": "L"}, {"t": 5.2, "d": 1.2, "cp": 1, "a": "R"}, {"t": 6.5, "d": 1.4, "cp": 2, "a": "L"}],
+            "marks": [{"t": 0.4, "label": "Start auf Signal"}, {"t": 5.3, "label": "Zweiter Block"}]
+          }
+        },
+        {
+          "level": "schwer",
+          "name": "Netzlänge: Mitte – außen – Angriff",
+          "description": "Dreiergruppen, 15 s Belastung, 45 s Pause, 9 Runden. Start auf Position 3: Blocksprung in der Mitte, Kreuzschritt nach außen, zweiter Blocksprung, Absetzen hinter die Angriffslinie, Anlauf mit maximalem Sprung. Die Trainerperson zeigt nach dem ersten Block, auf welche Seite es geht.",
+          "progression": "Die Seite erst im Moment der Landung zeigen.",
+          "regression": "Seite vorher ansagen und den Block in der Mitte weglassen.",
+          "constraints": ["Seite wird nach dem ersten Block gezeigt", "Drei Sprünge pro Runde, nicht mehr", "Volle Pause einhalten"],
+          "coachingPoints": [
+            "Lande, schau zum Zeichen, dann erst laufen.",
+            "Schließ den Weg am Netz mit dem letzten Schritt, nicht im Flug.",
+            "Der letzte Sprung ist der höchste."
+          ],
+          "durationMin": 9,
+          "intensity": 9,
+          "interval": {"work": 15, "rest": 45, "rounds": 9},
+          "animation": {
+            "view": "full",
+            "duration": 8.4,
+            "actors": [
+              {"id": "M", "team": "A", "g": "m", "pos": [0, 0.8], "label": "M"},
+              {"id": "T", "team": "C", "g": "x", "pos": [0.6, -2], "label": "T"},
+              {"id": "W1", "team": "A", "g": "f", "pos": [-1, 6.6], "label": "2"},
+              {"id": "W2", "team": "A", "g": "m", "pos": [1.2, 6.8], "label": "3"}
+            ],
+            "objects": [{"kind": "cone", "pos": [-4.3, 3]}, {"kind": "cone", "pos": [4.3, 3]}],
+            "moves": [
+              {"t": 1.5, "a": "M", "to": [-3.1, 0.8], "style": "crossover", "d": 1.15},
+              {"t": 3.85, "a": "M", "to": [-4, 3.6], "style": "back", "d": 1.5},
+              {"t": 5.4, "a": "M", "to": [-3.2, 1.1], "style": "approach", "d": 0.95}
+            ],
+            "poses": [
+              {"t": 0.4, "a": "M", "pose": "jump", "d": 1, "reps": 1},
+              {"t": 1.0, "a": "T", "pose": "point", "d": 1.4},
+              {"t": 2.75, "a": "M", "pose": "jump", "d": 1, "reps": 1},
+              {"t": 6.4, "a": "M", "pose": "jump", "d": 1.05, "reps": 1}
+            ],
+            "cues": [{"t": 1.1, "d": 1.3, "cp": 0, "a": "M"}, {"t": 2.6, "d": 1.3, "cp": 1, "a": "M"}, {"t": 6.2, "d": 1.4, "cp": 2, "a": "M"}],
+            "marks": [{"t": 1.4, "label": "Zeichen: nach außen"}, {"t": 3.85, "label": "Absetzen"}]
+          }
+        }
+      ]
+    },
+    {
+      "id": "hit-partner-lauf-stuetz",
+      "title": "Ich lauf, du stützt: Partner-HIT",
+      "summary": "Eine Person läuft, die andere arbeitet am Boden. Die Laufzeit bestimmt die Arbeitszeit des Partners – danach sofort Wechsel.",
+      "goal": "Lauf- und Kraftausdauerbelastung ohne Wartezeit verbinden und den Einsatz über gegenseitige Verantwortung hochhalten.",
+      "rationale": "Weil jede Laufrunde die Übung des Partners beendet, steuert die Gruppe die Intensität selbst. Beinlastige Läufe und Rumpf- oder Armarbeit wechseln sich ab, sodass beide Bereiche trotz kurzer Pausen leistungsfähig bleiben. Das Verhältnis von etwa 1:1 entspricht üblichen HIT-Vorgaben für Gruppen.",
+      "category": "hit",
+      "focus": [{"focus": "athletik", "weight": 3}, {"focus": "kommunikation", "weight": 1}],
+      "levels": ["einsteiger", "freizeit", "mixedliga", "ambitioniert"],
+      "durationMin": 8,
+      "players": {"min": 2, "max": 16},
+      "courts": 0,
+      "material": ["huetchen", "matten"],
+      "intensity": 8,
+      "character": "dynamisch",
+      "contactsPerMin": 0,
+      "waitPct": 5,
+      "interval": {"work": 40, "rest": 20, "rounds": 8},
+      "errors": [
+        {
+          "error": "Die Bodenübung wird nur noch abgesessen, bis der Partner kommt.",
+          "correction": "Qualität zählt: Eine Person aus dem Nachbarpaar darf unsaubere Ausführung laut ansagen."
+        },
+        {
+          "error": "Der Läufer schneidet das Hütchen und stützt sich beim Wenden auf den Boden.",
+          "correction": "Außen um das Hütchen laufen und vor der Wende abbremsen."
+        },
+        {"error": "Der Wechsel dauert länger als die Pause.", "correction": "Abschlagen mit der Hand; der nächste Lauf beginnt mit dem Handkontakt."}
+      ],
+      "questions": ["Was brauchst du von deinem Partner in der letzten Runde?", "Wo verliert ihr Zeit: im Lauf oder beim Wechsel?"],
+      "mixedHints": [
+        "Strecke für schnellere Personen um 2 m verlängern, damit beide Partner ähnlich lange am Boden arbeiten.",
+        "Liegestütze auf den Knien und Stütz auf den Unterarmen sind gleichwertige Lösungen."
+      ],
+      "safety": [
+        "Laufbahnen und Matten klar trennen, mindestens 1 m Abstand.",
+        "Wendepunkt mindestens 3 m vor Wand oder Netz.",
+        "Matten dürfen nicht rutschen, Schnürsenkel prüfen."
+      ],
+      "tags": ["HIT", "Partner", "Stütz", "Lauf"],
+      "variants": [
+        {
+          "level": "leicht",
+          "name": "Lauf und Unterarmstütz",
+          "description": "Paare. Person A läuft um das 6 m entfernte Hütchen und zurück, Person B hält den Unterarmstütz. Handschlag, Wechsel. 30 s Belastung, 30 s Pause, 6 Runden.",
+          "progression": "Zweimal um das Hütchen, bevor gewechselt wird.",
+          "regression": "Strecke 4 m; Stütz auf den Knien.",
+          "constraints": ["Wechsel nur mit Handschlag", "Außen um das Hütchen", "Stütz endet erst, wenn der Partner da ist"],
+          "coachingPoints": ["Lauf für deinen Partner: Je schneller du bist, desto kürzer hält er.", "Bleib im Stütz lang wie ein Brett.", "Brems vor dem Hütchen, dann rum."],
+          "durationMin": 6,
+          "intensity": 7,
+          "interval": {"work": 30, "rest": 30, "rounds": 6},
+          "bpm": 122,
+          "animation": {
+            "view": "hall",
+            "noNet": true,
+            "duration": 7,
+            "actors": [{"id": "A1", "team": "A", "g": "f", "pos": [-1, 8], "label": "A"}, {"id": "B1", "team": "A", "g": "m", "pos": [0.8, 7.5], "label": "B", "face": 0}],
+            "objects": [{"kind": "cone", "pos": [-0.6, 2.6]}, {"kind": "mat", "rect": [0.30000000000000004, 6.45, 1.3, 8.55]}],
+            "moves": [
+              {"t": 0.5, "a": "A1", "to": [-1, 2.4], "style": "run", "d": 1.9},
+              {"t": 2.5, "a": "A1", "to": [-0.2, 2.2], "style": "jog", "d": 0.6},
+              {"t": 3.2, "a": "A1", "to": [-0.2, 7.6], "style": "run", "d": 1.9}
+            ],
+            "poses": [{"t": 0.3, "a": "B1", "pose": "plank", "d": 5}],
+            "cues": [{"t": 0.8, "d": 1.6, "cp": 0, "a": "A1"}, {"t": 2.0, "d": 1.4, "cp": 2, "a": "A1"}, {"t": 3.7, "d": 1.6, "cp": 1, "a": "B1"}],
+            "marks": [{"t": 0.5, "label": "A läuft, B hält"}, {"t": 5.2, "label": "Handschlag, Wechsel"}]
+          }
+        },
+        {
+          "level": "mittel",
+          "name": "Sprint und Bergsteiger",
+          "description": "Vierergruppen mit zwei Paaren im Wettkampf. Person A sprintet 6 m hin und läuft rückwärts zurück, Person B macht Bergsteiger. Handschlag, Wechsel. 40 s Belastung, 20 s Pause, 8 Runden. Gezählt werden die Wechsel pro Runde.",
+          "progression": "Nach dem Handschlag zwei Kniebeugen, bevor es zur neuen Aufgabe geht.",
+          "regression": "Bergsteiger langsam, Rückweg vorwärts.",
+          "constraints": ["Hin im Sprint, rückwärts zurück", "Gezählt wird jeder saubere Handschlag", "Beide Paare starten gleichzeitig"],
+          "coachingPoints": [
+            "Zieh die Knie nach vorn, als würdest du eine Treppe hochlaufen.",
+            "Brems vor dem Hütchen und komm rückwärts zurück.",
+            "Schlag ab und starte im selben Moment."
+          ],
+          "durationMin": 8,
+          "intensity": 8,
+          "interval": {"work": 40, "rest": 20, "rounds": 8},
+          "bpm": 130,
+          "animation": {
+            "view": "hall",
+            "noNet": true,
+            "duration": 6.6,
+            "actors": [
+              {"id": "A1", "team": "A", "g": "m", "pos": [-2.6, 8], "label": "A"},
+              {"id": "B1", "team": "A", "g": "f", "pos": [-1.2, 7.5], "label": "B", "face": 0},
+              {"id": "A2", "team": "A", "g": "f", "pos": [1.2, 8], "label": "A"},
+              {"id": "B2", "team": "A", "g": "m", "pos": [2.6, 7.5], "label": "B", "face": 0}
+            ],
+            "objects": [
+              {"kind": "cone", "pos": [-2.6, 2.4]},
+              {"kind": "cone", "pos": [1.2, 2.4]},
+              {"kind": "mat", "rect": [-1.7, 6.45, -0.7, 8.55]},
+              {"kind": "mat", "rect": [2.1, 6.45, 3.1, 8.55]}
+            ],
+            "moves": [
+              {"t": 0.5, "a": "A1", "to": [-2.6, 2.8], "style": "sprint", "d": 1.5},
+              {"t": 2.1, "a": "A1", "to": [-2.6, 8], "style": "back", "d": 2.6},
+              {"t": 0.5, "a": "A2", "to": [1.2, 2.8], "style": "sprint", "d": 1.6},
+              {"t": 2.2, "a": "A2", "to": [1.2, 8], "style": "back", "d": 2.7}
+            ],
+            "poses": [{"t": 0.3, "a": "B1", "pose": "climber", "d": 4.6, "reps": 7}, {"t": 0.3, "a": "B2", "pose": "climber", "d": 4.8, "reps": 7}],
+            "cues": [{"t": 0.7, "d": 1.6, "cp": 0, "a": "B1"}, {"t": 1.9, "d": 1.8, "cp": 1, "a": "A2"}, {"t": 4.2, "d": 1.6, "cp": 2, "a": "A1"}],
+            "marks": [{"t": 0.5, "label": "Start beide Paare"}, {"t": 4.8, "label": "Handschlag"}]
+          }
+        },
+        {
+          "level": "schwer",
+          "name": "Dreierwechsel mit Burpee",
+          "description": "Dreiergruppen. Person A sprintet zum Hütchen und zurück, Person B macht Burpees, Person C geht locker und zählt. Kommt A zurück, wird weitergerückt: A geht, C sprintet nach dem nächsten Umlauf, B läuft. 40 s Belastung, 20 s Pause, 9 Runden.",
+          "progression": "Sprint mit Richtungsansage: Die zählende Person ruft links oder rechts um das Hütchen.",
+          "regression": "Burpee ohne Liegestützposition und ohne Sprung.",
+          "constraints": ["Burpee zu Ende führen, dann erst laufen", "Die gehende Person zählt laut", "Reihenfolge nicht ändern"],
+          "coachingPoints": ["Zeig den Stütz, bevor du wieder aufstehst.", "Sprint los, sobald die Hand abgeschlagen ist.", "Zähl laut für die Person am Boden."],
+          "durationMin": 9,
+          "intensity": 9,
+          "interval": {"work": 40, "rest": 20, "rounds": 9},
+          "bpm": 134,
+          "animation": {
+            "view": "hall",
+            "noNet": true,
+            "duration": 7.4,
+            "actors": [
+              {"id": "A1", "team": "A", "g": "f", "pos": [-1.8, 8], "label": "A"},
+              {"id": "B1", "team": "A", "g": "m", "pos": [0.4, 7.4], "label": "B", "face": 0},
+              {"id": "C1", "team": "A", "g": "f", "pos": [-3.6, 8.4], "label": "C"}
+            ],
+            "objects": [{"kind": "cone", "pos": [-1.4, 2.8]}, {"kind": "mat", "rect": [-0.15000000000000002, 6.3500000000000005, 0.9500000000000001, 8.450000000000001]}],
+            "moves": [
+              {"t": 0.5, "a": "A1", "to": [-1.8, 2.6], "style": "sprint", "d": 1.6},
+              {"t": 2.2, "a": "A1", "to": [-1.0, 2.3], "style": "jog", "d": 0.6},
+              {"t": 2.9, "a": "A1", "to": [-1.0, 7.6], "style": "sprint", "d": 1.6},
+              {"t": 0.5, "a": "C1", "to": [-3.6, 5.6], "style": "walk", "d": 2.4},
+              {"t": 3.1, "a": "C1", "to": [-3.6, 8.4], "style": "walk", "d": 2.4}
+            ],
+            "poses": [{"t": 0.4, "a": "B1", "pose": "burpee", "d": 5.8, "reps": 2}],
+            "cues": [{"t": 1.3, "d": 1.6, "cp": 0, "a": "B1"}, {"t": 3.0, "d": 1.6, "cp": 2, "a": "C1"}, {"t": 4.7, "d": 1.5, "cp": 1, "a": "A1"}],
+            "marks": [{"t": 0.5, "label": "A sprintet"}, {"t": 4.6, "label": "Weiterrücken"}]
+          }
+        }
+      ]
+    },
+    {
+      "id": "hit-nonstop-abwehr",
+      "title": "Nonstop-Abwehr: 20 Sekunden jeden Ball holen",
+      "summary": "Eine Person verteidigt 20 Sekunden lang einen Ball nach dem anderen aus der Hand der Trainerperson; Sammler halten den Ballfluss am Laufen.",
+      "goal": "Unter hoher Belastung weiter jeden Ball anlaufen, spielbar nach oben bringen und sofort wieder bereit sein.",
+      "rationale": "HIT mit Ball koppelt die Kreislaufbelastung an Wahrnehmung und Technik: Der nächste Ball ist nicht vorhersehbar, das Tempo kommt vom Anwurf. Kurze Belastung und doppelt so lange Pause sorgen dafür, dass die Beine wirklich arbeiten und nicht nur die Technik zerfällt. Die Dreiergruppe hält die Zahl der Ballkontakte hoch und die Laufwege der Sammler kurz.",
+      "category": "hit",
+      "focus": [{"focus": "athletik", "weight": 3}, {"focus": "feldabwehr", "weight": 3}],
+      "levels": ["einsteiger", "freizeit", "mixedliga", "ambitioniert"],
+      "durationMin": 9,
+      "players": {"min": 3, "max": 12},
+      "courts": 1,
+      "material": ["baelle", "ballwagen"],
+      "intensity": 9,
+      "character": "dynamisch",
+      "contactsPerMin": 8,
+      "waitPct": 40,
+      "interval": {"work": 20, "rest": 40, "rounds": 9},
+      "errors": [
+        {
+          "error": "Nach der Abwehr bleibt die Person stehen und schaut dem Ball nach.",
+          "correction": "Der nächste Ball kommt, sobald sie wieder in der Mitte ist – der Rückweg gehört zur Aufgabe."
+        },
+        {"error": "Bälle werden im Laufen seitlich weggeschlagen.", "correction": "Zum Stehen kommen, dann spielen; lieber hoch in die Feldmitte als genau."},
+        {
+          "error": "Der Anwurf ist zu schnell, es gibt keine Kontakte mehr.",
+          "correction": "Ein Ball ist richtig, wenn er mit vollem Einsatz gerade noch erreichbar ist."
+        }
+      ],
+      "questions": ["Woran erkennst du früh, ob der Ball kurz oder lang kommt?", "Was machst du anders, wenn du müde wirst?"],
+      "mixedHints": [
+        "Anwurf individuell dosieren: Reichweite und Startgeschwindigkeit der verteidigenden Person geben die Schwierigkeit vor.",
+        "Zählweise persönlich: gespielte Bälle gegen den eigenen Wert der letzten Runde."
+      ],
+      "safety": [
+        "Sammler räumen jeden Ball sofort aus dem Laufweg; ein rollender Ball stoppt die Übung (Ruf „Ball“).",
+        "Knieschoner empfohlen, Abrollen vorher geübt haben.",
+        "Zwei Gruppen auf einem Feld nur mit getrennten Hälften."
+      ],
+      "tags": ["HIT", "mit Ball", "Feldabwehr", "Trainerball"],
+      "variants": [
+        {
+          "level": "leicht",
+          "name": "Links, rechts aus der Mitte",
+          "description": "Dreiergruppe je Feldhälfte plus Trainerperson am Netz mit Ballwagen. Bälle werden im Bogen abwechselnd nach links und rechts geworfen, etwa alle 2,5 s. Die verteidigende Person spielt hoch in die Feldmitte zurück zur Fängerin. 20 s Belastung, 40 s Wechsel, 9 Runden.",
+          "progression": "Seite unregelmäßig wechseln.",
+          "regression": "Bälle fangen statt baggern und zurückrollen.",
+          "constraints": ["Abwurf immer im Bogen", "Nach jedem Ball zurück in die Mitte", "Fängerin legt die Bälle in den Wagen"],
+          "coachingPoints": [
+            "Spiel den Ball hoch, damit du Zeit für den Rückweg hast.",
+            "Lauf hinter den Ball, nicht nur zum Ball.",
+            "Steh wieder in der Mitte, bevor der nächste kommt."
+          ],
+          "durationMin": 9,
+          "intensity": 8,
+          "interval": {"work": 20, "rest": 40, "rounds": 9},
+          "bpm": 126,
+          "animation": {
+            "view": "half",
+            "actors": [
+              {"id": "T", "team": "C", "g": "x", "pos": [0.4, 0.7], "label": "T"},
+              {"id": "D", "team": "A", "g": "f", "pos": [0, 6.2], "label": "1"},
+              {"id": "F", "team": "A", "g": "m", "pos": [2.2, 2.4], "label": "F"}
+            ],
+            "objects": [{"kind": "ballcart", "pos": [1.2, 0.7]}],
+            "moves": [
+              {"t": 1.1, "a": "D", "to": [-1.7, 6.3], "style": "run", "d": 0.85},
+              {"t": 2.5, "a": "D", "to": [0, 6.2], "style": "shuffle", "d": 0.8},
+              {"t": 3.7, "a": "D", "to": [1.7, 6.4], "style": "run", "d": 0.85},
+              {"t": 5.1, "a": "D", "to": [0, 6.2], "style": "shuffle", "d": 0.8}
+            ],
+            "touches": [
+              {"t": 1, "a": "T", "act": "toss"},
+              {"t": 2.2, "a": "D", "act": "dig"},
+              {"t": 3.6, "a": "F", "act": "catch"},
+              {"t": 3.6, "a": "T", "act": "toss", "b": "b2"},
+              {"t": 4.8, "a": "D", "act": "dig", "b": "b2"},
+              {"t": 6.2, "a": "F", "act": "catch", "b": "b2"}
+            ],
+            "cues": [{"t": 1.2, "d": 1.2, "cp": 1, "a": "D"}, {"t": 2.4, "d": 1.3, "cp": 2, "a": "D"}, {"t": 4.7, "d": 1.5, "cp": 0, "a": "D"}],
+            "marks": [{"t": 1, "label": "Ball links"}, {"t": 3.6, "label": "Ball rechts"}]
+          }
+        },
+        {
+          "level": "mittel",
+          "name": "Kurz, lang, zufällig",
+          "description": "Wie leicht, aber die Trainerperson mischt kurze Bälle vor die Angriffslinie, tiefe Bälle und seitliche Bälle. Tempo etwa ein Ball alle 2 s. Gezählt werden Bälle, die höher als die Netzkante zurückkommen. 20/40, 9 Runden.",
+          "progression": "Zwei schnelle Bälle hintereinander einstreuen.",
+          "regression": "Vor dem Anwurf „kurz“ oder „lang“ ansagen.",
+          "constraints": ["Es zählt nur, was über Netzhöhe kommt", "Keine Ansage durch die Trainerperson", "Rückweg in die Mitte ist Pflicht"],
+          "coachingPoints": [
+            "Lies die Hand der Trainerperson, nicht den Ball in der Luft.",
+            "Bring den Ball über Netzhöhe – dann ist er spielbar.",
+            "Kurz: unter den Ball laufen und flach nach vorn bleiben."
+          ],
+          "durationMin": 9,
+          "intensity": 9,
+          "interval": {"work": 20, "rest": 40, "rounds": 9},
+          "bpm": 130,
+          "animation": {
+            "view": "half",
+            "actors": [
+              {"id": "T", "team": "C", "g": "x", "pos": [0, 0.7], "label": "T"},
+              {"id": "D", "team": "A", "g": "m", "pos": [0, 6.2], "label": "1"},
+              {"id": "F", "team": "A", "g": "f", "pos": [2.6, 2.3], "label": "F"},
+              {"id": "N", "team": "A", "g": "f", "pos": [3.6, 8.4], "label": "2"}
+            ],
+            "objects": [{"kind": "ballcart", "pos": [0.9, 0.6]}],
+            "moves": [
+              {"t": 1.05, "a": "D", "to": [0.6, 3.7], "style": "run", "d": 0.95},
+              {"t": 2.5, "a": "D", "to": [0, 6.4], "style": "back", "d": 1.3},
+              {"t": 4.0, "a": "D", "to": [-1.2, 7.4], "style": "back", "d": 0.9},
+              {"t": 5.3, "a": "D", "to": [0, 6.2], "style": "run", "d": 0.8}
+            ],
+            "touches": [
+              {"t": 1, "a": "T", "act": "toss"},
+              {"t": 2.2, "a": "D", "act": "dig"},
+              {"t": 3.5, "a": "F", "act": "catch"},
+              {"t": 3.8, "a": "T", "act": "toss", "b": "b2"},
+              {"t": 5.15, "a": "D", "act": "dig", "b": "b2"},
+              {"t": 6.7, "a": "F", "act": "catch", "b": "b2"}
+            ],
+            "cues": [{"t": 0.6, "d": 1.2, "cp": 0, "a": "D"}, {"t": 1.95, "d": 1.2, "cp": 2, "a": "D"}, {"t": 5.1, "d": 1.5, "cp": 1, "a": "D"}],
+            "marks": [{"t": 1, "label": "kurz"}, {"t": 3.8, "label": "lang"}]
+          }
+        },
+        {
+          "level": "schwer",
+          "name": "Zu zweit gegen den Ballwagen",
+          "description": "Zwei Personen verteidigen gemeinsam das ganze Feld gegen geschlagene und geworfene Bälle, eine dritte steht als Zuspielerin am Netz und fängt. Ein Ball alle 1,5 bis 2 s, Ruf „Ich“ vor jedem Kontakt. 25 s Belastung, 50 s Pause, 8 Runden.",
+          "progression": "Den gefangenen Ball pritscht die Zuspielerin nach außen, die nicht abwehrende Person greift aus dem Stand an.",
+          "regression": "Nur geworfene Bälle, Feld auf 6 m Breite verkleinern.",
+          "constraints": ["Ruf vor jedem Kontakt", "Beide decken: Wer nicht spielt, sichert", "Kein Ball fällt ohne Bewegung zu Boden"],
+          "coachingPoints": ["Ruf, bevor du läufst.", "Wer nicht spielt, schließt die Lücke dahinter.", "Der letzte Ball zählt doppelt – bleib dran."],
+          "durationMin": 10,
+          "intensity": 10,
+          "interval": {"work": 25, "rest": 50, "rounds": 8},
+          "bpm": 132,
+          "animation": {
+            "view": "full",
+            "actors": [
+              {"id": "T", "team": "C", "g": "x", "pos": [0.3, -1.4], "label": "T"},
+              {"id": "D1", "team": "A", "g": "f", "pos": [-1.9, 6.4], "label": "1"},
+              {"id": "D2", "team": "A", "g": "m", "pos": [1.9, 6.4], "label": "2"},
+              {"id": "Z", "team": "A", "g": "f", "pos": [1.6, 0.9], "label": "Z"}
+            ],
+            "objects": [{"kind": "box", "pos": [0.3, -1.4]}, {"kind": "ballcart", "pos": [1.4, -1.6]}],
+            "moves": [
+              {"t": 1.5, "a": "D1", "to": [-2.8, 6.6], "style": "shuffle", "d": 0.5},
+              {"t": 1.5, "a": "D2", "to": [0.6, 7.2], "style": "shuffle", "d": 0.9},
+              {"t": 3.1, "a": "D1", "to": [-1.0, 6.8], "style": "shuffle", "d": 0.9},
+              {"t": 3.4, "a": "D2", "to": [2.5, 4.6], "style": "run", "d": 1.0},
+              {"t": 4.9, "a": "D2", "to": [1.8, 6.4], "style": "back", "d": 1.0}
+            ],
+            "touches": [
+              {"t": 1.3, "a": "T", "act": "hit"},
+              {"t": 2.25, "a": "D1", "act": "dig"},
+              {"t": 3.6, "a": "Z", "act": "catch"},
+              {"t": 3.5, "a": "T", "act": "toss", "b": "b2"},
+              {"t": 4.8, "a": "D2", "act": "dig", "b": "b2"},
+              {"t": 6.1, "a": "Z", "act": "catch", "b": "b2"}
+            ],
+            "cues": [{"t": 1.4, "d": 1.2, "cp": 0, "a": "D1"}, {"t": 2.7, "d": 1.3, "cp": 1, "a": "D2"}, {"t": 4.7, "d": 1.5, "cp": 2, "a": "D2"}],
+            "marks": [{"t": 1.3, "label": "Schlag"}, {"t": 3.5, "label": "kurzer Wurf"}]
+          }
+        }
+      ]
+    },
+    {
+      "id": "hit-dauerball-3-3",
+      "title": "Dauerball 3:3: eine Minute ohne Pause",
+      "summary": "Kleinfeldspiel als Intervall: Fällt der Ball, kommt sofort ein neuer von außen. 60 Sekunden Vollgas, dann Wechsel.",
+      "goal": "Spielnahe Ausdauer: über eine ganze Minute schnell umschalten, sprechen und spielbare Bälle produzieren, obwohl die Beine schwer werden.",
+      "rationale": "Kleine Spielformen erreichen hohe Belastungen und erhalten dabei Technik, Wahrnehmung und Entscheidung. Der sofort eingespielte Ersatzball nimmt die natürlichen Pausen heraus und macht aus dem Spiel ein Intervalltraining. Drei Personen auf halber Feldbreite haben viele Kontakte und keine Ausruheposition.",
+      "category": "hit",
+      "focus": [{"focus": "athletik", "weight": 3}, {"focus": "spielverstaendnis", "weight": 2}, {"focus": "feldabwehr", "weight": 2}],
+      "levels": ["freizeit", "mixedliga", "ambitioniert"],
+      "durationMin": 12,
+      "players": {"min": 6, "max": 12},
+      "courts": 1,
+      "material": ["baelle", "netz", "ballwagen"],
+      "intensity": 8,
+      "character": "dynamisch",
+      "contactsPerMin": 7,
+      "waitPct": 35,
+      "interval": {"work": 60, "rest": 60, "rounds": 6},
+      "scoring": {"mode": "time", "note": "Punkte pro 60-s-Runde, nur nach drei Kontakten"},
+      "errors": [
+        {
+          "error": "Nach einem Fehler schauen alle dem Ball hinterher.",
+          "correction": "Der neue Ball kommt immer auf die Seite, die den Fehler gemacht hat – sofort und ohne Ansage."
+        },
+        {"error": "Es wird direkt über das Netz gespielt, um Zeit zu gewinnen.", "correction": "Punkte gibt es nur nach drei Kontakten."},
+        {
+          "error": "Die Trainerperson wirft zu spät ein.",
+          "correction": "Nächster Ball schon in der Hand, Einwurf spätestens eine Sekunde nach dem Aufkommen."
+        }
+      ],
+      "questions": ["Was ruft ihr, wenn der neue Ball kommt?", "Welche Aufgabe übernimmst du, wenn du gerade nicht am Ball bist?"],
+      "mixedHints": [
+        "Teams so mischen, dass auf jeder Seite eine sichere Annahme und ein ruhiges Zuspiel vertreten sind.",
+        "Angriffe aus dem Stand angleichen: Wer hart schlägt, spielt platziert in die hintere Hälfte."
+      ],
+      "safety": [
+        "Liegende Bälle rollt die Pausengruppe sofort hinter die Bande oder in den Wagen; Ruf „Ball“ stoppt das Spiel.",
+        "Einwurf nur, wenn alle stehen und zum Ball schauen.",
+        "Netznahe Bälle nicht über die Mittellinie verfolgen."
+      ],
+      "tags": ["HIT", "mit Ball", "Kleinfeld", "3:3"],
+      "variants": [
+        {
+          "level": "leicht",
+          "name": "Miteinander 60 Sekunden",
+          "description": "Zwei Dreierteams auf halber Feldbreite, die Trainerperson wirft vom Netzpfosten ein. Beide Teams spielen miteinander und zählen gemeinsam die Netzüberquerungen mit mindestens zwei Kontakten. 60 s Belastung, 60 s Pause mit Wechsel, 5 Runden.",
+          "progression": "Nur Überquerungen nach drei Kontakten zählen.",
+          "regression": "Der erste Ball darf gefangen und selbst angeworfen werden.",
+          "constraints": ["Miteinander statt gegeneinander", "Mindestens zwei Kontakte pro Seite", "Neuer Ball sofort nach Bodenkontakt"],
+          "coachingPoints": ["Spiel hoch, damit alle Zeit haben.", "Zählt die Überquerungen laut mit.", "Neuer Ball: sofort umdrehen und spielen."],
+          "durationMin": 9,
+          "intensity": 7,
+          "interval": {"work": 60, "rest": 60, "rounds": 5},
+          "animation": {
+            "view": "full",
+            "actors": [
+              {"id": "T", "team": "C", "g": "x", "pos": [-5.4, 0.9], "label": "T"},
+              {"id": "A1", "team": "A", "g": "f", "pos": [-2, 6], "label": "1"},
+              {"id": "A2", "team": "A", "g": "m", "pos": [0.4, 2.2], "label": "2"},
+              {"id": "A3", "team": "A", "g": "f", "pos": [1.6, 6], "label": "3"},
+              {"id": "B1", "team": "B", "g": "m", "pos": [-1.4, -6], "label": "1"},
+              {"id": "B2", "team": "B", "g": "f", "pos": [0.2, -2.2], "label": "2"},
+              {"id": "B3", "team": "B", "g": "f", "pos": [1.6, -5.6], "label": "3"}
+            ],
+            "moves": [{"t": 6.0, "a": "B1", "to": [-1.2, -5.4], "style": "shuffle", "d": 0.5}],
+            "touches": [
+              {"t": 1, "a": "T", "act": "toss"},
+              {"t": 2.3, "a": "A1", "act": "pass"},
+              {"t": 3.7, "a": "A2", "act": "set"},
+              {"t": 5.2, "a": "A3", "act": "overhead"},
+              {"t": 6.8, "a": "B1", "act": "pass"},
+              {"t": 8.2, "a": "B2", "act": "set", "to": [1.5, -5.4], "d": 1.4}
+            ],
+            "cues": [{"t": 0.9, "d": 1.4, "cp": 2, "a": "A1"}, {"t": 3.6, "d": 1.5, "cp": 0, "a": "A2"}, {"t": 6.0, "d": 1.6, "cp": 1, "a": "B1"}],
+            "marks": [{"t": 1, "label": "Einwurf"}, {"t": 6.0, "label": "Netzüberquerung zählt"}]
+          }
+        },
+        {
+          "level": "mittel",
+          "name": "Gegeneinander mit Ersatzball",
+          "description": "3:3 auf halber Feldbreite gegeneinander. Fällt der Ball, wirft die Trainerperson sofort einen neuen auf die Verliererseite. Punkt nur nach drei Kontakten. 60 s Belastung, 60 s Pause, 6 Runden im Wechsel mit der zweiten Gruppe.",
+          "progression": "Der Ersatzball kommt flach und schnell.",
+          "regression": "Einwurf als hoher Bogen, zwei Kontakte genügen.",
+          "constraints": ["Ersatzball auf die Verliererseite", "Punkt nur nach drei Kontakten", "Angriff aus dem Stand oder als Pritschball"],
+          "coachingPoints": ["Der alte Ball ist egal – such den neuen.", "Drei Kontakte, dann in die Lücke.", "Ruf „Ich“, bevor du läufst."],
+          "durationMin": 12,
+          "intensity": 8,
+          "interval": {"work": 60, "rest": 60, "rounds": 6},
+          "animation": {
+            "view": "full",
+            "actors": [
+              {"id": "T", "team": "C", "g": "x", "pos": [-5.4, -0.9], "label": "T"},
+              {"id": "A1", "team": "A", "g": "m", "pos": [-2, 6.2], "label": "1"},
+              {"id": "A2", "team": "A", "g": "f", "pos": [0.6, 1.6], "label": "2"},
+              {"id": "A3", "team": "A", "g": "m", "pos": [1.9, 5.6], "label": "3"},
+              {"id": "B1", "team": "B", "g": "f", "pos": [-1.8, -6], "label": "1"},
+              {"id": "B2", "team": "B", "g": "m", "pos": [-0.2, -1.8], "label": "2"},
+              {"id": "B3", "team": "B", "g": "f", "pos": [1.8, -6], "label": "3"}
+            ],
+            "moves": [{"t": 2.5, "a": "A3", "to": [2.0, 2.6], "style": "run", "d": 1.1}],
+            "touches": [
+              {"t": 1, "a": "A1", "act": "pass"},
+              {"t": 2.4, "a": "A2", "act": "set"},
+              {"t": 3.9, "a": "A3", "act": "standattack", "to": [-0.2, -7.4], "d": 0.95},
+              {"t": 5.3, "a": "T", "act": "toss", "b": "b2"},
+              {"t": 6.6, "a": "B1", "act": "pass", "b": "b2"},
+              {"t": 8.0, "a": "B2", "act": "set", "to": [1.6, -1.6], "d": 1.4, "b": "b2"}
+            ],
+            "cues": [{"t": 3.0, "d": 1.3, "cp": 1, "a": "A3"}, {"t": 4.9, "d": 1.5, "cp": 0, "a": "B1"}, {"t": 6.5, "d": 1.4, "cp": 2, "a": "B1"}],
+            "marks": [{"t": 4.85, "label": "Ball fällt"}, {"t": 5.3, "label": "Ersatzball"}]
+          }
+        },
+        {
+          "level": "schwer",
+          "name": "Ersatzball und Wechselzwang",
+          "description": "3:3 auf halber Feldbreite, 75 s Belastung, 60 s Pause, 6 Runden. Zusatzregel: Wer den Ball über das Netz spielt, läuft sofort um das Hütchen an der Grundlinie und kommt zurück ins Feld. Das Team verteidigt so lange zu zweit. Ersatzball wie bei mittel.",
+          "progression": "Hütchen seitlich versetzen, damit der Weg länger wird.",
+          "regression": "Nur die Grundlinie berühren statt das Hütchen zu umlaufen.",
+          "constraints": ["Nach dem Netzball: Lauf um das Hütchen", "Zu zweit verteidigen, bis alle da sind", "Ersatzball auf die Verliererseite"],
+          "coachingPoints": ["Spiel tief ins andere Feld, dann hast du Zeit zum Laufen.", "Zu zweit: einer kurz, einer lang.", "Zurück im Feld rufst du „da“."],
+          "durationMin": 13,
+          "intensity": 9,
+          "interval": {"work": 75, "rest": 60, "rounds": 6},
+          "animation": {
+            "view": "full",
+            "actors": [
+              {"id": "T", "team": "C", "g": "x", "pos": [5.4, 0.9], "label": "T"},
+              {"id": "A1", "team": "A", "g": "f", "pos": [-1.8, 6.2], "label": "1"},
+              {"id": "A2", "team": "A", "g": "f", "pos": [0.8, 1.4], "label": "2"},
+              {"id": "A3", "team": "A", "g": "m", "pos": [-2.4, 3.8], "label": "3"},
+              {"id": "B1", "team": "B", "g": "m", "pos": [-1.8, -6], "label": "1"},
+              {"id": "B2", "team": "B", "g": "f", "pos": [0.2, -1.8], "label": "2"},
+              {"id": "B3", "team": "B", "g": "m", "pos": [1.8, -6.2], "label": "3"}
+            ],
+            "objects": [{"kind": "cone", "pos": [-3.9, 8.9]}],
+            "moves": [
+              {"t": 3.5, "a": "A3", "to": [-1.9, 2.4], "style": "run", "d": 0.9},
+              {"t": 5.8, "a": "A3", "to": [-3.6, 8.6], "style": "sprint", "d": 1.9},
+              {"t": 7.8, "a": "A3", "to": [-2.2, 5.2], "style": "run", "d": 1.4},
+              {"t": 5.9, "a": "A1", "to": [-0.6, 6.4], "style": "shuffle", "d": 1.0},
+              {"t": 6.0, "a": "A2", "to": [0.9, 3.4], "style": "back", "d": 1.1}
+            ],
+            "touches": [
+              {"t": 1, "a": "T", "act": "toss"},
+              {"t": 2.3, "a": "A1", "act": "pass"},
+              {"t": 3.7, "a": "A2", "act": "set"},
+              {"t": 5.2, "a": "A3", "act": "standattack"},
+              {"t": 6.3, "a": "B3", "act": "dig"},
+              {"t": 7.7, "a": "B2", "act": "set", "to": [-1.4, -2.0], "d": 1.4}
+            ],
+            "cues": [{"t": 5.1, "d": 1.3, "cp": 0, "a": "A3"}, {"t": 6.5, "d": 1.4, "cp": 1, "a": "A1"}, {"t": 8.0, "d": 1.4, "cp": 2, "a": "A3"}],
+            "marks": [{"t": 5.8, "label": "Lauf ums Hütchen"}]
+          }
+        }
+      ]
+    }
+  ]
+}

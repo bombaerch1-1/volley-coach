@@ -1,5 +1,7 @@
 import { useEffect, useRef, useState } from 'react';
 import { PHASE_LABEL, useMusic, type MusicPhase } from './music';
+import { unlockAudio } from '../../lib/audio';
+import { BPM_MAX, BPM_MIN, useBeat } from '../../lib/beat';
 import { useSettings } from '../../stores/settings';
 import { Icon } from '../../components/Icon';
 import { toast } from '../../components/Toast';
@@ -35,6 +37,8 @@ export function MusicTool({ compact }: { compact?: boolean }) {
         </label>
       </div>
       <p className="muted small">Bei Timer-Signalen und Sprachansagen wird die Musik automatisch leiser. Dateien bleiben nur auf diesem Gerät.</p>
+
+      <BeatCard />
 
       <section className="stack">
         <h3>Playlists</h3>
@@ -122,5 +126,37 @@ export function MusicTool({ compact }: { compact?: boolean }) {
         </section>
       )}
     </div>
+  );
+}
+
+/** Eingebauter Beat: im Code erzeugt, läuft offline und ohne importierte Titel */
+function BeatCard() {
+  const b = useBeat();
+  return (
+    <section className="card stack" style={{ gap: 8 }} aria-label="Eingebauter EDM-Beat">
+      <div className="row">
+        <strong style={{ flex: 1 }}>Eingebauter EDM-Beat</strong>
+        <button
+          className="btn"
+          onClick={() => {
+            if (b.playing) b.stop();
+            else {
+              useMusic.getState().stop();
+              unlockAudio();
+              b.start(b.bpm);
+            }
+          }}
+        >
+          <Icon name={b.playing ? 'pause' : 'play'} /> {b.playing ? 'Beat stoppen' : 'Beat starten'}
+        </button>
+      </div>
+      <label className="row">
+        <span className="num" style={{ minWidth: 76 }}>
+          {b.bpm} bpm
+        </span>
+        <input type="range" min={BPM_MIN} max={BPM_MAX} step={1} value={b.bpm} aria-label="Tempo des Beats in Schlägen pro Minute" style={{ flex: 1 }} onChange={(e) => b.setBpm(Number(e.target.value))} />
+      </label>
+      <p className="muted small">Startet bei HIT-Übungen mit dem Timer: volle Energie in der Belastung, ruhig in der Pause. Eigene Titel gehen vor, sobald eine Playlist der Phase „HIT / Power Jumping“ zugeordnet ist.</p>
+    </section>
   );
 }

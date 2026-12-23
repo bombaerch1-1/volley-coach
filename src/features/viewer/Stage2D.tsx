@@ -40,6 +40,12 @@ export default function Stage2D({ scene, playback, at, netHeight, orientation = 
   const paths = layers.paths !== false ? actorPaths(cs) : [];
   return (
     <Court2D orientation={orientation} half={scene.view === 'half'} title={title}>
+      {scene.objects
+        .filter((o) => o.rect && (o.kind === 'mat' || o.kind === 'softmat'))
+        .map((o, i) => {
+          const [x0, y0, x1, y1] = o.rect!;
+          return <rect key={`m${i}`} x={Math.min(x0, x1)} y={Math.min(y0, y1)} width={Math.abs(x1 - x0)} height={Math.abs(y1 - y0)} rx={0.08} fill={o.kind === 'softmat' ? '#1d4ed8' : '#0f766e'} stroke="#fff" strokeWidth={0.05} />;
+        })}
       {layers.zones !== false &&
         scene.objects
           .filter((o) => o.rect && (o.kind === 'zone' || o.kind === 'target'))

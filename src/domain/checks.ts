@@ -50,8 +50,11 @@ export function checkExercise(ex: Exercise): ContentIssue[] {
   if (ex.category === 'zwischenuebung' && (ex.durationMin < 0.5 || ex.durationMin > 1.5)) {
     out.push({ level: 'error', where: w, message: 'Kreislauf-Zwischenübungen dauern 30–90 s (0,5–1,5 min)' });
   }
-  if ((ex.category === 'athletik' || ex.category === 'zwischenuebung') && !ex.interval) {
+  if ((ex.category === 'athletik' || ex.category === 'hit' || ex.category === 'zwischenuebung') && !ex.interval) {
     out.push({ level: 'warning', where: w, message: 'Athletik/Zwischenübung ohne Intervall-Vorgabe für den Timer' });
+  }
+  for (const v of ex.variants) {
+    if (v.animation.objects.some((o) => o.kind === 'softmat') && !ex.material.includes('weichboden')) out.push({ level: 'error', where: `${w}/${v.level}`, message: 'Weichboden in der Animation, aber nicht im Material' });
   }
   if (ex.category === 'spielform' && !ex.scoring) {
     out.push({ level: 'warning', where: w, message: 'Spielform ohne Zählweise (scoring)' });
@@ -131,11 +134,12 @@ export function checkTemplates(list: TrainingPlan[], exerciseIds: Set<string>): 
 export const CORE_FOCI: Focus[] = ['aufschlag', 'annahme', 'zuspiel', 'angriff', 'block', 'feldabwehr', 'stellungsspiel'];
 
 export const REQUIREMENTS = {
-  total: 115,
+  total: 130,
   perCoreFocusTechnik: 8,
   spielform: 20,
   aufwaermen: 12,
   athletik: 10,
+  hit: 8,
   zwischenuebung: 12,
   cooldown: 6,
   perCoreFocusLevel: 2,
@@ -176,7 +180,7 @@ export function coverage(list: Exercise[]): Coverage {
     if (technikByFocus[f] < R.perCoreFocusTechnik) gaps.push(`${f}: ${technikByFocus[f]} Technik/Komplex < ${R.perCoreFocusTechnik}`);
     for (const l of LEVELS) if (focusLevel[f][l] < R.perCoreFocusLevel) gaps.push(`${f} × ${l}: ${focusLevel[f][l]} < ${R.perCoreFocusLevel}`);
   }
-  for (const c of ['spielform', 'aufwaermen', 'athletik', 'zwischenuebung', 'cooldown'] as const) {
+  for (const c of ['spielform', 'aufwaermen', 'athletik', 'hit', 'zwischenuebung', 'cooldown'] as const) {
     if (byCategory[c] < R[c]) gaps.push(`${c}: ${byCategory[c]} < ${R[c]}`);
   }
   return { byCategory, technikByFocus, focusLevel, focusCategory, total: list.length, gaps };

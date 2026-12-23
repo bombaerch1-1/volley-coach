@@ -1,0 +1,148 @@
+{
+  "exercises": [
+    {
+      "id": "ang-schnellangriff-mitte",
+      "title": "Schneller Angriff über die Mitte",
+      "summary": "Vom Fangen und Schlagen bis zum Aufsteiger: Mittelangriff und Zuspiel finden einen gemeinsamen Rhythmus für den schnellen Ball auf Position 3.",
+      "goal": "Den schnellen Ball über die Mitte als zusätzliche Option spielbar machen, damit der gegnerische Mittelblock nicht sofort nach außen laufen kann.",
+      "rationale": "Ein schneller Ball über die Mitte bindet den Mittelblock auch dann, wenn er nur selten gespielt wird. Entscheidend ist das Timing zwischen Anlauf und Zuspiel, deshalb wird zuerst der gemeinsame Rhythmus und erst danach der volle Schlag geübt. Bei 2,35 m Netzhöhe reicht ein kurzer, kontrollierter Schlag; der schnelle Ball bleibt an eine gute Annahme gebunden.",
+      "category": "technik",
+      "focus": [{"focus": "angriff", "weight": 3}, {"focus": "zuspiel", "weight": 2}, {"focus": "spielverstaendnis", "weight": 1}],
+      "levels": ["freizeit", "mixedliga", "ambitioniert"],
+      "durationMin": 14,
+      "players": {"min": 4, "max": 10},
+      "courts": 1,
+      "material": ["baelle", "netz", "ballwagen"],
+      "intensity": 5,
+      "character": "dynamisch",
+      "contactsPerMin": 4,
+      "waitPct": 45,
+      "errors": [
+        {
+          "error": "Der Mittelangriff wartet auf den Ball und springt erst nach dem Zuspiel.",
+          "correction": "Anlauf mit dem Ball auf dem Weg zum Zuspieler beginnen; beim Zuspielkontakt ist der letzte Schritt gesetzt."
+        },
+        {
+          "error": "Das Zuspiel folgt dem Angreifer, statt an einem festen Punkt zu stehen.",
+          "correction": "Der Zuspieler stellt den Ball an ein festes Fenster über der Netzkante, der Angreifer springt dorthin."
+        },
+        {
+          "error": "Bei ungenauer Annahme wird trotzdem schnell gespielt.",
+          "correction": "Ruf „weg“ des Zuspielers: Dann geht der Ball hoch nach Position 4."
+        }
+      ],
+      "questions": [
+        "Woran erkennst du früh, dass die Annahme für den schnellen Ball gut genug ist?",
+        "Was passiert mit dem Mittelblock, wenn du anläufst und den Ball nicht bekommst?"
+      ],
+      "mixedHints": [
+        "Wer weniger hoch reicht, spielt den Ball eine Handbreit höher und trifft im Fallen des Balls – der Rhythmus zählt mehr als die Höhe.",
+        "Mit festen Zuspielern auf Position 2 bleibt der Weg zur Mitte kurz; alle Angreifer sollten den Ablauf einmal probieren, damit jede Rotation die Option hat."
+      ],
+      "safety": [
+        "Absprung mindestens 50 cm vom Netz, nicht unter dem Netz landen.",
+        "Bälle vor jedem Durchgang aus der Landezone entfernen.",
+        "Bei Spielern hinter dem Netz erst schlagen, wenn alle bereit sind."
+      ],
+      "tags": ["Schnellangriff", "Mitte", "Aufsteiger", "Timing"],
+      "variants": [
+        {
+          "level": "leicht",
+          "name": "Rhythmus: anlaufen, fangen",
+          "description": "Die Trainerperson wirft den Ball zum Zuspieler zwischen Position 2 und 3, der ihn halbhoch über die Mitte pritscht (etwa eine Armlänge über der Netzkante). Der Mittelangreifer läuft an, springt und spielt den Ball mit einem Lob in die Mitte. Fünf Bälle, dann wechseln.",
+          "progression": "Der Mittelangreifer schlägt locker aus dem Handgelenk, statt zu lobben.",
+          "regression": "Zuspieler wirft den Ball beidhändig hoch, statt zu pritschen.",
+          "constraints": ["Zuspiel höchstens eine Armlänge über dem Netz", "Anlauf beginnt mit dem Anwurf", "Nach fünf Bällen Aufgaben tauschen"],
+          "coachingPoints": ["Lauf los, wenn der Ball zum Zuspieler fliegt.", "Stell den Ball ins Fenster über der Netzkante.", "Leg den Ball weich hinter das Netz."],
+          "animation": {
+            "view": "full",
+            "actors": [
+              {"id": "T", "team": "C", "g": "x", "pos": [-1.6, 5.4], "label": "T", "face": 30},
+              {"id": "Z", "team": "A", "g": "f", "pos": [1.6, 0.9], "label": "Z"},
+              {"id": "M", "team": "A", "g": "m", "pos": [0.4, 4.2], "label": "M"},
+              {"id": "F", "team": "B", "g": "f", "pos": [0.4, -3.6], "label": "F"}
+            ],
+            "moves": [{"t": 2.45, "a": "M", "to": [0.35, 1.0], "style": "approach", "d": 0.95}],
+            "touches": [{"t": 1, "a": "T", "act": "toss"}, {"t": 2.4, "a": "Z", "act": "set"}, {"t": 3.5, "a": "M", "act": "tip"}, {"t": 4.6, "a": "F", "act": "catch"}],
+            "cues": [{"t": 1.3, "d": 1.1, "cp": 0, "a": "M"}, {"t": 2.4, "d": 0.9, "cp": 1, "a": "Z"}, {"t": 3.4, "d": 1.4, "cp": 2, "a": "M"}],
+            "marks": [{"t": 1, "label": "Anwurf: Anlauf vorbereiten"}, {"t": 2.4, "label": "Zuspiel"}]
+          }
+        },
+        {
+          "level": "mittel",
+          "name": "Schneller Ball aus der Annahme",
+          "description": "Aufschlag von unten oder eingeworfener Ball auf die Annahme, Zuspiel schnell über die Mitte, Angriff mit kontrolliertem Schlag in die Zonen 1 oder 5. Ist die Annahme mehr als 2 m vom Netz, ruft der Zuspieler „weg“ und spielt hoch nach außen.",
+          "progression": "Einen passiven Blocker auf Position 3 stellen.",
+          "regression": "Einwurf direkt zum Zuspieler; Zuspiel wieder halbhoch.",
+          "constraints": ["Schnell nur bei Annahme bis 2 m vor dem Netz", "Ruf „weg“ heißt: hoch nach außen", "Zielzone vor dem Schlag festlegen"],
+          "coachingPoints": [
+            "Beim Zuspielkontakt steht dein letzter Schritt.",
+            "Triff den Ball vor dir und lenk ihn in die Ecke.",
+            "Zuspiel: Der Ball steht im Fenster, der Angreifer kommt dazu."
+          ],
+          "animation": {
+            "view": "full",
+            "actors": [
+              {"id": "S", "team": "C", "g": "m", "pos": [2.0, -5.6], "label": "T"},
+              {"id": "R", "team": "A", "g": "f", "pos": [-1, 6.4], "label": "A"},
+              {"id": "Z", "team": "A", "g": "m", "pos": [1.4, 0.9], "label": "Z"},
+              {"id": "M", "team": "A", "g": "f", "pos": [0.1, 4.2], "label": "M"},
+              {"id": "H", "team": "A", "g": "m", "pos": [-4, 3.6], "label": "H"},
+              {"id": "D", "team": "B", "g": "f", "pos": [-2.6, -6.4], "label": "D"}
+            ],
+            "objects": [{"kind": "zone", "rect": [-4.5, -9, -1.5, -6], "color": "green", "label": "Ziel"}],
+            "moves": [{"t": 2.95, "a": "M", "to": [0.25, 1.0], "style": "approach", "d": 0.95}, {"t": 4.0, "a": "H", "to": [-3.4, 2.8], "style": "jog", "d": 0.8}],
+            "touches": [
+              {"t": 1, "a": "S", "act": "toss"},
+              {"t": 2.4, "a": "R", "act": "pass"},
+              {"t": 3.7, "a": "Z", "act": "set"},
+              {"t": 4.45, "a": "M", "act": "attack"},
+              {"t": 5.15, "a": "D", "act": "dig", "to": [-1, -3.4], "d": 1.3}
+            ],
+            "cues": [{"t": 2.7, "d": 1.0, "cp": 0, "a": "M"}, {"t": 3.7, "d": 0.8, "cp": 2, "a": "Z"}, {"t": 4.5, "d": 1.4, "cp": 1, "a": "M"}],
+            "marks": [{"t": 2.4, "label": "Annahme gut?"}, {"t": 3.7, "label": "Zuspiel schnell"}]
+          }
+        },
+        {
+          "level": "schwer",
+          "name": "Mitte bindet den Block",
+          "description": "Annahme, Zuspiel, zwei Angreifer: Die Mitte läuft bei jeder guten Annahme voll an, außen kommt aus dem Anlauf dazu. Ein Mittelblocker auf der Gegenseite muss sich entscheiden. Springt er mit der Mitte, geht der Ball nach außen; bleibt er stehen, wird schnell gespielt.",
+          "progression": "Den zweiten Blocker auf der Außenposition ergänzen.",
+          "regression": "Der Blocker zeigt seine Entscheidung vor dem Zuspiel mit der Hand an.",
+          "constraints": ["Mitte läuft immer voll an", "Zuspieler entscheidet nach dem Blocker", "Außenangriff gegen einen Block ohne Hilfe zählt doppelt"],
+          "coachingPoints": [
+            "Lauf so an, dass der Block dir glaubt.",
+            "Zuspieler: Schau zum Block, bevor der Ball in deinen Händen ist.",
+            "Außen: Nutz den freien Raum neben dem Block."
+          ],
+          "animation": {
+            "view": "full",
+            "actors": [
+              {"id": "S", "team": "C", "g": "m", "pos": [2.0, -5.8], "label": "T"},
+              {"id": "R", "team": "A", "g": "f", "pos": [-1.2, 6.6], "label": "A"},
+              {"id": "Z", "team": "A", "g": "f", "pos": [1.5, 0.9], "label": "Z"},
+              {"id": "M", "team": "A", "g": "m", "pos": [0.2, 4.2], "label": "M"},
+              {"id": "H", "team": "A", "g": "f", "pos": [-4, 3.6], "label": "H"},
+              {"id": "B", "team": "B", "g": "m", "pos": [0, -0.8], "label": "B"},
+              {"id": "D", "team": "B", "g": "f", "pos": [-2.0, -6.6], "label": "D"}
+            ],
+            "moves": [
+              {"t": 2.85, "a": "M", "to": [0.3, 1.1], "style": "approach", "d": 0.95},
+              {"t": 4.15, "a": "H", "to": [-3.3, 0.95], "style": "approach", "d": 0.95},
+              {"t": 4.6, "a": "B", "to": [-1.5, -0.8], "style": "shuffle", "d": 0.8}
+            ],
+            "touches": [
+              {"t": 1, "a": "S", "act": "toss"},
+              {"t": 2.4, "a": "R", "act": "pass"},
+              {"t": 3.8, "a": "Z", "act": "set"},
+              {"t": 5.25, "a": "H", "act": "attack", "to": [2.2, -7.2], "d": 0.7}
+            ],
+            "poses": [{"t": 3.75, "a": "M", "pose": "jump", "d": 0.95, "reps": 1}, {"t": 3.7, "a": "B", "pose": "jump", "d": 0.9, "reps": 1}],
+            "cues": [{"t": 2.8, "d": 1.0, "cp": 0, "a": "M"}, {"t": 3.8, "d": 1.0, "cp": 1, "a": "Z"}, {"t": 5.0, "d": 1.5, "cp": 2, "a": "H"}],
+            "marks": [{"t": 3.8, "label": "Block springt mit: Ball nach außen"}]
+          }
+        }
+      ]
+    }
+  ]
+}

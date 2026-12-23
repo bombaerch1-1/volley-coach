@@ -1,0 +1,144 @@
+{
+  "exercises": [
+    {
+      "id": "zus-zuspielerfinte",
+      "title": "Zuspielerfinte: den zweiten Ball selbst ablegen",
+      "summary": "Der vordere Zuspieler legt den zweiten Ball überraschend ins gegnerische Feld – aus derselben Bewegung wie beim Zuspiel.",
+      "goal": "Die Finte technisch sauber und regelgerecht ausführen und erkennen, wann sie die bessere Wahl als das Zuspiel ist.",
+      "rationale": "Im 4-2 steht der Zuspieler vorn und darf den Ball über Netzhöhe ins gegnerische Feld spielen; dadurch ist er im Angriff eine zusätzliche Gefahr. Die Finte wirkt, wenn sie bis zum Kontakt wie ein Zuspiel aussieht und selten kommt. Deshalb wird zuerst die gleiche Ausgangsbewegung geübt und dann die Entscheidung nach dem, was auf der Gegenseite zu sehen ist.",
+      "category": "technik",
+      "focus": [{"focus": "zuspiel", "weight": 3}, {"focus": "angriff", "weight": 2}, {"focus": "spielverstaendnis", "weight": 2}],
+      "levels": ["freizeit", "mixedliga", "ambitioniert"],
+      "durationMin": 12,
+      "players": {"min": 4, "max": 10},
+      "courts": 1,
+      "material": ["baelle", "netz", "zielfeld"],
+      "intensity": 4,
+      "character": "statisch",
+      "contactsPerMin": 5,
+      "waitPct": 40,
+      "errors": [
+        {
+          "error": "Der Ball wird geführt oder geworfen.",
+          "correction": "Kurzer Impuls aus dem Handgelenk; der Ball verlässt die Hand sofort – sonst pfeift der Schiedsrichter gehalten."
+        },
+        {
+          "error": "Die Finte ist früh zu erkennen, weil die Schulter zum Netz aufdreht.",
+          "correction": "Bis zum Kontakt mit der Schulter zu Position 4 zeigen, erst die Hand lenkt den Ball."
+        },
+        {"error": "Die Finte kommt bei jeder Annahme.", "correction": "Vereinbarung: höchstens einmal pro Aufstellung, danach wieder normal zuspielen."}
+      ],
+      "questions": [
+        "Welches Feld ist beim Gegner frei, wenn der Block sich auf unsere Außenangreifer konzentriert?",
+        "Wann ist ein einfaches Zuspiel die bessere Lösung?"
+      ],
+      "mixedHints": [
+        "Wer die Netzkante nicht überragt, spielt die Finte als Pritschball mit steiler Kurve hinter den Block.",
+        "Beide festen Zuspieler üben auch mit der schwächeren Hand; die Bewegung bleibt für alle gleich."
+      ],
+      "safety": [
+        "Netz nicht berühren und nicht auf die Mittellinie treten.",
+        "Bälle aus dem Bereich unter dem Netz sofort entfernen.",
+        "Nur ein Ball gleichzeitig am Netz."
+      ],
+      "tags": ["Zuspieler", "Finte", "4-2", "zweiter Ball"],
+      "variants": [
+        {
+          "level": "leicht",
+          "name": "Ablegen aus dem Stand",
+          "description": "Die Trainerperson wirft den Ball hoch zur Zuspielposition zwischen 2 und 3. Der Zuspieler pritscht zweimal nach außen und legt jeden dritten Ball im Stand als Pritschball in die Zone hinter dem Netz. Nach neun Bällen Wechsel.",
+          "progression": "Ohne feste Reihenfolge, der Zuspieler entscheidet selbst.",
+          "regression": "Ball fangen und aus der Pritschhaltung über das Netz drücken.",
+          "constraints": ["Gleiche Ausgangsposition bei jedem Ball", "Jeder dritte Ball wird abgelegt", "Ziel ist die Zone hinter dem Netz"],
+          "coachingPoints": [
+            "Zeig dem Gegner bis zuletzt das Zuspiel nach außen.",
+            "Heb den Ball knapp über die Netzkante in die Zone.",
+            "Kurzer Kontakt – der Ball klebt nicht."
+          ],
+          "animation": {
+            "view": "full",
+            "actors": [
+              {"id": "T", "team": "C", "g": "x", "pos": [-1.4, 5.6], "label": "T", "face": 30},
+              {"id": "Z", "team": "A", "g": "f", "pos": [1.5, 1.0], "label": "Z"},
+              {"id": "F", "team": "A", "g": "m", "pos": [-3.4, 1.6], "label": "F"}
+            ],
+            "objects": [{"kind": "target", "rect": [-0.2, -3, 2.4, -1.2], "color": "green", "label": "Zone"}],
+            "touches": [
+              {"t": 1, "a": "T", "act": "toss"},
+              {"t": 2.4, "a": "Z", "act": "set"},
+              {"t": 3.8, "a": "F", "act": "catch"},
+              {"t": 4.4, "a": "T", "act": "toss", "b": "b2"},
+              {"t": 5.8, "a": "Z", "act": "overhead", "to": [1.0, -2.4], "d": 1.2, "b": "b2"}
+            ],
+            "cues": [{"t": 1.6, "d": 1.4, "cp": 0, "a": "Z"}, {"t": 5.4, "d": 1.0, "cp": 1, "a": "Z"}, {"t": 6.4, "d": 0.9, "cp": 2, "a": "Z"}],
+            "marks": [{"t": 2.4, "label": "Zuspiel nach außen"}, {"t": 5.8, "label": "abgelegt"}]
+          }
+        },
+        {
+          "level": "mittel",
+          "name": "Aus der Annahme im Sprung",
+          "description": "Einwurf über das Netz auf die Annahme, der Zuspieler springt bei jedem Ball wie zum Sprungpass. Steht die Annahme gut, entscheidet er zwischen Zuspiel nach Position 4 und Finte in die Mitte. Die Gegenseite verteidigt mit zwei Personen und meldet, wann sie die Finte erkannt hat.",
+          "progression": "Die Abwehr darf vorn spekulieren und muss dafür hinten Raum öffnen.",
+          "regression": "Entscheidung vorher ansagen, aus dem Stand spielen.",
+          "constraints": ["Sprung bei jedem Ball", "Finte nur bei Annahme ans Netz", "Höchstens zwei Finten in fünf Bällen"],
+          "coachingPoints": ["Spring so, als käme der Ball nach außen.", "Drück den Ball in die Lücke hinter dem Block.", "Lies die Abwehr, während der Ball zu dir fliegt."],
+          "animation": {
+            "view": "full",
+            "actors": [
+              {"id": "S", "team": "C", "g": "m", "pos": [2.4, -5.4], "label": "T"},
+              {"id": "R", "team": "A", "g": "f", "pos": [-1.4, 6.4], "label": "A"},
+              {"id": "Z", "team": "A", "g": "m", "pos": [1.5, 0.95], "label": "Z"},
+              {"id": "H", "team": "A", "g": "f", "pos": [-3.9, 3.6], "label": "H"},
+              {"id": "D1", "team": "B", "g": "f", "pos": [-2.4, -5.8], "label": "1"},
+              {"id": "D2", "team": "B", "g": "m", "pos": [1.6, -7.4], "label": "2"}
+            ],
+            "moves": [{"t": 3.0, "a": "H", "to": [-3.4, 1.6], "style": "approach", "d": 0.9}, {"t": 3.9, "a": "D1", "to": [-0.6, -4.0], "style": "run", "d": 0.9}],
+            "touches": [{"t": 1, "a": "S", "act": "toss"}, {"t": 2.4, "a": "R", "act": "pass"}, {"t": 3.95, "a": "Z", "act": "tip", "to": [-0.2, -3.2], "d": 0.9}],
+            "cues": [{"t": 2.5, "d": 1.0, "cp": 2, "a": "Z"}, {"t": 3.5, "d": 0.8, "cp": 0, "a": "Z"}, {"t": 4.3, "d": 1.3, "cp": 1, "a": "Z"}],
+            "marks": [{"t": 2.4, "label": "Annahme ans Netz"}, {"t": 3.95, "label": "Finte"}]
+          }
+        },
+        {
+          "level": "schwer",
+          "name": "Finte gegen Block und Läufer",
+          "description": "4 gegen 3 ab Einwurf: Block auf Position 3, dahinter ein Läufer und eine Abwehrperson. Der Zuspieler spielt normal zu zwei Angreifern oder nutzt die Finte. Danach wird ausgespielt. Punkt durch Finte zählt doppelt, eine abgewehrte Finte gibt dem Gegner zwei Punkte.",
+          "progression": "Die Zuspielerseite muss den Ballwechsel in höchstens zwei Angriffen beenden.",
+          "regression": "Läufer erst ab dem Kontakt starten lassen.",
+          "constraints": ["Finte: 2 Punkte, abgewehrte Finte: 2 Punkte für den Gegner", "Ausspielen nach jedem Einwurf", "Zwei Angreifer laufen immer an"],
+          "coachingPoints": [
+            "Nutz die Finte dann, wenn der Läufer noch hinten steht.",
+            "Leg den Ball dorthin, wo niemand läuft.",
+            "Angreifer: Lauft voll an, auch wenn der Ball nicht kommt."
+          ],
+          "animation": {
+            "view": "full",
+            "actors": [
+              {"id": "S", "team": "C", "g": "x", "pos": [2.6, -5.6], "label": "T"},
+              {"id": "R", "team": "A", "g": "m", "pos": [-1.2, 6.6], "label": "A"},
+              {"id": "Z", "team": "A", "g": "f", "pos": [1.5, 0.95], "label": "Z"},
+              {"id": "H", "team": "A", "g": "m", "pos": [-4, 3.6], "label": "H"},
+              {"id": "M", "team": "A", "g": "f", "pos": [0.1, 4.2], "label": "M"},
+              {"id": "B", "team": "B", "g": "m", "pos": [0.1, -0.8], "label": "B"},
+              {"id": "L", "team": "B", "g": "f", "pos": [0.8, -4.8], "label": "L"},
+              {"id": "D", "team": "B", "g": "m", "pos": [-2.8, -6.6], "label": "D"}
+            ],
+            "moves": [
+              {"t": 2.9, "a": "M", "to": [-0.3, 1.5], "style": "approach", "d": 0.9},
+              {"t": 3.2, "a": "H", "to": [-3.4, 1.4], "style": "approach", "d": 0.95},
+              {"t": 4.0, "a": "L", "to": [2.5, -3.4], "style": "sprint", "d": 0.75}
+            ],
+            "touches": [
+              {"t": 1, "a": "S", "act": "toss"},
+              {"t": 2.4, "a": "R", "act": "pass"},
+              {"t": 3.95, "a": "Z", "act": "tip"},
+              {"t": 4.95, "a": "L", "act": "dig"},
+              {"t": 6.4, "a": "B", "act": "overhead", "to": [-2.6, -1.6], "d": 1.2}
+            ],
+            "cues": [{"t": 2.9, "d": 0.9, "cp": 2, "a": "M"}, {"t": 3.8, "d": 0.9, "cp": 0, "a": "Z"}, {"t": 4.9, "d": 1.3, "cp": 1, "a": "L"}],
+            "marks": [{"t": 3.95, "label": "Finte"}, {"t": 4.95, "label": "Läufer rettet: 2 Punkte"}]
+          }
+        }
+      ]
+    }
+  ]
+}

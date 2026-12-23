@@ -31,7 +31,7 @@ import {
 import { ballPoint, gripFor, type BallGrip, type Foot } from './body';
 import { gaitAt, type GaitState } from './gait';
 import { smooth01 } from './math3';
-import { JUMP_PHASES, poseFor, touchPoseAt } from './poses';
+import { hopAt, JUMP_PHASES, poseFor, touchPoseAt } from './poses';
 import { heightAt, surfaceAt, surfacesOf, type Surface } from './surface';
 
 export type Vec3 = [number, number, number]; // x, y (Feldlänge), z (Höhe)
@@ -458,10 +458,10 @@ function segAt(track: BallTrack, t: number): BallSeg | undefined {
   return seg;
 }
 
-const CYCLIC_POSES: ReadonlySet<string> = new Set(['jumpjack', 'highknees', 'armcircle', 'squat', 'lunge', 'sidelunge', 'calfraise', 'pushup', 'jump']);
+const CYCLIC_POSES: ReadonlySet<string> = new Set(['jumpjack', 'highknees', 'armcircle', 'squat', 'lunge', 'sidelunge', 'calfraise', 'pushup', 'jump', 'bounce', 'scissor', 'tuckjump', 'burpee', 'climber']);
 const FORWARD_STYLES: ReadonlySet<MoveStyle> = new Set<MoveStyle>(['walk', 'jog', 'run', 'sprint', 'approach', 'skip']);
 
-const FLOOR_POSES: ReadonlySet<string> = new Set(['plank', 'pushup', 'lie']);
+const FLOOR_POSES: ReadonlySet<string> = new Set(['plank', 'pushup', 'lie', 'climber', 'burpee']);
 
 /** Wer auf einer Matte liegt, liegt längs – außer ein anderer Spieler teilt sich die Matte in dieser Richtung */
 function alongMat(cs: CompiledScene, me: ActorTrack, pos: Vec2, heading: number, t: number): number {
@@ -478,6 +478,14 @@ function alongMat(cs: CompiledScene, me: ActorTrack, pos: Vec2, heading: number,
   }
   if (alongY) return Math.cos(heading) >= -0.01 ? 0 : Math.PI;
   return Math.sin(heading) >= -0.01 ? Math.PI / 2 : -Math.PI / 2;
+}
+
+/** Sprunghöhe wiederholter Hüpfer: Flugzeit bestimmt die Höhe (freier Fall), nach oben begrenzt */
+function hopHeight(pose: string, phase: number, rep: number): number {
+  const h = hopAt(pose, phase)!;
+  if (h.s <= 0 || h.s >= 1) return 0;
+  const T = h.air * rep;
+  return Math.min(h.max, (GRAVITY * T * T) / 8) * 4 * h.s * (1 - h.s);
 }
 
 /** Haltungen, bei denen die Füße am Boden stehen bleiben */
@@ -571,7 +579,8 @@ function actorState(cs: CompiledScene, tr: ActorTrack, t: number, ball: Vec3 | u
         const s = (phase - JUMP_PHASES.off) / (JUMP_PHASES.land - JUMP_PHASES.off);
         const T = ((JUMP_PHASES.land - JUMP_PHASES.off) * p.d) / reps;
         if (s > 0 && s < 1) z = Math.min(0.42, (GRAVITY * T * T) / 8) * 4 * s * (1 - s);
-      } else if (p.pose === 'jumpjack') z = 0.09 * Math.sin(phase * Math.PI * 2) ** 2;
+      } else if (hopAt(p.pose, phase)) z = hopHeight(p.pose, phase, p.d / reps);
+      else if (p.pose === 'jumpjack') z = 0.09 * Math.sin(phase * Math.PI * 2) ** 2;
       if (tr.face !== undefined) heading = (tr.face * Math.PI) / 180;
       if (FLOOR_POSES.has(p.pose)) heading = alongMat(cs, tr, pos, heading, t);
       break;

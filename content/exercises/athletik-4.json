@@ -1,0 +1,148 @@
+{
+  "exercises": [
+    {
+      "id": "ath-kontrast-kraft-sprung",
+      "title": "Kontrastsatz: erst Kraft, dann Sprung",
+      "summary": "Langsame Kraftübung und wenige maximale Sprünge direkt nacheinander, mit langer Pause. Qualität vor Menge.",
+      "goal": "Kraft aus Kniebeuge und Ausfallschritt in einen schnellen, hohen Absprung übertragen.",
+      "rationale": "Kombinationen aus Kraft- und Sprungübungen gehören zu den gebräuchlichen Wegen, die Sprungkraft zu verbessern. Wenige Wiederholungen und Pausen von mindestens 90 s halten jeden Sprung maximal schnell. Fester Hallenboden ist hier Absicht: Der Absprung im Spiel findet auf festem Boden statt, die weiche Matte bleibt dem Ausdauerteil vorbehalten.",
+      "category": "athletik",
+      "focus": [{"focus": "athletik", "weight": 3}, {"focus": "angriff", "weight": 1}, {"focus": "block", "weight": 1}],
+      "levels": ["freizeit", "mixedliga", "ambitioniert"],
+      "durationMin": 10,
+      "players": {"min": 2, "max": 16},
+      "courts": 0,
+      "material": ["matten", "huetchen"],
+      "intensity": 7,
+      "character": "statisch",
+      "contactsPerMin": 0,
+      "waitPct": 45,
+      "interval": {"work": 30, "rest": 90, "rounds": 4},
+      "errors": [
+        {
+          "error": "Die Pause wird verkürzt, weil es leicht wirkt.",
+          "correction": "Der Timer gibt die Pause vor; wer außer Atem ist, trainiert Ausdauer statt Sprungkraft."
+        },
+        {
+          "error": "Die Knie wandern beim Absprung nach innen.",
+          "correction": "Hütchen außen neben die Füße stellen: Knie zeigen beim Beugen Richtung Hütchen."
+        },
+        {"error": "Der Sprung beginnt aus der tiefen Hocke ohne Schwung.", "correction": "Kurz und schnell beugen, Arme mitnehmen, sofort nach oben."}
+      ],
+      "questions": ["War der dritte Sprung noch so hoch wie der erste?", "Was verändert sich, wenn du die Kniebeuge langsamer absenkst?"],
+      "mixedHints": [
+        "Belastung über das Tempo statt über Gewicht anpassen: drei Sekunden absenken ist auch für Kräftige fordernd.",
+        "Sprunghöhe nur mit den eigenen Werten vergleichen."
+      ],
+      "safety": [
+        "Bei Knieschmerzen Beugetiefe verringern oder nur die Kraftübung machen.",
+        "Höchstens 20 maximale Sprünge pro Person und Einheit; nicht am Tag vor dem Spiel.",
+        "Beidbeinig landen, Knie über den Fußspitzen."
+      ],
+      "tags": ["Sprungkraft", "Kontrast", "Kraft", "Absprung"],
+      "variants": [
+        {
+          "level": "leicht",
+          "name": "Kniebeuge und Strecksprung",
+          "description": "5 langsame Kniebeugen (drei Sekunden absenken), 5 s stehen, 3 Strecksprünge mit Halten der Landung. 90 s Pause, 4 Runden. Zu zweit: Der Partner beobachtet die Landung und zeigt mit dem Daumen, ob sie steht.",
+          "progression": "Kniebeuge mit einem Partner als leichtem Widerstand an den Schultern.",
+          "regression": "Kniebeuge zur Bank, Strecksprung nur auf die Zehenspitzen.",
+          "constraints": ["Drei Sekunden absenken", "Drei Sprünge, jede Landung halten", "90 s Pause"],
+          "coachingPoints": ["Senk dich langsam wie ein Aufzug.", "Drück den Boden weg und spring zur Decke.", "Lande so leise, dass dein Partner nichts hört."],
+          "durationMin": 8,
+          "intensity": 6,
+          "interval": {"work": 30, "rest": 90, "rounds": 4},
+          "animation": {
+            "view": "hall",
+            "noNet": true,
+            "duration": 10.7,
+            "actors": [
+              {"id": "P1", "team": "A", "g": "f", "pos": [-1.1, 5], "label": "1", "face": 0},
+              {"id": "P2", "team": "A", "g": "m", "pos": [1.1, 5], "label": "2", "face": 0}
+            ],
+            "poses": [
+              {"t": 0.5, "a": "P1", "pose": "squat", "d": 5.2, "reps": 2},
+              {"t": 5.85, "a": "P1", "pose": "jump", "d": 3.4, "reps": 2},
+              {"t": 1.0, "a": "P2", "pose": "squat", "d": 5.2, "reps": 2},
+              {"t": 6.35, "a": "P2", "pose": "jump", "d": 3.4, "reps": 2}
+            ],
+            "cues": [{"t": 1.0, "d": 2, "cp": 0, "a": "P1"}, {"t": 6.0, "d": 1.4, "cp": 1, "a": "P1"}, {"t": 7.8, "d": 1.6, "cp": 2, "a": "P2"}],
+            "marks": [{"t": 0.5, "label": "Kraft"}, {"t": 5.85, "label": "Sprung"}]
+          }
+        },
+        {
+          "level": "mittel",
+          "name": "Ausfallschritt und Anlaufsprung",
+          "description": "6 Ausfallschritte im Wechsel, 5 s stehen, 2 Angriffsanläufe mit maximalem Sprung auf festem Boden ohne Ball. 90 s Pause, 5 Runden. Gruppen zu dritt, versetzt starten.",
+          "progression": "Letzter Sprung mit Zielmarke an der Wand oder am Netzpfosten.",
+          "regression": "Statischer Ausfallschritt mit Festhalten, Sprung aus dem Stand.",
+          "constraints": ["Oberkörper bleibt aufrecht", "Zwei Sprünge mit vollem Anlauf", "90 s Pause"],
+          "coachingPoints": [
+            "Setz den Schritt weit vor dir auf und schieb dich zurück.",
+            "Nimm den Schwung aus dem Anlauf mit nach oben.",
+            "Jeder Sprung so hoch wie der erste."
+          ],
+          "durationMin": 10,
+          "intensity": 7,
+          "interval": {"work": 30, "rest": 90, "rounds": 5},
+          "animation": {
+            "view": "hall",
+            "noNet": true,
+            "duration": 9.6,
+            "actors": [
+              {"id": "P1", "team": "A", "g": "m", "pos": [-2.2, 6.6], "label": "1"},
+              {"id": "P2", "team": "A", "g": "f", "pos": [0, 6.6], "label": "2"},
+              {"id": "P3", "team": "A", "g": "f", "pos": [2.2, 6.6], "label": "3"}
+            ],
+            "objects": [{"kind": "cone", "pos": [-2.8, 6.8]}, {"kind": "cone", "pos": [-0.6, 6.8]}, {"kind": "cone", "pos": [1.6, 6.8]}],
+            "moves": [
+              {"t": 5.2, "a": "P1", "to": [-2.2, 3.8], "style": "approach", "d": 0.95},
+              {"t": 5.9, "a": "P2", "to": [0, 3.8], "style": "approach", "d": 0.95},
+              {"t": 6.6, "a": "P3", "to": [2.2, 3.8], "style": "approach", "d": 0.95}
+            ],
+            "poses": [
+              {"t": 0.5, "a": "P1", "pose": "lunge", "d": 4, "reps": 2},
+              {"t": 1.0, "a": "P2", "pose": "lunge", "d": 4, "reps": 2},
+              {"t": 1.5, "a": "P3", "pose": "lunge", "d": 4, "reps": 2},
+              {"t": 6.2, "a": "P1", "pose": "jump", "d": 1.05, "reps": 1},
+              {"t": 6.9, "a": "P2", "pose": "jump", "d": 1.05, "reps": 1},
+              {"t": 7.6, "a": "P3", "pose": "jump", "d": 1.05, "reps": 1}
+            ],
+            "cues": [{"t": 0.9, "d": 2, "cp": 0, "a": "P1"}, {"t": 5.4, "d": 1.4, "cp": 1, "a": "P1"}, {"t": 7.3, "d": 1.6, "cp": 2, "a": "P3"}],
+            "marks": [{"t": 0.5, "label": "Kraft"}, {"t": 5.2, "label": "Anlaufsprung"}]
+          }
+        },
+        {
+          "level": "schwer",
+          "name": "Halten, explodieren, reagieren",
+          "description": "Partnerform: 10 s tiefe Kniebeugehaltung, auf Klatschen des Partners sofort ein maximaler Strecksprung, landen, zweites Klatschen, zweiter Sprung. Vier Sprünge pro Runde, 120 s Pause mit Rollentausch, 5 Runden.",
+          "progression": "Partner zeigt nach der Landung links oder rechts, erst dann der nächste Sprung.",
+          "regression": "Haltung 5 s, zwei Sprünge pro Runde.",
+          "constraints": ["Sprung erst auf das Klatschen", "Vier maximale Sprünge pro Runde", "120 s Pause mit Rollentausch"],
+          "coachingPoints": ["Halt die Spannung wie eine gedrückte Feder.", "Reagier auf das Klatschen, nicht auf den Blick.", "Lande und steh – dann erst wieder laden."],
+          "durationMin": 12,
+          "intensity": 8,
+          "interval": {"work": 30, "rest": 120, "rounds": 5},
+          "animation": {
+            "view": "hall",
+            "noNet": true,
+            "duration": 8.4,
+            "actors": [
+              {"id": "P1", "team": "A", "g": "m", "pos": [0, 5.6], "label": "1", "face": 0},
+              {"id": "K", "team": "A", "g": "f", "pos": [0, 3.4], "label": "2", "face": 180}
+            ],
+            "poses": [
+              {"t": 0.5, "a": "P1", "pose": "squat", "d": 3.4, "reps": 1},
+              {"t": 3.95, "a": "P1", "pose": "jump", "d": 1.1, "reps": 1},
+              {"t": 6.3, "a": "P1", "pose": "jump", "d": 1.1, "reps": 1},
+              {"t": 3.6, "a": "K", "pose": "point", "d": 0.8},
+              {"t": 5.95, "a": "K", "pose": "point", "d": 0.8}
+            ],
+            "cues": [{"t": 1.0, "d": 2, "cp": 0, "a": "P1"}, {"t": 3.6, "d": 1.4, "cp": 1, "a": "P1"}, {"t": 5.1, "d": 1.2, "cp": 2, "a": "P1"}],
+            "marks": [{"t": 3.95, "label": "Klatschen: Sprung"}, {"t": 6.3, "label": "Klatschen: Sprung"}]
+          }
+        }
+      ]
+    }
+  ]
+}

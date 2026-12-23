@@ -55,6 +55,7 @@ const BLOCK_FOR_CATEGORY: Record<Exercise['category'], NonNullable<PlanItem['blo
   komplex: 'technik',
   spielform: 'spielform',
   athletik: 'athletik',
+  hit: 'athletik',
   zwischenuebung: 'zwischen',
   cooldown: 'cooldown',
 };

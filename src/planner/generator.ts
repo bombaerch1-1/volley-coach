@@ -111,7 +111,7 @@ export function budget(input: PlanInput): Slot[] {
     slots.push({ block: 'technik', category: ['technik', 'komplex'], minutes: technik });
     slots.push({ block: 'spielform', category: ['spielform'], minutes: spiel });
   }
-  if (athletik) slots.push({ block: 'athletik', category: ['athletik'], minutes: athletik });
+  if (athletik) slots.push({ block: 'athletik', category: ['athletik', 'hit'], minutes: athletik });
   slots.push({ block: 'abschluss', category: ['spielform'], minutes: abschluss });
   slots.push({ block: 'cooldown', category: ['cooldown'], minutes: cool });
   return slots;
@@ -221,7 +221,8 @@ export function generatePlan(input: PlanInput, exercises: Exercise[], opts: Gene
       if (ex) items.push(item(ex, 'abschluss', slot.minutes));
       continue;
     }
-    const ex = pick(slot.category);
+    // HIT ermüdet stark: in der Wettkampfphase nur, wenn sonst nichts passt
+    const ex = pick(slot.category, undefined, (e) => (e.category === 'hit' ? (input.seasonPhase === 'wettkampf' ? -20 : -0.3) : 0));
     if (ex) items.push(item(ex, slot.block, slot.minutes));
   }
 

@@ -1,6 +1,6 @@
 /** Standflächen: Matten, Kästen und Bänke, auf denen Figuren stehen, statt darin zu versinken. */
 import type { SceneObject } from '../domain/schema';
-import { BENCH_HEIGHT, BENCH_SIZE, BOX_HEIGHT, BOX_SIZE, MAT_HEIGHT } from './constants';
+import { BENCH_HEIGHT, BENCH_SIZE, BOX_HEIGHT, BOX_SIZE, MAT_HEIGHT, SOFTMAT_HEIGHT, SOFTMAT_SINK } from './constants';
 
 export interface Surface {
   x0: number;
@@ -25,9 +25,9 @@ export function surfacesOf(objects: SceneObject[]): Surface[] {
   const out: Surface[] = [];
   for (const o of objects) {
     const size = o.kind === 'box' ? BOX_SIZE : o.kind === 'bench' ? BENCH_SIZE : undefined;
-    const h = o.kind === 'box' ? BOX_HEIGHT : o.kind === 'bench' ? BENCH_HEIGHT : o.kind === 'mat' ? MAT_HEIGHT : 0;
+    const h = o.kind === 'box' ? BOX_HEIGHT : o.kind === 'bench' ? BENCH_HEIGHT : o.kind === 'mat' ? MAT_HEIGHT : o.kind === 'softmat' ? SOFTMAT_HEIGHT - SOFTMAT_SINK : 0;
     if (!h) continue;
-    if (o.rect) out.push(fromRect(...o.rect, h, o.kind !== 'mat'));
+    if (o.rect) out.push(fromRect(...o.rect, h, o.kind !== 'mat' && o.kind !== 'softmat'));
     else if (o.pos && size) out.push(fromRect(o.pos[0] - size[0] / 2, o.pos[1] - size[1] / 2, o.pos[0] + size[0] / 2, o.pos[1] + size[1] / 2, h, true));
   }
   return out;

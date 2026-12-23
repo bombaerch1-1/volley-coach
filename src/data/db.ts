@@ -63,7 +63,7 @@ export interface Track extends Entity {
 
 export interface Playlist extends Entity {
   name: string;
-  phase: 'aufwaermen' | 'zwischen' | 'cooldown' | 'frei';
+  phase: 'aufwaermen' | 'zwischen' | 'hit' | 'cooldown' | 'frei';
   trackIds: string[];
 }
 

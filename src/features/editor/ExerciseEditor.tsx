@@ -303,7 +303,24 @@ export default function ExerciseEditor() {
             <ListEdit label="Coaching-Punkte (max. 3, externer Fokus)" items={v.coachingPoints} max={3} onChange={(coachingPoints) => setV({ coachingPoints })} />
             <div className="input-grid">
               <Num label="Dauer abweichend (min)" value={v.durationMin ?? 0} min={0} max={45} step={0.5} onChange={(n) => setV({ durationMin: n || undefined })} />
+              <Num label="Beat (Schläge/min, 0 = aus)" value={v.bpm ?? 0} min={0} max={180} onChange={(n) => setV({ bpm: n ? Math.max(80, Math.min(180, n)) : undefined })} />
               <Num label="RPE abweichend" value={v.intensity ?? 0} min={0} max={10} onChange={(n) => setV({ intensity: n || undefined })} />
+            </div>
+            <div className="input-grid">
+              <label className="field">
+                Intervall dieser Variante
+                <select className="input" value={v.interval ? 'ja' : ''} onChange={(e) => setV({ interval: e.target.value ? (ex.interval ?? { work: 30, rest: 30, rounds: 6 }) : undefined })}>
+                  <option value="">wie Übung</option>
+                  <option value="ja">abweichend</option>
+                </select>
+              </label>
+              {v.interval && (
+                <>
+                  <Num label="Belastung (s)" value={v.interval.work} min={5} max={600} onChange={(work) => setV({ interval: { ...v.interval!, work } })} />
+                  <Num label="Pause (s)" value={v.interval.rest} min={0} max={600} onChange={(rest) => setV({ interval: { ...v.interval!, rest } })} />
+                  <Num label="Runden" value={v.interval.rounds} min={1} max={30} onChange={(rounds) => setV({ interval: { ...v.interval!, rounds } })} />
+                </>
+              )}
             </div>
             <div className="row">
               {vi > 0 && (

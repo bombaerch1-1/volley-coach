@@ -1,4 +1,4 @@
-import { useState } from 'react';
+import { useEffect, useState } from 'react';
 import { Link, useLocation, useParams } from 'wouter';
 import { DIFFICULTIES, type Difficulty } from '../../domain/schema';
 import { t } from '../../i18n';
@@ -10,6 +10,9 @@ import { AddToPlanDialog } from './AddToPlanDialog';
 import { formatMin } from './exerciseText';
 import { download, makeShare } from '../../data/backup';
 import { toast } from '../../components/Toast';
+import { useBeat } from '../../lib/beat';
+import { unlockAudio } from '../../lib/audio';
+import { useMusic } from '../tools/music';
 import { duplicateExercise } from '../editor/duplicate';
 
 export default function ExerciseDetail() {
@@ -97,6 +100,7 @@ export default function ExerciseDetail() {
             ))}
           </div>
           <AnimationPlayer scene={v.animation} coachingPoints={v.coachingPoints} title={`${ex.title} – ${v.name}`} />
+          {v.bpm && <BeatButton key={v.level} bpm={v.bpm} />}
           <div className="card flat">
             <h2>{v.name}</h2>
             <p>{v.description}</p>
@@ -162,12 +166,13 @@ export default function ExerciseDetail() {
             <p className="small muted" style={{ marginTop: 12 }}>
               Charakter: {t.character[ex.character]}
               {ex.material.length > 0 && <> · Material: {ex.material.map((m) => t.material[m]).join(', ')}</>}
-              {ex.interval && (
+              {(v.interval ?? ex.interval) && (
                 <>
                   {' '}
-                  · Intervall {ex.interval.work}/{ex.interval.rest} s × {ex.interval.rounds}
+                  · Intervall {(v.interval ?? ex.interval)!.work}/{(v.interval ?? ex.interval)!.rest} s × {(v.interval ?? ex.interval)!.rounds}
                 </>
               )}
+              {v.bpm && <> · Beat {v.bpm} Schläge/min</>}
               {ex.scoring && <> · Zählweise: {ex.scoring.note ?? ex.scoring.mode}</>}
             </p>
             <FocusBars ex={ex} />
@@ -221,5 +226,26 @@ export default function ExerciseDetail() {
       </div>
       {adding && <AddToPlanDialog ex={ex} variant={level} onClose={() => setAdding(false)} />}
     </div>
+  );
+}
+
+/** Hörprobe des eingebauten Beats im Tempo der Variante */
+function BeatButton({ bpm }: { bpm: number }) {
+  const playing = useBeat((s) => s.playing);
+  useEffect(() => () => useBeat.getState().stop(), []);
+  return (
+    <button
+      className="btn"
+      aria-pressed={playing}
+      onClick={() => {
+        const beat = useBeat.getState();
+        if (playing) return beat.stop();
+        useMusic.getState().stop();
+        unlockAudio();
+        beat.start(bpm);
+      }}
+    >
+      <Icon name={playing ? 'pause' : 'play'} /> EDM-Beat {bpm} bpm {playing ? 'stoppen' : 'anhören'}
+    </button>
   );
 }

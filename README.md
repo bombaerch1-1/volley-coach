@@ -2,8 +2,8 @@
 
 Trainings-App (PWA) für Volleyball-Mixed-Teams im Freizeit- und Ligabetrieb (Mixedrunde Mittelfranken, BVV). Die App läuft offline auf iPad, Android-Tablet, Handy und PC.
 
-- Übungsbibliothek mit 123 Übungen: je 3 Varianten mit 3D-/2D-Animation, Coaching-Punkten, Fehlerbildern, Leitfragen, Mixed- und Sicherheitshinweisen.
-- Trainingsplaner: Generator (RAMP → Technik → Spielformen → Abschlussspiel → Cool-down, optional Play–Practice–Play) mit Belastungskurve, Drag & Drop, 10 Vorlagen, Historie und Druck/PDF.
+- Übungsbibliothek mit 139 Übungen, darunter 8 HIT-Übungen (Power Jumping auf dem Weichboden, Tabata, Intervalle mit Ball): je 3 Varianten mit 3D-/2D-Animation, Coaching-Punkten, Fehlerbildern, Leitfragen, Mixed- und Sicherheitshinweisen.
+- Trainingsplaner: Generator (RAMP → Technik → Spielformen → Abschlussspiel → Cool-down, optional Play–Practice–Play) mit Belastungskurve, Drag & Drop, 11 Vorlagen, Historie und Druck/PDF.
 - Trainingsmodus: Ablauf, Timer mit Signaltönen und Sprachansagen, Punktezähler mit Sonderwertungen, Teameinteilung mit Mindestanzahl Damen, Taktiktafel, Musik nach Phasen, Notizen per Text oder Sprache, Anwesenheit und Abschlussbewertung.
 - Theorie & Taktik: 27 interaktive Szenarien mit Quiz.
 - Regelkunde: 62 Situationskarten (45 international inkl. Neuerungen 2025, 17 Mixed-Ordnung), Quiz und in der App editierbar.
@@ -99,6 +99,7 @@ Beim ersten Start bietet die Startseite eine kurze **Einführung** (7 Schritte) 
   - Aufstellungen 6:6, 4:4 und 3:3.
   - Feld drehen, Szenen speichern.
 - **Musik**: Audiodateien importieren und Playlists den Phasen Aufwärmen, Zwischenübung, Cool-down und frei zuordnen. Bei Ansagen wird die Musik automatisch leiser.
+- **EDM-Beat**: Ein eingebauter Beat (80–180 bpm) läuft ohne Dateien und offline. Bei HIT-Übungen mit Tempoangabe startet er im Trainingsmodus mit dem Timer: volle Energie in der Belastung, ruhig in der Pause, Aufbau in den letzten 4 Sekunden vor dem Start. Eine eigene Playlist mit der Phase „HIT / Power Jumping“ hat Vorrang. Abschalten: „Musik automatisch nach Phase“ im Trainingsmodus. Bleibt der Beat auf dem iPad stumm, den Stummmodus ausschalten.
 
 ### 2.5 Taktik
 Die Szenarien lassen sich Schritt für Schritt oder automatisch abspielen. Jedes endet mit einem Quiz. Der Fortschritt wird gespeichert.

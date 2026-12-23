@@ -121,7 +121,7 @@ export function direct(cs: CompiledScene): Direction {
     let b: Box | null = null;
     const body = (id: string) => {
       const a = at.get(id)!;
-      const low = a.motion === 'plank' || a.motion === 'pushup' || a.motion === 'lie' || a.motion === 'sit';
+      const low = a.motion === 'plank' || a.motion === 'pushup' || a.motion === 'climber' || a.motion === 'lie' || a.motion === 'sit';
       const reach = a.tau !== undefined && a.motion !== 'catch' && a.motion !== 'pass' && a.motion !== 'dig' ? 2.35 : 1.95;
       b = grow(b, a.x, a.y, a.ground, low ? a.ground + 1.1 : Math.max(a.z, a.ground) + reach, low ? 1.0 : 0.55);
     };

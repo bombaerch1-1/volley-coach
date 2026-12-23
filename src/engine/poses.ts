@@ -357,6 +357,26 @@ const PUSH_UP = P({
 });
 const PUSH_DOWN = P({ ...PUSH_UP, crouch: 0.745, pz: -0.03, body: -1.5, fLp: 1.25, fRp: 1.25 });
 
+/** wiederholte Hüpfer: Anzahl je Wiederholung, Fluganteil [Beginn, Ende] und größte Höhe */
+const HOPS: Record<string, { n: number; from: number; to: number; max: number }> = {
+  bounce: { n: 1, from: 0.2, to: 0.8, max: 0.2 },
+  scissor: { n: 2, from: 0.22, to: 0.78, max: 0.16 },
+  tuckjump: { n: 1, from: 0.24, to: 0.8, max: 0.42 },
+  burpee: { n: 1, from: 0.76, to: 0.93, max: 0.3 },
+};
+/** Lage im Hüpfer: `k` = wievielter der Wiederholung, `s` = Flugfortschritt (0…1), `air` = Fluganteil der Wiederholung */
+export function hopAt(name: string, phase: number): { k: number; s: number; air: number; max: number } | undefined {
+  const h = HOPS[name];
+  if (!h) return undefined;
+  const k = Math.min(h.n - 1, Math.floor(phase * h.n));
+  return { k, s: (phase * h.n - k - h.from) / (h.to - h.from), air: (h.to - h.from) / h.n, max: h.max };
+}
+
+/** Bergsteiger: linkes/rechtes Knie unter die Brust */
+const climb = (l: number, r: number): Partial<Pose> => ({
+  fLz: 0.99 - 0.62 * l, fRz: 0.99 - 0.62 * r, fLy: 0.05 * Math.sin(Math.PI * l), fRy: 0.05 * Math.sin(Math.PI * r), crouch: 0.49, fLp: 1.0, fRp: 1.0,
+});
+
 /** ausgewählte Übungshaltungen; `phase` 0…1 je Wiederholung */
 export function exercisePose(name: string, phase: number): Pose {
   const b = bump(phase);
@@ -441,6 +461,61 @@ export function exercisePose(name: string, phase: number): Pose {
         ],
         phase,
       );
+    }
+    case 'bounce': {
+      // locker auf den Fußballen, Arme federn mit
+      const { s } = hopAt(name, phase)!;
+      const up = s > 0 && s < 1 ? Math.sin(Math.PI * s) : 0;
+      const c = up ? 0 : 0.5 + 0.5 * Math.cos(phase * TAU);
+      return P({
+        crouch: 0.05 + 0.08 * c - 0.05 * up, pz: 0.03 * c, lean: 0.12 + 0.08 * c, head: 0.1, look: 0.2, ...feet(0.13), fLy: -0.05 * up, fRy: -0.05 * up, fLp: 0.3 + 0.45 * up, fRp: 0.3 + 0.45 * up,
+        shL: 0.25 + 0.3 * up, shR: 0.25 + 0.3 * up, elL: 1.45, elR: 1.45, abL: 0.22, abR: 0.22,
+      });
+    }
+    case 'scissor': {
+      const { s } = hopAt(name, phase)!;
+      const w = Math.cos(phase * TAU + 0.35); // 1: linker Fuß vorn
+      const f = Math.sign(w) * Math.min(1, Math.abs(w) * 1.6);
+      const up = s > 0 && s < 1 ? Math.sin(Math.PI * s) : 0;
+      return P({
+        crouch: 0.1 - 0.05 * up, lean: 0.12, head: 0.1, look: 0.2, ...feet(0.11, -0.24 * f, 0.24 * f), fLp: 0.35 + 0.3 * up, fRp: 0.35 + 0.3 * up,
+        shL: 0.2 - 0.85 * f, shR: 0.2 + 0.85 * f, elL: 1.4, elR: 1.4, abL: 0.14, abR: 0.14, twist: -0.12 * f,
+      });
+    }
+    case 'tuckjump': {
+      const { s } = hopAt(name, phase)!;
+      const up = s > 0 && s < 1 ? Math.sin(Math.PI * s) ** 0.8 : 0;
+      const c = up ? 0 : 0.5 + 0.5 * Math.cos(phase * TAU);
+      return P({
+        crouch: 0.03 + 0.24 * c, pz: 0.12 * c, lean: 0.12 + 0.36 * c + 0.12 * up, head: 0.25, look: 0.2, ...feet(0.16), fLy: 0.38 * up, fRy: 0.38 * up, fLz: -0.2 * up, fRz: -0.2 * up, fLp: 0.3 + 0.3 * up, fRp: 0.3 + 0.3 * up,
+        shL: 0.1 + 1.2 * up - 0.5 * c, shR: 0.1 + 1.2 * up - 0.5 * c, elL: 0.9, elR: 0.9, abL: 0.25, abR: 0.25,
+      });
+    }
+    case 'burpee': {
+      const stand = P({ crouch: 0.03, ...feet(0.18), look: 0.2 });
+      const down = P({ crouch: 0.52, pz: 0.12, lean: 1.15, head: 0.4, look: 0, ...feet(0.2, 0.12, 0.12), fLp: 0.6, fRp: 0.6, hik: 1, elOut: 0.5, hLx: -0.26, hLy: 0.05, hLz: -0.46, hRx: 0.26, hRy: 0.05, hRz: -0.46 });
+      const hop = (o: Partial<Pose>) => P({ ...down, crouch: 0.42, lean: 0.9, body: -0.45, fLz: 0.5, fRz: 0.5, fLy: 0.12, fRy: 0.12, fLp: 0.8, fRp: 0.8, ...o });
+      return keys(
+        [
+          [0, stand],
+          [0.16, down],
+          [0.23, hop({})],
+          [0.31, PUSH_UP],
+          [0.42, PUSH_UP],
+          [0.49, hop({})],
+          [0.57, down],
+          [0.69, P({ crouch: 0.3, pz: 0.15, lean: 0.6, head: 0.4, look: 0.2, ...feet(0.18), shL: -0.6, shR: -0.6, elL: 0.2, elR: 0.2 })],
+          [0.76, P({ crouch: -0.01, lift: 0.08, ...feet(0.16), shL: 2.5, shR: 2.5, abL: 0.2, abR: 0.2, fLp: 1.05, fRp: 1.05, look: 0.2 })],
+          [0.845, P({ crouch: 0, ...HANG([-0.12, -0.09, 0.03, 0.85], [0.12, -0.09, 0.03, 0.85]), shL: 2.8, shR: 2.8, abL: 0.2, abR: 0.2, look: 0.2 })],
+          [0.93, P({ crouch: 0.06, lean: 0.15, ...feet(0.18), fLp: 0.5, fRp: 0.5, shL: 1, shR: 1, elL: 0.5, elR: 0.5, look: 0.2 })],
+          [1, stand],
+        ],
+        phase,
+      );
+    }
+    case 'climber': {
+      const w = Math.sin(phase * TAU);
+      return P({ ...PUSH_UP, ...climb(smooth01(Math.max(0, w)), smooth01(Math.max(0, -w))) });
     }
     case 'kneel':
       return KNEEL;

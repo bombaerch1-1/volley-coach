@@ -29,6 +29,7 @@ export const CATEGORIES = [
   'komplex',
   'spielform',
   'athletik',
+  'hit',
   'zwischenuebung',
   'cooldown',
 ] as const;
@@ -49,6 +50,7 @@ export const MATERIALS = [
   'huetchen',
   'leibchen',
   'matten',
+  'weichboden',
   'reifen',
   'zauberschnur',
   'kasten',
@@ -129,6 +131,11 @@ export const POSES = [
   'kneel',
   'celebrate',
   'point',
+  'bounce', // kleine Hüpfer im Takt
+  'scissor', // Skischritt-Hüpfer: Füße wechseln vor/zurück
+  'tuckjump', // Hocksprung
+  'burpee',
+  'climber', // Bergsteiger im Liegestütz
 ] as const;
 export const PoseName = z.enum(POSES);
 export type PoseName = z.infer<typeof PoseName>;
@@ -188,11 +195,11 @@ export const SceneCue = z.object({
 });
 export type SceneCue = z.infer<typeof SceneCue>;
 
-export const OBJECT_KINDS = ['cone', 'target', 'mat', 'hoop', 'box', 'ballcart', 'zone', 'line', 'ladder', 'bench', 'band'] as const;
+export const OBJECT_KINDS = ['cone', 'target', 'mat', 'softmat', 'hoop', 'box', 'ballcart', 'zone', 'line', 'ladder', 'bench', 'band'] as const;
 export const SceneObject = z.object({
   kind: z.enum(OBJECT_KINDS),
   pos: Vec2.optional(),
-  /** Für zone/mat/target/ladder: Rechteck [x1, y1, x2, y2] */
+  /** Für zone/mat/softmat/target/ladder: Rechteck [x1, y1, x2, y2] */
   rect: z.tuple([z.number(), z.number(), z.number(), z.number()]).optional(),
   /** Für line/band: Start- und Endpunkt */
   from: Vec2.optional(),
@@ -241,6 +248,10 @@ export type FocusWeight = z.infer<typeof FocusWeight>;
 
 export const ErrorCorrection = z.object({ error: z.string().min(5), correction: z.string().min(5) });
 
+/** Timer-Vorgabe: Belastung und Pause in s, Anzahl Runden */
+export const Interval = z.object({ work: z.number().int().positive(), rest: z.number().int().min(0), rounds: z.number().int().positive() });
+export type Interval = z.infer<typeof Interval>;
+
 export const Variant = z.object({
   level: Difficulty,
   name: z.string().min(2).max(60),
@@ -254,13 +265,14 @@ export const Variant = z.object({
   coachingPoints: z.array(z.string().min(5)).min(1).max(3),
   durationMin: z.number().positive().optional(),
   intensity: z.number().int().min(1).max(10).optional(),
+  /** abweichende Timer-Vorgabe dieser Variante */
+  interval: Interval.optional(),
+  /** Tempo des eingebauten Beats (Schläge pro Minute); ohne Angabe läuft kein Beat */
+  bpm: z.number().int().min(80).max(180).optional(),
   animation: Scene,
 });
 export type Variant = z.infer<typeof Variant>;
 export type VariantInput = z.input<typeof Variant>;
-
-export const Interval = z.object({ work: z.number().int().positive(), rest: z.number().int().min(0), rounds: z.number().int().positive() });
-export type Interval = z.infer<typeof Interval>;
 
 export const ScoringPreset = z.object({
   mode: z.enum(['rally', 'bonus', 'wash', 'action', 'time']),

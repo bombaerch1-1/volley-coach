@@ -12,6 +12,9 @@ export const BOX_HEIGHT = 0.8;
 export const BOX_SIZE = [1, 0.6] as const;
 /** Turnmatte und Langbank */
 export const MAT_HEIGHT = 0.06;
+/** Weichbodenmatte: Höhe unbelastet und Einsinktiefe unter einer stehenden Person */
+export const SOFTMAT_HEIGHT = 0.3;
+export const SOFTMAT_SINK = 0.06;
 export const BENCH_HEIGHT = 0.3;
 export const BENCH_SIZE = [3, 0.28] as const;
 

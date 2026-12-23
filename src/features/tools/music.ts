@@ -7,11 +7,13 @@ import { repo, type Playlist, type Track } from '../../data/db';
 import { onDuck } from '../../lib/audio';
 import { useSettings } from '../../stores/settings';
 import { uid } from '../../lib/id';
+import { useBeat } from '../../lib/beat';
 
 export type MusicPhase = Playlist['phase'];
 export const PHASE_LABEL: Record<MusicPhase, string> = {
   aufwaermen: 'Aufwärmen',
   zwischen: 'Zwischenübungen / Athletik',
+  hit: 'HIT / Power Jumping',
   cooldown: 'Cool-down',
   frei: 'Freie Playlist',
 };
@@ -66,6 +68,7 @@ function applyVolume() {
 async function loadInto(id: string): Promise<string | null> {
   const t = await repo('tracks').get(id);
   if (!t) return null;
+  useBeat.getState().stop(); // nie zwei Musikquellen gleichzeitig
   const a = el();
   if (objectUrl) URL.revokeObjectURL(objectUrl);
   objectUrl = URL.createObjectURL(t.blob);
@@ -149,6 +152,7 @@ export const useMusic = create<MusicState>()((set, get) => ({
   toggle() {
     const a = el();
     if (!a.src) return;
+    useBeat.getState().stop();
     if (a.paused) void a.play().then(() => set({ playing: true }));
     else {
       a.pause();

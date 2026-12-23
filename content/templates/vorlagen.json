@@ -968,6 +968,103 @@
       "isTemplate": true,
       "createdAt": 1756684800009,
       "updatedAt": 1756684800009
+    },
+    {
+      "id": "vorlage-hit-power-jumping",
+      "title": "HIT & Power Jumping",
+      "description": "Konditionseinheit mit Ball und Beat: Power Jumping auf dem Weichboden, Nonstop-Abwehr und Tabata, dazwischen Technik und Spielformen. Nicht in den zwei Tagen vor einem Spiel.",
+      "input": {
+        "date": "2025-09-01",
+        "durationMin": 90,
+        "women": 6,
+        "men": 6,
+        "level": "mixedliga",
+        "courts": 1,
+        "material": [
+          "weichboden",
+          "matten"
+        ],
+        "focus": {
+          "aufschlag": 0,
+          "annahme": 0,
+          "zuspiel": 0,
+          "angriff": 10,
+          "block": 0,
+          "feldabwehr": 20,
+          "stellungsspiel": 0,
+          "spielverstaendnis": 20,
+          "athletik": 50
+        },
+        "playPracticePlay": false
+      },
+      "items": [
+        {
+          "uid": "vorlage-hit-power-jumping-1",
+          "exerciseId": "aw-schattenvolley",
+          "variant": "mittel",
+          "durationMin": 8,
+          "block": "aufwaermen"
+        },
+        {
+          "uid": "vorlage-hit-power-jumping-2",
+          "exerciseId": "aw-raise-ballkreisel",
+          "variant": "mittel",
+          "durationMin": 6,
+          "block": "aufwaermen"
+        },
+        {
+          "uid": "vorlage-hit-power-jumping-3",
+          "exerciseId": "ang-schnellangriff-mitte",
+          "variant": "leicht",
+          "durationMin": 16,
+          "block": "technik"
+        },
+        {
+          "uid": "vorlage-hit-power-jumping-4",
+          "exerciseId": "spf-dreimal-drueber",
+          "variant": "mittel",
+          "durationMin": 16,
+          "block": "spielform"
+        },
+        {
+          "uid": "vorlage-hit-power-jumping-5",
+          "exerciseId": "hit-power-jumping-dreier",
+          "variant": "mittel",
+          "durationMin": 8,
+          "block": "athletik"
+        },
+        {
+          "uid": "vorlage-hit-power-jumping-6",
+          "exerciseId": "hit-nonstop-abwehr",
+          "variant": "mittel",
+          "durationMin": 9,
+          "block": "athletik"
+        },
+        {
+          "uid": "vorlage-hit-power-jumping-7",
+          "exerciseId": "spf-crunchtime-satzende",
+          "variant": "leicht",
+          "durationMin": 16,
+          "block": "abschluss"
+        },
+        {
+          "uid": "vorlage-hit-power-jumping-8",
+          "exerciseId": "hit-tabata-ganzkoerper",
+          "variant": "mittel",
+          "durationMin": 4,
+          "block": "athletik"
+        },
+        {
+          "uid": "vorlage-hit-power-jumping-9",
+          "exerciseId": "cd-nach-hit",
+          "variant": "mittel",
+          "durationMin": 7,
+          "block": "cooldown"
+        }
+      ],
+      "isTemplate": true,
+      "createdAt": 1756684800010,
+      "updatedAt": 1756684800010
     }
   ]
 }

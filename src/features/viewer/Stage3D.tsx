@@ -8,7 +8,7 @@ import { useEffect, useMemo, useRef, useState } from 'react';
 import * as THREE from 'three';
 import type { Scene, SceneObject } from '../../domain/schema';
 import { actorPaths, ballPath, compileScene, evaluate, type CompiledScene } from '../../engine/timeline';
-import { BALL_RADIUS, BENCH_HEIGHT, BENCH_SIZE, BOX_HEIGHT, BOX_SIZE, MAT_HEIGHT } from '../../engine/constants';
+import { BALL_RADIUS, BENCH_HEIGHT, BENCH_SIZE, BOX_HEIGHT, BOX_SIZE, MAT_HEIGHT, SOFTMAT_HEIGHT, SOFTMAT_SINK } from '../../engine/constants';
 import { AUTO_FOV, cameraAt, direct, type Direction } from '../../engine/director';
 import { heightAt } from '../../engine/surface';
 import { Figure, type FigureHandle } from './Figure';
@@ -142,11 +142,79 @@ function Label3D({ text, position }: { text: string; position: [number, number, 
   );
 }
 
-function SceneObjects({ objects, showZones }: { objects: SceneObject[]; showZones: boolean }) {
+const SOFT_SEG = 0.1;
+/** Weichbodenmatte: Oberfläche gibt unter den Personen nach und federt beim Absprung zurück */
+function SoftMat({ rect, cs, playback }: { rect: [number, number, number, number]; cs: CompiledScene; playback: Playback }) {
+  const w = Math.abs(rect[2] - rect[0]);
+  const d = Math.abs(rect[3] - rect[1]);
+  const cx = (rect[0] + rect[2]) / 2;
+  const cz = (rect[1] + rect[3]) / 2;
+  const top = useMemo(() => new THREE.PlaneGeometry(w, d, Math.max(4, Math.round(w / SOFT_SEG)), Math.max(4, Math.round(d / SOFT_SEG))).rotateX(-Math.PI / 2), [w, d]);
+  useEffect(() => () => top.dispose(), [top]);
+  const last = useRef(-1);
+  const sink = useRef(new Map<string, number>());
+  useFrame((_, dt) => {
+    if (last.current === playback.t) return;
+    const jumped = last.current < 0 || Math.abs(playback.t - last.current) > 0.3;
+    last.current = playback.t;
+    const list = evaluate(cs, playback.t)
+      .actors.filter((a) => Math.abs(a.x - cx) < w / 2 + 0.3 && Math.abs(a.y - cz) < d / 2 + 0.3)
+      .map((a) => {
+        const air = a.z - a.ground;
+        const goal = air > 0.005 ? Math.max(0, 1 - air / 0.06) : 1;
+        const was = sink.current.get(a.id) ?? goal;
+        // unter den Füßen immer sofort nachgeben, danach gedämpft zurückfedern
+        const k = jumped || goal > was ? goal : was + (goal - was) * (1 - Math.exp(-dt * 14));
+        sink.current.set(a.id, k);
+        const flat = a.motion === 'pushup' || a.motion === 'plank' || a.motion === 'climber' || a.motion === 'burpee' || a.motion === 'lie';
+        return { x: a.x - cx, z: a.y - cz, k, r: flat ? 1.25 : 0.52 };
+      });
+    const p = top.attributes.position as THREE.BufferAttribute;
+    for (let i = 0; i < p.count; i++) {
+      const x = p.getX(i);
+      const z = p.getZ(i);
+      let s = 0;
+      for (const a of list) {
+        const q = Math.min(1, Math.max(0, (Math.hypot(x - a.x, z - a.z) - a.r) / 0.35));
+        s = Math.max(s, a.k * (1 - q * q * (3 - 2 * q)));
+      }
+      p.setY(i, SOFTMAT_HEIGHT - (SOFTMAT_SINK + 0.004) * s);
+    }
+    p.needsUpdate = true;
+    top.computeVertexNormals();
+  });
+  const side = SOFTMAT_HEIGHT - SOFTMAT_SINK - 0.01;
+  return (
+    <group position={[cx, 0, cz]}>
+      <mesh geometry={top} receiveShadow>
+        <meshLambertMaterial color="#1e40af" side={THREE.DoubleSide} />
+      </mesh>
+      <mesh position-y={side / 2} castShadow>
+        <boxGeometry args={[w, side, d]} />
+        <meshLambertMaterial color="#1e3a8a" />
+      </mesh>
+      {/* heller Rand macht die Kante erkennbar */}
+      {[
+        [0, d / 2, w, 0.02],
+        [0, -d / 2, w, 0.02],
+        [w / 2, 0, 0.02, d],
+        [-w / 2, 0, 0.02, d],
+      ].map(([x, z, a, b], i) => (
+        <mesh key={i} position={[x, side + 0.02, z]}>
+          <boxGeometry args={[a, 0.06, b]} />
+          <meshLambertMaterial color="#e2e8f0" />
+        </mesh>
+      ))}
+    </group>
+  );
+}
+
+function SceneObjects({ objects, cs, playback, showZones }: { objects: SceneObject[]; cs: CompiledScene; playback: Playback; showZones: boolean }) {
   return (
     <group>
       {objects.map((o, i) => {
         const c = ZONE_COLORS[o.color ?? 'yellow'];
+        if (o.kind === 'softmat' && o.rect) return <SoftMat key={i} rect={o.rect} cs={cs} playback={playback} />;
         if ((o.kind === 'zone' || o.kind === 'target' || o.kind === 'mat' || o.kind === 'ladder') && o.rect) {
           const [x1, y1, x2, y2] = o.rect;
           const w = Math.abs(x2 - x1);
@@ -695,7 +763,7 @@ export default function Stage3D({ scene, playback, netHeight, camera, layers, on
       <primitive object={light} />
       <primitive object={light.target} />
       <Court netHeight={cs.netHeight} showNet={!scene.noNet} />
-      <SceneObjects objects={scene.objects} showZones={layers.zones} />
+      <SceneObjects objects={scene.objects} cs={cs} playback={playback} showZones={layers.zones} />
       <Paths cs={cs} showPaths={layers.paths} showBall={layers.ball} />
       <Actors cs={cs} playback={playback} layers={layers} onFrame={onFrame} direction={direction} auto={camera === 'auto'} />
       <CameraRig preset={camera} view={scene.view} bounds={bounds} direction={direction} playback={playback} />

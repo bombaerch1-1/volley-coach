@@ -9,13 +9,14 @@ Legende: ✅ erfüllt und geprüft · ⚠️ umgesetzt, aber nur eingeschränkt 
 | Prüfung | Ergebnis |
 |---|---|
 | Typecheck `tsc -b` | ✅ fehlerfrei |
-| Inhaltsprüfung `npm run validate:content` | ✅ 123 Übungen, 27 Taktikszenarien, 62 Regelkarten, 10 Vorlagen – 0 Fehler, 0 Warnungen |
+| Inhaltsprüfung `npm run validate:content` | ✅ 139 Übungen, 27 Taktikszenarien, 62 Regelkarten, 11 Vorlagen – 0 Fehler, 0 Warnungen |
 | Abdeckungsmatrix `npm run coverage:matrix -- --strict` | ✅ „Keine Lücken – alle Mindestanforderungen erfüllt“ (`docs/COVERAGE.md`) |
-| Unit-Tests `npm test` | ✅ 44/44 (Engine inkl. Ball-an-Hand und Netzüberquerung, Füße auf Boden/Matte/Kasten in allen Übungsszenen, Kameraausschnitt an allen verfolgten Ballkontakten, Generator, Schwerpunkte, Teams, Zählweisen, Timer, Suche) |
-| Build `npm run build` | ✅ erfolgreich; Service Worker mit 55 vorgeladenen Dateien (≈ 3,1 MB inkl. 3D-Code) |
-| E2E `npm run test:e2e` | ✅ 64/64 (Tablet 1180×820 mit Touch und Pixel 7; inkl. Einführung hell/dunkel) |
+| Unit-Tests `npm test` | ✅ 49/49 (Engine inkl. Ball-an-Hand und Netzüberquerung, Füße auf Boden/Matte/Kasten in allen Übungsszenen, Kameraausschnitt an allen verfolgten Ballkontakten, Generator, Schwerpunkte, Teams, Zählweisen, Timer inkl. Intervallkürzung, Beat, Suche) |
+| Build `npm run build` | ✅ erfolgreich; Service Worker mit 57 vorgeladenen Dateien (≈ 3,3 MB inkl. 3D-Code) |
+| E2E `npm run test:e2e` | ✅ 67/67 (Tablet 1180×820 mit Touch und Pixel 7; inkl. Einführung hell/dunkel, HIT und Beat) |
 | Offline | ✅ E2E: Service Worker aktiv → Netz aus → Neuladen → Übung mit 3D-Animation und Mixed-Regeln funktionieren |
 | Barrierefreiheit | ✅ axe-core, WCAG 2.0/2.1/2.2 A+AA: 0 ernste/kritische Verstöße auf 14 Seiten × hell/dunkel und im Trainingsmodus ⚠️ Automatische Tests decken nur einen Teil von WCAG ab; ein Test mit VoiceOver steht aus. |
+| EDM-Beat | ⚠️ Offline gerendert und gemessen: Tempo stimmt (±1 bpm), keine Übersteuerung; im Trainingsmodus folgt er Belastung, Pause und Aufbau. Klangeindruck und Lautstärke in der Halle nicht geprüft. |
 | Startzeit < 2 s | ✅ Startseite sichtbar nach 0,45–0,52 s, mit 4-facher CPU-Drosselung nach 0,61–0,70 s (kalt und aus Cache, lokaler Server). three.js wird erst beim Öffnen einer Animation geladen. ⚠️ Nicht auf einem echten iPad gemessen. |
 | 60 fps | ⚠️ In Chromium mit Software-Rendering ohne GPU (Bühne 675 px breit) rund 31 fps mit Schattenwurf und 45–51 fps, nachdem die App ihn bei niedriger Bildrate automatisch abgeschaltet hat (vor dem Neuaufbau 60 fps). Auf Geräten mit GPU ist deutlich mehr zu erwarten, auf einem echten iPad aber nicht gemessen. |
 
@@ -92,17 +93,18 @@ Legende: ✅ erfüllt und geprüft · ⚠️ umgesetzt, aber nur eingeschränkt 
 
 | Anforderung | Soll | Ist |
 |---|---|---|
-| Übungen gesamt | ≥ 115 | 123 |
+| Übungen gesamt | ≥ 115 (Prüfregel jetzt 130) | 139 |
 | Technik/Komplex je Kernschwerpunkt (Aufschlag, Annahme, Zuspiel, Angriff, Block, Feldabwehr, Stellungsspiel/Kommunikation) | je ≥ 8 | je 9 |
-| Spielformen | 20 | 20 |
-| Aufwärmen/Prävention | 12 | 12 |
-| Athletik | 10 | 10 |
-| Kreislauf-Zwischenübungen (30–90 s) | 12 | 12 (Dauer per Prüfregel erzwungen) |
-| Cool-down/Mobilität | 6 | 6 |
+| Spielformen | 20 | 22 |
+| Aufwärmen/Prävention | 12 | 13 |
+| Athletik | 10 | 11 |
+| HIT (nachträglich gewünscht) | 8 | 8 |
+| Kreislauf-Zwischenübungen (30–90 s) | 12 | 13 (Dauer per Prüfregel erzwungen) |
+| Cool-down/Mobilität | 6 | 7 |
 | Abdeckungsmatrix ohne Lücken | – | ✅ |
 | Taktikszenarien | ≥ 25 | 27 |
 | Regelkarten | ≥ 40 | 62 |
-| Vorlage-Trainings | 10 | 10 |
+| Vorlage-Trainings | 10 | 11 |
 | Keine Platzhalter/TODO | – | ✅ Prüfregel gegen Platzhaltertexte in allen Inhalten |
 
 ## Design und Prozess

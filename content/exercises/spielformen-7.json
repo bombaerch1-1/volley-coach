@@ -1,0 +1,324 @@
+{
+  "exercises": [
+    {
+      "id": "spf-crunchtime-satzende",
+      "title": "Crunchtime 6:6 – Satzende ab 20:20 trainieren",
+      "summary": "Viele kurze Sätze, die erst bei 20:20 beginnen: Jeder Punkt zählt, jede Aufschlagentscheidung hat Folgen, nach jedem Satz wird kurz ausgewertet.",
+      "goal": "Unter Zeit- und Punktdruck bei den eigenen Abläufen bleiben: Aufschlagrisiko wählen, den Ball klar verteilen und nach Fehlern sofort weiterspielen.",
+      "rationale": "Am Satzende entscheiden selten neue Techniken, sondern ob ein Team seine gewohnten Lösungen behält. Im normalen Training kommt diese Situation kaum vor; durch den Start bei 20:20 erlebt das Team sie mehrmals in einer Viertelstunde. Die kurze Auswertung nach jedem Satz macht aus dem Druck eine Lerngelegenheit.",
+      "category": "spielform",
+      "focus": [{"focus": "spielverstaendnis", "weight": 3}, {"focus": "aufschlag", "weight": 2}, {"focus": "kommunikation", "weight": 2}],
+      "levels": ["freizeit", "mixedliga", "ambitioniert"],
+      "durationMin": 15,
+      "players": {"min": 8, "max": 14},
+      "courts": 1,
+      "material": ["baelle", "netz", "leibchen"],
+      "intensity": 7,
+      "character": "dynamisch",
+      "contactsPerMin": 2,
+      "waitPct": 10,
+      "scoring": {"mode": "rally", "target": 25, "note": "Start bei 20:20, zwei Punkte Vorsprung"},
+      "errors": [
+        {
+          "error": "Der Aufschlag wird aus Vorsicht nur noch hineingelegt.",
+          "correction": "Vor dem Aufschlag das Ziel laut ansagen: ein sicherer Aufschlag mit Ziel statt ein ängstlicher ohne."
+        },
+        {"error": "Nach einem Fehler wird diskutiert.", "correction": "Feste Abfolge: abklatschen, nächste Aufgabe ansagen, weiterspielen."},
+        {"error": "Alle Bälle gehen auf denselben Angreifer.", "correction": "Der Zuspieler nennt nach dem Satz zwei Alternativen, die frei gewesen wären."}
+      ],
+      "questions": ["Was hat euch im letzten Satz den entscheidenden Punkt gebracht?", "Welche Aufschlagentscheidung würdest du bei 23:23 wieder so treffen?"],
+      "mixedHints": [
+        "Mindestens drei Frauen pro Team auf dem Feld, wie in der Mixedrunde; die Rotation aus dem Ligaspiel übernehmen.",
+        "Wer im Aufschlag sicher ist, beginnt nicht automatisch – die Aufschlagfolge wird ausgelost, damit alle die Situation erleben."
+      ],
+      "safety": ["Auch bei hohem Druck gilt: keine Bälle unter dem Netz verfolgen.", "Freie Bälle vor jedem Aufschlag aus dem Feld entfernen."],
+      "tags": ["Satzende", "Druck", "6:6", "Wettkampf"],
+      "variants": [
+        {
+          "level": "leicht",
+          "name": "Start bei 20:20",
+          "description": "6:6 (oder 4:4 bis 5:5 auf ganzem Feld). Jeder Satz beginnt bei 20:20 und geht bis 25 mit zwei Punkten Vorsprung. Aufschlag wechselt nach den normalen Regeln. Nach dem Satz 30 s Teambesprechung mit einer einzigen Frage: Was behalten wir bei? Dann nächster Satz.",
+          "progression": "Start bei 22:22.",
+          "regression": "Start bei 18:18 und ein geschenkter zweiter Aufschlag pro Team und Satz.",
+          "constraints": ["Satz startet bei 20:20", "Zwei Punkte Vorsprung", "30 s Auswertung nach jedem Satz"],
+          "coachingPoints": ["Sag dein Aufschlagziel an, bevor du servierst.", "Abklatschen, nächste Aufgabe, weiter.", "Spielt die Lösung, die ihr am besten könnt."],
+          "intensity": 6,
+          "animation": {
+            "view": "full",
+            "actors": [
+              {"id": "S", "team": "A", "g": "f", "pos": [2, 9.8], "label": "S"},
+              {"id": "A2", "team": "A", "g": "m", "pos": [2.6, 1.4], "label": "Z"},
+              {"id": "A3", "team": "A", "g": "f", "pos": [0, 2], "label": "M"},
+              {"id": "A4", "team": "A", "g": "m", "pos": [-3, 2], "label": "H"},
+              {"id": "A5", "team": "A", "g": "f", "pos": [-2.6, 6.6], "label": "A"},
+              {"id": "A6", "team": "A", "g": "m", "pos": [0.4, 7], "label": "A"},
+              {"id": "B1", "team": "B", "g": "m", "pos": [-2.8, -6.6], "label": "A"},
+              {"id": "B6", "team": "B", "g": "f", "pos": [0.2, -7], "label": "A"},
+              {"id": "B5", "team": "B", "g": "f", "pos": [2.8, -6.4], "label": "A"},
+              {"id": "B2", "team": "B", "g": "f", "pos": [-1.5, -1.0], "label": "Z"},
+              {"id": "B3", "team": "B", "g": "m", "pos": [0.2, -3.0], "label": "M"},
+              {"id": "B4", "team": "B", "g": "m", "pos": [3.6, -3.4], "label": "H"}
+            ],
+            "moves": [{"t": 4.9, "a": "B4", "to": [3.4, -1.9], "style": "approach", "d": 0.95}, {"t": 1.5, "a": "S", "to": [2.8, 6.6], "style": "run", "d": 1.4}],
+            "touches": [
+              {"t": 1, "a": "S", "act": "serve"},
+              {"t": 2.6, "a": "B6", "act": "pass"},
+              {"t": 4.1, "a": "B2", "act": "set"},
+              {"t": 5.95, "a": "B4", "act": "standattack"},
+              {"t": 6.95, "a": "A5", "act": "dig", "to": [0.6, 2.4], "d": 1.5}
+            ],
+            "cues": [{"t": 0.1, "d": 1.2, "cp": 0, "a": "S"}, {"t": 3.9, "d": 1.4, "cp": 2, "a": "B2"}, {"t": 7.2, "d": 1.2, "cp": 1, "a": "A5"}],
+            "marks": [{"t": 0.2, "label": "20:20"}, {"t": 4.1, "label": "gewohnte Lösung"}]
+          }
+        },
+        {
+          "level": "mittel",
+          "name": "Rückstand aufholen",
+          "description": "Ein Team startet mit 21:23. Gewinnt es den Satz, zählt der Satz doppelt. Danach wird der Rückstand getauscht. Zusätzlich hat jedes Team pro Satz eine Auszeit von 20 s, die es selbst nehmen muss. Vier bis sechs Sätze.",
+          "progression": "Rückstand auf 20:23 erhöhen.",
+          "regression": "Rückstand auf 22:23 verkleinern.",
+          "constraints": ["Start bei 21:23", "Aufgeholter Satz zählt doppelt", "Eine Auszeit pro Team, 20 s"],
+          "coachingPoints": [
+            "Ein Punkt nach dem anderen: Sagt nur den nächsten Ball an.",
+            "Serviere auf die Person, die gerade den Fehler gemacht hat.",
+            "Zuspieler: Gib den Ball dorthin, wo kein Doppelblock steht."
+          ],
+          "intensity": 7,
+          "animation": {
+            "view": "full",
+            "actors": [
+              {"id": "S", "team": "A", "g": "m", "pos": [-2, 9.8], "label": "S"},
+              {"id": "A2", "team": "A", "g": "f", "pos": [2.4, 1.2], "label": "Z"},
+              {"id": "A3", "team": "A", "g": "m", "pos": [0, 1.2], "label": "M"},
+              {"id": "A4", "team": "A", "g": "f", "pos": [-3, 1.6], "label": "H"},
+              {"id": "A5", "team": "A", "g": "m", "pos": [-2.8, 6.4], "label": "A"},
+              {"id": "A6", "team": "A", "g": "f", "pos": [0.4, 7.2], "label": "A"},
+              {"id": "B1", "team": "B", "g": "f", "pos": [-3, -6.4], "label": "A"},
+              {"id": "B6", "team": "B", "g": "m", "pos": [0.2, -7.0], "label": "A"},
+              {"id": "B5", "team": "B", "g": "m", "pos": [2.8, -6.6], "label": "A"},
+              {"id": "B2", "team": "B", "g": "m", "pos": [-1.4, -1.0], "label": "Z"},
+              {"id": "B3", "team": "B", "g": "f", "pos": [0.3, -3.2], "label": "M"},
+              {"id": "B4", "team": "B", "g": "f", "pos": [3.8, -3.4], "label": "H"}
+            ],
+            "moves": [
+              {"t": 1.4, "a": "S", "to": [-1.2, 6.8], "style": "run", "d": 1.6},
+              {"t": 4.55, "a": "B4", "to": [3.3, -0.95], "style": "approach", "d": 0.95},
+              {"t": 3.4, "a": "A2", "to": [3.1, 0.8], "style": "shuffle", "d": 1.0},
+              {"t": 4.2, "a": "A3", "to": [2.0, 0.8], "style": "crossover", "d": 1.0}
+            ],
+            "touches": [
+              {"t": 1, "a": "S", "act": "serve"},
+              {"t": 2.5, "a": "B5", "act": "pass"},
+              {"t": 4.1, "a": "B2", "act": "set"},
+              {"t": 5.6, "a": "B4", "act": "attack"},
+              {"t": 6.3, "a": "A6", "act": "dig"},
+              {"t": 7.8, "a": "A2", "act": "set", "to": [-3, 1.4], "d": 1.4}
+            ],
+            "cues": [{"t": 0.1, "d": 1.2, "cp": 1, "a": "S"}, {"t": 3.8, "d": 1.3, "cp": 2, "a": "B2"}, {"t": 6.3, "d": 1.6, "cp": 0, "a": "A6"}],
+            "marks": [{"t": 0.2, "label": "21:23"}, {"t": 5.6, "label": "Angriff"}]
+          }
+        },
+        {
+          "level": "schwer",
+          "name": "Matchball gegen die Uhr",
+          "description": "Start bei 23:23. Zwischen den Ballwechseln höchstens 8 s bis zum Aufschlag, sonst Punkt für den Gegner. Vor jedem Satz zieht jedes Team verdeckt eine Aufgabe, zum Beispiel: ein Punkt durch Lob, ein Aufschlag auf Position 1, ein Punkt über die Mitte. Erfüllte Aufgabe und Satzgewinn ergeben drei Punkte, nur Satzgewinn einen.",
+          "progression": "Zwei Aufgaben gleichzeitig ziehen.",
+          "regression": "Aufgabe offen ansagen, 12 s bis zum Aufschlag.",
+          "constraints": ["Start bei 23:23", "Aufschlag innerhalb von 8 s", "Verdeckte Teamaufgabe"],
+          "coachingPoints": ["Nehmt euch die acht Sekunden: atmen, Ziel, Aufschlag.", "Versteckt die Aufgabe, bis der richtige Ball kommt.", "Wer den Ball will, sagt es laut."],
+          "intensity": 8,
+          "animation": {
+            "view": "full",
+            "actors": [
+              {"id": "S", "team": "A", "g": "f", "pos": [3, 9.8], "label": "S"},
+              {"id": "A2", "team": "A", "g": "m", "pos": [2.6, 1.1], "label": "Z"},
+              {"id": "A3", "team": "A", "g": "f", "pos": [0.2, 2.8], "label": "M"},
+              {"id": "A4", "team": "A", "g": "m", "pos": [-4, 3.6], "label": "H"},
+              {"id": "A5", "team": "A", "g": "f", "pos": [-2.8, 6.6], "label": "A"},
+              {"id": "A6", "team": "A", "g": "m", "pos": [0, 7.2], "label": "A"},
+              {"id": "B1", "team": "B", "g": "m", "pos": [-2.8, -6.6], "label": "A"},
+              {"id": "B6", "team": "B", "g": "f", "pos": [0.2, -7.0], "label": "A"},
+              {"id": "B5", "team": "B", "g": "f", "pos": [2.8, -6.4], "label": "A"},
+              {"id": "B2", "team": "B", "g": "f", "pos": [-1.5, -1.0], "label": "Z"},
+              {"id": "B3", "team": "B", "g": "m", "pos": [0.1, -2.8], "label": "M"},
+              {"id": "B4", "team": "B", "g": "m", "pos": [3.7, -3.4], "label": "H"}
+            ],
+            "moves": [
+              {"t": 1.4, "a": "S", "to": [2.8, 6.8], "style": "run", "d": 1.4},
+              {"t": 4.45, "a": "B4", "to": [3.3, -0.95], "style": "approach", "d": 0.95},
+              {"t": 7.45, "a": "A4", "to": [-3.3, 0.95], "style": "approach", "d": 0.95}
+            ],
+            "touches": [
+              {"t": 1, "a": "S", "act": "serve"},
+              {"t": 2.5, "a": "B1", "act": "pass"},
+              {"t": 4.0, "a": "B2", "act": "set"},
+              {"t": 5.5, "a": "B4", "act": "attack"},
+              {"t": 6.25, "a": "A6", "act": "dig"},
+              {"t": 7.7, "a": "A2", "act": "set"},
+              {"t": 9.1, "a": "A4", "act": "tip", "to": [1.2, -3.0], "d": 1.0}
+            ],
+            "cues": [{"t": 0.05, "d": 1.3, "cp": 0, "a": "S"}, {"t": 6.3, "d": 1.4, "cp": 2, "a": "A6"}, {"t": 8.8, "d": 1.6, "cp": 1, "a": "A4"}],
+            "marks": [{"t": 0.2, "label": "23:23"}, {"t": 9.1, "label": "Aufgabe erfüllt: Punkt durch Lob"}]
+          }
+        }
+      ]
+    },
+    {
+      "id": "spf-dreimal-drueber",
+      "title": "Dreimal drüber 4:4 – erst miteinander, dann gegeneinander",
+      "summary": "Der Ball muss erst dreimal kontrolliert über das Netz, ab dann ist der Punkt frei. So entstehen lange Ballwechsel, die trotzdem umkämpft sind.",
+      "goal": "Lange Ballwechsel stabil aufbauen und den Moment erkennen, in dem vom sicheren auf das druckvolle Spiel umgeschaltet wird.",
+      "rationale": "In vielen Freizeitspielen endet der Ballwechsel nach dem zweiten Kontakt, das Zusammenspiel kommt kaum vor. Der gemeinsame Beginn sorgt für Kontakte und Rhythmus, der freie Ball danach für echten Wettbewerb. Das Umschalten schult die Einschätzung, ob die eigene Situation einen Angriff hergibt.",
+      "category": "spielform",
+      "focus": [
+        {"focus": "spielverstaendnis", "weight": 3},
+        {"focus": "zuspiel", "weight": 2},
+        {"focus": "feldabwehr", "weight": 2},
+        {"focus": "kommunikation", "weight": 1}
+      ],
+      "levels": ["einsteiger", "freizeit", "mixedliga"],
+      "durationMin": 14,
+      "players": {"min": 6, "max": 12},
+      "courts": 1,
+      "material": ["baelle", "netz"],
+      "intensity": 6,
+      "character": "dynamisch",
+      "contactsPerMin": 5,
+      "waitPct": 15,
+      "scoring": {"mode": "bonus", "target": 10, "note": "Punkt erst nach drei gemeinsamen Netzüberquerungen"},
+      "errors": [
+        {
+          "error": "In der gemeinsamen Phase wird schon Druck gemacht.",
+          "correction": "Der dritte Ball gilt nur, wenn die Gegenseite ihn mit drei Kontakten zurückspielen konnte."
+        },
+        {
+          "error": "Nach dem dritten Ball schaltet nur eine Person um.",
+          "correction": "Alle rufen laut „frei“ – der Ruf ist das Startsignal für beide Seiten."
+        },
+        {
+          "error": "Der freie Ball wird sofort und unvorbereitet geschlagen.",
+          "correction": "Angriff nur aus gutem Zuspiel, sonst tief ins Feld spielen und weiter verteidigen."
+        }
+      ],
+      "questions": ["Wann ist euer Zuspiel gut genug für einen Angriff?", "Was macht ihr in der gemeinsamen Phase, das euch danach hilft?"],
+      "mixedHints": [
+        "In der gemeinsamen Phase bekommt jeder den Ball in seiner sicheren Höhe; das gleicht unterschiedliche Erfahrung aus.",
+        "Bei großen Unterschieden dürfen erfahrene Spieler nur aus dem Stand angreifen."
+      ],
+      "safety": ["Zweiten Ball erst einspielen, wenn das Feld frei ist.", "Bei 4:4 auf ganzem Feld Laufwege absprechen, Ruf vor jedem Kontakt."],
+      "tags": ["Übergang", "4:4", "lange Ballwechsel", "Umschalten"],
+      "variants": [
+        {
+          "level": "leicht",
+          "name": "Kleinfeld 3:3",
+          "description": "3:3 auf halber Feldbreite. Der Ball wird eingeworfen und muss dreimal mit mindestens zwei Kontakten über das Netz. Danach rufen alle „frei“, ab jetzt zählt der Punkt. Gewonnen hat, wer zuerst 7 Punkte hat.",
+          "progression": "Drei Kontakte pro Seite verlangen.",
+          "regression": "Der erste Kontakt darf gefangen werden.",
+          "constraints": ["Drei gemeinsame Überquerungen", "Mindestens zwei Kontakte pro Seite", "Ruf „frei“ von allen"],
+          "coachingPoints": ["Spiel den Ball so, dass die anderen ihn mögen.", "Zählt laut: eins, zwei, frei!", "Dann such die Lücke."],
+          "intensity": 5,
+          "animation": {
+            "view": "full",
+            "actors": [
+              {"id": "A1", "team": "A", "g": "f", "pos": [-1.8, 6], "label": "1"},
+              {"id": "A2", "team": "A", "g": "m", "pos": [0.4, 1.8], "label": "2"},
+              {"id": "A3", "team": "A", "g": "f", "pos": [1.8, 5.4], "label": "3"},
+              {"id": "B1", "team": "B", "g": "m", "pos": [-1.8, -5.8], "label": "1"},
+              {"id": "B2", "team": "B", "g": "f", "pos": [0, -1.8], "label": "2"},
+              {"id": "B3", "team": "B", "g": "m", "pos": [1.8, -5.6], "label": "3"}
+            ],
+            "moves": [{"t": 8.2, "a": "A1", "to": [-1.6, 3.4], "style": "run", "d": 1.0}],
+            "touches": [
+              {"t": 0.8, "a": "A1", "act": "toss"},
+              {"t": 2.4, "a": "B1", "act": "pass"},
+              {"t": 3.8, "a": "B2", "act": "set"},
+              {"t": 5.2, "a": "B3", "act": "overhead"},
+              {"t": 6.8, "a": "A3", "act": "pass"},
+              {"t": 8.2, "a": "A2", "act": "set"},
+              {"t": 9.6, "a": "A1", "act": "standattack", "to": [1.0, -7.4], "d": 1.0}
+            ],
+            "cues": [{"t": 2.2, "d": 1.4, "cp": 0, "a": "B1"}, {"t": 6.3, "d": 1.6, "cp": 1, "a": "A3"}, {"t": 9.2, "d": 1.5, "cp": 2, "a": "A1"}],
+            "marks": [{"t": 1.6, "label": "1"}, {"t": 6.0, "label": "2"}, {"t": 9.6, "label": "frei: Punkt zählt"}]
+          }
+        },
+        {
+          "level": "mittel",
+          "name": "4:4 ganzes Feld",
+          "description": "4:4 auf ganzem Feld mit einem Zuspieler zwischen Position 2 und 3. Drei gemeinsame Überquerungen mit je drei Kontakten, dann „frei“ mit normalem Angriff. Das Team, das den dritten Ball bekommt, hat den ersten Angriff. Bis 10 Punkte, nach 5 Punkten rotieren.",
+          "progression": "Der dritte gemeinsame Ball muss aus einem Sprung gespielt werden.",
+          "regression": "Zwei gemeinsame Überquerungen genügen.",
+          "constraints": ["Je drei Kontakte in der gemeinsamen Phase", "Danach Angriff frei", "Rotation nach 5 Punkten"],
+          "coachingPoints": ["Baut den Ball auf, als wäre er schon frei.", "Ruft „frei“, bevor der Ball bei euch ankommt.", "Greif nur an, wenn der Ball vor dir steht."],
+          "intensity": 6,
+          "animation": {
+            "view": "full",
+            "actors": [
+              {"id": "A1", "team": "A", "g": "m", "pos": [-2.6, 6.4], "label": "1"},
+              {"id": "A2", "team": "A", "g": "f", "pos": [1.6, 0.95], "label": "Z"},
+              {"id": "A3", "team": "A", "g": "m", "pos": [2.4, 6.4], "label": "3"},
+              {"id": "A4", "team": "A", "g": "f", "pos": [-3.8, 3.6], "label": "H"},
+              {"id": "B1", "team": "B", "g": "f", "pos": [2.4, -6.2], "label": "1"},
+              {"id": "B2", "team": "B", "g": "m", "pos": [-1.4, -1.1], "label": "Z"},
+              {"id": "B3", "team": "B", "g": "f", "pos": [-2.4, -6.4], "label": "3"},
+              {"id": "B4", "team": "B", "g": "m", "pos": [3.6, -3.4], "label": "H"}
+            ],
+            "moves": [{"t": 4.3, "a": "A4", "to": [-3.3, 0.95], "style": "approach", "d": 0.9}],
+            "touches": [
+              {"t": 0.8, "a": "B4", "act": "overhead"},
+              {"t": 2.4, "a": "A3", "act": "pass"},
+              {"t": 3.9, "a": "A2", "act": "set"},
+              {"t": 5.35, "a": "A4", "act": "attack"},
+              {"t": 6.0, "a": "B3", "act": "dig"},
+              {"t": 7.5, "a": "B2", "act": "set", "to": [3.2, -1.4], "d": 1.4}
+            ],
+            "cues": [{"t": 1.3, "d": 1.4, "cp": 1, "a": "A3"}, {"t": 3.7, "d": 1.3, "cp": 0, "a": "A2"}, {"t": 5.1, "d": 1.4, "cp": 2, "a": "A4"}],
+            "marks": [{"t": 0.8, "label": "dritter gemeinsamer Ball"}, {"t": 2.0, "label": "frei!"}]
+          }
+        },
+        {
+          "level": "schwer",
+          "name": "Druck durch Umschaltpunkt",
+          "description": "4:4, aber die Zahl der gemeinsamen Überquerungen legt die Trainerperson fest, indem sie irgendwann laut „frei“ ruft. Wer gerade den Ball hat, darf sofort angreifen; die andere Seite muss umschalten. Punkte aus dem ersten Angriff nach dem Ruf zählen doppelt.",
+          "progression": "Ruf erst, wenn der Ball schon beim Zuspieler ist.",
+          "regression": "Ruf nur, wenn der Ball über dem Netz ist.",
+          "constraints": ["Ruf kommt von außen", "Erster Angriff nach dem Ruf zählt doppelt", "Gemeinsame Phase mit drei Kontakten"],
+          "coachingPoints": ["Halt dich in jeder Annahme angriffsbereit.", "Abwehr: Beim Ruf einen Schritt zurück und tief.", "Schaltet gemeinsam um, nicht nacheinander."],
+          "intensity": 7,
+          "animation": {
+            "view": "full",
+            "actors": [
+              {"id": "T", "team": "C", "g": "x", "pos": [-5.6, 0], "label": "T", "face": 90},
+              {"id": "A1", "team": "A", "g": "f", "pos": [-2.6, 6.4], "label": "1"},
+              {"id": "A2", "team": "A", "g": "m", "pos": [1.6, 0.95], "label": "Z"},
+              {"id": "A3", "team": "A", "g": "f", "pos": [2.4, 6.4], "label": "3"},
+              {"id": "A4", "team": "A", "g": "m", "pos": [-3.8, 3.6], "label": "H"},
+              {"id": "B1", "team": "B", "g": "m", "pos": [2.4, -5.6], "label": "1"},
+              {"id": "B2", "team": "B", "g": "f", "pos": [-1.4, -1.1], "label": "Z"},
+              {"id": "B3", "team": "B", "g": "m", "pos": [-2.4, -5.8], "label": "3"},
+              {"id": "B4", "team": "B", "g": "f", "pos": [3.2, -3.0], "label": "H"}
+            ],
+            "moves": [
+              {"t": 4.3, "a": "A4", "to": [-3.3, 0.95], "style": "approach", "d": 0.9},
+              {"t": 4.0, "a": "B1", "to": [1.6, -6.8], "style": "back", "d": 0.9},
+              {"t": 4.0, "a": "B3", "to": [-2.8, -6.8], "style": "back", "d": 0.9},
+              {"t": 6.4, "a": "B4", "to": [3.9, -3.6], "style": "back", "d": 0.6},
+              {"t": 7.9, "a": "B4", "to": [3.3, -0.95], "style": "approach", "d": 0.9}
+            ],
+            "touches": [
+              {"t": 0.8, "a": "B4", "act": "overhead"},
+              {"t": 2.4, "a": "A1", "act": "pass"},
+              {"t": 3.9, "a": "A2", "act": "set"},
+              {"t": 5.35, "a": "A4", "act": "attack"},
+              {"t": 6.0, "a": "B1", "act": "dig"},
+              {"t": 7.5, "a": "B2", "act": "set"},
+              {"t": 8.95, "a": "B4", "act": "attack", "to": [-1.8, 7.0], "d": 0.7}
+            ],
+            "poses": [{"t": 3.7, "a": "T", "pose": "point", "d": 1.4}],
+            "cues": [{"t": 3.7, "d": 1.3, "cp": 2, "a": "A2"}, {"t": 5.05, "d": 1.2, "cp": 1, "a": "B3"}, {"t": 7.2, "d": 1.4, "cp": 0, "a": "B4"}],
+            "marks": [{"t": 3.8, "label": "Ruf von außen: frei!"}]
+          }
+        }
+      ]
+    }
+  ]
+}

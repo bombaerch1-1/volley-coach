@@ -45,12 +45,12 @@ Dateien dürfen beliebig aufgeteilt werden (z. B. `angriff-1.json`, `angriff-2.j
 | Feld | Bedeutung |
 |---|---|
 | `id` | eindeutig, Kleinbuchstaben/Bindestrich, mit Präfix der Datei (siehe unten) |
-| `category` | `aufwaermen`, `technik`, `komplex`, `spielform`, `athletik`, `zwischenuebung`, `cooldown` |
+| `category` | `aufwaermen`, `technik`, `komplex`, `spielform`, `athletik`, `hit`, `zwischenuebung`, `cooldown` |
 | `focus` | Liste `{focus, weight}`; weight 3 = Hauptschwerpunkt (mind. einer), 2 = deutlich, 1 = Nebeneffekt. Werte: `aufschlag`, `annahme`, `zuspiel`, `angriff`, `block`, `feldabwehr`, `stellungsspiel`, `kommunikation`, `spielverstaendnis`, `athletik`, `mobilitaet` |
 | `durationMin` | Standarddauer in Minuten (Zwischenübungen 0,5–1,5) |
 | `players` | min/max Spielerzahl (Gesamtgruppe, für die die Organisation funktioniert) |
 | `courts` | benötigte Felder 0–2 (0 = kein Netz nötig) |
-| `material` | aus: `baelle`, `netz`, `huetchen`, `leibchen`, `matten`, `reifen`, `zauberschnur`, `kasten`, `bank`, `medizinball`, `theraband`, `koordinationsleiter`, `zielfeld`, `ballwagen`, `stoppuhr` |
+| `material` | aus: `baelle`, `netz`, `huetchen`, `leibchen`, `matten`, `reifen`, `zauberschnur`, `kasten`, `bank`, `medizinball`, `theraband`, `koordinationsleiter`, `zielfeld`, `ballwagen`, `stoppuhr`, `weichboden` |
 | `intensity` | RPE 1–10 (Richtwerte: Cool-down 2, Technik statisch 3–4, Komplex 5–6, Spielform 6–8, Athletik/Zwischenübung 7–9) |
 | `character` | `statisch` (Wartezeiten, wenig Bewegung) oder `dynamisch` |
 | `contactsPerMin` | geschätzte Ballkontakte pro Spieler und Minute (0 bei Übungen ohne Ball) |
@@ -58,14 +58,20 @@ Dateien dürfen beliebig aufgeteilt werden (z. B. `angriff-1.json`, `angriff-2.j
 | `errors` | typische Fehler mit Korrektur (2–4) |
 | `questions` | Leitfragen an die Spieler (2–3) |
 | `mixedHints`, `safety` | je 1–3 konkrete Hinweise |
-| `interval` | Timer-Vorgabe `{work, rest, rounds}` in Sekunden – Pflicht bei Athletik und Zwischenübungen |
+| `interval` | Timer-Vorgabe `{work, rest, rounds}` in Sekunden – Pflicht bei Athletik, HIT und Zwischenübungen |
 | `scoring` | Zählweise für Spielformen: `mode` `rally` (jeder Ballwechsel), `bonus` (Bonuspunkte für Aktion), `wash` (zwei Ballwechsel gewinnen = Punkt), `action` (Punkt nur nach bestimmter Aktion), `time`; `target`, `note` |
 | `variants` | genau 3: `leicht`, `mittel`, `schwer` (in dieser Reihenfolge) |
 
-Jede Variante: `name`, `description` (Ablauf & Organisation), `progression` (wie man steigert), `regression` (wie man vereinfacht), `constraints`, `coachingPoints` (1–3), optional `durationMin`/`intensity`, und eine **eigene** `animation` (alle drei Animationen müssen sich unterscheiden: andere Spielerzahl, Laufwege, Ziele, Tempo oder Zusatzaufgaben).
+Jede Variante: `name`, `description` (Ablauf & Organisation), `progression` (wie man steigert), `regression` (wie man vereinfacht), `constraints`, `coachingPoints` (1–3), optional `durationMin`/`intensity`, optional `interval` (ersetzt die Vorgabe der Übung) und `bpm` (80–180, Tempo des eingebauten Beats), und eine **eigene** `animation` (alle drei Animationen müssen sich unterscheiden: andere Spielerzahl, Laufwege, Ziele, Tempo oder Zusatzaufgaben).
+
+### HIT und Weichboden
+- Belastung, Pause und Runden realistisch angeben; bei Sprüngen eine Obergrenze nennen.
+- Auf `softmat` nur gerade Sprünge: keine Drehungen, kein seitliches Abdrücken, eine Person pro Matte, Landung in der Mitte (Risiko: die Matte hält den Fuß fest, das Sprunggelenk verdreht).
+- Power Jumping als Ausdauertraining beschreiben, nicht als Ersatz für Sprungkrafttraining auf festem Boden.
+- `bpm` sind Praxiswerte: `reps` in der Animation passend zum Takt wählen (`d · bpm / 60`).
 
 ### ID-Präfixe je Datei
-`auf-` Aufschlag · `ann-` Annahme · `zus-` Zuspiel · `ang-` Angriff · `blo-` Block · `abw-` Feldabwehr · `ste-` Stellungsspiel/Kommunikation · `spf-` Spielformen · `aw-` Aufwärmen · `ath-` Athletik · `zw-` Kreislauf-Zwischenübungen · `cd-` Cool-down/Mobilität.
+`auf-` Aufschlag · `ann-` Annahme · `zus-` Zuspiel · `ang-` Angriff · `blo-` Block · `abw-` Feldabwehr · `ste-` Stellungsspiel/Kommunikation · `spf-` Spielformen · `aw-` Aufwärmen · `ath-` Athletik · `hit-` hochintensive Intervalle · `zw-` Kreislauf-Zwischenübungen · `cd-` Cool-down/Mobilität.
 
 ---
 
@@ -142,10 +148,10 @@ Eine Animation beschreibt **Akteure, Laufwege, Ballkontakte und Haltungen mit Ze
 ```json
 { "t": 0.5, "a": "P1", "pose": "squat", "d": 6, "reps": 4 }
 ```
-Haltungen: `ready`, `stand`, `squat`, `lunge`, `sidelunge`, `jumpjack`, `highknees`, `armcircle`, `stretchup`, `sidestretch`, `quadstretch`, `hamstring`, `calfraise`, `plank`, `pushup`, `sit`, `lie`, `jump`, `kneel`, `celebrate`, `point`. `reps` wiederholt zyklische Bewegungen innerhalb von `d`. Haltungen haben Vorrang vor Laufen und Ballkontakten. Laufstile (`skip`, `shuffle`, `back`, `sprint`, `crossover`) zeigen Lauf-ABC.
+Haltungen: `ready`, `stand`, `squat`, `lunge`, `sidelunge`, `jumpjack`, `highknees`, `armcircle`, `stretchup`, `sidestretch`, `quadstretch`, `hamstring`, `calfraise`, `plank`, `pushup`, `sit`, `lie`, `jump`, `kneel`, `celebrate`, `point`, `bounce` (Grundsprung), `scissor` (Skischritt), `tuckjump` (Hocksprung), `burpee`, `climber` (Bergsteiger). `reps` wiederholt zyklische Bewegungen innerhalb von `d`. Haltungen haben Vorrang vor Laufen und Ballkontakten. Laufstile (`skip`, `shuffle`, `back`, `sprint`, `crossover`) zeigen Lauf-ABC.
 
 ### Weitere Elemente
-- `objects`: `cone`, `target`, `mat`, `hoop`, `box`, `ballcart`, `bench`, `ladder` (mit `pos` oder `rect`), `zone` (`rect: [x1,y1,x2,y2]`, `label`, `color`), `line`/`band` (`from`, `to`).
+- `objects`: `cone`, `target`, `mat`, `softmat` (Weichbodenmatte, 30 cm, gibt nach; `weichboden` muss dann im Material stehen), `hoop`, `box`, `ballcart`, `bench`, `ladder` (mit `pos` oder `rect`), `zone` (`rect: [x1,y1,x2,y2]`, `label`, `color`), `line`/`band` (`from`, `to`).
 - `cues`: Coaching-Hinweise im relevanten Moment: `{ "t": 2.0, "d": 1.2, "cp": 1, "a": "R2" }` zeigt Coaching-Punkt Nr. 1 (0-basiert) der Variante an Spieler R2; alternativ `"text"`.
 - `marks`: Timing-Markierungen auf der Zeitleiste `{ "t": 1.6, "label": "Ball über Netz: Ruf" }`.
 - `wrong` (Vergleich richtig/falsch, empfohlen bei Technikübungen): ersetzt die angegebenen Listen, z. B. `{ "label": "Ohne Beinarbeit …", "moves": [], "cues": [ … ] }`.
