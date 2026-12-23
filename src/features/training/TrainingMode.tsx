@@ -388,7 +388,7 @@ function Runner({
 
       {showAnim && variant && (
         <div className="tm-anim" role="dialog" aria-modal="true" aria-label={`Animation ${ex?.title}`}>
-          <AnimationPlayer scene={variant.animation} coachingPoints={variant.coachingPoints} title={`${ex?.title} – ${variant.name}`} large onClose={() => setShowAnim(false)} />
+          <AnimationPlayer scene={variant.animation} coachingPoints={variant.coachingPoints} captions={variant.captions} title={`${ex?.title} – ${variant.name}`} large onClose={() => setShowAnim(false)} />
           <button className="btn large tm-anim-close" onClick={() => setShowAnim(false)}>
             <Icon name="close" /> Schließen
           </button>

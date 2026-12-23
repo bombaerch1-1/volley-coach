@@ -54,6 +54,7 @@
             "Spring dort ab, wo du ankommst: Landepunkt ist dein Hütchen.",
             "Triff die Hände deines Partners genau über der Netzkante."
           ],
+          "captions": ["Unterarmlänge Abstand zum Netz", "Absprung = Landung am Hütchen", "Hände treffen sich über der Kante"],
           "intensity": 4,
           "animation": {
             "view": "full",
@@ -105,6 +106,7 @@
             "Komm vor dem Kasten zum Stehen, bevor der Trainer ausholt.",
             "Schieb die Hände so über die Kante, dass der Ball vor dir zurück ins Feld fällt."
           ],
+          "captions": ["Start: Ball in der Trainerhand", "Stehen, bevor er ausholt", "Hände über die Kante schieben"],
           "animation": {
             "view": "full",
             "actors": [
@@ -138,7 +140,7 @@
               { "t": 4.0, "label": "Zurück zur Mitte" }
             ],
             "wrong": {
-              "label": "Frontal und zu spät gelaufen: Absprung aus der Bewegung, Ball geht vorbei",
+              "label": "Zu spät: Absprung aus dem Lauf",
               "moves": [
                 { "a": "B1", "t": 1.1, "to": [2.5, 0.5], "style": "run", "d": 1.4 },
                 { "a": "B1", "t": 3.0, "to": [0, 0.5], "style": "shuffle", "d": 1.0 },
@@ -150,7 +152,7 @@
                 { "t": 5.85, "a": "B1", "act": "block", "b": "b2", "to": [-2.3, -3.2], "d": 0.5 }
               ],
               "cues": [
-                { "t": 1.4, "d": 1.8, "text": "Noch in der Bewegung, als der Trainer schlägt: Der Ball fliegt an der Außenhand vorbei." }
+                { "t": 1.4, "d": 1.8, "text": "Ball geht an der Außenhand vorbei" }
               ]
             }
           }
@@ -167,6 +169,7 @@
             "Der letzte Schritt bremst dich so, dass du senkrecht hochkommst.",
             "Lande und lauf sofort zum zweiten Kasten, ohne nachzuschauen."
           ],
+          "captions": ["Zeichen lesen – direkt los", "Letzter Schritt bremst", "Landen – sofort zum zweiten Kasten"],
           "intensity": 6,
           "animation": {
             "view": "full",
@@ -257,6 +260,7 @@
             "Spring hoch, sobald die Hand nach vorne kommt.",
             "Der Ball fällt vor dir zurück ins gegnerische Feld."
           ],
+          "captions": ["Blick auf die Schlaghand", "Hand kommt vor: springen", "Ball fällt ins andere Feld"],
           "intensity": 4,
           "animation": {
             "view": "full",
@@ -289,7 +293,7 @@
               { "t": 1.95, "label": "Hände über der Kante" }
             ],
             "wrong": {
-              "label": "Zu früh gesprungen: Beim Ballkontakt ist der Blocker schon wieder unten",
+              "label": "Zu früh gesprungen",
               "touches": [
                 { "t": 1.6, "a": "T", "act": "hit", "b": "b1", "to": [0.5, 4.5], "d": 1.05 },
                 { "t": 4.6, "a": "T", "act": "hit", "b": "b2" },
@@ -297,7 +301,7 @@
               ],
               "poses": [{ "t": 0.9, "a": "B1", "pose": "jump", "d": 0.6 }],
               "cues": [
-                { "t": 1.2, "d": 1.8, "text": "Gesprungen, als der Trainer den Ball noch hielt – beim Schlag ist der Weg über die Hände frei." }
+                { "t": 1.2, "d": 1.8, "text": "Beim Schlag ist der Weg schon frei" }
               ]
             }
           }
@@ -314,6 +318,7 @@
             "Je kürzer der Anwurf, desto schneller bist du oben.",
             "Lenk den Ball in die grüne Zone vor der 3-m-Linie."
           ],
+          "captions": ["Vom Ball zur Schlaghand schauen", "Kurzer Anwurf: schneller hoch", "In die grüne Zone lenken"],
           "animation": {
             "view": "full",
             "actors": [
@@ -359,6 +364,7 @@
             "Schneller Armzug heißt Schlag – dann spring.",
             "Offene, langsame Hand heißt Finte: Bleib unten und ruf „Lob!“."
           ],
+          "captions": ["Dorthin, wo der Ball die Hand verlässt", "Schneller Arm: springen", "Langsame Hand: unten bleiben, „Lob!“"],
           "intensity": 6,
           "animation": {
             "view": "full",
@@ -452,6 +458,7 @@
             "Mach mit den Händen eine Wand, an der der Ball abprallt.",
             "Greif mit den Händen über die Kante, bevor der Ball ankommt."
           ],
+          "captions": ["Ball vor die Füße des Partners", "Hände bilden eine Wand", "Früh über die Kante greifen"],
           "intensity": 3,
           "animation": {
             "view": "full",
@@ -482,14 +489,14 @@
               { "t": 1.6, "label": "Hände greifen über die Kante" }
             ],
             "wrong": {
-              "label": "Hände nur senkrecht nach oben: Ball fällt ins eigene Feld",
+              "label": "Hände nicht über der Kante",
               "touches": [
                 { "t": 1.2, "a": "P", "act": "throw" },
                 { "t": 1.6, "a": "B1", "act": "block", "to": [0.7, 2.0], "d": 0.75 }
               ],
               "moves": [],
               "cues": [
-                { "t": 1.5, "d": 1.8, "text": "Hände hinter der Netzkante: Der Ball rutscht zwischen Händen und Netz ins eigene Feld." }
+                { "t": 1.5, "d": 1.8, "text": "Ball rutscht zwischen Hände und Netz" }
               ]
             }
           }
@@ -506,6 +513,7 @@
             "Deine Hände stehen schon über der Kante, wenn der Trainer schlägt.",
             "Nach der Landung Platz machen – dein Partner braucht die Position."
           ],
+          "captions": ["Steil nach unten in die Zone", "Hände stehen vor dem Schlag", "Landen – Platz machen"],
           "animation": {
             "view": "full",
             "actors": [
@@ -552,6 +560,7 @@
             "Deine Außenhand zeigt auf die gegnerische Position 6.",
             "Stell dich vor die Schlaghand, nicht vor den fliegenden Ball."
           ],
+          "captions": ["An der Antenne zurück ins Feld", "Außenhand Richtung Position 6", "Vor die Schlaghand, nicht vor den Ball"],
           "intensity": 5,
           "animation": {
             "view": "full",
@@ -586,7 +595,7 @@
               { "t": 4.1, "label": "Schlag Richtung Diagonale" }
             ],
             "wrong": {
-              "label": "Außenhand gerade: Ball prallt vom Block ins Aus",
+              "label": "Außenhand zeigt gerade nach vorn",
               "touches": [
                 { "t": 0.6, "a": "T", "act": "toss", "b": "b1" },
                 { "t": 1.4, "a": "T", "act": "hit", "b": "b1" },
@@ -594,7 +603,7 @@
               ],
               "moves": [],
               "cues": [
-                { "t": 1.7, "d": 1.8, "text": "Außenhand zeigt nach vorne statt zur Feldmitte: Der Ball springt seitlich ins Aus – Punkt für den Angreifer." }
+                { "t": 1.7, "d": 1.8, "text": "Ball springt seitlich ins Aus" }
               ]
             }
           }

@@ -53,6 +53,7 @@
             "Nach jedem Ball zurück zur Startmarke, bevor der Trainer wieder schlägt.",
             "Jeder Ball fliegt hoch in die Zielzone – auch der dritte."
           ],
+          "captions": ["Sofort zurück zur Startmarke", "Jeder Ball hoch in die Zielzone"],
           "durationMin": 12,
           "intensity": 5,
           "animation": {
@@ -106,6 +107,7 @@
             "Der Ball steigt bei jedem Kontakt über Antennenhöhe.",
             "Nach der Serie: RPE-Zahl ansagen, bevor du Bälle sammelst."
           ],
+          "captions": ["Vor jedem Schlag stehen", "Immer über Antennenhöhe", "Danach RPE-Zahl ansagen"],
           "intensity": 7,
           "animation": {
             "view": "half",
@@ -163,6 +165,7 @@
             "Schau in der Pause auf die Uhr: Die Pause ist doppelt so lang wie die Serie.",
             "Auch beim letzten Ball: stehen, wenn die Hand des Trainers den Ball trifft."
           ],
+          "captions": ["2 Fehlversuche: Serie vorbei", "Pause doppelt so lang wie Serie", "Auch beim letzten Ball stehen"],
           "intensity": 8,
           "animation": {
             "view": "full",
@@ -259,6 +262,7 @@
             "Positionen 5 und 1: Bleib an der Seitenlinie, außerhalb des Blockschattens.",
             "Alle stehen, bevor der Trainer schlägt."
           ],
+          "captions": ["Pos. 6: neben dem Block Trainer sehen", "Pos. 5 und 1: an der Seitenlinie", "Alle stehen vor dem Schlag"],
           "animation": {
             "view": "full",
             "actors": [
@@ -319,6 +323,7 @@
             "Läufer: Bei weichem Arm sofort hinter den Block starten.",
             "Abwehr in die Feldmitte – Block und Zuspielerin landen gerade."
           ],
+          "captions": ["Pos. 6: tief – lange Bälle vor dir", "Weicher Arm: Läufer hinter den Block", "Abwehr in die Feldmitte"],
           "animation": {
             "view": "full",
             "actors": [
@@ -380,6 +385,7 @@
             "Position 6 vorgezogen: Lauf durch den Lob und spiel ihn hoch zur Zuspielerin.",
             "Nach der Abwehr sofort umschalten: Position 4 holt Anlauf."
           ],
+          "captions": ["Ansage: „Mitte vor“ oder „hinten“", "Pos. 6 vorn: durch den Lob laufen", "Danach: Position 4 holt Anlauf"],
           "animation": {
             "view": "full",
             "actors": [
@@ -486,6 +492,7 @@
             "Position 4: Mit dem Schlag des Trainers raus bis hinter die Angriffslinie.",
             "Anlauf starten, wenn der Ball die Hände der Zuspielerin verlässt."
           ],
+          "captions": ["Abwehr hoch – Zeit für Position 4", "Pos. 4: mit dem Schlag raus", "Anlauf erst mit dem Zuspiel"],
           "animation": {
             "view": "full",
             "actors": [
@@ -534,6 +541,7 @@
             "Abwehr in die Feldmitte = hoher Ball nach außen, ohne Risiko.",
             "Angreifer: Lies die Abwehr und lauf dort an, wo der Konter möglich ist."
           ],
+          "captions": ["Abwehr genau: schnell Mitte", "Abwehr zur Mitte: hoch nach außen", "Angreifer: Abwehr lesen, anlaufen"],
           "animation": {
             "view": "full",
             "actors": [
@@ -588,6 +596,7 @@
             "Abwehr hoch in die Mitte, damit die Zuspielerin aus dem Block kommen kann.",
             "Position 4: Absetzen bis hinter die Angriffslinie, dann voller Anlauf."
           ],
+          "captions": ["Block: landen, umdrehen, Ball suchen", "Abwehr hoch in die Mitte", "Pos. 4: absetzen, voller Anlauf"],
           "animation": {
             "view": "full",
             "actors": [

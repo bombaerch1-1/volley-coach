@@ -53,6 +53,7 @@
             "Schick den Ball höher als die Antennenspitze in die Feldmitte.",
             "Dreh die Plattform zur Zone, nicht zum Netz."
           ],
+          "captions": ["Höher als die Antenne, zur Feldmitte", "Plattform zur Zone, nicht zum Netz"],
           "animation": {
             "view": "full",
             "actors": [
@@ -80,14 +81,14 @@
             ],
             "marks": [{ "t": 3.0, "label": "Scheitel über Antennenhöhe" }],
             "wrong": {
-              "label": "Plattform zum Netz: Ball fliegt flach ans Netz",
+              "label": "Plattform zum Netz: Ball zu flach",
               "touches": [
                 { "t": 1.2, "a": "T", "act": "hit", "b": "b1" },
                 { "t": 2.25, "a": "D5", "act": "dig", "b": "b1", "to": [0.6, 0.4], "d": 1.0 },
                 { "t": 4.2, "a": "T", "act": "hit", "b": "b2" },
                 { "t": 5.25, "a": "D1", "act": "dig", "b": "b2", "to": [0.3, 3.4], "d": 1.7 }
               ],
-              "cues": [{ "t": 2.3, "d": 1.6, "text": "Flach ans Netz: Die Zuspielerin hat keine Zeit, der Ball geht oft direkt zum Gegner.", "a": "D5" }]
+              "cues": [{ "t": 2.3, "d": 1.6, "text": "Zuspielerin hat keine Zeit", "a": "D5" }]
             }
           }
         },
@@ -103,6 +104,7 @@
             "Ein hoher Ball schenkt Zeit: Die Zuspielerin soll vor dem Ball in der Zone stehen.",
             "Zuspielerin: Lauf los, sobald die Hand des Trainers den Ball trifft."
           ],
+          "captions": ["Ziel: Zone in der Feldmitte", "Hoher Ball schenkt Zeit", "Zuspielerin: Start mit dem Schlag"],
           "animation": {
             "view": "full",
             "actors": [
@@ -150,6 +152,7 @@
             "Spiel den Ball höher, je weiter du von der Zone entfernt bist.",
             "Kurze Bälle: Lauf durch den Ball hindurch und spiel ihn steil nach oben."
           ],
+          "captions": ["Erst Füße unter den Ball, dann Arme", "Weiter weg = höher spielen", "Kurz: durchlaufen, steil hoch"],
           "animation": {
             "view": "full",
             "actors": [
@@ -248,6 +251,7 @@
             "Spiel den Lob hoch in die Feldmitte, nicht zurück übers Netz.",
             "Kommt der Ball hart, bleibst du stehen und sicherst die Linie."
           ],
+          "captions": ["Langsamer Arm: nach vorn starten", "Lob hoch in die Feldmitte", "Harter Ball: stehen, Linie sichern"],
           "animation": {
             "view": "full",
             "actors": [
@@ -285,14 +289,14 @@
               { "t": 5.0, "label": "Harter Schlag: Läufer bleibt" }
             ],
             "wrong": {
-              "label": "Läufer wartet ab – der Lob fällt hinter dem Block",
+              "label": "Läufer wartet auf den harten Schlag",
               "moves": [],
               "touches": [
                 { "t": 1.4, "a": "T", "act": "hit", "b": "b1", "to": [2.4, 2.6], "d": 1.2 },
                 { "t": 5.0, "a": "T", "act": "hit", "b": "b2" },
                 { "t": 6.05, "a": "D5", "act": "dig", "b": "b2", "to": [-0.3, 3.4], "d": 1.7 }
               ],
-              "cues": [{ "t": 1.6, "d": 1.6, "text": "Der Läufer wartet auf den harten Schlag – der Lob fällt frei hinter dem Block.", "a": "L" }]
+              "cues": [{ "t": 1.6, "d": 1.6, "text": "Lob fällt frei hinter dem Block", "a": "L" }]
             }
           }
         },
@@ -308,6 +312,7 @@
             "Lauf auf den Ball zu und triff ihn vor deinem Körper.",
             "Ruf „Ich“, sobald du losläufst."
           ],
+          "captions": ["Weiche, offene Finger = Finte", "Zum Ball laufen, vor dir treffen", "Ruf „Ich“ beim Start"],
           "animation": {
             "view": "full",
             "actors": [
@@ -362,6 +367,7 @@
             "Position 4: Kurze Bälle in die Mitte nimmst du – ruf früh.",
             "Spielt der andere den Ball, schau sofort, wohin du als Nächstes musst."
           ],
+          "captions": ["Läufer: alles hinter dem Block", "Pos. 4: kurze Bälle Mitte, früh rufen", "Danach sofort neu orientieren"],
           "animation": {
             "view": "full",
             "actors": [
@@ -463,6 +469,7 @@
             "Platzierter Ball: Schritt nach vorn und aktiv zur Zuspielerin spielen.",
             "Bei harten Bällen nur hinhalten – der Ball bekommt seine Höhe von selbst."
           ],
+          "captions": ["Hart: Schritt zurück", "Platziert: Schritt vor, aktiv spielen", "Harte Bälle nur hinhalten"],
           "animation": {
             "view": "full",
             "actors": [
@@ -500,14 +507,14 @@
               { "t": 4.0, "label": "Platzierter Ball: 5 m" }
             ],
             "wrong": {
-              "label": "Abwehr bleibt immer gleich tief stehen",
+              "label": "Immer gleiche Tiefe",
               "moves": [],
               "touches": [
                 { "t": 1.5, "a": "T1", "act": "hit", "b": "b1" },
                 { "t": 2.5, "a": "D", "act": "dig", "b": "b1", "to": [1.5, 9.6], "d": 1.0 },
                 { "t": 4.8, "a": "T2", "act": "hit", "b": "b2", "to": [-0.5, 4.8], "d": 1.4 }
               ],
-              "cues": [{ "t": 2.3, "d": 2.0, "text": "Mittlere Tiefe gegen beide: Der harte Ball springt weg, der platzierte fällt vor der Abwehr auf den Boden.", "a": "D" }]
+              "cues": [{ "t": 2.3, "d": 2.0, "text": "Hart springt weg, platziert fällt", "a": "D" }]
             }
           }
         },
@@ -523,6 +530,7 @@
             "Gegen harte Schläger: tief stehen, Ball vor dem Körper abprallen lassen.",
             "Gegen platzierte Bälle: weiter vorn stehen und den Ball aktiv zur Zuspielerin spielen."
           ],
+          "captions": ["Wer greift an? Tiefe früh wählen", "Hart: tief stehen, abprallen lassen", "Platziert: weiter vorn, aktiv"],
           "animation": {
             "view": "full",
             "actors": [
@@ -577,6 +585,7 @@
             "Hohes Zuspiel nach außen: Nutze die Flugzeit, um deine Tiefe zu korrigieren.",
             "Harte Bälle in die Feldmitte dämpfen, nicht zurückschlagen."
           ],
+          "captions": ["Schnell Mitte: tief bleiben", "Hoch außen: Tiefe noch anpassen", "Harte Bälle dämpfen"],
           "animation": {
             "view": "full",
             "actors": [

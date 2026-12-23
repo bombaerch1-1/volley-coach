@@ -58,6 +58,7 @@
             "Komm mit den Füßen unter den Ball, dann zeigt deine Stirn zum Ziel.",
             "Spiel über das Netz in die Ecke, in der dein Gegenüber nicht steht."
           ],
+          "captions": ["Ball 1: senkrecht, über Netzhöhe", "Füße unter den Ball", "In die freie Ecke"],
           "animation": {
             "view": "full",
             "actors": [
@@ -105,6 +106,7 @@
             "Stell den Ball hoch auf die Seite, von der dein Partner anläuft.",
             "Nach dem Zuspiel einen Schritt zurück – du sicherst den Angriff."
           ],
+          "captions": ["Ohne Annahme: ans Netz, „Hier“", "Hoch auf die Anlaufseite stellen", "Danach zurück: Angriff sichern"],
           "animation": {
             "view": "full",
             "actors": [
@@ -160,6 +162,7 @@
             "Stell den Ball so hoch, dass dein Partner nach der Annahme noch anlaufen kann.",
             "Abwehrball hoch in die Feldmitte: Das gibt deinem Partner Zeit, unter den Ball zu kommen."
           ],
+          "captions": ["Früh zum Netz – mit dem Aufschlag", "Hoch stellen – Zeit zum Anlauf", "Abwehr hoch in die Feldmitte"],
           "animation": {
             "view": "full",
             "actors": [
@@ -264,6 +267,7 @@
             "Mitte: Lauf an, sobald die Annahme Richtung Zuspielerin fliegt.",
             "Schlag den Ball am Mittelblock vorbei in die Feldmitte des Gegners."
           ],
+          "captions": ["Mitte: knapp über Kopfhöhe stellen", "Mitte: Start mit der Annahme", "Am Mittelblock vorbei"],
           "animation": {
             "view": "full",
             "actors": [
@@ -329,6 +333,7 @@
             "Hinterfeld: Absprung hinter der Linie, Ball vor dem Körper treffen und tief ins Feld schlagen.",
             "Wer gerade nicht angreift, läuft trotzdem an und bindet den Block."
           ],
+          "captions": ["Zuspielerin: Angreifer wechseln", "Hinterfeld: hinter der Linie, tief", "Ohne Ball trotzdem anlaufen"],
           "animation": {
             "view": "full",
             "actors": [
@@ -400,6 +405,7 @@
             "Mitte: Sei in der Luft, wenn der Ball die Hände der Zuspielerin verlässt.",
             "Schau vor dem Schlag auf den Block: Wo ist die Lücke zwischen den Händen?"
           ],
+          "captions": ["Schnelle Mitte öffnet außen", "Mitte: beim Zuspiel in der Luft", "Lücke zwischen den Händen suchen"],
           "animation": {
             "view": "full",
             "actors": [

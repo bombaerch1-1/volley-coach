@@ -86,6 +86,7 @@
             "Beug das hintere Knie, bis das Ziehen tiefer zur Ferse wandert.",
             "Heb die Fersen in 3 s an und lass sie in 3 s wieder sinken."
           ],
+          "captions": ["Hintere Ferse in den Boden", "Knie beugen – Zug zur Ferse", "3 s heben, 3 s senken"],
           "animation": {
             "view": "hall",
             "noNet": true,
@@ -283,6 +284,7 @@
             "Ferse bleibt am Boden – sobald sie abhebt, ist dein Abstand gefunden.",
             "Lass im Kniestand das Gewicht langsam über den vorderen Fuß wandern."
           ],
+          "captions": ["Knie über die zweite Zehe zur Wand", "Ferse bleibt am Boden", "Gewicht langsam nach vorn"],
           "animation": {
             "view": "hall",
             "noNet": true,
@@ -446,6 +448,7 @@
             "Sink auf einem Bein so langsam ab, dass du bis vier zählen kannst.",
             "Lass die Fersen am Ende schwer unter die Kante hängen."
           ],
+          "captions": ["Beidbeinig hoch", "Einbeinig runter, bis vier zählen", "Fersen schwer hängen lassen"],
           "intensity": 3,
           "animation": {
             "view": "hall",
@@ -671,6 +674,7 @@
             "Atme so lange aus, bis die Welle ganz zurückgegangen ist.",
             "Sag ein Wort, das dein Training heute beschreibt."
           ],
+          "captions": ["Einatmen: Bauch hebt sich", "Lang ausatmen", "Ein Wort zum Training"],
           "animation": {
             "view": "hall",
             "noNet": true,
@@ -852,6 +856,7 @@
             "Spür nach, wie schwer deine Schultern auf der Matte liegen.",
             "Nenne deinem Partner eine konkrete Aktion: wann, wo, was."
           ],
+          "captions": ["5 s Faust – ganz loslassen", "Schultern schwer auf der Matte", "Eine Aktion nennen: wann, wo, was"],
           "animation": {
             "view": "hall",
             "noNet": true,
@@ -995,6 +1000,7 @@
             "Moderation: Erst alle sammeln, dann gemeinsam ein Ziel auswählen.",
             "Sprich über eure Aktionen im Spiel, nicht über einzelne Personen."
           ],
+          "captions": ["Ziel muss zählbar sein", "Erst sammeln, dann wählen", "Über Aktionen, nicht über Personen"],
           "animation": {
             "view": "hall",
             "noNet": true,
@@ -1264,6 +1270,7 @@
             "Füße bleiben fest am Boden wie angeklebt – die Drehung kommt aus der Brust.",
             "Atme in der Drehung aus und gib den Ball ruhig weiter."
           ],
+          "captions": ["Drehen, Blick über die Schulter", "Füße fest, Brust dreht", "Ausatmen und Ball weitergeben"],
           "animation": {
             "view": "hall",
             "noNet": true,
@@ -1453,6 +1460,7 @@
             "Führ das Bein so langsam, als würdest du ein volles Glas tragen.",
             "Das untere Bein bleibt lang auf der Matte liegen."
           ],
+          "captions": ["Sag „halten“, wenn es zieht", "Bein ganz langsam führen", "Unteres Bein bleibt lang"],
           "animation": {
             "view": "hall",
             "noNet": true,
@@ -1583,6 +1591,7 @@
             "Lass danach ganz los und atme lang aus.",
             "Partner: Geh erst weiter, wenn die liegende Person ausgeatmet hat."
           ],
+          "captions": ["5 s sanft gegen die Hand", "Loslassen, lang ausatmen", "Partner: erst nach dem Ausatmen weiter"],
           "animation": {
             "view": "hall",
             "noNet": true,

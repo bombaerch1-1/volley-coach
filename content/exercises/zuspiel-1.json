@@ -61,6 +61,7 @@
             "Schick den Ball wie durch ein Fenster schräg nach oben zum Partner.",
             "Der Ball landet in den Händen deines Partners, ohne dass er einen Schritt machen muss."
           ],
+          "captions": ["Ball über der Stirn, stehen", "Durchs Fenster schräg nach oben", "In die Hände, ohne Schritt"],
           "animation": {
             "view": "hall",
             "noNet": true,
@@ -91,9 +92,9 @@
               { "t": 4.5, "label": "Ball kurz und seitlich" }
             ],
             "wrong": {
-              "label": "Ohne Laufen: Ball wird neben dem Kopf gespielt",
+              "label": "Füße stehen: Ball neben dem Kopf",
               "moves": [],
-              "cues": [{ "t": 1.6, "d": 1.8, "text": "Füße bleiben stehen – der Ball kommt seitlich, das Zuspiel fliegt am Partner vorbei." }]
+              "cues": [{ "t": 1.6, "d": 1.8, "text": "Zuspiel fliegt am Partner vorbei" }]
             }
           }
         },
@@ -109,6 +110,7 @@
             "Sei zurück, bevor der Ball den höchsten Punkt erreicht.",
             "Der Ball fällt deinem Partner genau auf die Stirn."
           ],
+          "captions": ["Hoch – Zeit fürs Hütchen", "Zurück vor dem Scheitelpunkt", "Genau auf die Stirn"],
           "animation": {
             "view": "hall",
             "noNet": true,
@@ -160,6 +162,7 @@
             "Der Kontrollball steigt senkrecht über dir – dann stehst du richtig.",
             "Spiel den Ball hoch über die Netzkante genau zu deinem Partner."
           ],
+          "captions": ["Ausholen lesen: kurz oder lang?", "Kontrollball senkrecht über dir", "Hoch übers Netz zum Partner"],
           "animation": {
             "view": "full",
             "actors": [
@@ -253,6 +256,7 @@
             "Steh so, dass du die Antenne auf Position 4 vor dir siehst.",
             "Spiel den Ball 2 m über die Netzkante – er fällt fast senkrecht in den Reifen."
           ],
+          "captions": ["Früh in der Zone sein", "Antenne auf Position 4 vor dir", "2 m übers Netz, steil in den Reifen"],
           "animation": {
             "view": "half",
             "actors": [
@@ -279,9 +283,9 @@
             ],
             "marks": [{ "t": 1.0, "label": "Ball verlässt Hinterfeld: los" }],
             "wrong": {
-              "label": "Zuspielerin bleibt auf Position 2 stehen",
+              "label": "Zuspielerin bleibt auf Position 2",
               "moves": [],
-              "cues": [{ "t": 2.0, "d": 1.8, "text": "Der Ball kommt seitlich zur Zuspielerin – das Zuspiel nach 4 wird zu lang und driftet." }]
+              "cues": [{ "t": 2.0, "d": 1.8, "text": "Zuspiel nach 4 driftet, zu lang" }]
             }
           }
         },
@@ -297,6 +301,7 @@
             "Der Ball fällt 1 m vom Netz entfernt vor der Antenne auf Position 4.",
             "Jeder Ball gleich hoch – F soll nicht laufen müssen."
           ],
+          "captions": ["Zuspiel – Netz – zurück in die Zone", "1 m vom Netz, vor die Antenne", "Immer gleiche Höhe"],
           "animation": {
             "view": "half",
             "actors": [
@@ -344,6 +349,7 @@
             "Je weiter du vom Netz weg bist, desto höher und weiter nach vorn muss der Ball fliegen.",
             "Der Ball landet genau bei F, egal wo du gestanden hast."
           ],
+          "captions": ["Erst zum Ball, dann ausrichten", "Weiter weg: höher spielen", "Der Ball landet immer bei F"],
           "animation": {
             "view": "half",
             "actors": [
@@ -443,6 +449,7 @@
             "Steh in der Zone so, dass du Annahme und Position 4 gleichzeitig im Blick hast.",
             "Der Ball fällt in den Reifen, ohne dass F einen Schritt macht."
           ],
+          "captions": ["Start: Trainer lässt los", "Annahme und Position 4 im Blick", "In den Reifen, F steht"],
           "animation": {
             "view": "full",
             "actors": [
@@ -469,9 +476,9 @@
             ],
             "marks": [{ "t": 1.0, "label": "Wurf = Startsignal" }],
             "wrong": {
-              "label": "Zuspielerin startet erst bei der Annahme",
+              "label": "Start erst bei der Annahme",
               "moves": [{ "a": "Z", "t": 3.5, "to": [1.5, 0.8], "style": "run", "d": 0.7 }],
-              "cues": [{ "t": 3.4, "d": 1.8, "text": "Zu spät gestartet: Zuspiel aus dem Laufen, der Ball kommt ungenau nach 4." }]
+              "cues": [{ "t": 3.4, "d": 1.8, "text": "Zuspiel aus dem Laufen: ungenau" }]
             }
           }
         },
@@ -487,6 +494,7 @@
             "Der höchste Punkt des Balls liegt etwa über Position 3 – von dort fällt er steil vor die Antenne.",
             "Gleiche Höhe bei jedem Ball – so kann die Angreiferin ihren Anlauf immer gleich timen."
           ],
+          "captions": ["Mit dem Aufschlag los, dann stehen", "Scheitel über Position 3", "Immer gleiche Höhe"],
           "animation": {
             "view": "full",
             "actors": [
@@ -531,6 +539,7 @@
             "Halbhoch zur Mitte: Der Ball steht kurz über der ausgestreckten Schlaghand der Mitte.",
             "Bei schlechter Annahme hoch und vom Netz weg nach 4 – Sicherheit vor Tempo."
           ],
+          "captions": ["Annahme gut? Mitte ist frei", "Mitte: kurz über der Schlaghand", "Schlechte Annahme: hoch nach 4"],
           "animation": {
             "view": "full",
             "actors": [

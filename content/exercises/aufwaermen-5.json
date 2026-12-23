@@ -47,6 +47,7 @@
           "regression": "Nur drei Personen laufen, die anderen sagen die Wege an.",
           "constraints": ["Runde 1 im Gehen, dann Trab", "Kein Sprung", "Nach jeder Runde rotieren"],
           "coachingPoints": ["Zeig mit den Händen, wo der Ball jetzt ist.", "Bleib stehen, wenn der Ball gespielt würde.", "Sag laut, was du gerade tust."],
+          "captions": ["Hände zeigen: Wo ist der Ball?", "Beim Kontakt stehen", "Laut sagen, was du tust"],
           "intensity": 3,
           "animation": {
             "view": "half",
@@ -89,6 +90,7 @@
             "Block: Kommt gleichzeitig an und springt zusammen.",
             "Abwehr: Steh, wenn der Schlag käme."
           ],
+          "captions": ["Zuspieler: Seite laut ansagen", "Block: gemeinsam ankommen, springen", "Abwehr: beim Schlag stehen"],
           "intensity": 4,
           "animation": {
             "view": "full",
@@ -145,6 +147,7 @@
             "Beim Lob schließt der Läufer den Raum hinter dem Block.",
             "Sprich mit deinen Nachbarn, während du läufst."
           ],
+          "captions": ["Ansage hören – sofort los", "Lob: Läufer hinter den Block", "Beim Laufen sprechen"],
           "intensity": 6,
           "interval": {"work": 60, "rest": 30, "rounds": 3},
           "animation": {

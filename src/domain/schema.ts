@@ -263,6 +263,8 @@ export const Variant = z.object({
   /** Regeln/Constraints dieser Variante */
   constraints: z.array(z.string()).default([]),
   coachingPoints: z.array(z.string().min(5)).min(1).max(3),
+  /** Kurzform je Coaching-Punkt für die Leiste unter der Animation (Stichpunkt, eine Zeile) */
+  captions: z.array(z.string().max(40)).max(3).optional(),
   durationMin: z.number().positive().optional(),
   intensity: z.number().int().min(1).max(10).optional(),
   /** abweichende Timer-Vorgabe dieser Variante */

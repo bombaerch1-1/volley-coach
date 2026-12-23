@@ -52,6 +52,7 @@
             "Triff den Ball unten-hinten, damit er im Bogen über die Netzkante steigt.",
             "Der Ball soll so ankommen, dass dein Partner ohne Schritt fangen kann."
           ],
+          "captions": ["Ziel: Partner, nicht das Netz", "Unten-hinten treffen, hoher Bogen", "Partner fängt ohne Schritt"],
           "durationMin": 5,
           "animation": {
             "view": "full",
@@ -99,6 +100,7 @@
             "Triff den Ball am höchsten Punkt, den du gestreckt erreichst – kurz und hörbar.",
             "Ziel ist der Oberkörper deines Partners: Der Ball fliegt gerade auf ihn zu."
           ],
+          "captions": ["Ballwurf: eine Fußlänge vor dir", "Am höchsten Punkt, kurz und hörbar", "Gerade auf den Partner"],
           "durationMin": 5,
           "animation": {
             "view": "full",
@@ -130,14 +132,14 @@
               { "t": 2.4, "label": "Partner fängt: „gerade“" }
             ],
             "wrong": {
-              "label": "Ballwurf über den Kopf: Ball wird hinter dem Körper getroffen und fliegt ins Aus",
+              "label": "Treffpunkt hinter dem Kopf",
               "touches": [
                 { "t": 1.0, "a": "S1", "act": "serve", "to": [2.4, -10.6], "d": 1.9 },
                 { "t": 2.2, "a": "S2", "act": "serve", "b": "b2" },
                 { "t": 3.7, "a": "P2", "act": "catch", "b": "b2" }
               ],
               "cues": [
-                { "t": 1.0, "d": 2.0, "text": "Treffpunkt hinter dem Kopf: Der Ball steigt steil und landet hinter der Grundlinie." }
+                { "t": 1.0, "d": 2.0, "text": "Ball steigt steil und fliegt ins Aus" }
               ]
             }
           }
@@ -154,6 +156,7 @@
             "Triff den Ball hoch, damit er flach über die Netzkante fliegt.",
             "Nach dem Schlag direkt ins Feld laufen – der Ballwechsel beginnt jetzt."
           ],
+          "captions": ["Vor dem Wurf: Annehmende ansehen", "Hoch treffen, flach übers Netz", "Nach dem Schlag sofort ins Feld"],
           "durationMin": 5,
           "animation": {
             "view": "full",
@@ -237,6 +240,7 @@
             "Der Ball fliegt in einer ruhigen Kurve über die Netzmitte in die hintere Zone.",
             "Zähl laut – nur Bälle im Zielfeld zählen."
           ],
+          "captions": ["Zielpunkt vorher ansehen", "Ruhiger Bogen über die Netzmitte", "Laut zählen: nur Treffer"],
           "durationMin": 4,
           "animation": {
             "view": "full",
@@ -280,6 +284,7 @@
             "Der Ballwurf ist bei jedem Ziel gleich – nur die Richtung zum Ziel ändert sich.",
             "Zone 1 liegt diagonal, Zone 5 die Linie entlang – such dir die Stelle über dem Netz, durch die der Ball fliegt."
           ],
+          "captions": ["Matte wählen und ansehen", "Ballwurf bleibt immer gleich", "Zone 1 diagonal – Zone 5 longline"],
           "durationMin": 4,
           "animation": {
             "view": "full",
@@ -308,14 +313,14 @@
               { "t": 7.65, "label": "Zone 5: Serie komplett" }
             ],
             "wrong": {
-              "label": "Ziel nicht angepeilt: Aufschläge streuen zwischen die Matten",
+              "label": "Ziel nicht angeschaut",
               "touches": [
                 { "t": 1.0, "a": "S", "act": "serve", "to": [-1.5, -5.2], "d": 1.45 },
                 { "t": 3.6, "a": "S", "act": "serve", "b": "b2", "to": [1.8, -8.8], "d": 1.5 },
                 { "t": 6.2, "a": "S", "act": "serve", "b": "b3", "to": [4.1, -5.4], "d": 1.45 }
               ],
               "cues": [
-                { "t": 0.1, "d": 2.0, "text": "Blick nur am Ball, kein Zielbild: Die Bälle landen zufällig im Feld." }
+                { "t": 0.1, "d": 2.0, "text": "Bälle landen zufällig im Feld" }
               ]
             }
           }
@@ -332,6 +337,7 @@
             "Kurze Ziele: Ball weich treffen, er fällt hinter der Netzkante steil ab.",
             "Lange Ziele: Ball flach über die Netzkante, die Matte ist das Ende der Flugbahn."
           ],
+          "captions": ["Gleicher Wurf, neues Ziel", "Kurz: weich treffen", "Lang: flach übers Netz"],
           "durationMin": 4,
           "intensity": 4,
           "animation": {
@@ -416,9 +422,10 @@
           "constraints": ["Ball muss unter der Zauberschnur durch", "Partner ruft „flattert“ oder „dreht“", "Aufschlag aus 6 m"],
           "coachingPoints": [
             "Der Ball fliegt flach zwischen Netzkante und Schnur hindurch.",
-            "Treffe den Ball genau in der Mitte, sodass er ohne Drehung fliegt.",
+            "Triff den Ball genau in der Mitte, sodass er ohne Drehung fliegt.",
             "Der Ball soll beim Partner noch leicht steigen oder wackeln – das ist dein Erfolg."
           ],
+          "captions": ["Flach zwischen Netz und Schnur", "Mitte treffen – keine Drehung", "Ball wackelt? Erfolg!"],
           "durationMin": 5,
           "animation": {
             "view": "full",
@@ -447,13 +454,13 @@
               { "t": 2.1, "label": "Ruf: „flattert!“" }
             ],
             "wrong": {
-              "label": "Hoher Bogen mit Vorwärtsdrehung: Ball fliegt über die Schnur",
+              "label": "Hoher Bogen mit Vorwärtsdrehung",
               "touches": [
                 { "t": 1.0, "a": "S", "act": "serve" },
                 { "t": 2.6, "a": "P", "act": "catch" }
               ],
               "cues": [
-                { "t": 1.2, "d": 1.6, "text": "Hoher Bogen über die Schnur: Der Ball dreht und ist für die Annahme leicht zu berechnen." }
+                { "t": 1.2, "d": 1.6, "text": "Leicht zu berechnen für die Annahme" }
               ]
             }
           }
@@ -470,6 +477,7 @@
             "Ziel ist der Körper der Annehmenden: Sie soll sich bewegen müssen.",
             "Nach dem Schlag ins Feld laufen und die Annahme beobachten – wie reagiert sie?"
           ],
+          "captions": ["Flach durchs Fenster", "Ziel: Körper der Annehmenden", "Danach ins Feld, Annahme beobachten"],
           "durationMin": 5,
           "animation": {
             "view": "full",
@@ -513,6 +521,7 @@
             "Ziel ist die Lücke zwischen den beiden Annehmenden.",
             "Beobachte die Annahme: Muss die Fängerin laufen, war dein Aufschlag gut."
           ],
+          "captions": ["Höchster Punkt vor dem Netz", "Ziel: Lücke zwischen beiden", "Sie muss laufen? Gut!"],
           "durationMin": 5,
           "intensity": 5,
           "animation": {

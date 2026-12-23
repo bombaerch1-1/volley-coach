@@ -538,7 +538,7 @@ function CameraRig({ preset, view, bounds, direction, playback }: { preset: Came
       const spanX = bounds.maxX - bounds.minX;
       const spanY = bounds.maxY - bounds.minY;
       const dir = preset === 'bird' ? DIRS.bird : aspect >= 1 ? (spanY >= spanX * 0.8 ? DIRS.trainerSide : DIRS.trainerEnd) : spanY >= spanX * 1.25 ? DIRS.trainerEnd : DIRS.trainerSide;
-      const fit = fitCamera(bounds, dir, fov, aspect, preset === 'bird' ? 0 : 0.14);
+      const fit = fitCamera(bounds, dir, fov, aspect, 0);
       to = fit.pos;
       tTo = fit.target;
     }

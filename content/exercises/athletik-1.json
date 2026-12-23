@@ -55,6 +55,7 @@
             "Friere die Landung ein wie auf einem Foto.",
             "Drück den Boden beim Absprung kraftvoll weg."
           ],
+          "captions": ["Leise landen wie eine Katze", "Landung einfrieren", "Boden kraftvoll wegdrücken"],
           "intensity": 5,
           "animation": {
             "view": "hall",
@@ -111,7 +112,7 @@
               { "t": 5.3, "label": "Zweiter Sprung" }
             ],
             "wrong": {
-              "label": "Steife Landung ohne Halt: sofort aufrecht, hohe Belastung für Knie und Sehnen",
+              "label": "Steife Landung, kein Halt",
               "poses": [
                 { "t": 0.5, "a": "P1", "pose": "squat", "d": 0.8 },
                 { "t": 1.3, "a": "P1", "pose": "jump", "d": 0.8 },
@@ -133,7 +134,7 @@
                 { "t": 2.5, "a": "P4", "pose": "stand", "d": 0.6 },
                 { "t": 3.1, "a": "P4", "pose": "jump", "d": 0.8 }
               ],
-              "cues": [{ "t": 2.1, "d": 2.2, "text": "Kein Abfedern, kein Halt: Die Landung ist laut und die Beinachse unkontrolliert." }]
+              "cues": [{ "t": 2.1, "d": 2.2, "text": "Laut – hohe Last für Knie und Sehnen" }]
             }
           }
         },
@@ -149,6 +150,7 @@
             "Stoppe auf der Landung, als würdest du auf einer Eisfläche stehen bleiben.",
             "Der nächste Sprung startet erst, wenn du ruhig stehst."
           ],
+          "captions": ["Leise landen, Linie hinter dir", "Stopp wie auf Eis", "Erst ruhig stehen, dann springen"],
           "intensity": 6,
           "animation": {
             "view": "hall",
@@ -239,6 +241,7 @@
             "Lande auf derselben Stelle, an der du abgesprungen bist.",
             "Nach der Landung zurück zum Hütchen, als käme schon der nächste Ball."
           ],
+          "captions": ["Hoch zur Decke", "Absprung = Landung", "Sofort zurück zum Hütchen"],
           "intensity": 7,
           "animation": {
             "view": "hall",
@@ -345,6 +348,7 @@
             "Hüpf so leise wie ein Tischtennisball.",
             "Bleib auf der Stelle, als stündest du in einem kleinen Reifen."
           ],
+          "captions": ["Heiße Herdplatte: ganz kurz berühren", "Leise wie ein Tischtennisball", "Auf der Stelle bleiben"],
           "intensity": 6,
           "animation": {
             "view": "hall",
@@ -378,7 +382,7 @@
             "cues": [
               { "t": 1.0, "d": 2.0, "cp": 0, "a": "P1" },
               { "t": 3.2, "d": 1.4, "cp": 1, "a": "P4" },
-              { "t": 6.4, "d": 1.8, "text": "Regression: schnelles Fersenheben, gleiche Zeit", "a": "P3" }
+              { "t": 6.4, "d": 1.8, "text": "Leichter: schnelles Fersenheben", "a": "P3" }
             ],
             "marks": [
               { "t": 0.5, "label": "Serie 10 s" },
@@ -398,6 +402,7 @@
             "Der Boden ist heiß – raus, sobald du ihn spürst.",
             "Halte den Blick auf dem Hütchen vor dir, nicht auf den Füßen."
           ],
+          "captions": ["Über die Linie, nie darauf", "Boden heiß – sofort wieder hoch", "Blick zum Hütchen, nicht zu den Füßen"],
           "intensity": 7,
           "animation": {
             "view": "hall",
@@ -479,10 +484,11 @@
           "regression": "Nur zwei Hütchen, Zwischenhüpfer erlaubt, Blocksprung halbhoch.",
           "constraints": ["Kein Zwischenhüpfer zwischen den Hütchen", "Blocksprung direkt aus dem letzten Kontakt", "Höchstens 30 Bodenkontakte"],
           "coachingPoints": [
-            "Fliege über die Hütchen, ohne den Boden zu „kleben“.",
+            "Fliege über die Hütchen, ohne am Boden zu kleben.",
             "Der letzte Kontakt katapultiert dich nach oben.",
             "Lande nach dem Blocksprung leise und bleib stehen."
           ],
+          "captions": ["Kurzer Bodenkontakt", "Letzter Kontakt: hoch hinaus", "Leise landen und stehen"],
           "intensity": 8,
           "animation": {
             "view": "hall",
@@ -611,6 +617,7 @@
             "Stopp am Hütchen, als käme dort der Ball.",
             "Starte auf den ersten Laut, nicht auf das ganze Wort."
           ],
+          "captions": ["Boden nach hinten wegdrücken", "Am Hütchen stoppen wie am Ball", "Start auf den ersten Laut"],
           "intensity": 6,
           "animation": {
             "view": "hall",
@@ -659,7 +666,7 @@
               { "t": 2.4, "label": "Abstoppen in Abwehrstellung" }
             ],
             "wrong": {
-              "label": "Fehlschritt: erst zurück ausholen, dann laufen – der Antritt kommt spät",
+              "label": "Erst zurück ausgeholt, dann gelaufen",
               "moves": [
                 { "a": "P1", "t": 1.6, "to": [-3, 7.3], "style": "walk", "d": 0.4 },
                 { "a": "P1", "t": 2.0, "to": [-3, 4.2], "style": "run", "d": 1.1 },
@@ -681,7 +688,7 @@
                 { "t": 0.3, "a": "P4", "pose": "stand", "d": 1.3 },
                 { "t": 1.4, "a": "T", "pose": "point", "d": 0.8 }
               ],
-              "cues": [{ "t": 1.6, "d": 2.0, "text": "Aufrecht und mit Ausholschritt: rund 0,3 s Zeitverlust – in der Abwehr oft der ganze Ball." }]
+              "cues": [{ "t": 1.6, "d": 2.0, "text": "Rund 0,3 s verloren" }]
             }
           }
         },
@@ -697,6 +704,7 @@
             "Der erste Schritt zeigt schon zum Hütchen.",
             "Bremse so, dass du am Hütchen sofort wieder spielen könntest."
           ],
+          "captions": ["Hand des Trainers lesen", "Erster Schritt zum Hütchen", "Bremsen – sofort spielbereit"],
           "intensity": 7,
           "animation": {
             "view": "hall",
@@ -763,6 +771,7 @@
             "Der erste Blick geht zur Hand des Trainers.",
             "Gewonnen hat, wer am Hütchen spielbereit steht, nicht wer vorbeirennt."
           ],
+          "captions": ["Hoch wie eine gespannte Feder", "Erster Blick: Trainerhand", "Spielbereit stehen gewinnt"],
           "intensity": 8,
           "animation": {
             "view": "hall",
@@ -866,6 +875,7 @@
             "Bremse mit vielen kleinen Schritten.",
             "Halte deinen Blick immer dorthin, wo das Netz wäre."
           ],
+          "captions": ["Ankommen wie vor einem Bagger", "Bremsen: viele kleine Schritte", "Blick immer zum Netz"],
           "intensity": 6,
           "animation": {
             "view": "hall",
@@ -929,6 +939,7 @@
             "Bleib beim Richtungswechsel so tief wie ein Tischtennisspieler.",
             "Zieh nach jedem Hütchen sofort in die neue Richtung."
           ],
+          "captions": ["Eng um die Hütchen", "Tief bleiben beim Wenden", "Sofort in die neue Richtung"],
           "intensity": 8,
           "animation": {
             "view": "hall",
@@ -996,6 +1007,7 @@
             "Berühre den Boden, als würdest du einen flachen Ball retten.",
             "Komm in die Mitte zurück, bevor der nächste Ruf kommt."
           ],
+          "captions": ["Start beim ersten Laut", "Tief – Hand an den Boden", "Vor dem nächsten Ruf zurück"],
           "intensity": 8,
           "animation": {
             "view": "hall",

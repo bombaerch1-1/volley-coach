@@ -29,6 +29,7 @@ export function checkExercise(ex: Exercise): ContentIssue[] {
   const w = ex.id;
   ex.variants.forEach((v, i) => {
     if (v.level !== DIFFICULTIES[i]) out.push({ level: 'error', where: w, message: `Variante ${i + 1} muss "${DIFFICULTIES[i]}" sein, ist "${v.level}"` });
+    if (v.captions && v.captions.length !== v.coachingPoints.length) out.push({ level: 'error', where: `${w}/${v.level}`, message: `captions: ${v.captions.length} Kurzformen für ${v.coachingPoints.length} Coaching-Punkte` });
     for (const c of v.animation.cues) {
       if (c.cp !== undefined && c.cp >= v.coachingPoints.length) {
         out.push({ level: 'error', where: `${w}/${v.level}`, message: `Cue verweist auf Coaching-Punkt ${c.cp}, vorhanden: ${v.coachingPoints.length}` });

@@ -104,6 +104,7 @@
             "Such vor dem Wurf die freie Ecke im gegnerischen Feld.",
             "Beim Signal sofort wechseln: Sieger nach rechts, Verlierer nach links."
           ],
+          "captions": ["Ball 1 hoch zum Partner", "Vor dem Wurf: freie Ecke suchen", "Signal: Sieger rechts, Verlierer links"],
           "animation": {
             "view": "full",
             "actors": [
@@ -459,6 +460,7 @@
             "Dritter Kontakt mit Ziel: freie Ecke oder kurz hinter das Netz.",
             "Neue Gegner: Beobachte die ersten zwei Ballwechsel, wo ihr Feld offen ist."
           ],
+          "captions": ["Ohne Annahme: zuspielen", "Ball 3: freie Ecke oder kurz", "Neue Gegner: Lücken beobachten"],
           "animation": {
             "view": "full",
             "actors": [
@@ -867,6 +869,7 @@
             "Nach Block oder Abwehr sofort neu ordnen: Wer nicht stellt, läuft an.",
             "Herausforderer: Aufschlag auf die Person, die danach angreifen will."
           ],
+          "captions": ["Block vor dir? Shot in die Tiefe", "Sofort ordnen: stellen oder anlaufen", "Aufschlag auf die Angreiferin"],
           "animation": {
             "view": "full",
             "actors": [
@@ -1351,6 +1354,7 @@
             "Wer nicht spielt, dreht sich zum Ball und bereitet den nächsten Kontakt vor.",
             "Sprich nach jedem Punkt kurz mit deinem Partner: Was machen wir beim nächsten Ball?"
           ],
+          "captions": ["Früh „Ich“ rufen", "Ohne Ball: zudrehen, vorbereiten", "Nach dem Punkt kurz absprechen"],
           "animation": {
             "view": "full",
             "actors": [
@@ -1619,6 +1623,7 @@
             "Ruf früh und laut; wer nicht ruft, macht Platz.",
             "Wer nicht annimmt, ruft „Hoch!“, wenn der Ball angreifbar ist."
           ],
+          "captions": ["Vor dem Aufschlag: Naht klären", "Kein Ruf? Platz machen", "Angreifbar? Ruf „Hoch!“"],
           "animation": {
             "view": "full",
             "actors": [
@@ -1914,6 +1919,7 @@
             "Abwehr: Ruf „Diagonale!“ bzw. „Linie!“ zurück und steh dort tief, bevor geschlagen wird.",
             "Nach der Abwehr: „Hoch!“ und gemeinsam den Gegenangriff aufbauen."
           ],
+          "captions": ["Netz: Handzeichen vor dem Zuspiel", "„Linie!“ oder „Diagonale!“, tief stehen", "„Hoch!“ – gemeinsam kontern"],
           "animation": {
             "view": "full",
             "actors": [
@@ -2281,6 +2287,7 @@
             "Drei Kontakte: Annahme, Zuspiel, Angriff – auch wenn der Ball schon nach dem zweiten Kontakt hinüber könnte.",
             "Nach dem eigenen Ballkontakt sofort wieder bereit für den nächsten Ball."
           ],
+          "captions": ["Ball 1 hoch in die Mitte", "Drei Kontakte nutzen", "Nach dem Kontakt sofort bereit"],
           "animation": {
             "view": "full",
             "actors": [
@@ -2579,6 +2586,7 @@
             "Block und Abwehr absprechen: Wer macht die Linie zu, wer steht diagonal?",
             "Nach der Abwehr den Ball hoch zur Zuspielerin – Ruhe vor Tempo."
           ],
+          "captions": ["Aufschlagziel Pos. 1: hinten rechts", "Absprechen: Linie oder Diagonale", "Hoch zur Zuspielerin – Ruhe"],
           "animation": {
             "view": "full",
             "actors": [
@@ -2932,6 +2940,7 @@
             "Zuspielerin: Bei knappem Stand den Ball dorthin, wo heute am meisten gepunktet wurde.",
             "Block: Mitte liest und schließt nach außen – lieber geschlossen als zu früh gesprungen."
           ],
+          "captions": ["Schluss: sicher ins Ziel", "Zuspiel: wo heute gepunktet wurde", "Block: lesen, schließen, nicht zu früh"],
           "animation": {
             "view": "full",
             "actors": [

@@ -89,6 +89,7 @@
             "Male beim Gehen mit den Fingerspitzen große Kreise in die Luft.",
             "Atme so lange aus, als würdest du eine Kerzenflamme sanft zum Flackern bringen."
           ],
+          "captions": ["Locker: Reden muss möglich sein", "Große Kreise mit den Fingern", "Lange ausatmen"],
           "animation": {
             "view": "hall",
             "noNet": true,
@@ -282,6 +283,7 @@
             "Zähl laut mit, wenn du den Ball spielst.",
             "Lass nach deinem Kontakt die Arme in einem großen Kreis nach hinten schwingen."
           ],
+          "captions": ["Hoch über die Stirn gegenüber", "Laut mitzählen", "Danach: Arme groß nach hinten"],
           "animation": {
             "view": "hall",
             "noNet": true,
@@ -431,6 +433,7 @@
             "Steh beim Kontakt kurz still, dann geh weiter.",
             "Halte den Ball so hoch, dass ihr nie laufen müsst."
           ],
+          "captions": ["Vor den Partner in Gehrichtung", "Beim Kontakt stehen, dann gehen", "Hoch – niemand muss laufen"],
           "animation": {
             "view": "hall",
             "noNet": true,
@@ -660,6 +663,7 @@
             "Schieb dein Gesäß nach hinten, als wolltest du eine Tür hinter dir zudrücken.",
             "Lass das Ziehen mit jedem langen Ausatmen etwas weicher werden."
           ],
+          "captions": ["Ferse zum Gesäß, Knie zum Boden", "Gesäß nach hinten schieben", "Mit dem Ausatmen lösen"],
           "animation": {
             "view": "hall",
             "noNet": true,
@@ -928,6 +932,7 @@
             "Zieh am Band, bis dein Bein wie eine lange Schiene zur Decke zeigt.",
             "Lass im Schmetterlingssitz die Knie schwer Richtung Matte sinken."
           ],
+          "captions": ["Becken aufrichten, Hüfte vor", "Bein lang zur Decke", "Knie schwer sinken lassen"],
           "animation": {
             "view": "hall",
             "noNet": true,
@@ -1147,6 +1152,7 @@
             "Schieb beim Lösen die Hüfte ein kleines Stück weiter nach vorn.",
             "Wechsel die Seite, ohne aufzustehen – deine Hände bleiben auf der Matte."
           ],
+          "captions": ["5 s sanft drücken – loslassen", "Hüfte ein Stück weiter vor", "Seite wechseln, Hände bleiben"],
           "animation": {
             "view": "hall",
             "noNet": true,
@@ -1425,6 +1431,7 @@
             "Greif bei der Seitneige mit den Fingerspitzen über eine gedachte Netzkante.",
             "Male mit den Fingerspitzen große, langsame Kreise an die Hallenwand."
           ],
+          "captions": ["Schulterblatt tief, Arm quer", "Seitneige: über die Netzkante", "Große, langsame Kreise"],
           "animation": {
             "view": "hall",
             "noNet": true,
@@ -1655,6 +1662,7 @@
             "Dreh den Oberkörper von der Wand weg, bis die Brust vorn zieht.",
             "Schieb in der Kindhaltung die Fingerspitzen so weit nach vorn, wie es geht."
           ],
+          "captions": ["Nur das Gewicht der Hand wirkt", "Von der Wand wegdrehen", "Kindhaltung: Finger weit vor"],
           "animation": {
             "view": "hall",
             "noNet": true,
@@ -1883,6 +1891,7 @@
             "Notiere, wie weit die Hand auf beiden Seiten Richtung Matte kommt.",
             "Gib der Seite mit weniger Weg die zusätzlichen Durchgänge."
           ],
+          "captions": ["Sinken lassen bis „Stopp“", "Beide Seiten vergleichen", "Weniger Weg: mehr Durchgänge"],
           "animation": {
             "view": "hall",
             "noNet": true,

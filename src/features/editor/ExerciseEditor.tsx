@@ -300,7 +300,13 @@ export default function ExerciseEditor() {
               <Text label="Regression (leichter machen)" value={v.regression} area onChange={(regression) => setV({ regression })} />
             </div>
             <ListEdit label="Regeln / Constraints" items={v.constraints} min={0} onChange={(constraints) => setV({ constraints })} />
-            <ListEdit label="Coaching-Punkte (max. 3, externer Fokus)" items={v.coachingPoints} max={3} onChange={(coachingPoints) => setV({ coachingPoints })} />
+            <ListEdit label="Coaching-Punkte (max. 3, externer Fokus)" items={v.coachingPoints} max={3} onChange={(coachingPoints) => setV({ coachingPoints, captions: keepCaptions(v.coachingPoints, v.captions, coachingPoints) })} />
+            <div className="field">
+              Kurzform für die Leiste unter der Animation (max. 40 Zeichen; leer = voller Text)
+              {v.coachingPoints.map((cp, i) => (
+                <input key={i} className="input" maxLength={40} value={v.captions?.[i] ?? ''} placeholder={cp.slice(0, 40)} aria-label={`Kurzform zu Coaching-Punkt ${i + 1}`} onChange={(e) => setV({ captions: v.coachingPoints.map((_, k) => (k === i ? e.target.value : v.captions?.[k] ?? '')) })} />
+              ))}
+            </div>
             <div className="input-grid">
               <Num label="Dauer abweichend (min)" value={v.durationMin ?? 0} min={0} max={45} step={0.5} onChange={(n) => setV({ durationMin: n || undefined })} />
               <Num label="Beat (Schläge/min, 0 = aus)" value={v.bpm ?? 0} min={0} max={180} onChange={(n) => setV({ bpm: n ? Math.max(80, Math.min(180, n)) : undefined })} />
@@ -331,7 +337,7 @@ export default function ExerciseEditor() {
             </div>
           </div>
           <h2 className="h3">Animation „{v.name}“</h2>
-          <AnimationEditor key={vi} scene={v.animation} coachingPoints={v.coachingPoints} onChange={(animation) => setV({ animation })} />
+          <AnimationEditor key={vi} scene={v.animation} coachingPoints={v.coachingPoints} captions={v.captions} onChange={(animation) => setV({ animation })} />
         </section>
       )}
     </div>
@@ -354,6 +360,12 @@ function Num({ label, value, onChange, min, max, step = 1 }: { label: string; va
       <input className="input num" type="number" min={min} max={max} step={step} value={value} onChange={(e) => onChange(Math.max(min, Math.min(max, Number(e.target.value))))} />
     </label>
   );
+}
+
+/** Kurzformen beim Hinzufügen, Löschen und Ändern von Coaching-Punkten mitführen */
+function keepCaptions(before: string[], captions: string[] | undefined, after: string[]) {
+  if (!captions) return undefined;
+  return after.map((cp, i) => captions[before.indexOf(cp)] ?? (before.length === after.length ? captions[i] : undefined) ?? '');
 }
 
 function ListEdit({ label, items, onChange, min = 1, max = 10 }: { label: string; items: string[]; onChange: (v: string[]) => void; min?: number; max?: number }) {

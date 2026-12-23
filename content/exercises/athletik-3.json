@@ -54,6 +54,7 @@
             "Stopp, steh, spring – wie eine Rakete senkrecht nach oben.",
             "Lande leise auf derselben Stelle."
           ],
+          "captions": ["Hände über die Netzkante", "Stopp – steh – senkrecht hoch", "Leise auf derselben Stelle landen"],
           "intensity": 7,
           "animation": {
             "view": "full",
@@ -125,6 +126,7 @@
             "Deine Hände zeigen beim Laufen schon zur Netzkante.",
             "Lande so, dass du sofort zum nächsten Block weiterkannst."
           ],
+          "captions": ["Laufen – stehen – springen", "Hände schon zur Netzkante", "Landen und weiter"],
           "intensity": 8,
           "animation": {
             "view": "half",
@@ -169,14 +171,14 @@
               { "t": 7.25, "label": "Mitte" }
             ],
             "wrong": {
-              "label": "Aus dem Lauf in den Sprung: Der Spieler driftet seitlich und landet unkontrolliert",
+              "label": "Kein Stoppschritt: Sprung driftet",
               "moves": [
                 { "a": "M", "t": 0.5, "to": [-3.9, 0.3], "style": "crossover", "d": 1.85 },
                 { "a": "M", "t": 2.4, "to": [0.6, 0.3], "style": "crossover", "d": 1.85 },
                 { "a": "M", "t": 4.3, "to": [3.9, 0.3], "style": "crossover", "d": 1.85 },
                 { "a": "M", "t": 6.2, "to": [0, 0.5], "style": "crossover", "d": 1.85 }
               ],
-              "cues": [{ "t": 1.4, "d": 2.2, "text": "Kein Stoppschritt: Der Sprung geht schräg, die Landung trifft Netz oder Nachbarn." }]
+              "cues": [{ "t": 1.4, "d": 2.2, "text": "Landung trifft Netz oder Nachbarn" }]
             }
           }
         },
@@ -192,6 +194,7 @@
             "Spring mit ihm, nicht vor ihm.",
             "Lande leise und schließ zum Nachbarn auf."
           ],
+          "captions": ["Führungsspieler spiegeln", "Mit ihm springen, nicht vorher", "Leise landen, zum Nachbarn schließen"],
           "intensity": 9,
           "animation": {
             "view": "full",
@@ -298,6 +301,7 @@
             "Komm vor dem Ball an und steh, bevor du spielst.",
             "Spiel den Ball so hoch, dass dein Partner ihn bequem fängt."
           ],
+          "captions": ["Start: Ball verlässt die Hand", "Vor dem Ball da sein und stehen", "Hoch, bequem zu fangen"],
           "intensity": 7,
           "animation": {
             "view": "half",
@@ -352,7 +356,7 @@
               { "t": 2.3, "label": "Zurück zur Marke" }
             ],
             "wrong": {
-              "label": "Zu später Start: Ball wird aus dem Lauf seitlich gespielt und verspringt",
+              "label": "Zu später Start: im Laufen gespielt",
               "moves": [
                 { "a": "P1", "t": 1.5, "to": [-2.3, 5.6], "style": "run", "d": 0.6 },
                 { "a": "P1", "t": 2.4, "to": [-2.5, 7], "style": "walk", "d": 1.2 },
@@ -365,7 +369,7 @@
                 { "t": 1.6, "a": "W2", "act": "toss", "b": "b2" },
                 { "t": 2.6, "a": "P2", "act": "pass", "b": "b2", "to": [5.5, 6.5], "d": 1.2 }
               ],
-              "cues": [{ "t": 1.6, "d": 2.0, "text": "Start erst nach dem Wurf: Kontakt aus dem Laufen, der Ball fliegt seitlich weg." }]
+              "cues": [{ "t": 1.6, "d": 2.0, "text": "Ball fliegt seitlich weg" }]
             }
           }
         },
@@ -381,6 +385,7 @@
             "Dreh die Plattform zum Zielspieler, bevor der Ball kommt.",
             "Zurück in die Mitte, als käme sofort der nächste Angriff."
           ],
+          "captions": ["Wurfarm lesen – sofort los", "Plattform früh zum Ziel", "Sofort zurück zur Mitte"],
           "intensity": 8,
           "animation": {
             "view": "half",
@@ -444,6 +449,7 @@
             "Bleib beim Kontakt so tief, dass der Ball über deiner Plattform liegt.",
             "Spiel den Ball hoch in die Mitte des Feldes zur Zuspielerin."
           ],
+          "captions": ["Zwei explosive erste Schritte", "Tief unter den Ball", "Hoch in die Feldmitte"],
           "intensity": 9,
           "animation": {
             "view": "half",
@@ -548,6 +554,7 @@
             "Der Ball fliegt in einer geraden Linie zur Brust deines Partners.",
             "Fang den Ball weich wie ein rohes Ei."
           ],
+          "captions": ["Boden wegdrücken, Ball mitschieben", "Gerade zur Brust des Partners", "Weich fangen wie ein rohes Ei"],
           "intensity": 6,
           "animation": {
             "view": "hall",
@@ -590,13 +597,13 @@
               { "t": 1.6, "label": "Strecken + Stoßen" }
             ],
             "wrong": {
-              "label": "Wurf nur aus den Armen: Beine gestreckt, Ball fliegt kurz und flach",
+              "label": "Wurf nur aus den Armen",
               "poses": [],
               "touches": [
                 { "t": 1.6, "a": "A1", "act": "throw", "to": [-2.5, 4.6], "d": 0.7 },
                 { "t": 2.0, "a": "A2", "act": "throw", "b": "b2", "to": [2.5, 4.6], "d": 0.7 }
               ],
-              "cues": [{ "t": 1.2, "d": 2.0, "text": "Ohne Beinarbeit fehlt die Kraft: Der Ball erreicht den Partner nicht." }]
+              "cues": [{ "t": 1.2, "d": 2.0, "text": "Ball erreicht den Partner nicht" }]
             }
           }
         },
@@ -612,6 +619,7 @@
             "Spann dich wie ein Bogen, bevor der Ball fliegt.",
             "Der Ball landet genau in den Händen deines Partners."
           ],
+          "captions": ["Hüfte schnell zum Partner drehen", "Erst Spannung, dann Wurf", "Genau in die Hände"],
           "intensity": 7,
           "animation": {
             "view": "hall",
@@ -667,6 +675,7 @@
             "Drück den Boden so stark weg, dass du kurz abhebst.",
             "Lande leise und sprinte sofort los."
           ],
+          "captions": ["Weit werfen – bis auf die Tribüne", "Boden wegdrücken, kurz abheben", "Leise landen, sofort sprinten"],
           "intensity": 8,
           "animation": {
             "view": "hall",

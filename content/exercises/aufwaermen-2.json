@@ -54,6 +54,7 @@
             "Dein Knie zeigt bei der Landung zur Hütchenspitze.",
             "Friere die Landung 2 Sekunden ein wie eine Statue."
           ],
+          "captions": ["Ganz leise landen", "Knie zeigt zur Hütchenspitze", "2 Sekunden einfrieren"],
           "animation": {
             "view": "hall",
             "noNet": true,
@@ -99,7 +100,7 @@
               { "t": 1.3, "label": "Landung 2 s halten" }
             ],
             "wrong": {
-              "label": "Steife Landung mit Knie nach innen",
+              "label": "Steife Landung, Knie nach innen",
               "poses": [
                 { "t": 0.5, "a": "P1", "pose": "jump", "d": 0.8, "reps": 1 },
                 { "t": 0.5, "a": "P2", "pose": "jump", "d": 0.8, "reps": 1 },
@@ -119,8 +120,8 @@
                 { "t": 4.8, "a": "P4", "pose": "stand", "d": 2.0 }
               ],
               "cues": [
-                { "t": 1.3, "d": 2.2, "text": "Laute, steife Landung – Knie kippen nach innen: hohe Last für Kreuzband und Patellasehne.", "a": "P2" },
-                { "t": 4.8, "d": 1.8, "text": "Kein Abfedern über Hüfte und Knie, keine stabile Endposition.", "a": "P3" }
+                { "t": 1.3, "d": 2.2, "text": "Knie kippen nach innen: hohe Last", "a": "P2" },
+                { "t": 4.8, "d": 1.8, "text": "Kein Abfedern, kein stabiler Stand", "a": "P3" }
               ]
             }
           }
@@ -137,6 +138,7 @@
             "Halte dein Knie über dem Hütchen vor deinem Fuß.",
             "Steh nach der Landung still wie ein Flamingo."
           ],
+          "captions": ["Lautlos landen", "Knie über dem Hütchen", "Still stehen wie ein Flamingo"],
           "animation": {
             "view": "hall",
             "noNet": true,
@@ -199,6 +201,7 @@
             "Dein Knie zeigt beim Ausfallschritt dorthin, wohin dein Partner zeigt.",
             "Stopp im Ausfallschritt so stabil, dass dich niemand umschubsen könnte."
           ],
+          "captions": ["Leise landen – bereit fürs Zeichen", "Knie zeigt in Partnerrichtung", "Stabiler Stopp"],
           "animation": {
             "view": "hall",
             "noNet": true,
@@ -321,6 +324,7 @@
             "Drück dich oben so hoch, als wolltest du über eine Mauer schauen.",
             "Dein vorderes Knie zeigt beim Ausfallschritt auf deinen Partner."
           ],
+          "captions": ["Weit nach hinten setzen", "Oben ganz hoch drücken", "Vorderes Knie zum Partner"],
           "animation": {
             "view": "hall",
             "noNet": true,
@@ -352,10 +356,10 @@
               { "t": 6.4, "label": "Rollentausch" }
             ],
             "wrong": {
-              "label": "Kniebeuge und Ausfallschritt mit Knie nach innen",
+              "label": "Knie fällt nach innen",
               "cues": [
-                { "t": 0.8, "d": 2.2, "text": "Fersen heben ab, Knie kippen nach innen – Last wandert auf das Kniegelenk.", "a": "P1" },
-                { "t": 3.0, "d": 2.2, "text": "Vorderes Knie fällt nach innen: Partner zeigt mit dem Hütchen die richtige Linie.", "a": "P3" }
+                { "t": 0.8, "d": 2.2, "text": "Fersen heben ab, Knie kippen", "a": "P1" },
+                { "t": 3.0, "d": 2.2, "text": "Partner zeigt die richtige Linie", "a": "P3" }
               ]
             }
           }
@@ -372,6 +376,7 @@
             "Dein Körper bleibt ein gerades Brett vom Knie bis zum Kopf.",
             "Setz beim Ausfallschritt den Fuß auf eine gedachte Schiene, nicht auf ein Seil."
           ],
+          "captions": ["Nordics: langsam wie ein Baum", "Gerade vom Knie bis zum Kopf", "Ausfallschritt: hüftbreit"],
           "animation": {
             "view": "hall",
             "noNet": true,
@@ -432,6 +437,7 @@
             "Dein Knie bleibt beim Absenken über deinem zweiten Zeh.",
             "Bremse den Fall bei den Nordics bis tief in die Bewegung hinein."
           ],
+          "captions": ["Bank nur sanft antippen", "Knie über der zweiten Zehe", "Nordics: lange bremsen"],
           "animation": {
             "view": "hall",
             "noNet": true,
@@ -529,6 +535,7 @@
             "Drück dich nach dem Fangen so hoch, als wolltest du größer werden.",
             "Wirf so, dass der Ball genau vor dem Bauch deines Partners ankommt."
           ],
+          "captions": ["Fangen – freier Fuß bleibt oben", "Danach ganz hoch drücken", "Vor den Bauch des Partners werfen"],
           "animation": {
             "view": "hall",
             "noNet": true,
@@ -581,6 +588,7 @@
             "Halte die Matte unter dir so ruhig wie eine Wasseroberfläche.",
             "Wirf mal links, mal rechts – aber immer erreichbar."
           ],
+          "captions": ["Weit greifen, Mitte über dem Fuß", "Matte ruhig halten", "Links, rechts – aber erreichbar"],
           "animation": {
             "view": "hall",
             "noNet": true,
@@ -652,6 +660,7 @@
             "Spring nur so weit, dass du sofort stillstehen kannst.",
             "Fang den Ball, ohne die Linie mit dem freien Fuß zu berühren."
           ],
+          "captions": ["Leise auf dem Vorfuß landen", "Nur so weit, dass du stehst", "Fangen, ohne abzusetzen"],
           "animation": {
             "view": "hall",
             "noNet": true,
@@ -707,10 +716,10 @@
               { "t": 5.3, "label": "Ball nach der Serie" }
             ],
             "wrong": {
-              "label": "Landung auf der Ferse mit steifem Knöchel",
+              "label": "Landung auf der Ferse, steif",
               "cues": [
-                { "t": 0.9, "d": 1.6, "text": "Ferse zuerst, laut und steif: Das Sprunggelenk kann nicht abfedern und kippt leichter um.", "a": "H1" },
-                { "t": 2.8, "d": 1.6, "text": "Zu weite Hops – keine stabile Landung, freier Fuß muss abstützen.", "a": "H2" }
+                { "t": 0.9, "d": 1.6, "text": "Sprunggelenk kippt leichter um", "a": "H1" },
+                { "t": 2.8, "d": 1.6, "text": "Zu weite Hops: Fuß muss abstützen", "a": "H2" }
               ]
             }
           }

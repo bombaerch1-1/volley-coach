@@ -61,6 +61,7 @@
             "Rückpass: Schick den Ball nach oben-hinten, sodass er 1 m vor der rechten Antenne in den Reifen fällt.",
             "Beide Bälle gleich hoch – die Fänger stehen still."
           ],
+          "captions": ["Immer gleicher Punkt über der Stirn", "Rückpass: nach oben-hinten", "Beide Bälle gleich hoch"],
           "animation": {
             "view": "half",
             "actors": [
@@ -92,9 +93,9 @@
               { "t": 4.8, "label": "Ansage: vorne" }
             ],
             "wrong": {
-              "label": "Früher Schritt Richtung Position 2 verrät den Rückpass",
+              "label": "Früher Schritt verrät den Rückpass",
               "moves": [{ "a": "Z", "t": 1.3, "to": [1.9, 0.9], "style": "walk", "d": 0.5 }],
-              "cues": [{ "t": 1.3, "d": 1.8, "text": "Schritt und Drehung vor dem Kontakt: Der Block weiß schon jetzt, wohin der Ball geht." }]
+              "cues": [{ "t": 1.3, "d": 1.8, "text": "Block weiß schon Bescheid" }]
             }
           }
         },
@@ -110,6 +111,7 @@
             "Rückpass so hoch, dass D ihn am höchsten Punkt vor der rechten Antenne treffen kann.",
             "Schau vor dem Ball kurz auf den Beobachter – spiel dorthin, wo er nicht hingeht."
           ],
+          "captions": ["Gleiche Haltung bis zum Kontakt", "Rückpass hoch vor die Antenne", "Dorthin, wo er nicht hingeht"],
           "animation": {
             "view": "full",
             "actors": [
@@ -153,6 +155,7 @@
             "Bei guter Annahme alle drei Optionen offen halten – erst beim Kontakt entscheiden.",
             "Kommt die Annahme ungenau, hoch nach 4 – das Hinterfeld braucht einen sauberen Ball."
           ],
+          "captions": ["Hinterfeld: 1 m vor die 3-m-Linie", "Erst beim Kontakt entscheiden", "Ungenau: hoch nach 4"],
           "animation": {
             "view": "full",
             "actors": [
@@ -251,6 +254,7 @@
             "In den letzten Schritten schaust du schon Richtung Position 4.",
             "Egal von wo: Der Ball fällt 1 m vor der Antenne in den Reifen."
           ],
+          "captions": ["Start: Ball verlässt die Hand", "Zuletzt Blick zu Position 4", "1 m vor der Antenne in den Reifen"],
           "animation": {
             "view": "half",
             "actors": [
@@ -284,12 +288,12 @@
               { "t": 4.0, "label": "Ball Richtung Position 2" }
             ],
             "wrong": {
-              "label": "Zu spät gestartet: Zuspiel aus dem Laufen",
+              "label": "Start erst, wenn der Ball fällt",
               "moves": [
                 { "a": "Z", "t": 1.8, "to": [1.6, 2.3], "style": "run", "d": 0.6 },
                 { "a": "Z", "t": 4.8, "to": [2.7, 0.9], "style": "run", "d": 0.6 }
               ],
-              "cues": [{ "t": 1.8, "d": 1.8, "text": "Start erst, als der Ball fällt: Kontakt aus der Bewegung, der Ball geht in die Feldmitte." }]
+              "cues": [{ "t": 1.8, "d": 1.8, "text": "Ball geht nur in die Feldmitte" }]
             }
           }
         },
@@ -305,6 +309,7 @@
             "Von der 3-m-Linie zielst du auf einen Punkt 1,5 m vom Netz vor der Antenne.",
             "Der Ball bleibt so lange in der Luft, dass die Angreiferin ganz anlaufen kann."
           ],
+          "captions": ["Unter Stirnhöhe: hoch baggern", "Ziel: 1,5 m vom Netz", "Hoch – Zeit für vollen Anlauf"],
           "animation": {
             "view": "half",
             "actors": [
@@ -345,6 +350,7 @@
             "Nach dem ersten Ball sofort der Blick zum Trainer – der zweite kommt gleich.",
             "Aus dem Hinterfeld: hoch, steil und 1,5–2 m vom Netz entfernt."
           ],
+          "captions": ["Netznah: Ball vom Netz weg", "Blick zum Trainer – Ball 2 kommt", "Hinterfeld: hoch und steil"],
           "animation": {
             "view": "full",
             "actors": [
@@ -443,6 +449,7 @@
             "Die Plattform zeigt vor dem Kontakt schon zur Zielzone auf Position 4.",
             "Der Ball fliegt höher als 4 m und fällt in die Zone – lieber zu hoch als zu flach."
           ],
+          "captions": ["Früh „Ich“ rufen", "Plattform früh zu Position 4", "Über 4 m hoch, lieber zu hoch"],
           "animation": {
             "view": "half",
             "actors": [
@@ -464,13 +471,13 @@
             ],
             "marks": [{ "t": 1.3, "label": "Ruf: „Ich“" }],
             "wrong": {
-              "label": "Notzuspiel flach und netznah",
+              "label": "Zuspiel flach und netznah",
               "touches": [
                 { "t": 1.0, "a": "T", "act": "toss" },
                 { "t": 2.3, "a": "P", "act": "pass" },
                 { "t": 3.2, "a": "F", "act": "catch" }
               ],
-              "cues": [{ "t": 2.3, "d": 1.6, "text": "Flacher Ball Richtung Netz: Die Angreiferin hat keine Zeit zum Anlaufen." }]
+              "cues": [{ "t": 2.3, "d": 1.6, "text": "Keine Zeit zum Anlaufen" }]
             }
           }
         },
@@ -486,6 +493,7 @@
             "Mitte: Ruf „Ich“, bevor der Ball den höchsten Punkt erreicht.",
             "Der zweite Ball fällt 1,5 m vom Netz vor der Antenne auf Position 4."
           ],
+          "captions": ["Ball 1 hoch in die Feldmitte", "Mitte: früh „Ich“", "1,5 m vom Netz auf Position 4"],
           "animation": {
             "view": "full",
             "actors": [
@@ -528,6 +536,7 @@
             "Position 1: Lauf ein und steh vor dem Kontakt mit Blick zu Position 4.",
             "Der Ball geht hoch und vom Netz weg – die Angreiferin entscheidet dann über die Härte."
           ],
+          "captions": ["Abwehr hoch – Zeit für alle", "Pos. 1: einlaufen, stehen", "Hoch und weg vom Netz"],
           "animation": {
             "view": "full",
             "actors": [

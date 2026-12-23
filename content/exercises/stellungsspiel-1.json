@@ -54,6 +54,7 @@
             "Lauf hinter dem Zuspieler herum, damit sein Weg zum Netz frei bleibt.",
             "Steh mit Blick zum Netz auf der Zuspielposition, bevor der Freeball über das Netz fliegt."
           ],
+          "captions": ["Start: Treffpunkt des Aufschlags", "Hinter dem Zuspieler herum", "Früh stehen, Blick zum Netz"],
           "animation": {
             "view": "full",
             "actors": [
@@ -104,6 +105,7 @@
             "Angreifer laufen hinter dem Zuspieler zu ihrer Position – sein Weg am Netz bleibt frei.",
             "Kann der Gegner nur rüberspielen: vom Netz absetzen bis an die Angriffslinie."
           ],
+          "captions": ["Schnell quer zur Zuspielposition", "Angreifer: hinter dem Zuspieler", "Kein Angriff drüben? Absetzen"],
           "animation": {
             "view": "full",
             "actors": [
@@ -162,6 +164,7 @@
             "Bis der Gegner zuspielt, steht jeder auf seiner Abwehrposition und ist tief.",
             "Nach der Abwehr setzen sich die Vorderspieler sofort ab und laufen an."
           ],
+          "captions": ["Alle starten mit dem Treffpunkt", "Vor dem Zuspiel stehen, tief", "Nach der Abwehr sofort absetzen"],
           "animation": {
             "view": "full",
             "actors": [
@@ -209,7 +212,7 @@
               { "t": 5.45, "label": "Angriff Gegner" }
             ],
             "wrong": {
-              "label": "Zuspieler startet erst beim gegnerischen Zuspiel – die Abwehr findet keinen Zuspieler",
+              "label": "Zuspieler startet zu spät",
               "moves": [
                 { "a": "Z", "t": 4.4, "to": [2.5, 0.8], "style": "jog" },
                 { "a": "M", "t": 1.1, "to": [1.5, 2.6], "style": "run" },
@@ -230,7 +233,7 @@
                 { "t": 6.1, "a": "H2", "act": "dig", "to": [2.4, 1.0], "d": 1.4 }
               ],
               "cues": [
-                { "t": 5.0, "d": 2.4, "text": "Zuspieler ist noch unterwegs – die gute Abwehr fällt auf die leere Zuspielposition.", "a": "Z" }
+                { "t": 5.0, "d": 2.4, "text": "Abwehr fällt auf leere Position", "a": "Z" }
               ]
             }
           }
@@ -292,6 +295,7 @@
             "Auf der Zuspielposition abbremsen und zur Annahme schauen, bevor der Ball kommt.",
             "Stell den Ball so hoch, dass er kurz vor der Antenne auf Position 4 herunterfällt."
           ],
+          "captions": ["Ball verlässt die Hand: Sprint", "Abbremsen, Blick zur Annahme", "Hoch auf 4, vor die Antenne"],
           "animation": {
             "view": "full",
             "actors": [
@@ -334,6 +338,7 @@
             "Ruf „Bin da“, sobald du auf der Zuspielposition stehst.",
             "Spiel den zweiten Ball vor die Antenne auf Position 4, hoch genug für den vollen Anlauf."
           ],
+          "captions": ["Start: Treffpunkt, nicht Annahme", "Ruf „Bin da“", "Hoch auf 4 – Zeit zum Anlauf"],
           "animation": {
             "view": "full",
             "actors": [
@@ -369,7 +374,7 @@
             ],
             "marks": [{ "t": 1.0, "label": "Aufschlag: Läufer startet" }],
             "wrong": {
-              "label": "Läufer startet erst bei der Annahme – der Ball ist vor ihm da",
+              "label": "Läufer startet erst bei der Annahme",
               "moves": [
                 { "a": "Z", "t": 2.5, "to": [2.5, 0.8], "style": "jog", "d": 1.8 },
                 { "a": "H", "t": 2.6, "to": [-4.0, 3.6], "style": "jog" }
@@ -379,7 +384,7 @@
                 { "t": 2.5, "a": "A6", "act": "pass", "to": [2.4, 0.9], "d": 1.5 }
               ],
               "cues": [
-                { "t": 2.9, "d": 2.0, "text": "Läufer noch unterwegs – die Annahme fällt auf die leere Zuspielposition.", "a": "Z" }
+                { "t": 2.9, "d": 2.0, "text": "Annahme fällt auf leere Position", "a": "Z" }
               ]
             }
           }
@@ -396,6 +401,7 @@
             "Die Mitte setzt sich sofort nach dem Aufschlag ab, damit ihr Anlauf zum schnellen Ball passt.",
             "Spiel den schnellen Ball knapp über die Netzkante vor die Schlaghand der Mitte."
           ],
+          "captions": ["Diagonal am Mittelblocker vorbei", "Mitte: sofort absetzen", "Schnell: knapp übers Netz"],
           "animation": {
             "view": "full",
             "actors": [
@@ -491,6 +497,7 @@
             "Mit dem Zuspiel tief in den Halbkreis hinter den Angreifer – du stehst, bevor er abspringt.",
             "Spiel den Abpraller hoch in die Zone des Zuspielers, nicht über das Netz."
           ],
+          "captions": ["Tief im Halbkreis vor dem Absprung", "Abpraller hoch zum Zuspieler"],
           "animation": {
             "view": "full",
             "actors": [
@@ -537,6 +544,7 @@
             "Schau auf die Blockhände – von dort kommt der Ball zurück.",
             "Abpraller hoch in die Feldmitte, der Zuspieler holt ihn dort ab."
           ],
+          "captions": ["Zuspiel folgen, beim Absprung tief", "Blick auf die Blockhände", "Abpraller hoch in die Feldmitte"],
           "animation": {
             "view": "full",
             "actors": [
@@ -584,6 +592,7 @@
             "Tiefe Sicherer füllen die Lücken zwischen den nahen – jeder sieht den Angreifer.",
             "Nach dem Abpraller laut „Nochmal!“ – der Angreifer setzt sich ab und läuft neu an."
           ],
+          "captions": ["Nah: Halbkreis, 1,5–2 m Abstand", "Tief: Lücken füllen", "„Nochmal!“ – neu anlaufen"],
           "animation": {
             "view": "full",
             "actors": [
@@ -629,7 +638,7 @@
               { "t": 4.95, "label": "Zweiter Angriff" }
             ],
             "wrong": {
-              "label": "Ohne Sicherung: alle schauen zu, der Abpraller fällt frei",
+              "label": "Niemand sichert",
               "moves": [
                 { "a": "H", "t": 1.45, "to": [-3.3, 0.9], "style": "approach", "d": 0.9 }
               ],
@@ -639,7 +648,7 @@
                 { "t": 2.75, "a": "BB", "act": "block", "to": [-2.2, 2.0], "d": 0.7 }
               ],
               "cues": [
-                { "t": 2.2, "d": 2.2, "text": "Niemand rückt nach – der Abpraller fällt direkt hinter den Angreifer.", "a": "H" }
+                { "t": 2.2, "d": 2.2, "text": "Abpraller fällt hinter den Angreifer", "a": "H" }
               ]
             }
           }

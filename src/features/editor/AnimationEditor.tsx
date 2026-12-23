@@ -16,7 +16,7 @@ type Tool = 'move' | 'touch' | 'target' | 'object';
 const r1 = (n: number) => Math.round(n * 10) / 10;
 const OBJ_COLOR: Record<string, string> = { cone: '#f97316', target: '#22c55e', mat: '#60a5fa', softmat: '#1d4ed8', hoop: '#eab308', box: '#a16207', ballcart: '#52525b', zone: '#facc15', line: '#f8fafc', ladder: '#f8fafc', bench: '#92400e', band: '#ef4444' };
 
-export function AnimationEditor({ scene, onChange, coachingPoints }: { scene: Scene; onChange: (s: Scene) => void; coachingPoints: string[] }) {
+export function AnimationEditor({ scene, onChange, coachingPoints, captions }: { scene: Scene; onChange: (s: Scene) => void; coachingPoints: string[]; captions?: string[] }) {
   const [time, setTime] = useState(0);
   const [tool, setTool] = useState<Tool>('move');
   const [act, setAct] = useState<TouchAct>('pass');
@@ -262,7 +262,7 @@ export function AnimationEditor({ scene, onChange, coachingPoints }: { scene: Sc
 
         <div className="stack">
           <div className="anim-preview">
-            <AnimationPlayer scene={scene} coachingPoints={coachingPoints} title="Vorschau" autoplay={false} />
+            <AnimationPlayer scene={scene} coachingPoints={coachingPoints} captions={captions} title="Vorschau" autoplay={false} />
           </div>
           <div className={`notice ${issues.some((i) => i.level === 'error') ? 'warn' : ''} small`} role="status">
             {issues.length === 0 ? (

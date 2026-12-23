@@ -290,8 +290,8 @@ export function cameraAt(d: Direction, t: number, aspect: number): CameraFrame {
   const up = cross(dir, right);
   const tan = Math.tan(((AUTO_FOV / 2) * Math.PI) / 180);
   const tanU = tan * aspect * 0.95;
-  // Mitte leicht nach oben versetzt: unten bleibt ein Streifen für Hinweise frei
-  const shift = tan * 0.09;
+  // Mitte minimal nach oben versetzt: Platz für den Bodenschatten; Hinweise stehen unter dem Bild
+  const shift = tan * 0.02;
   let D = 3.2;
   for (let i = 0; i < 8; i++) {
     const p: V3 = [i & 1 ? s.hx : -s.hx, i & 2 ? s.hz : -s.hz, i & 4 ? s.hy : -s.hy];

@@ -85,6 +85,7 @@
             "Deine Hände drehen ein unsichtbares Seil neben den Hüften.",
             "Bleib im Takt des Klatschens."
           ],
+          "captions": ["Leise wie auf Glas", "Hände drehen das Seil", "Im Takt des Klatschens"],
           "intensity": 6,
           "animation": {
             "view": "half",
@@ -340,6 +341,7 @@
             "Beim Hopserlauf schwingen die Arme weiter ihr Seil – nicht pendeln.",
             "Bleib auf derselben Höhe wie deine Nachbarn in der Reihe."
           ],
+          "captions": ["Nur die Fußballen berühren", "Arme schwingen weiter das Seil", "Gleiche Höhe wie die Nachbarn"],
           "intensity": 6,
           "animation": {
             "view": "half",
@@ -720,6 +722,7 @@
             "Der Wechsel in den nächsten Block passiert ohne Zwischenhüpfer.",
             "Beim Doppelsprung höher, aber genauso leise landen."
           ],
+          "captions": ["Laut zählen, im Takt bleiben", "Wechsel ohne Zwischenhüpfer", "Doppelsprung: höher, aber leise"],
           "intensity": 7,
           "animation": {
             "view": "half",
@@ -1142,6 +1145,7 @@
             "Komm tief an, als käme sofort ein Aufschlag.",
             "Schau, wer jetzt rechts und links neben dir steht."
           ],
+          "captions": ["Neue Position früh rufen", "Tief ankommen, annahmebereit", "Wer steht rechts und links?"],
           "intensity": 6,
           "animation": {
             "view": "half",
@@ -1479,6 +1483,7 @@
             "Vorne erst stehen, dann springen.",
             "Zuspieler: Dein erster Blick nach der Rotation sucht die Zuspielposition zwischen 2 und 3."
           ],
+          "captions": ["Außen herum, nicht durch die Mitte", "Vorn: erst stehen, dann springen", "Zuspieler: Blick zwischen 2 und 3"],
           "intensity": 7,
           "animation": {
             "view": "half",
@@ -1868,6 +1873,7 @@
             "Sprecht euch ab: Wer steht jetzt vorne als Zuspieler?",
             "Ankommen, Aufgabe erledigen, sofort wieder bereit für das nächste Kommando."
           ],
+          "captions": ["„Zwei!“: über die Zwischenposition", "Absprechen: Wer stellt vorn?", "Aufgabe – sofort wieder bereit"],
           "intensity": 8,
           "animation": {
             "view": "half",
@@ -2414,6 +2420,7 @@
             "Fang den Ball über der Stirn, die Finger zeigen nach oben.",
             "Gib den Ball erst ab, wenn der Nächste seine Hände zeigt."
           ],
+          "captions": ["Senkrecht über den Kopf werfen", "Über der Stirn fangen", "Abgabe, wenn Hände bereit sind"],
           "intensity": 6,
           "animation": {
             "view": "half",
@@ -2879,6 +2886,7 @@
             "Kleine Schritte unter den Ball, dann spielen.",
             "Die Plattform zeigt nach oben, nicht nach vorne."
           ],
+          "captions": ["Ball senkrecht über dem Kopf", "Kleine Schritte unter den Ball", "Plattform nach oben"],
           "intensity": 7,
           "animation": {
             "view": "half",
@@ -3320,6 +3328,7 @@
             "Beim Pritschen formen deine Hände über der Stirn ein Dreieck für den Ball.",
             "Übergabe erst, wenn dein Partner bereit ist – ein Ballverlust kostet mehr als eine Sekunde."
           ],
+          "captions": ["Auch in der Kurve über dem Kopf", "Hände: Dreieck über der Stirn", "Übergabe, wenn Partner bereit"],
           "intensity": 8,
           "animation": {
             "view": "half",
@@ -3876,6 +3885,7 @@
             "Nach dem Wurf sofort los – Blick zum Pfosten.",
             "Fang den Ball über der Stirn, als wolltest du pritschen."
           ],
+          "captions": ["Hoch auf den Ersten gegenüber", "Werfen – los, Blick zum Pfosten", "Über der Stirn fangen"],
           "intensity": 6,
           "animation": {
             "view": "full",
@@ -4269,6 +4279,7 @@
             "Der zweite Kontakt fliegt in hohem Bogen zum Ersten der anderen Reihe.",
             "Ruf „Ich“, sobald der Ball über das Netz kommt."
           ],
+          "captions": ["Kontakt 1: senkrecht und hoch", "Kontakt 2: hoher Bogen hinüber", "Übers Netz: Ruf „Ich“"],
           "intensity": 7,
           "animation": {
             "view": "full",
@@ -4662,6 +4673,7 @@
             "Beim Blocksprung erst stehen, dann springen – und nicht unter dem Netz landen.",
             "Komm rechtzeitig in die Reihe zurück, damit der Rundlauf nicht stockt."
           ],
+          "captions": ["Hoch – fällt vor dem Gegenüber", "Erst stehen, dann Blocksprung", "Rechtzeitig zurück in die Reihe"],
           "intensity": 8,
           "animation": {
             "view": "full",

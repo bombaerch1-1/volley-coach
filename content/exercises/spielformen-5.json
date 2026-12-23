@@ -104,6 +104,7 @@
             "Spiel den Abwehrball hoch in die Mitte vor die Zuspielerin.",
             "Angreifende: Nach der Landung zurück hinter die 3-m-Linie, um neu anzulaufen."
           ],
+          "captions": ["Sofort zurück – Ball 2 kommt", "Hoch vor die Zuspielerin", "Angreifer: zurück hinter 3 m"],
           "animation": {
             "view": "full",
             "actors": [
@@ -450,6 +451,7 @@
             "Die Abwehr soll hoch bleiben: Ball über Kopfhöhe in die Mitte des eigenen Feldes.",
             "Nach dem verlorenen Ball 1 nicht hadern: Ball 2 entscheidet über Wash oder Gegenpunkt."
           ],
+          "captions": ["Tief und still vor dem Schlag", "Über Kopfhöhe in die Mitte", "Ball 1 verloren? Ball 2 zählt"],
           "animation": {
             "view": "full",
             "actors": [
@@ -808,6 +810,7 @@
             "Abwehr: Steh neben dem Blockschatten auf der offenen Seite, tief und still beim Schlag.",
             "Abwehrball hoch Richtung Position 2/3 – dann hat die Zuspielerin alle Optionen."
           ],
+          "captions": ["Block: Zuspiel lesen, schließen", "Abwehr: offene Seite, tief, still", "Hoch Richtung Position 2/3"],
           "animation": {
             "view": "full",
             "actors": [
@@ -1310,6 +1313,7 @@
             "Netzspielende: Mit Blick zum Ball rückwärts hinter die 3-m-Linie – von dort läufst du an.",
             "Annahme hoch zur Zuspielerin am Netz."
           ],
+          "captions": ["Kein Angriff? Ruf „Free!“", "Rückwärts hinter die 3-m-Linie", "Annahme hoch ans Netz"],
           "animation": {
             "view": "full",
             "actors": [
@@ -1669,6 +1673,7 @@
             "Netzspielende öffnen mit drei, vier Schritten rückwärts und laufen von dort wieder an.",
             "Zuspielerin: Nutz den Freeball für den schnellen Ball über die Mitte."
           ],
+          "captions": ["Zweiter Kontakt: Greift jemand an?", "3–4 Schritte zurück, neu anlaufen", "Freeball: schnell über die Mitte"],
           "animation": {
             "view": "full",
             "actors": [
@@ -1993,6 +1998,7 @@
             "Bei „Down!“ bleibt der Block mit erhobenen Händen am Netz, die Abwehr geht einen Schritt tiefer.",
             "Nach der Down-Abwehr schnell über die Mitte angreifen – der Gegner ist noch nicht formiert."
           ],
+          "captions": ["Kein Sprung? Ruf „Down!“", "Block bleibt am Netz, Abwehr tiefer", "Danach schnell über die Mitte"],
           "animation": {
             "view": "full",
             "actors": [
@@ -2469,6 +2475,7 @@
             "Lauf erst los, wenn der Ball beim Aufschlag getroffen ist.",
             "Zuspielerin vorn am Netz entlang, Außen hinten herum."
           ],
+          "captions": ["Wechsel laut ansagen", "Start erst beim Aufschlagkontakt", "Zuspielerin vorn, Außen hinten herum"],
           "animation": {
             "view": "full",
             "actors": [
@@ -2861,6 +2868,7 @@
             "Annahme etwas höher spielen, wenn die Zuspielerin einen langen Weg hat.",
             "Position 2: Mach dich für den Rückpass bereit – Anlauf erst, wenn der Ball die Zuspielerin verlässt."
           ],
+          "captions": ["Start mit Aufschlag, am Netz entlang", "Langer Weg? Annahme höher", "Pos. 2: Anlauf erst mit dem Zuspiel"],
           "animation": {
             "view": "full",
             "actors": [
@@ -3244,6 +3252,7 @@
             "Zuspielerin vorn am Netz, Außen hinten herum: So kreuzt ihr euch ohne Zusammenstoß.",
             "Steh nach dem Wechsel blockbereit, bevor der Gegner zuspielt."
           ],
+          "captions": ["Mit eigenem Aufschlag wechseln", "Vorn am Netz – hinten herum", "Vor dem Zuspiel blockbereit"],
           "animation": {
             "view": "full",
             "actors": [
@@ -3683,6 +3692,7 @@
             "Leibchen: Ziel statt Härte – such die Lücke zwischen zwei Annehmenden.",
             "Nach dem Aufschlag sofort auf die Abwehrposition im Feld."
           ],
+          "captions": ["Aus 6 m: ruhig in die Mitte", "Leibchen: Ziel statt Härte", "Sofort in die Abwehrposition"],
           "animation": {
             "view": "full",
             "actors": [
@@ -4089,6 +4099,7 @@
             "Zuspiel: Bring auch die Angreifenden ohne Leibchen ins Spiel – ihr Punkt zählt doppelt.",
             "Abwehr: Die Zielzone ist bekannt – stell dort jemanden hin, ohne den Rest zu öffnen."
           ],
+          "captions": ["Leibchen: über den Block zur Zone", "Zuspiel: auch andere einsetzen", "Abwehr: Zielzone besetzen"],
           "animation": {
             "view": "full",
             "actors": [
@@ -4436,6 +4447,7 @@
             "Aufholend: Ihr wisst, wohin der Ball geht – schließt den Doppelblock auf Position 4.",
             "Abwehr hinter dem Block: Steh dort, wo der Block nicht hinkommt."
           ],
+          "captions": ["Führend: am Doppelblock vorbei", "Aufholend: Doppelblock auf 4", "Abwehr: wo der Block nicht ist"],
           "animation": {
             "view": "full",
             "actors": [

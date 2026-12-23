@@ -62,7 +62,7 @@ Dateien dürfen beliebig aufgeteilt werden (z. B. `angriff-1.json`, `angriff-2.j
 | `scoring` | Zählweise für Spielformen: `mode` `rally` (jeder Ballwechsel), `bonus` (Bonuspunkte für Aktion), `wash` (zwei Ballwechsel gewinnen = Punkt), `action` (Punkt nur nach bestimmter Aktion), `time`; `target`, `note` |
 | `variants` | genau 3: `leicht`, `mittel`, `schwer` (in dieser Reihenfolge) |
 
-Jede Variante: `name`, `description` (Ablauf & Organisation), `progression` (wie man steigert), `regression` (wie man vereinfacht), `constraints`, `coachingPoints` (1–3), optional `durationMin`/`intensity`, optional `interval` (ersetzt die Vorgabe der Übung) und `bpm` (80–180, Tempo des eingebauten Beats), und eine **eigene** `animation` (alle drei Animationen müssen sich unterscheiden: andere Spielerzahl, Laufwege, Ziele, Tempo oder Zusatzaufgaben).
+Jede Variante: `name`, `description` (Ablauf & Organisation), `progression` (wie man steigert), `regression` (wie man vereinfacht), `constraints`, `coachingPoints` (1–3), `captions` (je Coaching-Punkt eine Kurzform als Stichpunkt, höchstens 40 Zeichen, für die Leiste unter der Animation), optional `durationMin`/`intensity`, optional `interval` (ersetzt die Vorgabe der Übung) und `bpm` (80–180, Tempo des eingebauten Beats), und eine **eigene** `animation` (alle drei Animationen müssen sich unterscheiden: andere Spielerzahl, Laufwege, Ziele, Tempo oder Zusatzaufgaben).
 
 ### HIT und Weichboden
 - Belastung, Pause und Runden realistisch angeben; bei Sprüngen eine Obergrenze nennen.

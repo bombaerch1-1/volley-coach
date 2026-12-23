@@ -51,9 +51,10 @@ Checkliste aller Module und Inhalte. Stand 20.12.2026: alle Punkte erledigt, Nac
 
 ## Ergebnis
 - 139 Übungen (8 HIT), 27 Taktikszenarien, 62 Regelkarten, 11 Vorlagen; Abdeckungsmatrix ohne Lücken
-- Unit-Tests 49/49, E2E 67/67 (inkl. Offline und Barrierefreiheit), Build OK
+- Unit-Tests 52/52, E2E 68/68 (inkl. Offline und Barrierefreiheit), Build OK
 - [x] 3D-Animationen neu aufgebaut: Körpermodell mit Fußzielen, Standflächen, Kamera- und Temporegie
 - [x] HIT-Gruppe, Power Jumping auf dem Weichboden, eingebauter EDM-Beat, 8 weitere Übungen
+- [x] Hinweise in einer Leiste unter der Animation, 1.241 Kurzformen, Lesezeit geprüft
 
 ## Mögliche nächste Schritte
 - Geräteprüfung auf dem Trainings-iPad (Installation, Wake Lock, Sprache, Musik)

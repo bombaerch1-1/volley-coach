@@ -54,6 +54,7 @@
             "Schieb den Boden mit den Unterarmen leicht von dir weg.",
             "Halte nur so lange, wie das Brett gerade bleibt."
           ],
+          "captions": ["Lang und flach wie ein Brett", "Boden leicht wegschieben", "Stopp, wenn die Hüfte durchhängt"],
           "intensity": 5,
           "animation": {
             "view": "hall",
@@ -109,6 +110,7 @@
             "Drück den Boden weg, wenn du nach oben kommst.",
             "Lieber langsam und ruhig als schnell und wackelig."
           ],
+          "captions": ["Glas Wasser auf dem Rücken", "Boden wegdrücken", "Langsam und ruhig"],
           "intensity": 6,
           "animation": {
             "view": "hall",
@@ -166,6 +168,7 @@
             "Krabbel so leise, dass man deine Hände nicht hört.",
             "Spür den Tipper und lass ihn an dir abprallen."
           ],
+          "captions": ["Flach wie ein Tisch", "Leise krabbeln", "Tipper abprallen lassen"],
           "intensity": 7,
           "animation": {
             "view": "hall",
@@ -270,6 +273,7 @@
             "Das Handtuch unter dem Ellbogen darf nicht fallen.",
             "Lass das Band langsam zurück, als wäre es aus Glas."
           ],
+          "captions": ["Band öffnen wie eine schwere Tür", "Handtuch unterm Ellbogen halten", "Langsam zurück"],
           "intensity": 5,
           "animation": {
             "view": "hall",
@@ -315,6 +319,7 @@
             "Mal mit den Händen ein großes Y an die Hallenwand.",
             "Bring das Band in 3 Sekunden zurück wie in Zeitlupe."
           ],
+          "captions": ["Band spannen wie einen Bogen", "Großes Y an die Wand malen", "3 Sekunden zurück"],
           "intensity": 6,
           "animation": {
             "view": "hall",
@@ -369,6 +374,7 @@
             "Schieb den Boden beim Liegestütz-Plus noch ein Stück weiter weg.",
             "Deine Hand bleibt am Ende genau dort stehen, wo du sie haben willst."
           ],
+          "captions": ["Band bremsen wie einen Fallschirm", "Liegestütz-Plus: weiter wegschieben", "Hand am Ende ruhig halten"],
           "intensity": 7,
           "animation": {
             "view": "hall",
@@ -464,6 +470,7 @@
             "Schieb dein Knie Richtung Hütchen vor deinem Fuß.",
             "Drück den Boden weg, wenn du hochkommst."
           ],
+          "captions": ["Nach hinten auf den Stuhl setzen", "Knie Richtung Hütchen", "Boden wegdrücken"],
           "intensity": 5,
           "animation": {
             "view": "hall",
@@ -514,6 +521,7 @@
             "Dein Knie zeigt immer auf das Hütchen, zu dem du gehst.",
             "Stoß dich vom Boden ab zurück in die Mitte."
           ],
+          "captions": ["Fuß leise neben das Hütchen", "Knie zeigt zum Hütchen", "Abstoßen – zurück zur Mitte"],
           "intensity": 6,
           "animation": {
             "view": "hall",
@@ -596,6 +604,7 @@
             "Dein Knie zielt auf das Hütchen vor deinem Fuß.",
             "Drück den Boden mit dem Standbein nach unten weg."
           ],
+          "captions": ["Langsam ablassen", "Knie zielt aufs Hütchen", "Mit dem Standbein hochdrücken"],
           "intensity": 7,
           "animation": {
             "view": "hall",

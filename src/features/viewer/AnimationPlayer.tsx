@@ -5,6 +5,7 @@
 import { lazy, Suspense, useEffect, useMemo, useRef, useState, type KeyboardEvent } from 'react';
 import type { Scene } from '../../domain/schema';
 import { applyAlt } from '../../engine/timeline';
+import { captionAt, captionTrack } from '../../engine/captions';
 import { t } from '../../i18n';
 import { useSettings } from '../../stores/settings';
 import { Icon } from '../../components/Icon';
@@ -30,6 +31,8 @@ export function hasWebGL(): boolean {
 interface Props {
   scene: Scene;
   coachingPoints?: string[];
+  /** Kurzformen der Coaching-Punkte für die Leiste unter dem Bild */
+  captions?: string[];
   title?: string;
   autoplay?: boolean;
   /** große Bedienelemente (Trainingsmodus) */
@@ -43,7 +46,7 @@ const speedLabel = (s: (typeof SPEEDS)[number]) => (s === 'auto' ? 'Auto' : s ==
 /** Geräteeinstellung „Bewegung reduzieren“: ruhende Kamera als Voreinstellung */
 const calm = () => typeof matchMedia !== 'undefined' && matchMedia('(prefers-reduced-motion: reduce)').matches;
 
-export function AnimationPlayer({ scene, coachingPoints = [], title, autoplay = true, large, startFullscreen, onClose }: Props) {
+export function AnimationPlayer({ scene, coachingPoints = [], captions, title, autoplay = true, large, startFullscreen, onClose }: Props) {
   const netHeight = useSettings((s) => s.netHeight);
   const theme = typeof document !== 'undefined' ? document.documentElement.dataset.theme : 'light';
   const playback = useMemo(() => {
@@ -85,9 +88,18 @@ export function AnimationPlayer({ scene, coachingPoints = [], title, autoplay = 
     return () => document.removeEventListener('fullscreenchange', onChange);
   }, []);
 
-  const cues = active.cues.filter((c) => snap.t >= c.t && snap.t <= c.t + c.d);
+  const track = useMemo(
+    () => captionTrack(active.cues.map((c) => ({ t: c.t, text: (c.cp !== undefined ? captions?.[c.cp] || coachingPoints[c.cp] : c.text) ?? '' })), snap.duration),
+    [active, captions, coachingPoints, snap.duration],
+  );
+  useEffect(() => {
+    playback.tail = layers.cues ? track.tail : 0;
+  }, [playback, track, layers.cues]);
+  const caption = layers.cues ? captionAt(track.captions, snap.t)?.text : undefined;
   const marks = active.marks;
-  const mark = layers.timing ? marks.find((m) => snap.t >= m.t && snap.t <= m.t + 1.2) : undefined;
+  const wrong = compare === 'wrong' ? scene.wrong : undefined;
+  // die Phase bleibt stehen, bis die nächste beginnt
+  const phase = layers.timing && !wrong ? marks.filter((m) => snap.t >= m.t).at(-1)?.label : undefined;
 
   const onKey = (e: KeyboardEvent) => {
     if (e.key === ' ') {
@@ -114,19 +126,6 @@ export function AnimationPlayer({ scene, coachingPoints = [], title, autoplay = 
         ) : (
           <Stage2D scene={active} playback={playback} netHeight={netHeight} orientation="horizontal" layers={layers} title={title} />
         )}
-        {(layers.cues && cues.length > 0) || mark ? (
-          <div className="player-cues" aria-live="polite">
-            {mark && <div className="cue-mark">⏱ {mark.label}</div>}
-            {layers.cues &&
-              cues.map((c, i) => (
-                <div key={i} className="cue">
-                  {c.cp !== undefined ? coachingPoints[c.cp] : c.text}
-                </div>
-              ))}
-          </div>
-        ) : null}
-        {compare === 'wrong' && scene.wrong && <div className="player-wrong-badge">✗ {scene.wrong.label}</div>}
-        {(slowed || snap.speed < 1) && <div className="player-speed-badge">{slowed ? t.viewer.slow : speedLabel(speed)}</div>}
         {fs && onClose === undefined && (
           <button className="btn icon player-close" onClick={() => setFs(false)} aria-label="Vollbild beenden">
             <Icon name="close" />
@@ -137,6 +136,16 @@ export function AnimationPlayer({ scene, coachingPoints = [], title, autoplay = 
             <Icon name="close" />
           </button>
         )}
+      </div>
+
+      <div className={`player-caption${wrong ? ' wrong' : ''}`}>
+        <div className="caption-top">
+          <span className="caption-phase">{wrong ? `✗ ${wrong.label}` : phase}</span>
+          {(slowed || snap.speed < 1) && <span className="caption-speed">{slowed ? t.viewer.slow : speedLabel(speed)}</span>}
+        </div>
+        <div className="caption-text" aria-live="polite">
+          {caption && <span key={caption}>{caption}</span>}
+        </div>
       </div>
 
       <div className="player-timeline">

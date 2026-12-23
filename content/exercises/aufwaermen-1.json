@@ -53,6 +53,7 @@
             "Wirf so hoch, dass der Ball deutlich über der Netzkante fliegt.",
             "Nach dem Wurf tippst du das Hütchen an, bevor der nächste Ball kommt."
           ],
+          "captions": ["Über der Stirn fangen", "Deutlich über die Netzkante werfen", "Nach dem Wurf: Hütchen antippen"],
           "animation": {
             "view": "full",
             "actors": [
@@ -118,6 +119,7 @@
             "Wirf in eine freie Lücke – fordern, nicht überfordern.",
             "Bleib nach dem Fangen kurz stabil stehen, dann zurückwerfen."
           ],
+          "captions": ["Unter den Ball laufen", "In die Lücke werfen, aber fair", "Fangen – stabil stehen – werfen"],
           "animation": {
             "view": "full",
             "actors": [
@@ -177,6 +179,7 @@
             "Ruf den Namen, sobald der Ball über die Netzkante fliegt.",
             "Geh tief in die Hocke und federe aus den Beinen wieder hoch."
           ],
+          "captions": ["Aufstehen – sofort zum Ball schauen", "Namen früh rufen", "Tief in die Hocke, hochfedern"],
           "animation": {
             "view": "full",
             "actors": [
@@ -285,6 +288,7 @@
             "Beim Seitgalopp zeigt deine Brust die ganze Zeit zum Netz.",
             "Lauf rückwärts so leise, als dürfte dich niemand hören."
           ],
+          "captions": ["Hopserlauf: hoch, nicht weit", "Seitgalopp: Brust zum Netz", "Rückwärts: ganz leise"],
           "animation": {
             "view": "full",
             "actors": [
@@ -340,6 +344,7 @@
             "Bremse am Hütchen mit einem tiefen Schritt, dann zurück.",
             "Mach die Armkreise so groß, als wolltest du die Decke berühren."
           ],
+          "captions": ["Überkreuz: nur die Hüfte dreht", "Hütchen: tief bremsen, zurück", "Große Armkreise"],
           "animation": {
             "view": "full",
             "actors": [
@@ -400,6 +405,7 @@
             "Wirf den Ball dorthin, wo dein Partner nach seiner Etappe steht.",
             "Bleib mit beiden Augen beim Ball, auch während des Seitgalopps."
           ],
+          "captions": ["Erst stoppen, dann werfen", "Dorthin werfen, wo Partner ankommt", "Blick immer am Ball"],
           "animation": {
             "view": "full",
             "actors": [
@@ -506,6 +512,7 @@
             "Setz dich beim Seitschritt nach hinten, als stünde dort ein Hocker.",
             "Dein Kopf bleibt so hoch, als würde dich ein Faden zur Decke ziehen."
           ],
+          "captions": ["Hinteres Knie knapp über dem Boden", "Seitschritt: nach hinten setzen", "Lang bleiben – Faden am Kopf"],
           "animation": {
             "view": "hall",
             "noNet": true,
@@ -556,6 +563,7 @@
             "Zeichne mit dem Knie einen großen, langsamen Kreis in die Luft.",
             "Dein vorderer Fuß bleibt flach am Boden wie festgeklebt."
           ],
+          "captions": ["Drehen: Finger zur Wand", "Knie: großer, langsamer Kreis", "Vorderer Fuß bleibt flach"],
           "animation": {
             "view": "hall",
             "noNet": true,
@@ -638,6 +646,7 @@
             "Deine obere Hand zeigt bei der Rotation senkrecht zur Hallendecke.",
             "Wechsel die Seite so ruhig, als würdest du ein volles Glas tragen."
           ],
+          "captions": ["Ganze Fußsohle drückt", "Obere Hand senkrecht zur Decke", "Ruhig wechseln"],
           "animation": {
             "view": "hall",
             "noNet": true,

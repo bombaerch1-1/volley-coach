@@ -99,6 +99,7 @@
             "Schieb die Hände über die Netzkante und drück den Ball zurück in das gegnerische Feld.",
             "Abwehr: Stell dich dorthin, wo der Block nicht hinreicht."
           ],
+          "captions": ["Vor die Schlaghand stellen", "Hände drüber, Ball zurückdrücken", "Abwehr: wo der Block nicht ist"],
           "animation": {
             "view": "full",
             "actors": [
@@ -358,6 +359,7 @@
             "Spring, wenn der Angreifer in der Luft zum Schlag ausholt, nicht schon beim Zuspiel.",
             "Abwehr: Steh auf der Seite, die der Block offen lässt, und sieh den Angreifer am Block vorbei."
           ],
+          "captions": ["Blick: Zuspiel, dann Angreifer", "Erst beim Ausholen springen", "Abwehr: offene Seite, am Block vorbei"],
           "animation": {
             "view": "full",
             "actors": [
@@ -669,6 +671,7 @@
             "Außenblock: Stell dich so, dass die Schlaghand des Angreifers vor deiner inneren Hand ist.",
             "Abwehr: Lies, wo der Doppelblock eine Lücke lässt, und steh dort tief."
           ],
+          "captions": ["Mitte: abwarten, dann schließen", "Außenblock: innere Hand vor Schlaghand", "Abwehr: tief in der Blocklücke"],
           "animation": {
             "view": "full",
             "actors": [
@@ -1050,6 +1053,7 @@
             "Abwehr: Steh auf der Seite, die der Block offen lässt – und tief, bevor der Ball geschlagen wird.",
             "Nach dem Block bist du die Zuspielperson: Landen, zur Mitte drehen, Ball hoch stellen."
           ],
+          "captions": ["Block: früh vor die Schlaghand", "Abwehr: offene Seite, tief", "Nach dem Block: zuspielen"],
           "animation": {
             "view": "full",
             "actors": [
@@ -1299,6 +1303,7 @@
             "Abwehr: Nach dem Lenkblock sofort „Hoch!“ rufen und den Ball zur Netzmitte spielen.",
             "Gegenangriff mit drei: Wer nicht abwehrt und nicht stellt, läuft sofort an."
           ],
+          "captions": ["Lenkblock: Hände nach hinten kippen", "Ruf „Hoch!“ – Ball zur Netzmitte", "Alle anderen laufen sofort an"],
           "animation": {
             "view": "full",
             "actors": [
@@ -1584,6 +1589,7 @@
             "Abwehr: Rechne bei spätem Block mit der Finte – erster Schritt nach vorn.",
             "Nach der Finten-Abwehr: Ball hoch in die Mitte, Blockperson läuft für den Gegenangriff an."
           ],
+          "captions": ["Block: Augen auf die Zuspielperson", "Später Block? Finte erwarten", "Abwehr hoch – Block läuft an"],
           "animation": {
             "view": "full",
             "actors": [
@@ -1967,6 +1973,7 @@
             "Blick auf die Hände des Blocks – dort kommt der Abpraller her.",
             "Den gesicherten Ball zur Zuspielperson bringen und neu angreifen."
           ],
+          "captions": ["Mit dem Zuspiel tief in den Korb", "Blick auf die Blockhände", "Sichern – neu angreifen"],
           "animation": {
             "view": "full",
             "actors": [
@@ -2223,6 +2230,7 @@
             "Sicherung tief und mit offenen Armen vor dem Körper – der Abpraller ist schnell.",
             "Ruf „Hoch!“ nach der Sicherung, damit alle wissen: neuer Aufbau."
           ],
+          "captions": ["Früh zwei Schritte zum Angreifer", "Tief, Arme offen vor dem Körper", "Ruf „Hoch!“ = neuer Aufbau"],
           "animation": {
             "view": "full",
             "actors": [
@@ -2522,6 +2530,7 @@
             "Wer nicht sichert, läuft sofort für den zweiten Angriff an – von einer anderen Position.",
             "Zuspiel nach der Sicherung: weg vom Block, der gerade gepunktet hätte."
           ],
+          "captions": ["Sicherung hoch zur Zuspielperson", "Ohne Sicherung: sofort anlaufen", "Zuspiel weg vom starken Block"],
           "animation": {
             "view": "full",
             "actors": [

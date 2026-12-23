@@ -93,6 +93,7 @@
             "Lande in der Landezone – nicht weiter vorn als dort, wo du abgesprungen bist.",
             "Triff den Ball vor dir, bevor er wieder fällt."
           ],
+          "captions": ["Letzte zwei Schritte: laut und schnell", "Landen, wo du abgesprungen bist", "Ball vor dir treffen"],
           "intensity": 4,
           "animation": {
             "view": "full",
@@ -232,7 +233,7 @@
               }
             ],
             "wrong": {
-              "label": "Zu früh gestartet: unter dem Ball, Sprung fast aus dem Stand",
+              "label": "Zu früh los: Sprung fast im Stand",
               "moves": [
                 {
                   "a": "H",
@@ -258,7 +259,7 @@
                 {
                   "t": 1.4,
                   "d": 1.6,
-                  "text": "Steht 0,8 s unter dem Ball – der Schwung aus dem Anlauf ist verpufft."
+                  "text": "Kein Schwung mehr übrig"
                 }
               ]
             }
@@ -280,6 +281,7 @@
             "Lauf so, dass der Ball vor deiner Schlagschulter herunterkommt.",
             "Lande auf derselben Stelle, an der du abgesprungen bist."
           ],
+          "captions": ["Start: Ball am höchsten Punkt", "Ball vor der Schlagschulter halten", "Absprung = Landung"],
           "animation": {
             "view": "full",
             "actors": [
@@ -502,6 +504,7 @@
             "Halbhoher Ball: Lauf los, sobald er die Hände der Zuspielerin verlässt.",
             "Lande in der Landezone und dreh dich sofort zum nächsten Ball."
           ],
+          "captions": ["Hoher Ball: Start am Scheitelpunkt", "Halbhoch: Start mit dem Zuspiel", "Landen – sofort umdrehen"],
           "intensity": 6,
           "animation": {
             "view": "full",
@@ -758,6 +761,7 @@
             "Lass den Ball nach vorn rollen – die Naht dreht sich auf dich zu und dann weg.",
             "Ziel ist dein Partner: Der Ball fällt hinter dem Netz nach unten."
           ],
+          "captions": ["Anwurf vor die Schlagschulter", "Ball nach vorn rollen lassen", "Zum Partner – fällt hinterm Netz"],
           "intensity": 3,
           "animation": {
             "view": "full",
@@ -892,7 +896,7 @@
               }
             ],
             "wrong": {
-              "label": "Treffpunkt hinter dem Kopf: Ball steigt und fliegt lang ins Aus",
+              "label": "Treffpunkt hinter dem Kopf",
               "touches": [
                 {
                   "t": 1.0,
@@ -933,7 +937,7 @@
                 {
                   "t": 1.3,
                   "d": 1.8,
-                  "text": "Ball über bzw. hinter dem Kopf getroffen – kein Drall, er fliegt ins Aus."
+                  "text": "Kein Drall – Ball fliegt ins Aus"
                 }
               ]
             }
@@ -955,6 +959,7 @@
             "Schlag den Ball auf den Boden hinter der 3-m-Linie.",
             "Lande dort, wo du abgesprungen bist."
           ],
+          "captions": ["Treffpunkt vor dir, Kopf gerade", "Auf den Boden hinter der 3-m-Linie", "Landen, wo du abgesprungen bist"],
           "animation": {
             "view": "full",
             "actors": [
@@ -1124,6 +1129,7 @@
             "Ball weit vom Netz: Schlag ihn mit Bogen lang in die Zone.",
             "Ball knapp am Netz: kontrolliert über die Kante spielen."
           ],
+          "captions": ["Flugkurve lesen – dahinter abspringen", "Weit vom Netz: mit Bogen, lang", "Knapp am Netz: kontrolliert"],
           "intensity": 5,
           "animation": {
             "view": "full",
@@ -1387,6 +1393,7 @@
             "Lange Linie: Der Ball fliegt parallel zur Seitenlinie, 1 m innen.",
             "Kurze Diagonale: Der Ball fällt hinter dem Netz steil ins Feld."
           ],
+          "captions": ["Vor dem Anlauf: Zone anschauen", "Linie: parallel, 1 m innen", "Kurze Diagonale: steil hinters Netz"],
           "intensity": 4,
           "animation": {
             "view": "full",
@@ -1560,6 +1567,7 @@
             "Linie: Ball an der Antenne vorbei geradeaus.",
             "Diagonale: Ball quer in die gegenüberliegende Ecke."
           ],
+          "captions": ["Immer gleicher Anlauf", "Linie: gerade an der Antenne vorbei", "Diagonale: in die ferne Ecke"],
           "animation": {
             "view": "full",
             "actors": [
@@ -1718,6 +1726,7 @@
             "Ein kurzer Blick über das Netz im Anlauf: Wo ist der größte freie Raum?",
             "Spiel den Ball dorthin, wo niemand steht – nicht dorthin, wo du am härtesten schlagen kannst."
           ],
+          "captions": ["Blick übers Netz: Wo ist Raum?", "In die Lücke statt mit Gewalt"],
           "intensity": 6,
           "animation": {
             "view": "full",

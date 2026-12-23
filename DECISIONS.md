@@ -63,7 +63,7 @@ Offene Detailentscheidungen, die während der Entwicklung getroffen wurden.
 - **Gehaltene Bälle** sitzen im Renderer an den Händen der tatsächlich gezeigten Figur, auch während Überblendungen.
 - **Haltungen ohne Nachlauf**: Die Figur zeigt die Haltung exakt aus der Engine; nur beim Wechsel der Bewegung wird 0,12 s überblendet. Dadurch stimmen Ball und Hand im Kontaktmoment überein.
 - **Kontakt-Impuls**: kurzer gelber Ring am Ball im Moment der Berührung (Ebene „Coaching-Punkte“).
-- **Trainersicht rahmt automatisch**: Aus allen Spieler- und Ballpositionen über die Szene wird die Kamera so nah gesetzt, dass alles im Bild ist (Rand 5 %, unterer Streifen für Hinweise frei). Querformat: Blick von der Seitenlinie; Hochformat oder quer liegende Übungen: von hinten. Vogelperspektive ebenfalls eingepasst.
+- **Trainersicht rahmt automatisch**: Aus allen Spieler- und Ballpositionen über die Szene wird die Kamera so nah gesetzt, dass alles im Bild ist (Rand 5 %, Hinweise stehen unter dem Bild). Querformat: Blick von der Seitenlinie; Hochformat oder quer liegende Übungen: von hinten. Vogelperspektive ebenfalls eingepasst.
 - **Leistung**: Bodenflächen werden von oben nach unten gezeichnet (weniger Überzeichnen); die Pixeldichte sinkt automatisch, wenn die Bildrate unter ~50 fps fällt.
 - Übungsdetail: Animationsspalte breiter (2:1), im Hochformat kein horizontales Überlaufen mehr.
 
@@ -77,6 +77,12 @@ Ersetzt die Punkte „Haltungen ohne Nachlauf“ und „Trainersicht rahmt autom
 - **Bekannte Grenze**: Sehr hohe Bälle verlassen kurz den Ausschnitt (ca. 8 % der Flugzeit), damit die Spieler groß bleiben.
 - **Leistung**: Bei niedriger Bildrate sinkt erst die Pixeldichte, dann entfällt der Schattenwurf (weiche Bodenschatten bleiben).
 - Drei Spielform-Szenen wurden um 0,1–0,3 s verschoben, damit der Ball das Netz sauber überquert.
+
+## Hinweisleiste unter der Animation (Dezember 2026)
+- **Kein Hinweistext mehr im Bild**: Phase, Hinweis, Fehlertext und „Zeitlupe“ stehen in einer Leiste mit gleichbleibender Höhe unter dem Bild. Die Kamera nutzt den früher freigehaltenen Streifen.
+- **Kurzformen** (`captions`, höchstens 40 Zeichen) stehen im Player; die ausführlichen Coaching-Punkte bleiben in Übungsdetail, Trainingsmodus und Druck. Eigene Übungen ohne Kurzform zeigen den vollen Text.
+- **Lesezeit vor Gleichzeitigkeit** (`src/engine/captions.ts`): Immer nur ein Hinweis, er bleibt bis zum nächsten stehen. Reicht die Zeit nicht, verschiebt sich der Beginn, und die Szene hält am Ende bis zu 3 s an. Hinweise können der Bewegung dadurch etwas vor- oder nachlaufen.
+- **Vollbild quer auf dem Handy**: nur Bild, Leiste, Abspielsteuerung und Zeitleiste; Kamera und Ebenen vorher wählen.
 
 ## HIT, Power Jumping und Beat (Dezember 2026)
 - **Eigene Kategorie `hit`** mit 8 Übungen. Im Plan liegen sie im Block Athletik; der Generator wählt sie dort seltener als Athletik und in der Wettkampfphase nur, wenn nichts anderes passt.

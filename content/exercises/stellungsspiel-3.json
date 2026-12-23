@@ -103,6 +103,7 @@
             "Der Abwurf ist dein Startsignal – vorher bleibst du auf deinem Platz.",
             "Lauf auf dem kürzesten Weg an deine Spielposition, bevor die Annahme ankommt."
           ],
+          "captions": ["Wer steht vor dir, wer dahinter?", "Start erst beim Abwurf", "Kürzester Weg vor der Annahme"],
           "animation": {
             "view": "full",
             "actors": [
@@ -307,6 +308,7 @@
             "Ruf deinen Weg laut, sobald die Annahme gespielt ist: „Ich geh vier!“",
             "Spiel die Annahme in die Zone zwischen 2 und 3 – dort steht die Zuspielerin nach zwei Schritten."
           ],
+          "captions": ["Aufschlag: zwei Schritte rechts", "Weg rufen: „Ich geh vier!“", "Annahme zwischen 2 und 3"],
           "animation": {
             "view": "full",
             "actors": [
@@ -529,6 +531,7 @@
             "Übernimm die Rotationsposition, nicht den Annahmeplatz deiner Vorgängerin – frag deinen Nachbarn.",
             "Erst wenn alle stehen, geht euer Blick zum Aufschläger."
           ],
+          "captions": ["Frauen laut zählen: „Drei!“", "Rotationsposition übernehmen", "Alle stehen? Blick zum Aufschläger"],
           "animation": {
             "view": "full",
             "actors": [
@@ -874,6 +877,7 @@
             "Wer nicht annimmt, öffnet die Lücke und dreht sich zum Ball.",
             "Spiel die Annahme hoch in die Hände der Zuspielerin."
           ],
+          "captions": ["Vorn oder hinten? Hinterer ruft „Ich“", "Ohne Ball: Weg frei, zudrehen", "Hoch zur Zuspielerin"],
           "animation": {
             "view": "full",
             "actors": [
@@ -1041,7 +1045,7 @@
               }
             ],
             "wrong": {
-              "label": "Keine Absprache: Beide gehen in die Naht und behindern sich",
+              "label": "Keine Absprache in der Naht",
               "moves": [
                 {
                   "a": "Z",
@@ -1078,7 +1082,7 @@
                 {
                   "t": 2.0,
                   "d": 1.6,
-                  "text": "Zwei Spieler, ein Ball: Ohne Ruf stören sie sich gegenseitig."
+                  "text": "Beide behindern sich"
                 }
               ]
             }
@@ -1100,6 +1104,7 @@
             "Ruf „Ich“, sobald der Ball über die Netzkante fliegt.",
             "Nach deiner Annahme gehst du auf dem kürzesten Weg nach außen in den Anlauf."
           ],
+          "captions": ["Lücke mit einem Schritt schließen", "Übers Netz: Ruf „Ich“", "Annahme – kürzester Weg nach außen"],
           "animation": {
             "view": "full",
             "actors": [
@@ -1330,6 +1335,7 @@
             "Lies den Aufschläger: harter Aufschlag – ein Schritt nach hinten, weicher – ein Schritt nach vorn.",
             "Mitte: Starte deinen Anlauf, wenn die Annahme die Arme der Annehmenden verlässt."
           ],
+          "captions": ["Riegel: bis zur Mitte des Nachbarn", "Hart: zurück – weich: vor", "Mitte: Anlauf mit der Annahme"],
           "animation": {
             "view": "full",
             "actors": [
@@ -1652,6 +1658,7 @@
             "Steh hinter dem Block so, dass du die Hände des Blockers schräg vor dir siehst.",
             "Lob: „Meiner“ rufen und den Ball hoch in die Zuspielzone spielen."
           ],
+          "captions": ["Trainer holt aus: Ruf „Vorne“", "Blockhände schräg vor dir", "Lob: „Meiner“, hoch spielen"],
           "animation": {
             "view": "full",
             "actors": [
@@ -1820,7 +1827,7 @@
               }
             ],
             "wrong": {
-              "label": "Ohne Ruf: Mitte und Position 1 laufen beide zum Lob",
+              "label": "Kein Ruf: beide laufen zum Lob",
               "moves": [
                 {
                   "a": "D6",
@@ -1846,7 +1853,7 @@
                 {
                   "t": 2.4,
                   "d": 1.6,
-                  "text": "Kein Ruf: Zwei Spieler am Ball, die Tiefe ist offen."
+                  "text": "Zwei am Ball, die Tiefe ist offen"
                 }
               ]
             }
@@ -1868,6 +1875,7 @@
             "Mitte hinten: Deine Fersen stehen fast auf der Grundlinie, dein Blick geht zur Schlaghand.",
             "Wer nicht spielt, schaut auf die Linie und ruft „Aus“ oder „Gut“."
           ],
+          "captions": ["Zuspiel nach außen: Ruf „Außen“", "Mitte hinten: fast an der Grundlinie", "Ohne Ball: „Aus“ oder „Gut“"],
           "animation": {
             "view": "full",
             "actors": [
@@ -2080,6 +2088,7 @@
             "Lauf hinter den Block, bis du schräg hinter der Schulter der Blockspielerin stehst.",
             "Zuspielerin: Ruf „Hier“, sobald die Abwehr gespielt ist."
           ],
+          "captions": ["Zuspiel lesen, System rufen", "Schräg hinter die Blockschulter", "Zuspielerin: Ruf „Hier“"],
           "animation": {
             "view": "full",
             "actors": [

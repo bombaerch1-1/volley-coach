@@ -59,6 +59,7 @@
             "Die Plattform zeigt zur Zuspielerin, bevor der Ball kommt.",
             "Der Ball fliegt höher als das Netz in die Zone."
           ],
+          "captions": ["Blick auf den Ball – kleiner Hüpfer", "Plattform früh zur Zuspielerin", "Höher als das Netz in die Zone"],
           "animation": {
             "view": "full",
             "actors": [
@@ -84,9 +85,9 @@
             ],
             "marks": [{ "t": 1.2, "label": "Ballwurf → Split-Step" }],
             "wrong": {
-              "label": "Ohne Beinarbeit: Ball wird seitlich neben dem Körper gespielt",
+              "label": "Füße bleiben stehen",
               "moves": [],
-              "cues": [{ "t": 2.4, "d": 1.6, "text": "Füße stehen – Arme müssen zur Seite: Annahme wird ungenau." }]
+              "cues": [{ "t": 2.4, "d": 1.6, "text": "Arme müssen zur Seite: ungenau" }]
             }
           }
         },
@@ -102,6 +103,7 @@
             "Füße zuerst: hinter den Ball kommen, dann spielen.",
             "Plattform zum Ziel – nicht zum Ball schwingen."
           ],
+          "captions": ["Ruf „Ich“, sobald Ball übers Netz", "Erst Füße, dann spielen", "Plattform zum Ziel, kein Schwung"],
           "animation": {
             "view": "full",
             "actors": [
@@ -125,13 +127,13 @@
             "cues": [{ "t": 1.5, "d": 1.2, "cp": 0, "a": "R2" }, { "t": 2, "d": 1.2, "cp": 1, "a": "R2" }],
             "marks": [{ "t": 1.6, "label": "Ball über Netz: Ruf" }],
             "wrong": {
-              "label": "Kein Ruf: beide Annehmenden bleiben stehen, der Ball fällt in die Naht",
+              "label": "Kein Ruf: Ball fällt in die Naht",
               "moves": [],
               "cues": [
                 {
                   "t": 1.8,
                   "d": 1.8,
-                  "text": "Ohne „Ich“-Ruf wartet jeder auf den anderen – der Ball wird zu spät oder gar nicht gespielt."
+                  "text": "Jeder wartet auf den anderen"
                 }
               ]
             }
@@ -149,6 +151,7 @@
             "Wer näher zur Zuspielerin steht, ruft bei Bällen zwischen zwei Annehmenden.",
             "Kurze Aufschläge: erster Schritt nach vorn, Ball vor dem Körper spielen."
           ],
+          "captions": ["Seitlich: Außenschulter tiefer", "Naht: Wer näher am Ziel steht, ruft", "Kurz: erster Schritt nach vorn"],
           "animation": {
             "view": "full",
             "actors": [
@@ -235,6 +238,7 @@
             "Sei am Ziel, bevor der Ball fällt – dann erst spielen.",
             "Die Armfläche zeigt zur Zuspielerin, wenn der Ball kommt."
           ],
+          "captions": ["Hinter den Ball kommen", "Erst ankommen, dann spielen", "Armfläche zur Zuspielerin"],
           "animation": {
             "view": "full",
             "actors": [
@@ -269,13 +273,13 @@
             ],
             "marks": [{ "t": 0.5, "label": "Anwurf: Richtung lesen" }, { "t": 3.9, "label": "Nächster Ball: andere Seite" }],
             "wrong": {
-              "label": "Arme statt Beine: Ball wird seitlich neben dem Körper gespielt",
+              "label": "Arme statt Beine bewegt",
               "moves": [],
               "cues": [
                 {
                   "t": 1.4,
                   "d": 1.8,
-                  "text": "Füße bleiben stehen – der Ball wird seitlich aus den Armen gespielt, die Richtung ist Zufall.",
+                  "text": "Richtung ist Zufall",
                   "a": "R"
                 }
               ]
@@ -294,6 +298,7 @@
             "Nach hinten: drehen und laufen, dann zum Ziel umdrehen.",
             "Kurz vor dem Kontakt stehen – die Armfläche zeigt zur Zuspielerin."
           ],
+          "captions": ["Am Treffpunkt lesen: kurz oder lang", "Nach hinten: drehen und laufen", "Vor dem Kontakt stehen"],
           "animation": {
             "view": "full",
             "actors": [
@@ -317,13 +322,13 @@
             ],
             "marks": [{ "t": 1, "label": "Treffpunkt: Richtung lesen" }],
             "wrong": {
-              "label": "Rückwärts im Sidestep: zu langsam, Ball wird über dem Kopf gespielt",
+              "label": "Rückwärts im Sidestep: zu langsam",
               "moves": [{ "a": "R", "t": 1.4, "to": [0.2, 6.6], "style": "back", "d": 1.2 }],
               "cues": [
                 {
                   "t": 1.6,
                   "d": 1.6,
-                  "text": "Im Rückwärtsgang kommt sie nicht hinter den Ball – Kontakt über dem Kopf, Annahme geht nach hinten.",
+                  "text": "Kontakt über Kopf: Ball geht zurück",
                   "a": "R"
                 }
               ]
@@ -342,6 +347,7 @@
             "Kurzer Ball: mit dem letzten Schritt tief werden und den Ball nach oben abprallen lassen.",
             "Partnerin: Ruf „kurz“ oder „tief“, sobald der Trainer wirft."
           ],
+          "captions": ["Nach der Annahme sofort bereit", "Kurz: tief gehen, Ball hoch abprallen", "Partnerin ruft „kurz“ oder „tief“"],
           "animation": {
             "view": "full",
             "actors": [
@@ -438,6 +444,7 @@
             "Komm unter den Ball und lass ihn nach oben abprallen.",
             "Der Ball steigt höher als das Netz, bevor er zur Zuspielerin fällt."
           ],
+          "captions": ["Langsamer Bogen = kurz – sofort los", "Unter den Ball, nach oben prallen", "Höher als das Netz spielen"],
           "animation": {
             "view": "full",
             "actors": [
@@ -458,14 +465,14 @@
             "cues": [{ "t": 1, "d": 1, "cp": 0, "a": "R" }, { "t": 2.1, "d": 0.9, "cp": 1, "a": "R" }, { "t": 3, "d": 1.2, "cp": 2 }],
             "marks": [{ "t": 1, "label": "Flugkurve lesen: kurz!" }],
             "wrong": {
-              "label": "Zu spät gestartet: Ball wird im Laufen nach vorn geschoben",
+              "label": "Zu spät gestartet: im Laufen gespielt",
               "moves": [{ "a": "R", "t": 2, "to": [0.4, 3.6], "style": "run", "d": 0.8 }],
               "touches": [{ "t": 1, "a": "S", "act": "underserve" }, { "t": 2.6, "a": "R", "act": "pass", "to": [0.5, 1.6], "d": 0.7 }],
               "cues": [
                 {
                   "t": 2,
                   "d": 1.8,
-                  "text": "Zu spät los: Der Ball wird im Laufen nach vorn geschoben und fällt vor dem Netz zu Boden.",
+                  "text": "Ball fällt vor dem Netz zu Boden",
                   "a": "R"
                 }
               ]
@@ -484,6 +491,7 @@
             "Wer nicht spielt, dreht sich zum Ball und sichert.",
             "Kurz vor dem Kontakt stehen, Armfläche zur Zuspielerin."
           ],
+          "captions": ["Hinten: früh „Ich“ oder „Vor“ rufen", "Ohne Ball: zudrehen und sichern", "Vor dem Kontakt stehen"],
           "animation": {
             "view": "full",
             "actors": [
@@ -508,12 +516,12 @@
             ],
             "marks": [{ "t": 1.6, "label": "Kurz: Vorderspielerin" }, { "t": 2.5, "label": "Hinterspieler sichert" }],
             "wrong": {
-              "label": "Niemand ruft: beide laufen zum kurzen Ball",
+              "label": "Niemand ruft: beide laufen",
               "moves": [
                 { "a": "H", "t": 1.3, "to": [-2.4, 2.7], "style": "run", "d": 0.6 },
                 { "a": "R", "t": 1.3, "to": [-2.3, 3.3], "style": "run", "d": 1.1 }
               ],
-              "cues": [{ "t": 1.9, "d": 1.8, "text": "Ohne Ruf laufen beide – Zusammenstoß, oder der Ball fällt zwischen ihnen." }]
+              "cues": [{ "t": 1.9, "d": 1.8, "text": "Zusammenstoß oder Ball fällt" }]
             }
           }
         },
@@ -529,6 +537,7 @@
             "Kurzer Ball vor der 3-m-Linie: hoch in die Zone, dann sofort raus zum Anlauf.",
             "Hinterspieler rücken bei kurzem Aufschlag einen Schritt nach und sichern."
           ],
+          "captions": ["Aufschläger lesen: kurz oder lang?", "Kurz: hoch spielen – raus zum Anlauf", "Hinten: nachrücken und sichern"],
           "animation": {
             "view": "full",
             "actors": [

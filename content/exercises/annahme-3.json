@@ -59,6 +59,7 @@
             "Lass den Ball abprallen – die Beine geben die Höhe.",
             "Der Ball fliegt höher als das Netz zur Fängerin."
           ],
+          "captions": ["Armfläche steht vor dem Ball", "Abprallen lassen, Höhe aus den Beinen", "Höher als das Netz zur Fängerin"],
           "animation": {
             "view": "full",
             "actors": [
@@ -72,13 +73,13 @@
             "cues": [{ "t": 0.6, "d": 1, "cp": 0, "a": "R" }, { "t": 1.7, "d": 1, "cp": 1, "a": "R" }, { "t": 2.4, "d": 1.2, "cp": 2 }],
             "marks": [{ "t": 1.9, "label": "Ball prallt ab" }],
             "wrong": {
-              "label": "Armschwung: der Ball fliegt flach und seitlich am Ziel vorbei",
+              "label": "Armschwung zum Ball",
               "touches": [{ "t": 0.6, "a": "W", "act": "toss" }, { "t": 1.9, "a": "R", "act": "pass", "to": [4.8, 2.6], "d": 0.9 }],
               "cues": [
                 {
                   "t": 1.8,
                   "d": 1.8,
-                  "text": "Die Arme schlagen zum Ball: Er fliegt flach und landet neben dem Feld statt bei der Fängerin.",
+                  "text": "Flach und am Ziel vorbei",
                   "a": "R"
                 }
               ]
@@ -97,6 +98,7 @@
             "Die Armfläche zeigt zur Fängerin, nicht zum Aufschläger.",
             "Triff den Ball vor dem Körper."
           ],
+          "captions": ["Erst Schritt, dann Armfläche", "Armfläche zur Fängerin", "Ball vor dem Körper treffen"],
           "animation": {
             "view": "full",
             "actors": [
@@ -131,6 +133,7 @@
             "Zweiter Ball: Armfläche zur Partnerin, Ball im Bogen über das Netz.",
             "Beweg dich unter den Ball, nicht die Arme zum Ball."
           ],
+          "captions": ["Ball 1: senkrecht über dich", "Ball 2: im Bogen übers Netz", "Unter den Ball laufen"],
           "animation": {
             "view": "full",
             "actors": [
@@ -218,6 +221,7 @@
             "Ruf im Treffmoment – und lauf gleichzeitig los.",
             "Armfläche zur Zuspielerin."
           ],
+          "captions": ["Füße und Schulter ansehen", "Im Treffmoment rufen und los", "Armfläche zur Zuspielerin"],
           "animation": {
             "view": "full",
             "actors": [
@@ -235,13 +239,13 @@
             "cues": [{ "t": 0.1, "d": 0.9, "cp": 0, "a": "R" }, { "t": 1, "d": 1, "cp": 1, "a": "R" }, { "t": 2.3, "d": 1.2, "cp": 2 }],
             "marks": [{ "t": 1, "label": "Treffmoment: „Links!“" }],
             "wrong": {
-              "label": "Reaktion erst über dem Netz: Start zu spät",
+              "label": "Reaktion erst über dem Netz",
               "moves": [{ "a": "R", "t": 1.7, "to": [-1.9, 6.6], "style": "shuffle", "d": 0.8 }],
               "cues": [
                 {
                   "t": 1.6,
                   "d": 1.8,
-                  "text": "Erst reagieren, wenn der Ball über dem Netz ist: Die Annehmende kommt nicht mehr hinter den Ball.",
+                  "text": "Kommt nicht mehr hinter den Ball",
                   "a": "R"
                 }
               ]
@@ -260,6 +264,7 @@
             "Achte auf Tempo und Bogen direkt nach dem Treffpunkt: langsam und hoch heißt eher kurz.",
             "Wer nicht annimmt, ruft „Du“ und dreht sich zum Ball."
           ],
+          "captions": ["Wo steht er? Leichtesten Weg erwarten", "Langsam und hoch: eher kurz", "Ohne Ball: „Du“ rufen, zudrehen"],
           "animation": {
             "view": "full",
             "actors": [
@@ -294,6 +299,7 @@
             "Gegen kurze Aufschläge einen Schritt vor, gegen harte einen Schritt zurück.",
             "Mitte sagt an: „Vor!“ oder „Zurück!“ – alle verschieben gemeinsam."
           ],
+          "captions": ["Wer schlägt auf? Darauf einstellen", "Kurz: Schritt vor – hart: zurück", "Mitte ruft „Vor!“ oder „Zurück!“"],
           "animation": {
             "view": "full",
             "actors": [
@@ -381,6 +387,7 @@
             "Lass den Ball abprallen – das Tempo kommt vom Aufschlag.",
             "Ziel: hoch in die große Zone, nicht flach zur Zuspielerin."
           ],
+          "captions": ["Armfläche steht früh", "Abprallen lassen – Tempo ist schon da", "Hoch in die große Zone"],
           "animation": {
             "view": "full",
             "actors": [
@@ -398,13 +405,13 @@
             "cues": [{ "t": 1, "d": 0.9, "cp": 0, "a": "R" }, { "t": 1.9, "d": 1, "cp": 1, "a": "R" }, { "t": 2.5, "d": 1.2, "cp": 2 }],
             "marks": [{ "t": 1, "label": "Aus 7,5 m: wenig Zeit" }],
             "wrong": {
-              "label": "Armschwung: die Annahme fliegt zu lang zurück über das Netz",
+              "label": "Armschwung gegen harten Ball",
               "touches": [{ "t": 1, "a": "S", "act": "serve" }, { "t": 2, "a": "R", "act": "pass", "to": [0.5, -4], "d": 1.6 }],
               "cues": [
                 {
                   "t": 1.9,
                   "d": 1.8,
-                  "text": "Armschwung gegen einen harten Ball: Die Annahme wird zu lang und fliegt direkt zum Gegner.",
+                  "text": "Annahme fliegt direkt zum Gegner",
                   "a": "R"
                 }
               ]
@@ -423,6 +430,7 @@
             "Ball auf den Körper: zur Seite drehen, Armfläche zum Ziel kippen.",
             "Ruhige Arme – das Tempo kommt vom Aufschlag."
           ],
+          "captions": ["Einen Meter tiefer starten", "Auf den Körper: drehen, Fläche kippen", "Ruhige Arme"],
           "animation": {
             "view": "full",
             "actors": [
@@ -461,6 +469,7 @@
             "Armfläche zur Feldmitte, den Ball hoch abprallen lassen.",
             "Zuspielerin: Lauf der Annahme nach, nicht umgekehrt."
           ],
+          "captions": ["Tief und früh bereit – 1 s Zeit", "Fläche zur Feldmitte, hoch prallen", "Zuspielerin läuft zum Ball"],
           "animation": {
             "view": "full",
             "actors": [

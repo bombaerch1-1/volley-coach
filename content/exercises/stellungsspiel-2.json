@@ -55,6 +55,7 @@
             "Partner: „Du“ rufen und mit dem Finger auf den Ball zeigen.",
             "Spiel den Ball hoch zurück in die Hände des Trainers."
           ],
+          "captions": ["„Ich“, solange der Ball steigt", "Partner: „Du“ und zeigen", "Hoch zum Trainer zurück"],
           "animation": {
             "view": "half",
             "actors": [
@@ -97,6 +98,7 @@
             "Wer nicht annimmt, schaut auf die Grundlinie und ruft „Aus“ oder „Gut“.",
             "Annahme in die Zone über der Zuspielerin."
           ],
+          "captions": ["„Ich“, sobald die Flugbahn klar ist", "Ohne Ball: „Aus“ oder „Gut“", "Annahme zur Zuspielerin"],
           "animation": {
             "view": "full",
             "actors": [
@@ -132,7 +134,7 @@
               { "t": 5.5, "label": "Aufschlag lang: „Aus“" }
             ],
             "wrong": {
-              "label": "Niemand ruft – beide warten, der Ball fällt in die Naht",
+              "label": "Niemand ruft: beide zögern",
               "moves": [
                 { "a": "R1", "t": 1.6, "to": [2.2, 6.3], "style": "shuffle", "d": 0.4 }
               ],
@@ -141,7 +143,7 @@
               ],
               "poses": [],
               "cues": [
-                { "t": 1.6, "d": 2.0, "text": "Beide zögern – ohne Ruf fällt der Ball genau zwischen beide.", "a": "R6" }
+                { "t": 1.6, "d": 2.0, "text": "Ball fällt genau dazwischen", "a": "R6" }
               ]
             }
           }
@@ -158,6 +160,7 @@
             "Ball zwischen dir und dem Partner: Wer ihn vor dem Körper hat, ruft „Ich“.",
             "Abwehr hoch in die Mitte des Feldes, nicht zurück über das Netz."
           ],
+          "captions": ["Zone vor dem Schlag ansagen", "Naht: Wer ihn vor sich hat, ruft", "Hoch in die Feldmitte"],
           "animation": {
             "view": "full",
             "actors": [
@@ -251,6 +254,7 @@
             "Setz dich rückwärts bis an die Angriffslinie ab, der Blick bleibt beim Ball.",
             "Annahme hoch in die Zone zwischen Position 2 und 3."
           ],
+          "captions": ["Trainer hebt den Ball: „Free“", "Rückwärts zur Angriffslinie", "Hoch zwischen Position 2 und 3"],
           "animation": {
             "view": "full",
             "actors": [
@@ -298,6 +302,7 @@
             "Die Mitte läuft schnell an und bindet den Block – auch wenn sie nicht angespielt wird.",
             "Hinterspieler: ein Schritt nach vorn, Annahme hoch zur Zuspielposition."
           ],
+          "captions": ["„Free“: sofort auf den Angriffsplatz", "Mitte bindet den Block", "Hinten: Schritt vor, hoch annehmen"],
           "animation": {
             "view": "full",
             "actors": [
@@ -336,7 +341,7 @@
               { "t": 4.0, "label": "Zuspiel" }
             ],
             "wrong": {
-              "label": "Vorderspieler bleiben am Netz – nur noch ein Lob ohne Anlauf möglich",
+              "label": "Vorderspieler bleiben am Netz",
               "moves": [
                 { "a": "Z", "t": 1.1, "to": [2.2, 0.9], "style": "walk" },
                 { "a": "A5", "t": 1.1, "to": [-2.5, 5.4], "style": "jog" }
@@ -348,7 +353,7 @@
                 { "t": 5.45, "a": "H", "act": "tip", "to": [1, -3] }
               ],
               "cues": [
-                { "t": 4.0, "d": 2.2, "text": "Kein Anlauf möglich: Der Angreifer kann nur noch legen.", "a": "H" }
+                { "t": 4.0, "d": 2.2, "text": "Angreifer kann nur noch legen", "a": "H" }
               ]
             }
           }
@@ -365,6 +370,7 @@
             "Vorderspieler: mit dem Ruf absetzen, der Blick bleibt beim Ball.",
             "Hinterspieler: Freeball hoch in die Zone – die Angreifer brauchen Zeit für den Anlauf."
           ],
+          "captions": ["Gegner in Not? Früh „Free“ rufen", "Vorn: absetzen, Blick zum Ball", "Hinten: hoch in die Zone"],
           "animation": {
             "view": "full",
             "actors": [
@@ -465,6 +471,7 @@
             "Lauf zurück, bis du die Angriffslinie neben dir siehst.",
             "Lauf erst an, wenn der Ball die Hände des Zuspielers verlässt."
           ],
+          "captions": ["Mit der Landung zum Ball drehen", "Zurück bis zur Angriffslinie", "Anlauf erst mit dem Zuspiel"],
           "animation": {
             "view": "half",
             "actors": [
@@ -512,6 +519,7 @@
             "Setz dich ab, solange die Abwehr in der Luft ist.",
             "Abwehr hoch in die Mitte zwischen Position 2 und 3."
           ],
+          "captions": ["Landen – Blick zur Abwehr", "Absetzen, solange der Ball fliegt", "Hoch zwischen Position 2 und 3"],
           "animation": {
             "view": "full",
             "actors": [
@@ -561,6 +569,7 @@
             "Die Mitte läuft immer an – auch als Täuschung bindet sie den gegnerischen Block.",
             "Zuspieler: Wer ist zuerst anlaufbereit? Dorthin geht der Ball."
           ],
+          "captions": ["Landen, öffnen, absetzen", "Mitte läuft immer an", "Zuspiel: Wer ist zuerst bereit?"],
           "animation": {
             "view": "full",
             "actors": [
@@ -603,7 +612,7 @@
               { "t": 2.4, "label": "Abwehr: Absetzen" }
             ],
             "wrong": {
-              "label": "Blockspieler bleiben am Netz – der Konter wird zum Lob",
+              "label": "Blockspieler setzen sich nicht ab",
               "moves": [
                 { "a": "M", "t": 0.3, "to": [-2.2, 0.6], "style": "shuffle" },
                 { "a": "Z", "t": 1.8, "to": [2.2, 0.9], "style": "walk" }
@@ -615,7 +624,7 @@
                 { "t": 5.3, "a": "H", "act": "tip", "to": [0, -3.5] }
               ],
               "cues": [
-                { "t": 3.0, "d": 2.4, "text": "Ohne Absetzen kein Anlauf: Beide stehen am Netz, der Angreifer kann nur noch legen.", "a": "H" }
+                { "t": 3.0, "d": 2.4, "text": "Kein Anlauf – nur noch ein Lob", "a": "H" }
               ]
             }
           }

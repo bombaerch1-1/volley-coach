@@ -87,6 +87,7 @@
             "Setz den ersten Schritt flach nach vorn, nicht nach oben.",
             "Fang den Ball vor dem Bauch und bleib stabil stehen."
           ],
+          "captions": ["Blick auf den Ball in der Hand", "Erster Schritt flach nach vorn", "Vor dem Bauch fangen, stehen"],
           "animation": {
             "view": "hall",
             "noNet": true,
@@ -278,6 +279,7 @@
             "Start zur Seite mit einem Kreuzschritt.",
             "Brems mit tiefem Schwerpunkt vor dem Ball ab."
           ],
+          "captions": ["Blick zwischen beide Bälle", "Start mit Kreuzschritt", "Tief abbremsen"],
           "animation": {
             "view": "hall",
             "noNet": true,
@@ -475,6 +477,7 @@
             "Dreh dich zur Seite des Balls, bevor du losläufst.",
             "Fang den Ball mit beiden Händen vor dem Körper."
           ],
+          "captions": ["Leise landen – Blick zum Partner", "Erst drehen, dann laufen", "Beidhändig vor dem Körper"],
           "intensity": 7,
           "animation": {
             "view": "hall",
@@ -743,6 +746,7 @@
             "Schlag so, dass der Ball vor dem Bauch deines Partners ankommt.",
             "Abwehr: Spiel den Ball so hoch zurück, dass dein Partner ihn bequem fangen kann."
           ],
+          "captions": ["Höchster Punkt, vor der Schulter", "Ziel: Bauch des Partners", "Abwehr: hoch und fangbar"],
           "animation": {
             "view": "half",
             "noNet": true,
@@ -922,6 +926,7 @@
             "Pritsch höher als normal – dein Partner braucht Zeit zum Ausholen.",
             "Schlag auf den Bauch deines Partners, nicht in die Lücke."
           ],
+          "captions": ["Abwehr: hoch zum Pritschen", "Höher pritschen – Zeit geben", "Ziel: Bauch, nicht die Lücke"],
           "animation": {
             "view": "half",
             "noNet": true,
@@ -1115,6 +1120,7 @@
             "Schlag in das Zielfeld auf der anderen Seite.",
             "Lande auf beiden Füßen und geh außen herum zurück."
           ],
+          "captions": ["Stufe ansagen: „70“ oder „voll“", "In das Zielfeld schlagen", "Beidbeinig landen, außen zurück"],
           "intensity": 6,
           "animation": {
             "view": "full",
@@ -1438,6 +1444,7 @@
             "Nach deinem Kontakt läufst du außen herum hinter die andere Seite.",
             "Steh unter dem Ball, bevor er fällt – erst laufen, dann spielen."
           ],
+          "captions": ["Hoch über die Stirn gegenüber", "Nach dem Kontakt: außen herum", "Erst laufen, dann spielen"],
           "animation": {
             "view": "hall",
             "noNet": true,
@@ -1644,6 +1651,7 @@
             "Ruf den Namen des Spielers, zu dem du spielst.",
             "Tiefer Ball: Bagger – hoher Ball: Pritschen."
           ],
+          "captions": ["Hoch spielen – Zeit gewinnen", "Namen rufen", "Tief: Bagger – hoch: Pritschen"],
           "animation": {
             "view": "hall",
             "noNet": true,
@@ -1798,6 +1806,7 @@
             "Pritsch den Ball über das Netz in die Mitte der anderen Hälfte.",
             "Nach deinem Ball übers Netz wechselst du sofort den Platz mit deinem Partner."
           ],
+          "captions": ["Hoch zum Partner am Netz", "Übers Netz in die Mitte", "Danach sofort Plätze tauschen"],
           "animation": {
             "view": "full",
             "actors": [

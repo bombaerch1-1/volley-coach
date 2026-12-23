@@ -46,6 +46,7 @@
           "regression": "Laufen im zügigen Gehen.",
           "constraints": ["Nur wer verliert, läuft", "Linie mit dem Fuß berühren", "Bei Gleichstand sofort neu"],
           "coachingPoints": ["Schau auf die Hand, dann lauf.", "Dreh dich klein und schnell.", "Tritt die Linie an und komm zurück."],
+          "captions": ["Hand sehen, dann laufen", "Klein und schnell drehen", "Linie antippen und zurück"],
           "intensity": 6,
           "interval": {"work": 20, "rest": 10, "rounds": 2},
           "bpm": 124,
@@ -86,6 +87,7 @@
             "Berühr mit der flachen Hand am Rücken.",
             "Lauf durch die Linie, nicht bis zur Linie."
           ],
+          "captions": ["Erst sehen, dann starten", "Flache Hand am Rücken", "Durch die Linie laufen"],
           "intensity": 8,
           "interval": {"work": 20, "rest": 10, "rounds": 2},
           "bpm": 130,
@@ -128,6 +130,7 @@
           "regression": "Ohne Strecksprünge, Sidestep langsamer.",
           "constraints": ["Spiegeln bis zum Pfiff", "Zwei Strecksprünge nach dem Fangen", "Bei Gleichstand weiter spiegeln"],
           "coachingPoints": ["Bleib tief, dann kommst du aus jeder Richtung los.", "Pfiff, Zeichen, Lauf – ohne Pause.", "Lande leise, dann sofort zurück ins Spiel."],
+          "captions": ["Tief bleiben", "Pfiff – Zeichen – Lauf", "Leise landen, sofort zurück"],
           "intensity": 9,
           "interval": {"work": 25, "rest": 10, "rounds": 2},
           "bpm": 134,

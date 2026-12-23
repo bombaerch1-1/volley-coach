@@ -54,6 +54,7 @@
             "Klemm das Handtuch unter dem Arm fest, als wäre es ein Geldschein.",
             "Lass das Band so langsam zurück, wie es gekommen ist."
           ],
+          "captions": ["Band auseinander bis zur Brust", "Handtuch unterm Arm klemmen", "Langsam zurück"],
           "animation": {
             "view": "hall",
             "noNet": true,
@@ -120,6 +121,7 @@
             "Zeichne mit den Armen ein großes Y an die Hallendecke.",
             "Dein Ellbogen bleibt auf Schulterhöhe wie auf einer Tischkante."
           ],
+          "captions": ["Hand hoch bis neben das Ohr", "Großes Y an die Decke", "Ellbogen auf Schulterhöhe"],
           "animation": {
             "view": "hall",
             "noNet": true,
@@ -183,6 +185,7 @@
             "Zeig mit dem Ellbogen vor dem Wurf zur Hallendecke hinter dir.",
             "Erst wenn der Ball locker ankommt, gehst du einen Schritt zurück."
           ],
+          "captions": ["In die Hände über der Stirn werfen", "Vor dem Wurf: Ellbogen hoch", "Erst locker, dann weiter weg"],
           "animation": {
             "view": "full",
             "actors": [
@@ -235,10 +238,10 @@
               { "t": 10.8, "label": "Stufe 3: 6,5 m, kräftig" }
             ],
             "wrong": {
-              "label": "Wurf aus dem Arm mit tiefem Ellbogen",
+              "label": "Wurf mit tiefem Ellbogen",
               "cues": [
-                { "t": 0.2, "d": 1.8, "text": "Ellbogen unter Schulterhöhe, kein Ausholen – die Last landet vorn in der Schulter.", "a": "A1" },
-                { "t": 10.2, "d": 1.8, "text": "Sofort volle Kraft auf große Distanz ohne Stufen – Überlastungsrisiko.", "a": "A1" }
+                { "t": 0.2, "d": 1.8, "text": "Last landet vorn in der Schulter", "a": "A1" },
+                { "t": 10.2, "d": 1.8, "text": "Sofort volle Kraft: Überlastung", "a": "A1" }
               ]
             }
           }
@@ -297,6 +300,7 @@
             "Drück den Rücken beim Toten Käfer so fest in die Matte, dass kein Blatt Papier darunter passt.",
             "Atme ruhig weiter, während du die Position hältst."
           ],
+          "captions": ["Lang und gerade wie ein Brett", "Käfer: Rücken fest in die Matte", "Ruhig weiteratmen"],
           "animation": {
             "view": "hall",
             "noNet": true,
@@ -346,6 +350,7 @@
             "Klatsche die Hand deines Partners, ohne dass dein Becken wackelt.",
             "Schieb die Hüfte im Seitstütz zur Hallendecke."
           ],
+          "captions": ["Glas Wasser auf dem Rücken", "Abklatschen – Becken bleibt ruhig", "Seitstütz: Hüfte hoch"],
           "animation": {
             "view": "hall",
             "noNet": true,
@@ -392,6 +397,7 @@
             "Lass dich vom Band nicht einen Zentimeter zur Seite ziehen.",
             "Heb den Arm im Stütz, ohne dass das Glas auf deinem Rücken überschwappt."
           ],
+          "captions": ["Band gerade nach vorn drücken", "Nicht zur Seite ziehen lassen", "Arm heben – Rücken ruhig"],
           "animation": {
             "view": "hall",
             "noNet": true,
@@ -500,6 +506,7 @@
             "Greif beim Seitneigen über die Netzkante hinweg.",
             "Strecke die Fingerspitzen so hoch, als wolltest du einen Ball vom Regal holen."
           ],
+          "captions": ["Großer Kreis mit den Fingerspitzen", "Seitneigen: über die Netzkante", "Ganz lang strecken"],
           "animation": {
             "view": "hall",
             "noNet": true,
@@ -558,6 +565,7 @@
             "Dein Ellbogen zeigt zur Hallendecke, deine Knie bleiben am Boden wie festgeklebt.",
             "Atme beim Aufdrehen lang aus."
           ],
+          "captions": ["Arm öffnen wie eine Buchseite", "Ellbogen hoch, Knie am Boden", "Beim Aufdrehen ausatmen"],
           "animation": {
             "view": "hall",
             "noNet": true,
@@ -616,6 +624,7 @@
             "Zeig beim Aufdrehen mit der oberen Hand senkrecht zur Hallendecke.",
             "Mach die Armkreise auf dem Rückweg so groß, als würdest du mit beiden Armen schwimmen."
           ],
+          "captions": ["Hände vor bis zum geraden Brett", "Aufdrehen: Hand zur Decke", "Große Armkreise zurück"],
           "animation": {
             "view": "hall",
             "noNet": true,

@@ -93,6 +93,7 @@
             "Heb den Lob über gedachte Blockhände auf die Matte.",
             "Der Ball springt von deinen Fingern ab, als wäre er heiß."
           ],
+          "captions": ["Lob: Anlauf wie beim harten Schlag", "Über den Block auf die Matte", "Kurzer Fingerkontakt – „heißer Ball“"],
           "intensity": 4,
           "animation": {
             "view": "full",
@@ -236,7 +237,7 @@
               }
             ],
             "wrong": {
-              "label": "Lob verrät sich: halber Anlauf ohne Sprungschwung",
+              "label": "Langsamer Anlauf verrät den Lob",
               "moves": [
                 {
                   "a": "H",
@@ -272,7 +273,7 @@
                 {
                   "t": 4.4,
                   "d": 1.8,
-                  "text": "Langsamer Anlauf – der Abwehrspieler läuft schon nach vorn."
+                  "text": "Abwehr läuft schon nach vorn"
                 }
               ]
             }
@@ -294,6 +295,7 @@
             "Heb den Ball knapp über die Blockhände – er fällt direkt dahinter.",
             "Gleicher Anlauf wie beim Hartschlag."
           ],
+          "captions": ["Abwehr tief? Dann Platz hinterm Block", "Knapp über die Blockhände", "Anlauf wie beim Hartschlag"],
           "animation": {
             "view": "full",
             "actors": [
@@ -472,6 +474,7 @@
             "Nach einem Lob kommt der nächste Ball hart.",
             "Bis zum Treffpunkt sehen alle drei Lösungen gleich aus."
           ],
+          "captions": ["Abwehr vorn: lang – Abwehr tief: kurz", "Nach dem Lob: nächster Ball hart", "Bis zum Treffpunkt alles gleich"],
           "intensity": 6,
           "animation": {
             "view": "full",
@@ -731,6 +734,7 @@
             "Schau im Anlauf zum Kasten: Wo sind die Hände?",
             "Schlag dorthin, wo keine Hand ist."
           ],
+          "captions": ["Im Anlauf: Wo sind die Hände?", "Schlag dorthin, wo keine Hand ist"],
           "intensity": 4,
           "animation": {
             "view": "full",
@@ -902,7 +906,7 @@
               }
             ],
             "wrong": {
-              "label": "Nur auf den Ball geschaut: Schlag direkt in die Hände",
+              "label": "Nur auf den Ball geschaut",
               "touches": [
                 {
                   "t": 0.8,
@@ -946,7 +950,7 @@
                 {
                   "t": 2.0,
                   "d": 1.8,
-                  "text": "Blick nur am Ball – der Schlag geht genau in die Blockhände."
+                  "text": "Schlag genau in die Blockhände"
                 }
               ]
             }
@@ -968,6 +972,7 @@
             "Schlag in die Richtung, die die Hände freilassen.",
             "Hände direkt vor dir: an die Außenhand ins Aus."
           ],
+          "captions": ["Blick übers Netz: Wohin geht der Block?", "In die freie Richtung schlagen", "Hände vor dir: Außenhand anspielen"],
           "animation": {
             "view": "full",
             "actors": [
@@ -1115,6 +1120,7 @@
             "Block geschlossen: Ziel ist die Außenseite der äußeren Hand.",
             "Kein freier Weg: Lob hinter den Block."
           ],
+          "captions": ["Erst die Lücke im Block suchen", "Block zu: äußere Hand, Außenseite", "Kein Weg frei: Lob hinter den Block"],
           "intensity": 6,
           "animation": {
             "view": "full",
@@ -1375,6 +1381,7 @@
             "Spring hinter dem Ball ab, sodass er vor dir herunterfällt.",
             "Spiel ihn tief ins Feld – lieber mit Bogen als ins Netz."
           ],
+          "captions": ["Schulterblick – Start erst, wenn sicher", "Hinter dem Ball abspringen", "Tief ins Feld, lieber mit Bogen"],
           "intensity": 4,
           "animation": {
             "view": "full",
@@ -1505,7 +1512,7 @@
               }
             ],
             "wrong": {
-              "label": "Absprung am Netz: Ball fliegt über den Kopf, Treffpunkt hinter dem Körper",
+              "label": "Absprung zu nah am Netz",
               "moves": [
                 {
                   "a": "H",
@@ -1550,7 +1557,7 @@
                 {
                   "t": 1.6,
                   "d": 1.8,
-                  "text": "Zu nah am Netz: Der Ball kommt hinter dem Kopf herunter."
+                  "text": "Ball kommt hinter dem Kopf herunter"
                 }
               ]
             }
@@ -1572,6 +1579,7 @@
             "Ruf „Hoch!“ – du brauchst Zeit, nicht Tempo.",
             "Ball hinter der 3-m-Linie: Schlag mit Bogen ins hintere Feld."
           ],
+          "captions": ["Erst Flugkurve lesen, dann laufen", "Ruf „Hoch!“ – Zeit statt Tempo", "Weit weg: Bogen ins hintere Feld"],
           "animation": {
             "view": "full",
             "actors": [
@@ -1740,6 +1748,7 @@
             "Block vor dir und Ball weit vom Netz: Lob hinter den Block oder tief in die Ecke.",
             "Ruf „Hoch!“, sobald der Abwehrball steigt."
           ],
+          "captions": ["Nach außen öffnen, Ball über Schulter", "Block vor dir: Lob oder tiefe Ecke", "Ruf „Hoch!“, sobald der Ball steigt"],
           "intensity": 6,
           "animation": {
             "view": "full",

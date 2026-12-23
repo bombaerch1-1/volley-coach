@@ -92,6 +92,7 @@
             "Lauf unter den Ball, nicht hinter ihm her.",
             "Fang den Ball vor deiner Brust, nicht neben dem Körper."
           ],
+          "captions": ["Start: Ball verlässt die Hand", "Unter den Ball laufen", "Vor der Brust fangen"],
           "intensity": 6,
           "animation": {
             "view": "half",
@@ -479,6 +480,7 @@
             "Der erste Schritt geht schon diagonal zum Ball.",
             "Stopp tief unter dem Ball, dann fangen."
           ],
+          "captions": ["Wurfhand lesen", "Erster Schritt diagonal", "Tief stoppen, dann fangen"],
           "intensity": 7,
           "animation": {
             "view": "half",
@@ -866,6 +868,7 @@
             "Schon im Drehen in den ersten Sprintschritt übergehen.",
             "Werfer: Wirf so, dass dein Partner gerade noch drankommt."
           ],
+          "captions": ["Drehen – Blick sucht den Ball", "Aus der Drehung in den Sprint", "Werfer: gerade noch erreichbar"],
           "intensity": 8,
           "animation": {
             "view": "half",
@@ -1335,6 +1338,7 @@
             "Bleibt immer genau gegenüber – wie im Spiegel.",
             "Vorgebende: Stopp überraschend, dann wieder los."
           ],
+          "captions": ["Blick auf den Bauchnabel", "Immer genau gegenüber", "Überraschend stoppen"],
           "intensity": 6,
           "animation": {
             "view": "half",
@@ -1863,6 +1867,7 @@
             "Bei Bewegungen nach vorn oder hinten bleibt dein Blick beim Partner.",
             "Boden und Sprung kommen ohne Pause im gleichen Takt wie beim Partner."
           ],
+          "captions": ["Abstand halten wie ein Gummiband", "Blick bleibt beim Partner", "Boden und Sprung im selben Takt"],
           "intensity": 7,
           "animation": {
             "view": "half",
@@ -2425,6 +2430,7 @@
             "Spiegelnde: Reagiere auf die Hüfte, nicht auf Kopf oder Arme.",
             "Tippe das Hütchen tief an – erst dann zählt der Punkt."
           ],
+          "captions": ["Vorgeben: Gewicht klar verlagern", "Spiegeln: auf die Hüfte achten", "Tief antippen, dann zählt es"],
           "intensity": 8,
           "animation": {
             "view": "half",
@@ -2862,6 +2868,7 @@
             "Im Stütz bist du ein Brett – eine Wasserflasche auf deinem Rücken bliebe liegen.",
             "Beim Strecken zeigen die Fingerspitzen zur Hallendecke."
           ],
+          "captions": ["Hände schulterbreit vor die Füße", "Stütz: gerade wie ein Brett", "Strecken: Finger zur Decke"],
           "intensity": 6,
           "animation": {
             "view": "half",
@@ -3419,6 +3426,7 @@
             "Schieb die Hände beim Block nach oben vorne über eine gedachte Netzkante.",
             "Lande so leise, dass dein Nachbar dich nicht hört."
           ],
+          "captions": ["Füße direkt unter die Hüfte", "Hände über die Netzkante", "Leise landen"],
           "intensity": 8,
           "animation": {
             "view": "half",
@@ -4288,6 +4296,7 @@
             "Nach dem Sidestep erst stehen, dann senkrecht springen.",
             "Landung dort, wo du abgesprungen bist – auch beim zweiten Block."
           ],
+          "captions": ["Vom Boden in die Blockbereitschaft", "Erst stehen, dann senkrecht hoch", "Absprung = Landung"],
           "intensity": 9,
           "animation": {
             "view": "half",
@@ -5056,6 +5065,7 @@
             "Nach dem Wurf tippst du den Boden an und bist sofort wieder bereit.",
             "Fang den Ball über deiner Stirn, nicht vor dem Bauch."
           ],
+          "captions": ["Erst Namen rufen, dann werfen", "Boden antippen, sofort bereit", "Über der Stirn fangen"],
           "intensity": 6,
           "animation": {
             "view": "half",
@@ -5262,6 +5272,7 @@
             "Nach dem Kontakt sofort um das Hütchen, Blick zurück zum Ball.",
             "Ruf „Ich“ früh, wenn der Ball zu dir kommt."
           ],
+          "captions": ["Hoch über die Kreismitte", "Ums Hütchen, Blick zum Ball", "Früh „Ich“ rufen"],
           "intensity": 7,
           "animation": {
             "view": "half",
@@ -5658,6 +5669,7 @@
             "Tippe das Hütchen tief an und dreh dich sofort zum Ball.",
             "Der Ball fliegt so hoch, dass der Empfänger ihn ohne Hektik spielen kann."
           ],
+          "captions": ["Nur zu Spielern auf ihrem Platz", "Tief antippen, zum Ball drehen", "Hoch – ohne Hektik spielbar"],
           "intensity": 8,
           "animation": {
             "view": "half",

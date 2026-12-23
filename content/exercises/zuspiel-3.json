@@ -91,6 +91,7 @@
             "Spiel den Ball am höchsten Punkt deines Sprungs.",
             "Lande dort, wo du abgesprungen bist."
           ],
+          "captions": ["Unter den Ball, dann springen", "Am höchsten Punkt spielen", "Absprung = Landung"],
           "intensity": 4,
           "animation": {
             "view": "full",
@@ -229,7 +230,7 @@
               }
             ],
             "wrong": {
-              "label": "Absprung zu früh: Ball im Fallen gespielt, Zuspiel zu kurz",
+              "label": "Zu früh gesprungen",
               "touches": [
                 {
                   "t": 0.6,
@@ -269,7 +270,7 @@
                 {
                   "t": 1.6,
                   "d": 1.8,
-                  "text": "Zu früh gesprungen – der Ball wird im Fallen gespielt und kommt zu kurz."
+                  "text": "Im Fallen gespielt: zu kurz"
                 }
               ]
             }
@@ -291,6 +292,7 @@
             "Der Ball fliegt genauso hoch wie dein Zuspiel im Stand.",
             "Lande senkrecht, Blick zur Angreiferin und zum Netz."
           ],
+          "captions": ["Hoch und nah: springen – sonst stehen", "Höhe wie im Stand", "Senkrecht landen"],
           "animation": {
             "view": "full",
             "actors": [
@@ -435,6 +437,7 @@
             "Pass und Finte sehen bis zum Kontakt gleich aus.",
             "Finte kurz hinter den Block in die freie Zone."
           ],
+          "captions": ["Mittelblock geht mit? Finte frei", "Pass und Finte sehen gleich aus", "Finte: kurz hinter den Block"],
           "intensity": 6,
           "animation": {
             "view": "full",
@@ -695,6 +698,7 @@
             "Stell zur Seite ohne Block.",
             "Beim Kontakt sind deine Augen wieder am Ball."
           ],
+          "captions": ["Ball fliegt: Blick übers Netz", "Zur Seite ohne Block stellen", "Beim Kontakt: Augen am Ball"],
           "intensity": 4,
           "animation": {
             "view": "full",
@@ -882,6 +886,7 @@
             "Schau rüber, während die Annahme fliegt.",
             "Bis zum Kontakt bleibt offen, wohin der Ball geht."
           ],
+          "captions": ["Weg vom großen Block", "Während der Annahme schauen", "Bis zum Kontakt offen halten"],
           "animation": {
             "view": "full",
             "actors": [
@@ -1090,6 +1095,7 @@
             "Läuft die Mitte nach außen, ist die Mitte frei – schnell und flach.",
             "Bleibt der Mittelblock vor dir, geht der Ball hoch nach außen."
           ],
+          "captions": ["Wohin läuft der Mittelblock?", "Läuft er außen: schnell Mitte", "Bleibt er: hoch nach außen"],
           "intensity": 6,
           "animation": {
             "view": "full",
@@ -1377,6 +1383,7 @@
             "Komm zuerst unter den Ball, dann spiel.",
             "Zähl laut, wie viele Bälle fangbar ankommen."
           ],
+          "captions": ["Jeder Start anders – Ziel gleich", "Erst unter den Ball", "Fangbare Bälle laut zählen"],
           "intensity": 3,
           "animation": {
             "view": "half",
@@ -1560,6 +1567,7 @@
             "Bring dich zuerst unter den Ball.",
             "Der Ball fällt aus etwa 2 m über der Netzkante in den Reifen."
           ],
+          "captions": ["Ziel: immer der Reifen auf 4", "Erst unter den Ball", "2 m übers Netz, in den Reifen"],
           "animation": {
             "view": "full",
             "actors": [
@@ -1736,6 +1744,7 @@
             "Jedes Anspiel ist anders – dein Zuspiel kommt trotzdem vor der Schlagschulter an.",
             "Rückpass aus derselben Haltung wie nach vorn."
           ],
+          "captions": ["Ohr: Ruf – Auge: Ball", "Immer vor die Schlagschulter", "Rückpass aus gleicher Haltung"],
           "intensity": 5,
           "animation": {
             "view": "full",

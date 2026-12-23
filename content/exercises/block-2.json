@@ -54,6 +54,7 @@
             "Der Außenblock steht vor der Schlaghand – richte dich nach ihm.",
             "Springt gemeinsam auf den Ruf „Hoch!“."
           ],
+          "captions": ["Lücke zum Außenblock schließen", "Außenblock steht – danach richten", "Gemeinsam hoch auf „Hoch!“"],
           "intensity": 5,
           "animation": {
             "view": "full",
@@ -96,7 +97,7 @@
               { "t": 3.4, "label": "Zurück zur Mitte" }
             ],
             "wrong": {
-              "label": "Mitte startet zu spät: Lücke im Block, Ball geht durch",
+              "label": "Mitte startet zu spät",
               "moves": [
                 { "a": "M", "t": 1.4, "to": [-2.1, 0.5], "style": "shuffle", "d": 1.2 },
                 { "a": "M", "t": 3.4, "to": [0, 0.5], "style": "shuffle", "d": 1.0 },
@@ -111,7 +112,7 @@
               ],
               "poses": [{ "t": 6.1, "a": "M", "pose": "jump", "d": 0.7 }],
               "cues": [
-                { "t": 2.0, "d": 1.8, "text": "Mitte ist beim Schlag noch unterwegs – zwischen den Blockern bleibt eine Lücke." }
+                { "t": 2.0, "d": 1.8, "text": "Ball geht durch die Lücke" }
               ]
             }
           }
@@ -128,6 +129,7 @@
             "Bleib neben deinem Außenblocker stehen, Schulter an Schulter.",
             "Spring, wenn der Angreifer abspringt – nicht vorher."
           ],
+          "captions": ["Start: Ball verlässt den Zuspieler", "Schulter an Schulter", "Mit dem Angreifer springen"],
           "animation": {
             "view": "full",
             "actors": [
@@ -181,6 +183,7 @@
             "Mit Kreuzschritt zur anderen Seite, letzter Schritt bremst dich.",
             "Deine Außenhand schließt an die Innenhand des Außenblocks an."
           ],
+          "captions": ["Landen – schauen – laufen", "Kreuzschritt, letzter Schritt bremst", "An die Hand des Außenblocks schließen"],
           "intensity": 7,
           "animation": {
             "view": "full",
@@ -280,6 +283,7 @@
             "Stell dich vor die Schlaghand des jeweiligen Angreifers.",
             "Lenk den Ball nach unten vor die Füße des Angreifers."
           ],
+          "captions": ["Höherer Treffpunkt: später springen", "Vor die Schlaghand stellen", "Nach unten lenken"],
           "intensity": 5,
           "animation": {
             "view": "full",
@@ -329,6 +333,7 @@
             "Schließ die Lücke so, dass kein Ball zwischen euren Händen durchpasst.",
             "Gegen tief treffende Angreifer: Hände früh flach über die Kante."
           ],
+          "captions": ["Mit dem Angreifer, nicht mit Zuspiel", "Keine Lücke zwischen den Händen", "Tiefer Treffpunkt: Hände früh hoch"],
           "animation": {
             "view": "full",
             "actors": [
@@ -382,6 +387,7 @@
             "Sicherer: Lauf los, sobald die Hand des Angreifers langsamer wird.",
             "Spiel den Lob hoch zur Zuspielposition."
           ],
+          "captions": ["Block bleibt oben – auch beim Lob", "Sicherer: langsame Hand – los", "Lob hoch zur Zuspielposition"],
           "intensity": 6,
           "animation": {
             "view": "full",
@@ -479,6 +485,7 @@
             "Lauf erst, wenn der Ball die Hände verlässt.",
             "Steh vor dem Fänger, bevor der Ball bei ihm ist."
           ],
+          "captions": ["Stirn: nach vorn – über Kopf: hinten", "Erst laufen, wenn der Ball weg ist", "Vor dem Ball beim Fänger stehen"],
           "intensity": 4,
           "animation": {
             "view": "full",
@@ -528,6 +535,7 @@
             "Ball zum Schnellangreifer: Spring mit ihm und deck seine Schlaghand.",
             "Ball nach außen: Mit Kreuzschritt zum Außenblock und Schulter an Schulter springen."
           ],
+          "captions": ["Neutral bleiben bis zum Zuspiel", "Schnell Mitte: mitspringen", "Außen: Kreuzschritt, schließen"],
           "animation": {
             "view": "full",
             "actors": [
@@ -587,6 +595,7 @@
             "Lass den springenden Schnellangreifer fliegen, wenn der Ball nicht zu ihm geht.",
             "Ruf „Zwei!“, sobald du neben dem Außenblock stehst."
           ],
+          "captions": ["Lehnt er zurück? Lauf zur Antenne", "Ball weg: Schnellangreifer lassen", "Am Außenblock: Ruf „Zwei!“"],
           "intensity": 7,
           "animation": {
             "view": "full",
@@ -628,7 +637,7 @@
               { "t": 3.5, "label": "Doppelblock auf Position 4" }
             ],
             "wrong": {
-              "label": "Mitte springt mit dem Schnellangreifer: Einerblock außen, Ball geht vorbei",
+              "label": "Mitte hat geraten und springt mit",
               "moves": [
                 { "a": "MB", "t": 1.0, "to": [-0.4, -0.9], "style": "approach", "d": 0.9 },
                 { "a": "H4", "t": 1.0, "to": [3.3, -1.0], "style": "approach", "d": 0.9 },
@@ -646,7 +655,7 @@
                 { "t": 1.8, "a": "M", "pose": "jump", "d": 0.7 }
               ],
               "cues": [
-                { "t": 2.0, "d": 1.8, "text": "Mitte hat geraten und ist mit dem Schnellangreifer gesprungen – zu spät außen, der Ball geht zwischen den Blockern durch." }
+                { "t": 2.0, "d": 1.8, "text": "Außen zu spät: Ball geht durch" }
               ]
             }
           }

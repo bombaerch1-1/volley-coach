@@ -92,6 +92,7 @@
             "Schlag den Ball tief in die Zone – er dreht sich nach vorn und fällt.",
             "Lande ruhig im Vorderfeld."
           ],
+          "captions": ["Hinter der Linie abspringen", "Tief in die Zone, mit Vorwärtsdrall", "Ruhig im Vorderfeld landen"],
           "intensity": 5,
           "animation": {
             "view": "full",
@@ -256,7 +257,7 @@
               }
             ],
             "wrong": {
-              "label": "Absprung auf der Linie: Angriffsfehler",
+              "label": "Absprung auf der 3-m-Linie",
               "moves": [
                 {
                   "a": "H",
@@ -301,7 +302,7 @@
                 {
                   "t": 1.6,
                   "d": 1.8,
-                  "text": "Absprungfuß auf der Linie – Angriffsfehler, Punkt für den Gegner."
+                  "text": "Angriffsfehler: Punkt für den Gegner"
                 }
               ]
             }
@@ -323,6 +324,7 @@
             "Spring nach vorn-oben ab und triff den Ball vor dir.",
             "Ziel: das hintere Drittel zwischen den Abwehrspielern."
           ],
+          "captions": ["Start mit dem Zuspielkontakt", "Nach vorn-oben, Ball vor dir", "Ziel: hinteres Drittel"],
           "animation": {
             "view": "full",
             "actors": [
@@ -492,6 +494,7 @@
             "Hinterfeld: Lauf bei jeder Annahme an – auch wenn der Ball nicht zu dir kommt.",
             "Schlag in den Raum hinter dem Block, tief ins Feld."
           ],
+          "captions": ["Annahme gut? Hinterfeld ist frei", "Immer anlaufen, auch ohne Ball", "Tief in den Raum hinterm Block"],
           "intensity": 6,
           "animation": {
             "view": "full",
@@ -793,6 +796,7 @@
             "Am Hütchen umdrehen: Ball und Zuspielerin im Blick.",
             "Lauf an, wenn das Zuspiel am höchsten Punkt ist."
           ],
+          "captions": ["Annahme hoch – sofort zum Hütchen", "Am Hütchen: Ball und Zuspielerin sehen", "Start: Zuspiel am höchsten Punkt"],
           "intensity": 5,
           "animation": {
             "view": "full",
@@ -932,7 +936,7 @@
               }
             ],
             "wrong": {
-              "label": "Nach der Annahme stehen geblieben: Angriff ohne Anlauf",
+              "label": "Nach der Annahme stehen geblieben",
               "moves": [
                 {
                   "a": "H",
@@ -949,7 +953,7 @@
                 {
                   "t": 3.0,
                   "d": 2.0,
-                  "text": "Kein Lösen – nur ein Schritt Anlauf, der Ball wird aus dem Stand geschoben."
+                  "text": "Nur geschoben statt geschlagen"
                 }
               ]
             }
@@ -971,6 +975,7 @@
             "Nach dem Bagger raus nach außen – bis hinter die 3-m-Linie.",
             "Schau über die Zuspielerin: Von dort kommt dein Ball."
           ],
+          "captions": ["Ruf „Ich“ – Ball in die Zone", "Sofort raus, hinter die 3-m-Linie", "Blick zur Zuspielerin"],
           "animation": {
             "view": "full",
             "actors": [
@@ -1132,6 +1137,7 @@
             "Löse dich so weit, dass du einen vollen Anlauf hast.",
             "Schau im Anlauf kurz zum Block und schlag am Block vorbei."
           ],
+          "captions": ["Erst sichere Annahme, dann Angriff", "Weit lösen für vollen Anlauf", "Kurzer Blick zum Block – vorbei"],
           "intensity": 7,
           "animation": {
             "view": "full",
@@ -1454,6 +1460,7 @@
             "Der Ball taucht vor dir auf, nicht neben deinem Kopf.",
             "Diagonale: Ziel ist die gegenüberliegende Ecke."
           ],
+          "captions": ["Start außen – schräg zum Netz", "Ball vor dir, nicht neben dem Kopf", "Diagonale: gegenüberliegende Ecke"],
           "intensity": 4,
           "animation": {
             "view": "full",
@@ -1638,7 +1645,7 @@
               }
             ],
             "wrong": {
-              "label": "Start zu nah am Netz: kein Anlaufwinkel, Ball neben dem Kopf",
+              "label": "Start zu nah am Netz: kein Winkel",
               "moves": [
                 {
                   "a": "H",
@@ -1684,7 +1691,7 @@
                 {
                   "t": 2.0,
                   "d": 1.8,
-                  "text": "Ohne Anlaufwinkel kommt der Ball neben dem Kopf – nur ein Schieben über das Netz."
+                  "text": "Ball neben dem Kopf – nur schieben"
                 }
               ]
             }
@@ -1706,6 +1713,7 @@
             "Linie: Ball an der Antenne vorbei, 1 m innerhalb der Seitenlinie.",
             "Gleicher Anlauf für beide Richtungen."
           ],
+          "captions": ["Blick zur Abwehr: Was ist frei?", "Linie: an der Antenne vorbei, 1 m innen", "Gleicher Anlauf für beides"],
           "animation": {
             "view": "full",
             "actors": [
@@ -1874,6 +1882,7 @@
             "Block geschlossen und hoch: Lob hinter den Block in die Feldmitte.",
             "Ruf „Hinten!“, damit die Zuspielerin weiß, dass du kommst."
           ],
+          "captions": ["Block Linie? Diagonale – und umgekehrt", "Block zu: Lob in die Feldmitte", "Ruf „Hinten!“"],
           "intensity": 6,
           "animation": {
             "view": "full",

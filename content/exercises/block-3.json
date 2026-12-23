@@ -54,6 +54,7 @@
             "Blocker: Deine Außenhand steht auf der Linie, egal wohin der Trainer schaut.",
             "Spiel die Abwehr hoch in die gelbe Zuspielzone."
           ],
+          "captions": ["Am Block vorbei: Trainer sehen", "Block: Außenhand auf der Linie", "Hoch in die gelbe Zone"],
           "intensity": 4,
           "animation": {
             "view": "full",
@@ -91,7 +92,7 @@
               { "t": 1.4, "label": "Schlag in die Diagonale" }
             ],
             "wrong": {
-              "label": "Abwehr im Blockschatten: Die Diagonale ist frei",
+              "label": "Abwehr steht im Blockschatten",
               "moves": [
                 { "a": "D5", "t": 0.2, "to": [1.6, 5.5], "style": "walk", "d": 1.0 }
               ],
@@ -100,7 +101,7 @@
                 { "t": 1.4, "a": "T", "act": "hit", "b": "b1", "to": [-2.6, 6.2], "d": 1.1 }
               ],
               "cues": [
-                { "t": 1.2, "d": 2.0, "text": "Die Abwehrspielerin steht hinter dem Block und sieht den Trainer nicht – der Diagonalball fällt frei." }
+                { "t": 1.2, "d": 2.0, "text": "Diagonalball fällt frei" }
               ]
             }
           }
@@ -117,6 +118,7 @@
             "Linienabwehr: Steh auf der Seitenlinie, Blick zwischen Block und Antenne.",
             "Spiel die Abwehr hoch in die Feldmitte vor die Zuspielzone."
           ],
+          "captions": ["Block: Diagonale zustellen", "Linienabwehr: auf der Seitenlinie", "Hoch in die Feldmitte"],
           "animation": {
             "view": "full",
             "actors": [
@@ -169,6 +171,7 @@
             "Position 1: Wird die Hand des Angreifers langsam, sprintest du hinter den Block.",
             "Spiel jeden Lob hoch in die Feldmitte."
           ],
+          "captions": ["Mit dem Zuspiel los, vor Schlag stehen", "Pos. 1: langsame Hand – hinter Block", "Lob hoch in die Feldmitte"],
           "intensity": 6,
           "animation": {
             "view": "full",
@@ -269,6 +272,7 @@
             "Lauf zu deinem Hütchen und schau dabei zum Ball.",
             "Schlag den Ball in die freie Feldhälfte gegenüber."
           ],
+          "captions": ["Beidbeinig landen, abdrehen", "Zum Hütchen, Blick zum Ball", "In die freie Feldhälfte schlagen"],
           "intensity": 6,
           "animation": {
             "view": "full",
@@ -303,7 +307,7 @@
               { "t": 3.1, "label": "Am Hütchen: Anlaufposition" }
             ],
             "wrong": {
-              "label": "Am Netz stehen geblieben: Anlauf zu kurz, Angriff nur aus dem Stand",
+              "label": "Am Netz stehen geblieben",
               "moves": [
                 { "a": "A4", "t": 3.6, "to": [-3.4, 1.8], "style": "back", "d": 0.7 },
                 { "a": "A4", "t": 4.6, "to": [-3.3, 1.0], "style": "jog", "d": 0.5 }
@@ -316,7 +320,7 @@
                 { "t": 5.3, "a": "A4", "act": "standattack", "b": "b2", "to": [-1.0, -5.0], "d": 1.0 }
               ],
               "cues": [
-                { "t": 2.0, "d": 2.0, "text": "Blocker schaut dem Ball nach und bleibt am Netz – für einen vollen Anlauf fehlt jetzt der Weg." }
+                { "t": 2.0, "d": 2.0, "text": "Kein Weg für vollen Anlauf" }
               ]
             }
           }
@@ -331,8 +335,9 @@
           "coachingPoints": [
             "Nach der Landung abdrehen, solange der Ball noch in der Luft ist.",
             "Steh am Hütchen, bevor der Zuspieler den Ball berührt.",
-            "Greif mit vollem Anlauf an und schlag an den gegnerischen Block vorbei."
+            "Greif mit vollem Anlauf an und schlag am gegnerischen Block vorbei."
           ],
+          "captions": ["Landen – sofort abdrehen", "Vor dem Zuspiel am Hütchen", "Voller Anlauf, am Block vorbei"],
           "animation": {
             "view": "full",
             "actors": [
@@ -382,6 +387,7 @@
             "Nach dem Angriff: lande und schieb dich sofort seitlich zurück vor den Kasten.",
             "Komm vor dem Kasten zum Stehen, bevor der Trainer schlägt."
           ],
+          "captions": ["Abdrehen, zum Hütchen, Blick zum Ball", "Nach dem Angriff: sofort zurück", "Vor dem Schlag stehen"],
           "intensity": 8,
           "animation": {
             "view": "full",
@@ -481,6 +487,7 @@
             "Dreh dich so, dass du Position 4 vor dir hast, bevor der Ball kommt.",
             "Stell den Ball hoch über die Fängerin auf Position 4."
           ],
+          "captions": ["Landen – zwei Schritte in die Zone", "Früh zu Position 4 drehen", "Hoch auf Position 4 stellen"],
           "intensity": 5,
           "animation": {
             "view": "full",
@@ -514,7 +521,7 @@
               { "t": 2.9, "label": "Gelöst: Zuspielposition" }
             ],
             "wrong": {
-              "label": "Am Netz geblieben: Zuspiel netznah und mit dem Rücken zum Feld",
+              "label": "Zuspieler bleibt am Netz",
               "moves": [],
               "touches": [
                 { "t": 1.2, "a": "T1", "act": "hit", "b": "b1" },
@@ -523,7 +530,7 @@
                 { "t": 4.0, "a": "Z", "act": "set", "b": "b2", "to": [-2.0, 0.6], "d": 1.3 }
               ],
               "cues": [
-                { "t": 2.6, "d": 2.0, "text": "Zuspieler bleibt am Netz: Der Ball muss aus der Netzkante gestellt werden und wird zu kurz und netznah." }
+                { "t": 2.6, "d": 2.0, "text": "Zuspiel zu kurz und netznah" }
               ]
             }
           }
@@ -540,6 +547,7 @@
             "Lande, dreh dich zum Feld und lauf dem Abwehrball entgegen.",
             "Stell so hoch, dass Position 4 mit vollem Anlauf schlagen kann."
           ],
+          "captions": ["Block vor die Schlagschulter", "Landen, drehen, zum Ball", "Hoch – für vollen Anlauf auf 4"],
           "animation": {
             "view": "full",
             "actors": [
@@ -589,6 +597,7 @@
             "Kommt der Ball genau, spiel schnell in die Mitte.",
             "Kommt der Ball ungenau, stell hoch auf Position 4."
           ],
+          "captions": ["Landen – Abwehrball lesen", "Genau: schnell in die Mitte", "Ungenau: hoch auf Position 4"],
           "intensity": 7,
           "animation": {
             "view": "full",

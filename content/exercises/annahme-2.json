@@ -59,6 +59,7 @@
             "Lass den Ball federnd abprallen – zur Zuspielerin, höher als das Netz.",
             "Unter Brusthöhe? Dann Bagger."
           ],
+          "captions": ["Ball kommt vor der Stirn an", "Federnd zur Zuspielerin, über Netzhöhe", "Unter Brusthöhe: Bagger"],
           "animation": {
             "view": "full",
             "actors": [
@@ -80,13 +81,13 @@
             "cues": [{ "t": 0.8, "d": 1.1, "cp": 0, "a": "R" }, { "t": 2, "d": 1.3, "cp": 1, "a": "R" }],
             "marks": [{ "t": 1.5, "label": "Ball auf Kopfhöhe: oben" }],
             "wrong": {
-              "label": "Bagger auf Kopfhöhe: der Ball springt nach hinten weg",
+              "label": "Bagger auf Kopfhöhe",
               "touches": [{ "t": 1, "a": "S", "act": "serve" }, { "t": 2.05, "a": "R", "act": "pass", "to": [2.5, 10.2], "d": 1.2 }],
               "cues": [
                 {
                   "t": 1.9,
                   "d": 1.8,
-                  "text": "Bagger über Brusthöhe: Der Ball prallt nach hinten ab, ein Zuspiel ist nicht möglich.",
+                  "text": "Ball prallt nach hinten ab",
                   "a": "R"
                 }
               ]
@@ -105,6 +106,7 @@
             "Bei oben: Hände früh zum Ball, Füße unter den Ball.",
             "Jede Annahme fliegt höher als das Netz zur Zuspielerin."
           ],
+          "captions": ["Flach, schnell: oben – Bogen: Bagger", "Oben: Hände früh, Füße unter den Ball", "Immer höher als das Netz"],
           "animation": {
             "view": "full",
             "actors": [
@@ -149,6 +151,7 @@
             "Spiel den Ball höher als sonst – die Zuspielerin braucht Zeit.",
             "Nach der Annahme sofort in die Sicherung hinter die Angreiferin."
           ],
+          "captions": ["Auf die Schulter: Schritt zur Seite", "Höher spielen – Zeit geben", "Danach sofort sichern"],
           "animation": {
             "view": "full",
             "actors": [
@@ -240,6 +243,7 @@
             "Die Armfläche zeigt zur Zuspielerin, nicht zum Aufschläger.",
             "Lass den Ball abprallen – die Fläche lenkt, die Arme schwingen nicht."
           ],
+          "captions": ["Füße und Hüfte vorab zum Ziel öffnen", "Armfläche zur Zuspielerin", "Fläche lenkt – Arme ruhig"],
           "animation": {
             "view": "full",
             "actors": [
@@ -261,13 +265,13 @@
             ],
             "marks": [{ "t": 1, "label": "Linie entlang" }, { "t": 2.4, "label": "Umlenken um etwa 35°" }],
             "wrong": {
-              "label": "Armfläche zum Aufschläger: der Ball fliegt geradeaus statt zur Zuspielerin",
+              "label": "Armfläche zeigt zum Aufschläger",
               "touches": [{ "t": 1, "a": "S", "act": "serve" }, { "t": 2.4, "a": "R", "act": "pass", "to": [-3, 1.6], "d": 1.5 }],
               "cues": [
                 {
                   "t": 2.3,
                   "d": 1.8,
-                  "text": "Die Armfläche zeigt zum Aufschläger: Der Ball fliegt die Linie entlang zurück, weit weg von der Zuspielerin.",
+                  "text": "Ball fliegt an der Zuspielerin vorbei",
                   "a": "R"
                 }
               ]
@@ -286,6 +290,7 @@
             "Richte die Armfläche zum Ziel aus, bevor der Ball da ist.",
             "Je größer der Winkel, desto ruhiger die Arme."
           ],
+          "captions": ["Woher kommt der Ball? Winkel wählen", "Armfläche früh zum Ziel", "Großer Winkel: ruhige Arme"],
           "animation": {
             "view": "full",
             "actors": [
@@ -332,6 +337,7 @@
             "Triff den Ball seitlich vor dem Körper, nicht hinter der Hüfte.",
             "Lass den Ball abprallen – kein Schlag zur Seite."
           ],
+          "captions": ["Ballnahe Schulter tiefer", "Seitlich vor dem Körper treffen", "Abprallen lassen, nicht schlagen"],
           "animation": {
             "view": "full",
             "actors": [
@@ -353,13 +359,13 @@
             "cues": [{ "t": 1.3, "d": 1, "cp": 0, "a": "R6" }, { "t": 2, "d": 0.9, "cp": 1, "a": "R6" }, { "t": 2.6, "d": 1.2, "cp": 2 }],
             "marks": [{ "t": 1, "label": "Hart auf die Hüfte" }],
             "wrong": {
-              "label": "Seitlicher Armschlag: der Ball fliegt quer über das Feld",
+              "label": "Arme schlagen zur Seite",
               "touches": [{ "t": 1, "a": "S", "act": "serve" }, { "t": 2.25, "a": "R6", "act": "pass", "to": [-4.9, 4.5], "d": 1.1 }],
               "cues": [
                 {
                   "t": 2.1,
                   "d": 1.8,
-                  "text": "Schlag mit den Armen zur Seite: Der Ball fliegt quer und landet neben dem Feld.",
+                  "text": "Ball fliegt quer übers Feld",
                   "a": "R6"
                 }
               ]
@@ -427,6 +433,7 @@
             "Dreh dich zum Ziel, auch wenn der Ball aus der Ecke kommt.",
             "Jeder Ball fliegt höher als das Netz zur Zuspielerin."
           ],
+          "captions": ["Zurück – nächsten Aufschläger ansehen", "Immer zum Ziel drehen", "Höher als das Netz spielen"],
           "animation": {
             "view": "full",
             "actors": [
@@ -474,6 +481,7 @@
             "Bevor der Aufschläger trifft, stehst du – kleiner Hüpfer beim Treffpunkt.",
             "Armfläche zum Ziel, auch wenn die Beine schwer werden."
           ],
+          "captions": ["Zurück: laufen, zuletzt seitlich", "Beim Treffpunkt stehst du", "Armfläche zum Ziel, auch müde"],
           "animation": {
             "view": "full",
             "actors": [
@@ -523,6 +531,7 @@
             "Kurzer Ball: mit dem letzten Schritt tief werden, Ball nach oben abprallen lassen.",
             "Lieber hoch in die Feldmitte als riskant an den Rand der Zone."
           ],
+          "captions": ["Neuer Ball – Blick zum Aufschläger", "Kurz: tief gehen, nach oben prallen", "Lieber hoch in die Mitte"],
           "animation": {
             "view": "full",
             "actors": [

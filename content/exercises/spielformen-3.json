@@ -97,6 +97,7 @@
             "Nach dem Wurf sofort zurück in deinen Bereich – einer vorn, einer hinten.",
             "Ruf „Ich“, bevor du zum Ball gehst."
           ],
+          "captions": ["Dorthin werfen, wo niemand steht", "Zurück: einer vorn, einer hinten", "Ruf „Ich“, dann zum Ball"],
           "animation": {
             "view": "full",
             "actors": [
@@ -344,6 +345,7 @@
             "Wer nicht annimmt, ist schon unterwegs zum Netz, während der Ball noch fliegt.",
             "Beobachte, wohin die Gegner nach ihrem Wurf laufen – der Platz dahinter oder davor wird frei."
           ],
+          "captions": ["Bagger hoch vor das Netz", "Ohne Annahme: schon zum Netz", "Beobachten: Wo wird es frei?"],
           "animation": {
             "view": "full",
             "actors": [
@@ -604,6 +606,7 @@
             "Nach dem Zuspiel zwei, drei Schritte zurück: Dein Feld ist wieder halb deins.",
             "Lies den Körper der Gegner: Wer seitlich zum Netz steht, spielt selten lang."
           ],
+          "captions": ["Hinter die Person am Netz", "Nach dem Zuspiel 2–3 Schritte zurück", "Seitlich zum Netz? Selten lang"],
           "animation": {
             "view": "full",
             "actors": [
@@ -949,6 +952,7 @@
             "Nach dem eigenen Angriff sofort zurück in die Abwehr – der Ball kann zurückkommen.",
             "Spiel die Annahme hoch zur Netzmitte, dann hat dein Team alle Angriffsoptionen."
           ],
+          "captions": ["Ziel: Lücke oder tiefe Ecke", "Nach dem Angriff sofort zurück", "Annahme hoch zur Netzmitte"],
           "animation": {
             "view": "full",
             "actors": [
@@ -1265,6 +1269,7 @@
             "Wer nicht angreift, geht nach dem Zuspiel sofort zurück in die Abwehrposition.",
             "Herausforderer: Aufschlag auf die Person, die danach angreifen soll."
           ],
+          "captions": ["Linie, Diagonale, kurz: Was ist offen?", "Ohne Angriff: zurück in die Abwehr", "Aufschlag auf die Angreiferin"],
           "animation": {
             "view": "full",
             "actors": [
@@ -1622,6 +1627,7 @@
             "Gegen Abwehr am Netz ist der Shot in die tiefe Ecke oft stärker als der harte Schlag.",
             "Nach der Abwehr die Zuspielperson ansprechen: „Hoch!“ heißt Zeit für den Anlauf."
           ],
+          "captions": ["Block sehen – vorbei oder darüber", "Abwehr vorn: Shot in die Tiefe", "Ruf „Hoch!“ = Zeit für den Anlauf"],
           "animation": {
             "view": "full",
             "actors": [
@@ -2102,6 +2108,7 @@
             "Schlag den Ball über das Netz nach unten in die Lücke zwischen zwei Abwehrspielenden.",
             "Nach dem Angriff sofort zurück in die Abwehr – der Ball kann zurückkommen."
           ],
+          "captions": ["Hoch anwerfen, 1 m vom Netz", "In die Lücke schlagen", "Sofort zurück in die Abwehr"],
           "animation": {
             "view": "full",
             "actors": [
@@ -2393,6 +2400,7 @@
             "Schlag in die Ecke, in der gerade niemand steht – nicht auf die Person.",
             "Sichere den Angriff: Wer nicht angreift, steht nah hinter dem Angreifer."
           ],
+          "captions": ["Anlauf mit dem Zuspiel", "In die freie Ecke, nicht auf Leute", "Ohne Angriff: nah sichern"],
           "animation": {
             "view": "full",
             "actors": [
@@ -2690,6 +2698,7 @@
             "Die Zielzone ist dein Ziel, der Block nur das Hindernis – schlag am äußeren Blockarm vorbei.",
             "Nach dem Block sofort zurück und neu anlaufen: Der Gegenangriff braucht dich."
           ],
+          "captions": ["Block ansehen: Linie oder Diagonale?", "Am äußeren Blockarm vorbei", "Nach dem Block neu anlaufen"],
           "animation": {
             "view": "full",
             "actors": [
@@ -3141,6 +3150,7 @@
             "Spiel den Abwehrball hoch in die Mitte deines Feldes, nicht zurück übers Netz.",
             "Ruf „Ich“, sobald du weißt, dass der Ball zu dir kommt."
           ],
+          "captions": ["Beim Schlag: stehen, tief, Blick", "Abwehr hoch in die eigene Mitte", "Ruf „Ich“ so früh wie möglich"],
           "animation": {
             "view": "full",
             "actors": [
@@ -3428,6 +3438,7 @@
             "Beim Lob den ersten Schritt nach vorn machen und den Ball hoch in die Mitte spielen.",
             "Wer nicht abwehrt, ist sofort die Zuspielperson oder sichert – niemand schaut nur zu."
           ],
+          "captions": ["Frontal: gerade – Schulter: diagonal", "Lob: erster Schritt vor, hoch", "Ohne Abwehr: zuspielen oder sichern"],
           "animation": {
             "view": "full",
             "actors": [
@@ -3714,6 +3725,7 @@
             "Spiel den Abwehrball in die Zone, aus der eure Zuspielperson kommt.",
             "Blockspieler: Nach der Landung sofort zur Zuspielzone drehen."
           ],
+          "captions": ["Am Block vorbei stehen", "Abwehr in die Zuspielzone", "Block: landen, zur Zone drehen"],
           "animation": {
             "view": "full",
             "actors": [

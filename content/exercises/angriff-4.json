@@ -54,6 +54,7 @@
           "regression": "Zuspieler wirft den Ball beidhändig hoch, statt zu pritschen.",
           "constraints": ["Zuspiel höchstens eine Armlänge über dem Netz", "Anlauf beginnt mit dem Anwurf", "Nach fünf Bällen Aufgaben tauschen"],
           "coachingPoints": ["Lauf los, wenn der Ball zum Zuspieler fliegt.", "Stell den Ball ins Fenster über der Netzkante.", "Leg den Ball weich hinter das Netz."],
+          "captions": ["Start: Ball fliegt zum Zuspieler", "Ball ins Fenster über der Netzkante", "Weich hinters Netz legen"],
           "animation": {
             "view": "full",
             "actors": [
@@ -80,6 +81,7 @@
             "Triff den Ball vor dir und lenk ihn in die Ecke.",
             "Zuspiel: Der Ball steht im Fenster, der Angreifer kommt dazu."
           ],
+          "captions": ["Zuspielkontakt = dein letzter Schritt", "Ball vor dir – in die Ecke lenken", "Ball steht, Angreifer kommt dazu"],
           "animation": {
             "view": "full",
             "actors": [
@@ -115,6 +117,7 @@
             "Zuspieler: Schau zum Block, bevor der Ball in deinen Händen ist.",
             "Außen: Nutz den freien Raum neben dem Block."
           ],
+          "captions": ["Voll anlaufen – Block täuschen", "Zuspieler: früh zum Block schauen", "Außen: Raum neben dem Block nutzen"],
           "animation": {
             "view": "full",
             "actors": [

@@ -92,6 +92,7 @@
             "Deine Hände zeigen beim Sprung zur Netzkante.",
             "Auf dem Rückweg bleibt dein Blick beim Netz."
           ],
+          "captions": ["Erst stehen, dann springen", "Hände zur Netzkante", "Rückweg: Blick zum Netz"],
           "intensity": 6,
           "animation": {
             "view": "full",
@@ -601,6 +602,7 @@
             "Schieb die Hände über die Netzkante, als wolltest du einen Ball ins gegnerische Feld drücken.",
             "Tipp die Angriffslinie an und starte sofort wieder."
           ],
+          "captions": ["Letzter Schritt bremst", "Hände über die Kante schieben", "Linie antippen – sofort los"],
           "intensity": 8,
           "animation": {
             "view": "full",
@@ -1146,6 +1148,7 @@
             "Nach dem Sidestep erst stehen, dann springen: Du landest dort, wo du abgesprungen bist.",
             "Rückweg schräg zur Angriffslinie, Blick zum Netz."
           ],
+          "captions": ["Gleichzeitig springen", "Stehen – springen – gleiche Stelle", "Schräg zurück, Blick zum Netz"],
           "intensity": 9,
           "animation": {
             "view": "full",
@@ -1929,6 +1932,7 @@
             "Tipp das Hütchen mit der Hand an, ohne es umzuwerfen.",
             "Dein Blick bleibt beim Netz, nicht bei deinen Füßen."
           ],
+          "captions": ["Kopf bleibt auf einer Höhe", "Hütchen mit der Hand antippen", "Blick zum Netz, nicht zu den Füßen"],
           "intensity": 6,
           "animation": {
             "view": "half",
@@ -2461,6 +2465,7 @@
             "Tipp den Boden vor deinen Füßen an, nicht neben dir.",
             "Im Kreuzschritt zeigen Brust und Blick zum Netz."
           ],
+          "captions": ["Stopp: sofort spielbereit", "Boden vor den Füßen antippen", "Kreuzschritt: Brust zum Netz"],
           "intensity": 7,
           "animation": {
             "view": "half",
@@ -2923,6 +2928,7 @@
             "Die Hand berührt die Linie, nicht die Luft darüber.",
             "Brust zum Netz, auch wenn du deinen Partner überholen willst."
           ],
+          "captions": ["Wer schnell bremst, gewinnt", "Hand berührt die Linie", "Brust bleibt zum Netz"],
           "intensity": 9,
           "animation": {
             "view": "half",
@@ -3437,6 +3443,7 @@
             "Der erste Schritt zeigt sofort zur richtigen Linie.",
             "Tipp die Linie an und komm zügig zurück in die Mitte."
           ],
+          "captions": ["Blick auf die Trainerhand", "Erster Schritt zur richtigen Linie", "Antippen, zügig zurück"],
           "intensity": 6,
           "animation": {
             "view": "half",
@@ -3877,6 +3884,7 @@
             "Seitlich startest du mit einem Drehschritt in Laufrichtung.",
             "Bremse vor der Linie tief ab, als wolltest du einen Ball spielen."
           ],
+          "captions": ["Bereit auf den Fußballen", "Seitlich: Drehschritt", "Tief abbremsen"],
           "intensity": 7,
           "animation": {
             "view": "half",
@@ -4572,6 +4580,7 @@
             "Bleib in Bereitschaftsstellung, auch wenn der Trainer antäuscht.",
             "Tipp die Linie tief an und schau sofort wieder zum Trainer."
           ],
+          "captions": ["Lesen – übersetzen – starten", "Täuschung? Bereit bleiben", "Tief antippen, Blick zum Trainer"],
           "intensity": 8,
           "animation": {
             "view": "half",
@@ -5084,7 +5093,7 @@
               }
             ],
             "wrong": {
-              "label": "Falsch: zur gezeigten statt zur Gegenfarbe gelaufen",
+              "label": "Zur gezeigten Farbe gelaufen",
               "moves": [
                 {
                   "a": "P1",
@@ -5331,7 +5340,7 @@
                 {
                   "t": 1.4,
                   "d": 1.8,
-                  "text": "Rot gezeigt – aber die Regel heißt: Gegenlinie! Erst denken, dann starten."
+                  "text": "Rot heißt: zur Gegenlinie!"
                 }
               ]
             }
@@ -5428,6 +5437,7 @@
             "Beim Strecksprung zeigen deine Fingerspitzen zur Hallendecke.",
             "Ohne Sprung: auf die Zehenspitzen und ganz lang machen."
           ],
+          "captions": ["Ganz leise landen", "Fingerspitzen zur Decke", "Ohne Sprung: Zehenspitzen, lang"],
           "intensity": 6,
           "animation": {
             "view": "half",
@@ -5709,6 +5719,7 @@
             "Schieb die Hände beim Block nach oben vorne über eine gedachte Netzkante.",
             "Landung dort, wo du abgesprungen bist."
           ],
+          "captions": ["Ohne Pause in den Sidestep", "Hände über die Netzkante", "Absprung = Landung"],
           "intensity": 7,
           "animation": {
             "view": "half",
@@ -6307,6 +6318,7 @@
             "Block: Hände sofort nach oben vorne, auch wenn du mitten im Hampelmann warst.",
             "Abwehr: so tief, dass deine Hand den Boden vor den Füßen berührt."
           ],
+          "captions": ["Aufs erste Wort reagieren", "Block: Hände sofort hoch", "Abwehr: Hand bis zum Boden"],
           "intensity": 8,
           "animation": {
             "view": "half",

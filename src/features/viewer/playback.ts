@@ -19,6 +19,9 @@ export class Playback {
   duration = 1;
   loop = true;
   auto = true;
+  /** Standzeit am Szenenende in s, damit der letzte Hinweis lesbar bleibt */
+  tail = 0;
+  private held = 0;
   /** Tempoverlauf der Szene (Regie); ohne Angabe gleichmäßig */
   rateAt: ((t: number) => number) | null = null;
   /** true, wenn sich die Zeit sprunghaft geändert hat (Haltungen ohne Glättung setzen) */
@@ -56,6 +59,13 @@ export class Playback {
     this.t += Math.min(dt, 0.1) * this.speed * this.rate;
     if (this.t >= this.duration) {
       if (this.loop) {
+        if (this.held < this.tail) {
+          this.t = this.duration;
+          this.held += Math.min(dt, 0.1);
+          this.emit();
+          return;
+        }
+        this.held = 0;
         this.t = 0;
         this.jumped = true;
       } else {
@@ -81,6 +91,7 @@ export class Playback {
   }
   seek(t: number) {
     this.t = Math.max(0, Math.min(this.duration, t));
+    this.held = 0;
     this.jumped = true;
     this.emit(true);
   }

@@ -39,6 +39,7 @@
           "regression": "Nur gehen und atmen.",
           "constraints": ["Mindestens 2 min gehen", "30 s je Dehnung", "Atmung bleibt ruhig"],
           "coachingPoints": ["Geh so locker, dass du dich unterhalten kannst.", "Lass die Fersen langsam zum Boden sinken.", "Atme länger aus als ein."],
+          "captions": ["Locker gehen – reden geht noch", "Fersen langsam senken", "Länger aus- als einatmen"],
           "intensity": 2,
           "animation": {
             "view": "hall",
@@ -64,6 +65,7 @@
           "regression": "Halbkniestand durch Dehnung im Stand ersetzen.",
           "constraints": ["Erst gehen, dann Matte", "Jede Seite gleich lang", "Letzte Minute ohne Reden"],
           "coachingPoints": ["Schieb die Hüfte sanft nach vorn, bis du den Zug spürst.", "Lass den Oberkörper schwer werden.", "Leg dich hin und lass die Matte dich tragen."],
+          "captions": ["Hüfte sanft nach vorn", "Oberkörper schwer werden lassen", "Hinlegen, Matte trägt dich"],
           "durationMin": 7,
           "intensity": 2,
           "animation": {
@@ -107,6 +109,7 @@
             "Atme aus, als würdest du eine Scheibe anhauchen.",
             "Nenn deine Zahl ehrlich – sie steuert das nächste Training."
           ],
+          "captions": ["Gleicher Schritt, bis es still ist", "Ausatmen wie auf eine Scheibe", "Ehrliche Zahl nennen"],
           "durationMin": 8,
           "intensity": 2,
           "animation": {

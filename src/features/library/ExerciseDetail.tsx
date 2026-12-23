@@ -99,7 +99,7 @@ export default function ExerciseDetail() {
               </button>
             ))}
           </div>
-          <AnimationPlayer scene={v.animation} coachingPoints={v.coachingPoints} title={`${ex.title} – ${v.name}`} />
+          <AnimationPlayer scene={v.animation} coachingPoints={v.coachingPoints} captions={v.captions} title={`${ex.title} – ${v.name}`} />
           {v.bpm && <BeatButton key={v.level} bpm={v.bpm} />}
           <div className="card flat">
             <h2>{v.name}</h2>

@@ -97,6 +97,7 @@
             "Der Ball soll knapp über die Netzkante fliegen – je flacher, desto schwieriger die Annahme.",
             "Nach dem Aufschlag sofort auf deine Abwehrposition im Feld."
           ],
+          "captions": ["Ziel: Lücke zwischen Annehmenden", "Knapp über die Netzkante", "Sofort in die Abwehrposition"],
           "animation": {
             "view": "full",
             "actors": [
@@ -392,6 +393,7 @@
             "Bring den Ball sicher ins Feld: lieber etwas weniger hart als ins Netz.",
             "Beobachte die Annahme: Wo landet der erste Ball? Dorthin geht der nächste Aufschlag."
           ],
+          "captions": ["Ziel: Naht – jemand muss entscheiden", "Sicher ins Feld vor hart", "Schwache Annahme? Nochmal dorthin"],
           "animation": {
             "view": "full",
             "actors": [
@@ -748,6 +750,7 @@
             "Lauf nach dem Aufschlag sofort in die Abwehr – die Serie lebt vom Breakpoint.",
             "Block und Abwehr richten sich nach dem Aufschlagziel: Wer weiß, wo der Ball hingeht, weiß, wer angreifen wird."
           ],
+          "captions": ["Länge und Tempo wechseln", "Sofort in die Abwehr", "Block folgt dem Aufschlagziel"],
           "animation": {
             "view": "full",
             "actors": [
@@ -1185,6 +1188,7 @@
             "Für „hinten“ muss der Ball höher und weiter fliegen, für „vorne“ knapp über die Netzkante.",
             "Nach dem Aufschlag gleich ins Feld: Du bist sofort wieder dran."
           ],
+          "captions": ["Erst Zone ansagen, dann Ballwurf", "Hinten: höher – vorne: knapp", "Danach sofort ins Feld"],
           "animation": {
             "view": "full",
             "actors": [
@@ -1425,6 +1429,7 @@
             "Der Ball soll in der Zone fallen, nicht nur dorthin fliegen – Höhe über dem Netz anpassen.",
             "Annahme: Wer der Zone am nächsten steht, ruft früh „Ich“."
           ],
+          "captions": ["Körper früh zur Zone drehen", "Ball soll in der Zone fallen", "Annahme: Nächster ruft „Ich“"],
           "animation": {
             "view": "full",
             "actors": [
@@ -1700,6 +1705,7 @@
             "Nach einem kurzen Aufschlag muss der Gegner nach vorn: Block auf Position 4 vorbereiten.",
             "Annahme bei kurzen Bällen: erster Schritt nach vorn, Ball vor dem Körper spielen."
           ],
+          "captions": ["Kurz: flach drüber, fällt steil", "Kurz? Block auf 4 vorbereiten", "Annahme: erster Schritt vor"],
           "animation": {
             "view": "full",
             "actors": [
@@ -2085,6 +2091,7 @@
             "Angreifende öffnen beim Aufschlag nach außen und hinten – Platz für den Anlauf.",
             "Schlag den Ball in die Lücke zwischen zwei Abwehrspielenden."
           ],
+          "captions": ["Annahme höher als das Netz", "Früh öffnen: außen und hinten", "In die Lücke schlagen"],
           "animation": {
             "view": "full",
             "actors": [
@@ -2395,6 +2402,7 @@
             "Schau vor dem Schlag auf die Abwehr: Wo ist die Lücke?",
             "Auch ohne Punktchance: Nach der Abwehr den Ballwechsel konzentriert zu Ende spielen."
           ],
+          "captions": ["Annahme genau zur Zuspielerin", "Vor dem Schlag: Lücke suchen", "Kein Punkt? Weiterspielen"],
           "animation": {
             "view": "full",
             "actors": [
@@ -2736,6 +2744,7 @@
             "Gegen den Zweierblock: Schlag in die Außenhand des Blocks, damit der Ball ins Aus abprallt.",
             "Die Zuspielerin hält den Gegenblock mit einem Blick zur Mitte, bevor sie nach außen stellt."
           ],
+          "captions": ["Sprungaufschlag: tiefer stehen, hoch", "Zweierblock: Außenhand anspielen", "Zuspielerin: Blick bindet Mittelblock"],
           "animation": {
             "view": "full",
             "actors": [
@@ -3147,6 +3156,7 @@
             "Spiel den Ball hoch in die Zone – so hoch, dass die Zuspielperson ihn über dem Kopf fängt.",
             "Wirf den Ball über das Netz dorthin, wo niemand steht."
           ],
+          "captions": ["Erst laufen, dann Arme zusammen", "Hoch – über Kopf zu fangen", "Dorthin werfen, wo niemand steht"],
           "animation": {
             "view": "full",
             "actors": [
@@ -3388,6 +3398,7 @@
             "Die Zuspielperson ruft „Hier“ und steht früh in der Zone.",
             "Der dritte Ball fliegt mit Bogen über die Netzkante ins hintere Feld."
           ],
+          "captions": ["Annahme in den Reifen", "Ruf „Hier“, früh in der Zone", "Ball 3: mit Bogen nach hinten"],
           "animation": {
             "view": "full",
             "actors": [
@@ -3651,6 +3662,7 @@
             "Abwehrbälle gehen hoch in die Mitte des eigenen Feldes – Zeit für die Zuspielperson.",
             "Schlag aus dem Stand in die freie Ecke, nicht auf die Person."
           ],
+          "captions": ["Lang: erst zurück, dann Plattform", "Abwehr hoch in die Mitte", "In die freie Ecke schlagen"],
           "animation": {
             "view": "full",
             "actors": [

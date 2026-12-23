@@ -52,6 +52,7 @@
             "Holt die Partnerin aus, machst du einen kleinen Hüpfer – beim Treffen stehst du.",
             "Spiel den Ball so hoch zurück, dass er über ihrem Kopf ankommt."
           ],
+          "captions": ["Ausholen: Hüpfer – Treffen: stehen", "Hoch über ihren Kopf zurück"],
           "animation": {
             "view": "half",
             "actors": [
@@ -82,13 +83,13 @@
             ],
             "marks": [{ "t": 1.6, "label": "Schlag: Füße stehen" }],
             "wrong": {
-              "label": "Zu spät: Der Abwehrspieler läuft beim Schlag noch",
+              "label": "Beim Schlag noch in Bewegung",
               "moves": [
                 { "a": "D1", "t": 1.4, "to": [-1.4, 7.0], "style": "shuffle", "d": 0.8 },
                 { "a": "D2", "t": 3.4, "to": [2.6, 7.0], "style": "shuffle", "d": 0.8 }
               ],
               "poses": [],
-              "cues": [{ "t": 1.6, "d": 1.6, "text": "Der Schlag trifft auf einen laufenden Spieler – der Ball kommt seitlich, die Abwehr wird ungenau.", "a": "D1" }]
+              "cues": [{ "t": 1.6, "d": 1.6, "text": "Ball kommt seitlich: ungenau", "a": "D1" }]
             }
           }
         },
@@ -104,6 +105,7 @@
             "Bring dich in die Linie des Balls und steh, bevor die Hand den Ball trifft.",
             "Schick den Ball hoch in die Zone der Zuspielerin."
           ],
+          "captions": ["Schulter lesen: Sie zeigt die Zone", "In die Linie, dann stehen", "Hoch in die Zuspielzone"],
           "animation": {
             "view": "full",
             "actors": [
@@ -144,14 +146,14 @@
               { "t": 1.8, "label": "Schlag: stehen" }
             ],
             "wrong": {
-              "label": "Losgelaufen erst beim Schlag",
+              "label": "Start erst beim Schlag",
               "moves": [
                 { "a": "D", "t": 1.9, "to": [-1.3, 6.3], "style": "shuffle", "d": 0.7 },
                 { "a": "D", "t": 4.4, "to": [0, 6.3], "style": "shuffle", "d": 0.55 },
                 { "a": "D", "t": 6.4, "to": [1.3, 6.3], "style": "shuffle", "d": 0.7 }
               ],
               "poses": [],
-              "cues": [{ "t": 2.0, "d": 1.6, "text": "Start erst beim Schlag: Der Ball kommt an, während die Füße noch rutschen.", "a": "D" }]
+              "cues": [{ "t": 2.0, "d": 1.6, "text": "Ball da, Füße rutschen noch", "a": "D" }]
             }
           }
         },
@@ -167,6 +169,7 @@
             "Springt der Angreifer ab, stehst du – Gewicht vorn auf den Fußballen.",
             "Harte Bälle nur abprallen lassen – Ziel ist die Zone der Zuspielerin."
           ],
+          "captions": ["Anlaufweg = meist Schlagrichtung", "Absprung: stehen, auf den Fußballen", "Harte Bälle abprallen lassen"],
           "animation": {
             "view": "full",
             "actors": [
@@ -263,6 +266,7 @@
             "Roll über die Matte wie ein Ball – rund, ohne Kanten.",
             "Die Hände bleiben vorn am gedachten Ball, nicht am Boden."
           ],
+          "captions": ["Tief: Gesäß nah an die Ferse", "Rund abrollen wie ein Ball", "Hände vorn am Ball"],
           "animation": {
             "view": "half",
             "noNet": true,
@@ -303,7 +307,7 @@
             ],
             "marks": [{ "t": 2.3, "label": "Gesäß dicht an der Ferse" }],
             "wrong": {
-              "label": "Sturz mit gestrecktem Arm abgefangen",
+              "label": "Sturz mit gestrecktem Arm",
               "poses": [
                 { "t": 0.5, "a": "S1", "pose": "ready", "d": 1.0 },
                 { "t": 1.5, "a": "S1", "pose": "sidelunge", "d": 0.6 },
@@ -324,7 +328,7 @@
                 { "t": 4.8, "a": "S3", "pose": "kneel", "d": 0.7 },
                 { "t": 5.5, "a": "S3", "pose": "ready", "d": 0.8 }
               ],
-              "cues": [{ "t": 2.1, "d": 1.6, "text": "Gestreckter Arm fängt den Sturz ab: Belastung für Handgelenk, Ellbogen und Schulter.", "a": "S1" }]
+              "cues": [{ "t": 2.1, "d": 1.6, "text": "Last auf Hand, Ellbogen, Schulter", "a": "S1" }]
             }
           }
         },
@@ -339,6 +343,7 @@
             "Erst zum Ball, dann fallen: Der Ball fliegt hoch zum Partner, bevor du rollst.",
             "Roll in die Richtung weiter, in die du gelaufen bist."
           ],
+          "captions": ["Erst Ball spielen, dann rollen", "In Laufrichtung weiterrollen"],
           "animation": {
             "view": "half",
             "noNet": true,
@@ -392,6 +397,7 @@
             "Spiel den Ball hoch zur Feldmitte, bevor der Körper den Boden berührt.",
             "Gleite flach über die Matte weiter wie ein Surfbrett über das Wasser."
           ],
+          "captions": ["Erst hoch spielen, dann Boden", "Flach gleiten wie ein Surfbrett"],
           "animation": {
             "view": "half",
             "noNet": true,
@@ -485,6 +491,7 @@
             "Mach über der Stirn ein Fenster, durch das du den Ball kommen siehst.",
             "Gib dem Ball so viel Höhe, dass er über dem Kopf der Partnerin ankommt."
           ],
+          "captions": ["Handfenster über der Stirn", "Hoch über den Kopf der Partnerin"],
           "animation": {
             "view": "half",
             "actors": [
@@ -511,7 +518,7 @@
             ],
             "marks": [{ "t": 1.9, "label": "Ball über Schulter: Hände" }],
             "wrong": {
-              "label": "Ball über Schulterhöhe gebaggert",
+              "label": "Über Schulterhöhe gebaggert",
               "touches": [
                 { "t": 1.0, "a": "P1", "act": "throw", "b": "b1" },
                 { "t": 1.9, "a": "S1", "act": "pass", "b": "b1", "to": [-2.6, 9.6], "d": 1.0 },
@@ -519,7 +526,7 @@
                 { "t": 3.4, "a": "S2", "act": "overhead", "b": "b2" },
                 { "t": 4.8, "a": "P2", "act": "catch", "b": "b2" }
               ],
-              "cues": [{ "t": 1.7, "d": 1.6, "text": "Baggerarme über Schulterhöhe: Der Ball springt nach hinten weg.", "a": "S1" }]
+              "cues": [{ "t": 1.7, "d": 1.6, "text": "Ball springt nach hinten weg", "a": "S1" }]
             }
           }
         },
@@ -535,6 +542,7 @@
             "Unter der Schulter wird die Plattform zur Zuspielerin gedreht.",
             "Der Ball steigt hoch in die Zone der Zuspielerin."
           ],
+          "captions": ["Ball aufs Gesicht: Hände schon oben", "Unter der Schulter: Plattform", "Hoch in die Zuspielzone"],
           "animation": {
             "view": "full",
             "actors": [
@@ -582,6 +590,7 @@
             "Ball unter der Schulter? Dann Plattform statt Hände.",
             "Nach der Abwehr sofort raus aus dem Weg der Zuspielerin."
           ],
+          "captions": ["Festes Handfenster", "Unter der Schulter: Plattform", "Danach Weg frei machen"],
           "animation": {
             "view": "full",
             "actors": [

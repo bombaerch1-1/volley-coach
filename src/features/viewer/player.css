@@ -18,47 +18,47 @@
   height: 100%;
   color: var(--text-2);
 }
-.player-cues {
-  position: absolute;
-  left: 12px;
-  right: 12px;
-  bottom: 12px;
-  display: flex;
-  flex-direction: column;
-  gap: 6px;
-  align-items: flex-start;
-  pointer-events: none;
-}
-.player-cues .cue,
-.player-cues .cue-mark {
-  background: rgb(10 20 14 / 86%);
-  color: #fff;
-  border-left: 4px solid #facc15;
-  padding: 8px 12px;
+.player-caption {
+  border: 1px solid var(--border);
+  border-left: 5px solid #facc15;
   border-radius: 10px;
-  font-weight: 650;
-  max-width: 90%;
-  animation: pop 180ms var(--ease);
+  background: var(--surface);
+  padding: 6px 12px 8px;
 }
-.player-cues .cue-mark {
-  border-left-color: #60a5fa;
-  font-size: 0.92em;
+.player-caption.wrong {
+  border-left-color: #b91c1c;
 }
-.player-wrong-badge,
-.player-speed-badge {
-  position: absolute;
-  top: 12px;
-  left: 12px;
-  background: #b91c1c;
-  color: #fff;
+.caption-top {
+  display: flex;
+  justify-content: space-between;
+  gap: 8px;
+  min-height: 1.4em;
+  font-size: 0.85rem;
+  font-weight: 600;
+  line-height: 1.4;
+  color: var(--text-2);
+}
+.caption-phase {
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+.caption-speed {
+  flex: none;
+}
+.player-caption.wrong .caption-phase {
+  color: var(--danger, #b91c1c);
   font-weight: 700;
-  padding: 6px 12px;
-  border-radius: 999px;
 }
-.player-speed-badge {
-  left: auto;
-  right: 72px;
-  background: #1d4ed8;
+.caption-text {
+  min-height: 1.35em;
+  font-size: clamp(0.9rem, 0.2rem + 3.2vw, 1.35rem);
+  font-weight: 700;
+  line-height: 1.35;
+}
+.caption-text span {
+  display: block;
+  animation: pop 180ms var(--ease);
 }
 .player-close {
   position: absolute;
@@ -108,6 +108,55 @@
   min-width: 56px;
   font-size: 1.05rem;
 }
-.player-large .player-cues .cue {
-  font-size: 1.3rem;
+.player-large .caption-text {
+  font-size: clamp(1.05rem, 0.7rem + 1.6vw, 1.9rem);
+}
+.player-large .caption-top {
+  font-size: 1rem;
+}
+
+/* Handy: alle Kameras erreichbar */
+@media (max-width: 480px) {
+  .player .segmented {
+    max-width: 100%;
+    overflow-x: auto;
+  }
+  .player .segmented button {
+    padding-inline: 8px;
+    font-size: 0.84rem;
+    white-space: nowrap;
+  }
+}
+/* Vollbild im Querformat auf dem Handy: das Bild bekommt den Platz */
+@media (max-height: 500px) {
+  .player-fs {
+    display: grid;
+    grid-template: minmax(0, 1fr) auto auto / auto minmax(0, 1fr);
+    gap: 4px 12px;
+  }
+  .player-fs .player-stage,
+  .player-fs .player-caption {
+    grid-column: 1 / -1;
+  }
+  .player-fs .player-caption {
+    display: flex;
+    flex-direction: row-reverse;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+    padding-block: 2px;
+  }
+  .player-fs .caption-top {
+    min-width: 0;
+  }
+  .player-fs .player-controls {
+    grid-area: 3 / 1;
+  }
+  .player-fs .player-controls > .row:nth-child(n + 2) {
+    display: none;
+  }
+  .player-fs .player-timeline {
+    grid-area: 3 / 2;
+    align-self: center;
+  }
 }

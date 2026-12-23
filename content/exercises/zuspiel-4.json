@@ -55,6 +55,7 @@
             "Heb den Ball knapp über die Netzkante in die Zone.",
             "Kurzer Kontakt – der Ball klebt nicht."
           ],
+          "captions": ["Bis zuletzt: Zuspiel zeigen", "Knapp übers Netz in die Zone", "Kurzer Kontakt, nicht führen"],
           "animation": {
             "view": "full",
             "actors": [
@@ -82,6 +83,7 @@
           "regression": "Entscheidung vorher ansagen, aus dem Stand spielen.",
           "constraints": ["Sprung bei jedem Ball", "Finte nur bei Annahme ans Netz", "Höchstens zwei Finten in fünf Bällen"],
           "coachingPoints": ["Spring so, als käme der Ball nach außen.", "Drück den Ball in die Lücke hinter dem Block.", "Lies die Abwehr, während der Ball zu dir fliegt."],
+          "captions": ["Springen wie zum Zuspiel", "In die Lücke hinterm Block", "Im Ballflug die Abwehr lesen"],
           "animation": {
             "view": "full",
             "actors": [
@@ -110,6 +112,7 @@
             "Leg den Ball dorthin, wo niemand läuft.",
             "Angreifer: Lauft voll an, auch wenn der Ball nicht kommt."
           ],
+          "captions": ["Läufer noch hinten? Finte!", "Dorthin, wo niemand läuft", "Angreifer: voll anlaufen"],
           "animation": {
             "view": "full",
             "actors": [
